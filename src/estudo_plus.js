@@ -32,15 +32,14 @@
       const st = epState(), cur = st.last;
       const same = cur && cur.kind === place.kind && cur.topicId === place.topicId && (cur.section || '') === (place.section || '') && (cur.questionId || '') === (place.questionId || '') && (cur.tab || '') === (place.tab || '');
       st.last = {kind: place.kind, topicId: place.topicId, section: place.section || '', questionId: place.questionId || '', tab: place.tab || '', at: new Date().toISOString()};
-      if (!same || !cur.at || Date.now() - Date.parse(cur.at) > 60000) epSaveSoon();
+      if (same && cur.at && Date.now() - Date.parse(cur.at) <= 60000) st.last.at = cur.at; else epDirty = true;
     }
-    // O lugar de retomada é gravado com um pequeno atraso: navegar por várias telas seguidas gera uma só gravação.
-    let epSaveTimer = 0;
-    function epSaveSoon() {
-      clearTimeout(epSaveTimer);
-      epSaveTimer = setTimeout(() => {epSaveTimer = 0; saveState();}, 1500);
-    }
-    const epFlush = () => {if (epSaveTimer) {clearTimeout(epSaveTimer); epSaveTimer = 0; saveState();}};
+    // O lugar de retomada fica no state, mas só vai para o disco na próxima gravação (da plataforma ou do Estudo+)
+    // ou ao sair da página: só abrir uma tela não grava nada.
+    let epDirty = false;
+    function epLast() {return epState().last;}
+    function epSave() {epDirty = false; saveState();}
+    const epFlush = () => {if (epDirty) epSave();};
     window.addEventListener('pagehide', epFlush);
     document.addEventListener('visibilitychange', () => {if (document.visibilityState === 'hidden') epFlush();});
     window.__epPlace = epMark;
@@ -58,7 +57,7 @@
       return fixed[section] || window.ExatasTheory?.get(topicId)?.sections?.find(s => s.id === section)?.title || '';
     }
     function epResumeCard(pack) {
-      const st = epState(), l = st.last, active = state.questions?.active;
+      const st = epState(), l = epLast(), active = state.questions?.active;
       const next = pack?.tasks?.find(t => !t.done);
       let body;
       if (l) {
@@ -78,10 +77,10 @@
     // Sem plano ainda: mostra retomada e revisão só se já houver algo para retomar ou revisar.
     function epEarlyRow() {
       const st = epState();
-      return st.last || Object.keys(st.cards).length ? `<div class="np-row ep-row">${epResumeCard(null)}${epReviewCard()}</div>` : '';
+      return epLast() || Object.keys(st.cards).length ? `<div class="np-row ep-row">${epResumeCard(null)}${epReviewCard()}</div>` : '';
     }
     function epResume(training) {
-      const l = epState().last, active = state.questions?.active;
+      const l = epLast(), active = state.questions?.active;
       if (training || (l && l.kind === 'training')) {
         window.__openQuestions(l?.topicId || '');
         if (active) document.getElementById('qResume')?.click();
@@ -104,7 +103,7 @@
       const st = epState(), tomorrow = addDays(getTodayStr(), 1), card = st.cards[topicId];
       if (card) {if (card.due > tomorrow) card.due = tomorrow;}
       else st.cards[topicId] = {added: getTodayStr(), due: tomorrow, interval: 0, reps: 0, lapses: 0, last: ''};
-      saveState();
+      epSave();
       return `“${t.topico}” entrou na sua revisão de conceitos: aparece amanhã, no Painel.`;
     };
     function epDue(st, subject) {
@@ -144,7 +143,7 @@
       const st = epState(), c = st.cards[id]; if (!c) return;
       c.interval = epSchedule(c, grade); c.reps++; if (grade === 'again') c.lapses++;
       c.last = getTodayStr(); c.due = addDays(getTodayStr(), c.interval);
-      epUI.reveal = false; saveState();
+      epUI.reveal = false; epSave();
     }
 
     // ---------- 8. Plano que cabe no tempo ----------
@@ -186,7 +185,8 @@
       const id = epLabTopic(); if (!id) return;
       const root = document.getElementById('labsRoot'), st = epState();
       const tab = root.querySelector('[data-vtab][aria-selected="true"]')?.getAttribute('data-vtab') || 'experiment';
-      if (!st.last || st.last.topicId !== id || !['lab', 'theory'].includes(st.last.kind)) epMark(tab === 'theory' ? {kind: 'theory', topicId: id, section: ''} : {kind: 'lab', topicId: id, tab});
+      const lp = epLast();
+      if (!lp || lp.topicId !== id || !['lab', 'theory'].includes(lp.kind)) epMark(tab === 'theory' ? {kind: 'theory', topicId: id, section: ''} : {kind: 'lab', topicId: id, tab});
       const panel = root.querySelector('[data-vpanel="experiment"]');
       if (panel && panel.getAttribute('data-ep-topic') !== id) {
         panel.querySelector('.ep-lab-progress')?.remove();
@@ -244,7 +244,7 @@
 
     // ---------- 9. Tutor com contexto ----------
     function epWhereText() {
-      const l = epState().last;
+      const l = epLast();
       if (!l) return 'Você está no tutor. Escolha o assunto e conte o que já tentou.';
       const t = getTopicById(l.topicId), sec = l.kind === 'theory' ? epSectionTitle(l.topicId, l.section) : '';
       const where = {lab: 'no laboratório', theory: 'na teoria', question: 'numa questão', training: 'num treino de questões'}[l.kind];
@@ -306,7 +306,7 @@
       else if (d.epStop) {epUI.reviewing = false; epUI.reveal = false; redraw('#epReviewTitle');}
       else if (d.epGrade) {epGrade(d.epId, d.epGrade); redraw('[data-ep-reveal],[data-ep-start],#epReviewTitle');}
       else if (b.getAttribute('data-ep-list') !== null) {epUI.list = d.epList === '1'; redraw('#epReviewTitle');}
-      else if (d.epRemove) {delete epState().cards[d.epRemove]; saveState(); redraw('#epReviewTitle');}
+      else if (d.epRemove) {delete epState().cards[d.epRemove]; epSave(); redraw('#epReviewTitle');}
       else if (b.getAttribute('data-ep-subject') !== null) {epUI.subject = d.epSubject || ''; redraw(`[data-ep-subject="${epSel(d.epSubject || '')}"]`);}
       else if (d.epTheory) window.__openTheory(d.epTheory);
       else if (d.epFit) {epUI.fit = epUI.fit === Number(d.epFit) ? 0 : Number(d.epFit); redraw(`[data-ep-fit="${d.epFit}"]`);}
@@ -314,7 +314,7 @@
       else if (d.epPredict) {
         const text = epText(document.getElementById('epPrediction')?.value, 600), st = epState(), status = b.parentElement?.querySelector('.ep-status');
         if (text) st.predictions[d.epPredict] = text; else delete st.predictions[d.epPredict];
-        saveState(); if (status) status.textContent = text ? 'Previsão registrada. Agora experimente e compare com o roteiro.' : 'Escreva sua previsão antes de registrar.';
+        epSave(); if (status) status.textContent = text ? 'Previsão registrada. Agora experimente e compare com o roteiro.' : 'Escreva sua previsão antes de registrar.';
         const inv = document.querySelector('#labsRoot .v-investigation'); if (inv && text) {inv.querySelector('.ep-compare')?.remove(); inv.querySelector('details')?.insertAdjacentHTML('beforeend', `<p class="ep-compare"><strong>Compare.</strong> Você previu: “${escapeHtml(text)}”. O resultado confirmou ou contrariou sua ideia?</p>`);}
       }
       else if (d.epAskLab) epAskLab(d.epAskLab);
@@ -322,7 +322,7 @@
       else if (d.epRoute) {
         const st = epState(), on = b.getAttribute('aria-pressed') !== 'true';
         if (on) st.routeDone[d.epRoute] = getTodayStr(); else delete st.routeDone[d.epRoute];
-        saveState(); redraw(`[data-ep-route="${epSel(d.epRoute)}"]`);
+        epSave(); redraw(`[data-ep-route="${epSel(d.epRoute)}"]`);
       }
     }
     document.addEventListener('click', epAct);
