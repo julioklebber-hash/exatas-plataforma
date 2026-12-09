@@ -23,12 +23,19 @@ Nada de copiar imagens, ícones, textos ou marca. Código próprio.
 | 9 | Ícones 3D dos assuntos | Renderizados pelo nosso motor 3D. | Claude |
 | 10 | Questões de vestibular | ENEM (TAREFA_QUESTOES_01) e vestibulares tradicionais, 1ª fase: FUVEST, UNICAMP, UNESP… (TAREFA_QUESTOES_02). Fonte sempre citada, sem logotipos, resolução própria, retirada se a banca pedir. Recomendado: advogado antes do lançamento comercial. | Questões |
 
-## Ordem
+## Ordem (decidida pelo dono: uma frente por vez, sem misturar)
+**Etapa A — Design da plataforma**
 1. Revisar a auditoria (TAREFA_DESIGN_01) e o lote 12.
 2. Painel novo como tela-modelo (TAREFA_DESIGN_02) → aprovação do dono → padrão para o resto.
-3. Em paralelo: importação ENEM 2023 como piloto (TAREFA_QUESTOES_01) → revisão → demais anos.
-4. Claude: integrar as questões importadas no build (filtros banca/ano) e os ícones 3D.
-5. Ciclos em camadas, Banco de questões, Vestibulares, Materiais, Desempenho — uma tarefa de design por vez.
+3. Ciclos em camadas, Banco de questões, Vestibulares, Materiais, Desempenho — uma tarefa de design por vez.
+
+**Etapa B — Simuladores 3D melhores** (Claude, no motor e nos kits)
+4. Iluminação de ambiente, sombras, vidro e metal, pós-processamento leve, transições suaves, desempenho em celular.
+5. Ícones 3D dos assuntos gerados pelo motor.
+
+**Etapa C — Provas** (só depois de A e B)
+6. ENEM 2023 piloto (TAREFA_QUESTOES_01) → revisão → vestibulares tradicionais (TAREFA_QUESTOES_02).
+7. Claude: integrar as questões importadas no build (filtros banca/ano).
 
 ## Regras da fase
 - Cada tarefa cita os arquivos que pode mexer; dois agentes nunca no mesmo arquivo.
