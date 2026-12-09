@@ -26,3 +26,6 @@ __pycache__/
 # Pacotes de refino (gerados por pacote_refino.mjs) e respostas de refino ainda não promovidas
 design/labs3d/refino/
 design/labs3d/respostas/refino/
+
+# Provas oficiais baixadas para importar questões (fora do Git)
+questoes/fontes/

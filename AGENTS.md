@@ -7,7 +7,8 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 | Quem | Faz |
 |---|---|
 | **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 12 a 43. Só mexe em `design/labs3d/respostas/`. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote12.md`. |
-| **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez (`design/agentes/TAREFA_DESIGN_NN_*.md`). Só mexe nos arquivos que a tarefa citar. |
+| **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez (`design/agentes/TAREFA_DESIGN_NN_*.md`). Só mexe nos arquivos que a tarefa citar. Plano geral: `design/agentes/PLANO_FASE2.md`. |
+| **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. Tarefa atual: `design/agentes/TAREFA_QUESTOES_01_enem2023.md`. |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
 | **ChatGPT (chat)** | Consultor de design: opina sobre prints e resumos; não edita arquivos. |
 | **Claude** | Supervisor: escreve as tarefas, revisa, roda os testes, faz os commits e envia ao GitHub. |
