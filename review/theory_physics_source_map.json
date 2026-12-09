@@ -1,0 +1,3024 @@
+{
+  "schemaVersion": 1,
+  "pageConvention": "Página física do PDF, contada desde1; em Poliedro Física2 PDF213 corresponde à impressa217 e PDF319 à impressa323.",
+  "readingScope": "Releitura dirigida: Ramalho PDF18–19; Poliedro Física2 PDF69,213,319. Inspeção visual: Ramalho19; Poliedro213,319. Outras páginas são referências herdadas, não nova releitura integral.",
+  "topics": [
+    {
+      "topicId": "t_122",
+      "topic": "Grandezas, unidades (SI) e análise dimensional",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            69,
+            72,
+            128,
+            134,
+            135,
+            219
+          ],
+          "pages": "PDF 69, 72, 128, 134–135, 219",
+          "chapterIds": [
+            "F1C8",
+            "F2C5",
+            "F2C7"
+          ],
+          "note": "Unidades fundamentais e algumas derivadas; não há curso completo de análise dimensional."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "pages": "PDF 2–14",
+          "chapterIds": [],
+          "note": "Conversões simples/compostas de comprimento,área,volume,massa,tempo e fluxo; não cobre toda análise dimensional."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            18,
+            19,
+            536,
+            537
+          ],
+          "pages": "PDF 18–19, 536–537",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [
+        {
+          "book": "Ramalho Física 1",
+          "pdfPages": [
+            18,
+            19
+          ]
+        },
+        {
+          "book": "Poliedro Física2 MED2025",
+          "pdfPages": [
+            69
+          ]
+        }
+      ],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_123",
+      "topic": "Notação científica e algarismos significativos",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            69,
+            128,
+            134,
+            219
+          ],
+          "pages": "PDF 69, 128, 134, 219",
+          "chapterIds": [
+            "F1C8",
+            "F2C5",
+            "F2C7"
+          ],
+          "note": "Uso de potências e prefixos; não ensina metrologia nem arredondamento significativo em profundidade."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            2,
+            3,
+            4,
+            7,
+            13
+          ],
+          "pages": "PDF 2–4, 7, 13",
+          "chapterIds": [],
+          "note": "Ordens de grandeza e potências; sem avaliação instrumental de significativos."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            19,
+            20,
+            21
+          ],
+          "pages": "PDF 19–21",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_124",
+      "topic": "Vetores: soma, decomposição e produto escalar",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "pages": "PDF 2–6, 8–11",
+          "chapterIds": [
+            "F1C6"
+          ],
+          "note": "Soma, diferença e decomposição diretas; produto escalar não desenvolvido na leitura."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            131,
+            132,
+            133,
+            139
+          ],
+          "pages": "PDF 131–133, 139",
+          "chapterIds": [],
+          "note": "Leitura dirigida documentada na etapa anterior; produto escalar e generalizações algébricas têm autoria da plataforma."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_125",
+      "topic": "Movimento uniforme (MU)",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            12,
+            13,
+            41,
+            42,
+            45
+          ],
+          "pages": "PDF 12–13, 41–42, 45",
+          "chapterIds": [
+            "F1C6",
+            "F1C7"
+          ],
+          "note": "MU usado como pré-requisito e componente; curso escalar inicial está fora deste volume."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            4,
+            13
+          ],
+          "pages": "PDF 4, 13",
+          "chapterIds": [],
+          "note": "Fixação13 e Desafio3 conectam tempo,distância e velocidade constante."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            44,
+            45
+          ],
+          "pages": "PDF 44–45",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_126",
+      "topic": "Movimento uniformemente variado (MUV)",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            78
+          ],
+          "pages": "PDF 41–45, 78",
+          "chapterIds": [
+            "F1C7",
+            "F1C8"
+          ],
+          "note": "Equações de MUV retomadas em lançamentos e força constante; apresentação escalar inicial ausente."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            58,
+            61,
+            64,
+            65,
+            66
+          ],
+          "pages": "PDF 58, 61, 64–66",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_127",
+      "topic": "Queda livre e lançamento vertical",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            41,
+            42,
+            43,
+            45
+          ],
+          "pages": "PDF 41–43, 45",
+          "chapterIds": [
+            "F1C7"
+          ],
+          "note": "Componente vertical e caso particular de90°; queda livre sistemática pertence a capítulo anterior."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "pages": "PDF 77–80",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_128",
+      "topic": "Gráficos do movimento",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            78
+          ],
+          "pages": "PDF 78",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Área em a×t aplicada; não substitui capítulo completo de gráficos x×t/v×t."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            89,
+            92,
+            94,
+            97,
+            98,
+            99
+          ],
+          "pages": "PDF 89, 92, 94, 97–99",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_129",
+      "topic": "Lançamento horizontal e oblíquo",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "pages": "PDF 41–45",
+          "chapterIds": [
+            "F1C7"
+          ],
+          "note": "Vácuo e g uniforme; fórmula do alcance para níveis iguais tem domínio explícito."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            163,
+            167,
+            168,
+            169
+          ],
+          "pages": "PDF 163, 167–169",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_130",
+      "topic": "Movimento circular uniforme",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            9,
+            10,
+            11,
+            12,
+            15
+          ],
+          "pages": "PDF 9–12, 15",
+          "chapterIds": [
+            "F1C6"
+          ],
+          "note": "Vetores e aceleração centrípeta; período e rotação são retomados, não há curso escalar circular completo."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            181,
+            182,
+            184,
+            186
+          ],
+          "pages": "PDF 181–182, 184, 186",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_131",
+      "topic": "Velocidade relativa e composição de movimentos",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            12,
+            13,
+            15,
+            16
+          ],
+          "pages": "PDF 12–13, 15–16",
+          "chapterIds": [
+            "F1C6"
+          ],
+          "note": "Composição galileana, travessia mais rápida e menor distância; meios uniformes."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            13
+          ],
+          "pages": "PDF 13",
+          "chapterIds": [],
+          "note": "Desafio3 usa encontro de bondinhos; não é travessia bidimensional."
+        },
+        {
+          "sourceId": "ramalho_fisica1_previo",
+          "title": "Os Fundamentos da Física 1 — Ramalho, Nicolau e Toledo (arquivo fornecido na etapa anterior)",
+          "coverage": "Direta",
+          "pdfPages": [
+            153,
+            154,
+            155
+          ],
+          "pages": "PDF 153–155",
+          "chapterIds": [],
+          "note": "Fundamentos consultados na etapa anterior; não implica releitura integral nesta etapa."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_132",
+      "topic": "Leis de Newton",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            69,
+            70,
+            71,
+            72,
+            78,
+            79
+          ],
+          "pages": "PDF 69–72, 78–79",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Leis de Newton para massa constante e referencial inercial."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [
+        {
+          "book": "Poliedro Física2 MED2025",
+          "pdfPages": [
+            69
+          ]
+        }
+      ],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_133",
+      "topic": "Força peso, normal e tração",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            72,
+            73,
+            74,
+            79,
+            80,
+            81
+          ],
+          "pages": "PDF 72–74, 79–81",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Peso, normal, tração, elevador, fios e polias ideais."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_134",
+      "topic": "Força de atrito",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            71,
+            73
+          ],
+          "pages": "PDF 71, 73",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Atrito aparece como interação; leis estática/cinética com coeficientes não desenvolvidas neste capítulo."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_135",
+      "topic": "Plano inclinado e sistemas de blocos",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "pages": "PDF 78–83",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Plano liso, blocos e vínculos de polias cobertos; extensão com atrito precisa de outra base."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_136",
+      "topic": "Força elástica (Lei de Hooke)",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            75,
+            76,
+            77,
+            82
+          ],
+          "pages": "PDF 75–77, 82",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Lei de Hooke, dinamômetro, molas em série/paralelo; energia elástica não deduzida aqui."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_137",
+      "topic": "Resultante centrípeta",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            11,
+            71,
+            72
+          ],
+          "pages": "PDF 11, 71–72",
+          "chapterIds": [
+            "F1C6",
+            "F1C8"
+          ],
+          "note": "Aceleração centrípeta e segunda lei permitem a conexão; problemas de dinâmica circular não são um capítulo deste volume."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_138",
+      "topic": "Gravitação universal e leis de Kepler",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_139",
+      "topic": "Estática do ponto material e do corpo extenso (torque)",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            77,
+            80,
+            82
+          ],
+          "pages": "PDF 77, 80, 82",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Equilíbrio de partícula; torque e equilíbrio de corpo extenso não desenvolvidos."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_140",
+      "topic": "Trabalho de uma força",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_141",
+      "topic": "Energia cinética e potencial",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_142",
+      "topic": "Conservação da energia mecânica",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_143",
+      "topic": "Potência e rendimento",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            133,
+            207,
+            211
+          ],
+          "pages": "PDF 133, 207, 211",
+          "chapterIds": [
+            "F2C5",
+            "F2C7"
+          ],
+          "note": "Potência e rendimento em circuitos; transferência para máquinas mecânicas é elaboração original."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_144",
+      "topic": "Impulso e quantidade de movimento",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_145",
+      "topic": "Colisões elásticas e inelásticas",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_146",
+      "topic": "Densidade e pressão",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            9
+          ],
+          "pages": "PDF 9",
+          "chapterIds": [],
+          "note": "Treinamento26 conecta massa e volume de água; não desenvolve pressão."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_147",
+      "topic": "Teorema de Stevin e vasos comunicantes",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_148",
+      "topic": "Princípio de Pascal",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_149",
+      "topic": "Princípio de Arquimedes (empuxo)",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_150",
+      "topic": "Temperatura e escalas termométricas",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_151",
+      "topic": "Dilatação térmica",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_152",
+      "topic": "Calorimetria: calor sensível e latente",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_153",
+      "topic": "Mudanças de estado físico",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_154",
+      "topic": "Propagação do calor",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_155",
+      "topic": "Gases ideais e transformações gasosas",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_156",
+      "topic": "1ª e 2ª leis da termodinâmica; ciclo de Carnot",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_157",
+      "topic": "Princípios da óptica e sombra/penumbra",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            250,
+            252,
+            253,
+            254,
+            256,
+            257
+          ],
+          "pages": "PDF 250, 252–254, 256–257",
+          "chapterIds": [
+            "F3C7"
+          ],
+          "note": "Propagação, semelhança, sombra e penumbra; aproximação geométrica sem difração."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_158",
+      "topic": "Reflexão e espelhos planos",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            269,
+            271,
+            272,
+            273,
+            275,
+            276,
+            277
+          ],
+          "pages": "PDF 269, 271–273, 275–277",
+          "chapterIds": [
+            "F3C8"
+          ],
+          "note": "Leis da reflexão, simetria, campo visual e movimento de espelhos."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_159",
+      "topic": "Espelhos esféricos",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285
+          ],
+          "pages": "PDF 279–285",
+          "chapterIds": [
+            "F3C8"
+          ],
+          "note": "Aproximação paraxial, raios notáveis, imagem real/virtual e equação de Gauss."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_160",
+      "topic": "Refração e lei de Snell; reflexão total",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            309,
+            310,
+            311,
+            312,
+            315,
+            316,
+            317
+          ],
+          "pages": "PDF 309–312, 315–317",
+          "chapterIds": [
+            "F3C9"
+          ],
+          "note": "Snell, ângulo crítico e prismas; dioptro plano localizado mas não lido integralmente."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_161",
+      "topic": "Lentes esféricas",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323
+          ],
+          "pages": "PDF 317–323",
+          "chapterIds": [
+            "F3C9"
+          ],
+          "note": "Lentes delgadas, sinais, imagem e vergência; erratas resolvidas independentemente."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [
+        {
+          "book": "Poliedro Física2 MED2025",
+          "pdfPages": [
+            319
+          ]
+        }
+      ],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_162",
+      "topic": "Instrumentos ópticos e olho humano",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            256,
+            320,
+            321,
+            323
+          ],
+          "pages": "PDF 256, 320–321, 323",
+          "chapterIds": [
+            "F3C7",
+            "F3C9"
+          ],
+          "note": "Imagem na retina, câmera e lupa; não há análise completa de olho, acomodação e correção de miopia."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            8,
+            13
+          ],
+          "pages": "PDF 8, 13",
+          "chapterIds": [],
+          "note": "Ampliação total e escalas micro/nanométricas; não é teoria do olho."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_163",
+      "topic": "Ondas: conceitos e equação fundamental",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            249,
+            309,
+            316
+          ],
+          "pages": "PDF 249, 309, 316",
+          "chapterIds": [
+            "F3C7",
+            "F3C9"
+          ],
+          "note": "Frequência/comprimento de onda da luz e velocidade; ondas mecânicas e equação geral não desenvolvidas."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_164",
+      "topic": "Reflexão, refração, difração e interferência",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            269,
+            309,
+            310,
+            311,
+            312
+          ],
+          "pages": "PDF 269, 309–312",
+          "chapterIds": [
+            "F3C8",
+            "F3C9"
+          ],
+          "note": "Reflexão e refração geométricas; interferência/difração apenas mencionadas na abertura, sem desenvolvimento."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_165",
+      "topic": "Ondas sonoras e qualidade do som",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_166",
+      "topic": "Efeito Doppler",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_167",
+      "topic": "Cordas vibrantes e tubos sonoros (ondas estacionárias)",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_168",
+      "topic": "Carga elétrica e Lei de Coulomb",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_169",
+      "topic": "Campo elétrico",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            126,
+            127,
+            128,
+            129
+          ],
+          "pages": "PDF 126–129",
+          "chapterIds": [
+            "F2C5"
+          ],
+          "note": "Campo e deriva retomados; superposição de campos de cargas pontuais não desenvolvida."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_170",
+      "topic": "Potencial elétrico e trabalho da força elétrica",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            126,
+            133
+          ],
+          "pages": "PDF 126, 133",
+          "chapterIds": [
+            "F2C5"
+          ],
+          "note": "Diferença de potencial, trabalho elétrico e potência; cálculo geral de potencial não desenvolvido."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_171",
+      "topic": "Capacitores",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            217,
+            218,
+            219,
+            220
+          ],
+          "pages": "PDF 217–220",
+          "chapterIds": [
+            "F2C7"
+          ],
+          "note": "Capacitância, placas, dielétrico, energia e associações em equilíbrio."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_172",
+      "topic": "Corrente elétrica e resistência (Leis de Ohm)",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            126,
+            127,
+            128,
+            129,
+            131,
+            135,
+            136,
+            137,
+            138
+          ],
+          "pages": "PDF 126–129, 131, 135–138",
+          "chapterIds": [
+            "F2C5"
+          ],
+          "note": "Corrente, deriva, propriedades gráficas, resistência e resistividade."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_173",
+      "topic": "Associação de resistores",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            164,
+            166,
+            167,
+            168,
+            171,
+            172,
+            174,
+            175,
+            176
+          ],
+          "pages": "PDF 164, 166–168, 171–172, 174–176",
+          "chapterIds": [
+            "F2C6"
+          ],
+          "note": "Série, paralelo, nós, mistos, curto-circuito e medidores."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_174",
+      "topic": "Geradores, receptores e circuitos",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            203,
+            205,
+            206,
+            207,
+            210,
+            211,
+            212
+          ],
+          "pages": "PDF 203, 205–207, 210–212",
+          "chapterIds": [
+            "F2C7"
+          ],
+          "note": "Geradores/receptores e energia interna; curvas de tensão por corrente."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_175",
+      "topic": "Leis de Kirchhoff",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            213,
+            214,
+            215,
+            217
+          ],
+          "pages": "PDF 213–215, 217",
+          "chapterIds": [
+            "F2C7"
+          ],
+          "note": "Leis dos nós e malhas e solução por sistemas lineares."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [
+        {
+          "book": "Poliedro Física2 MED2025",
+          "pdfPages": [
+            213
+          ]
+        }
+      ],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_176",
+      "topic": "Potência elétrica e consumo de energia",
+      "coverageInSuppliedPhysics2": "Direta",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Direta",
+          "pdfPages": [
+            133,
+            134,
+            135,
+            141,
+            142
+          ],
+          "pages": "PDF 133–135, 141–142",
+          "chapterIds": [
+            "F2C5"
+          ],
+          "note": "Potência, joule/kWh, tempo de uso; tarifas são valores de exemplos, não tarifas atuais."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_177",
+      "topic": "Campo magnético e ímãs",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_178",
+      "topic": "Força magnética sobre cargas e fios",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_179",
+      "topic": "Campo de fio, espira e solenoide",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_180",
+      "topic": "Indução eletromagnética: Faraday e Lenz",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_181",
+      "topic": "Transformadores",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_182",
+      "topic": "Efeito fotoelétrico e dualidade onda-partícula",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            249
+          ],
+          "pages": "PDF 249",
+          "chapterIds": [
+            "F3C7"
+          ],
+          "note": "Introdução qualitativa à dualidade e fotoeletricidade; equação de Einstein e limiar não desenvolvidos."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_183",
+      "topic": "Modelos atômicos e espectros",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_184",
+      "topic": "Relatividade restrita",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [
+        {
+          "title": "OpenStax — University Physics Volume 3",
+          "pages": "Seção 5.3 — Time Dilation",
+          "coverage": "Parcial",
+          "note": "Conferência complementar da definição de tempo próprio e de Δt=γΔτ; não substitui as lacunas dos PDFs fornecidos. Texto autoral; consulta externa complementar em 07/12/2026.",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation"
+        }
+      ],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_185",
+      "topic": "Física nuclear e radioatividade",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_186",
+      "topic": "Movimento harmônico simples (MHS)",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_187",
+      "topic": "Pêndulo simples, massa-mola e energia no MHS",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_188",
+      "topic": "Dinâmica do corpo rígido: momento de inércia e rolamento",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            15
+          ],
+          "pages": "PDF 15",
+          "chapterIds": [
+            "F1C6"
+          ],
+          "note": "Composição cinemática de rolamento sem escorregamento; inércia e energia rotacional não desenvolvidas."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_189",
+      "topic": "Momento angular e sua conservação",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_190",
+      "topic": "Gravitação avançada: órbitas e energia",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_191",
+      "topic": "Referenciais não inerciais e forças fictícias",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            71,
+            82,
+            104
+          ],
+          "pages": "PDF 71, 82, 104",
+          "chapterIds": [
+            "F1C8"
+          ],
+          "note": "Situações aceleradas e texto do balde de Newton; descrição histórica, sem teoria completa de forças fictícias."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_192",
+      "topic": "Hidrodinâmica: equação da continuidade e Bernoulli",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "lista_conversao",
+          "title": "Lista de Exercícios — Conversão de Unidades (1), Plataforma Assaad (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            5,
+            11,
+            12
+          ],
+          "pages": "PDF 5, 11–12",
+          "chapterIds": [],
+          "note": "Vazão e volume acumulado; sem Bernoulli ou dinâmica de fluidos."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_193",
+      "topic": "Teoria cinética dos gases",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_194",
+      "topic": "Máquinas térmicas e entropia",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_195",
+      "topic": "Dilatação e calorimetria em problemas combinados",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_196",
+      "topic": "Óptica ondulatória: Young, difração e polarização",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_197",
+      "topic": "Sistemas ópticos compostos",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            271,
+            272,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323
+          ],
+          "pages": "PDF 271–272, 317–323",
+          "chapterIds": [
+            "F3C8",
+            "F3C9"
+          ],
+          "note": "Objeto virtual e elementos individuais; algoritmo sequencial para duas lentes é extensão original."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_198",
+      "topic": "Lei de Gauss",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [
+        {
+          "title": "OpenStax — University Physics Volume 2",
+          "pages": "Seção 6.2 — Explaining Gauss’s Law",
+          "coverage": "Parcial",
+          "note": "Conferência complementar da relação de fluxo com carga interna e da necessidade de simetria para determinar o campo. Texto autoral; consulta externa complementar em 07/12/2026.",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law"
+        }
+      ],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_199",
+      "topic": "Circuitos RC e RL; regime transitório",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            217,
+            218,
+            219,
+            220
+          ],
+          "pages": "PDF 217–220",
+          "chapterIds": [
+            "F2C7"
+          ],
+          "note": "Carga/descarga qualitativa de capacitor; exponenciais RC e dinâmica RL não desenvolvidas."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [
+        {
+          "title": "OpenStax — University Physics Volume 2",
+          "pages": "Seção 10.5 — RC Circuits",
+          "coverage": "Parcial",
+          "note": "Conferência complementar do circuito RC e de sua evolução exponencial; esta seção não cobre toda a extensão RL do capítulo autoral. Texto autoral; consulta externa complementar em 07/12/2026.",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits"
+        }
+      ],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_200",
+      "topic": "Circuitos de corrente alternada",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            132
+          ],
+          "pages": "PDF 132",
+          "chapterIds": [
+            "F2C5"
+          ],
+          "note": "Formas de onda e corrente alternada; fasores, impedância RLC e ressonância não desenvolvidos."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_201",
+      "topic": "Movimento de partículas em campos E e B",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_202",
+      "topic": "Ondas eletromagnéticas",
+      "coverageInSuppliedPhysics2": "Parcial",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Parcial",
+          "pdfPages": [
+            249
+          ],
+          "pages": "PDF 249",
+          "chapterIds": [
+            "F3C7"
+          ],
+          "note": "Espectro e natureza eletromagnética da luz; campos E/B e intensidade de onda plana não desenvolvidos."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_203",
+      "topic": "Relatividade: dilatação do tempo, contração e energia relativística",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_204",
+      "topic": "Átomo de Bohr e quantização",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_205",
+      "topic": "Física quântica: de Broglie e incerteza",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [
+        {
+          "title": "OpenStax — University Physics Volume 3",
+          "pages": "Seção 6.5 — De Broglie’s Matter Waves",
+          "coverage": "Parcial",
+          "note": "Conferência complementar de λ=h/p e do uso de momento relativístico quando necessário. Texto autoral; consulta externa complementar em 07/12/2026.",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves"
+        },
+        {
+          "title": "OpenStax — University Physics Volume 3",
+          "pages": "Seção 7.2 — The Heisenberg Uncertainty Principle",
+          "coverage": "Parcial",
+          "note": "Conferência complementar de ΔxΔp≥ħ/2 e da interpretação como dispersões do estado, não somente falha instrumental. Texto autoral; consulta externa complementar em 07/12/2026.",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle"
+        }
+      ],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    },
+    {
+      "topicId": "t_206",
+      "topic": "Radioatividade: lei do decaimento e energia de ligação",
+      "coverageInSuppliedPhysics2": "Ausente",
+      "inheritedSources": [
+        {
+          "sourceId": "poliedro_fisica2_2025",
+          "title": "Apostila de Física 2 — Pré-Vestibular POLIEDRO MED 2025 (arquivo fornecido)",
+          "coverage": "Ausente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Não desenvolvido nos nove capítulos identificados; menções ou analogias incidentais não foram tratadas como cobertura."
+        },
+        {
+          "sourceId": "modelo_plataforma",
+          "title": "Modelo existente de Física — plataforma Labs",
+          "coverage": "Base existente",
+          "pdfPages": [],
+          "pages": "",
+          "chapterIds": [],
+          "note": "Implementação e manifesto locais inspecionados. As questões novas são autorais e não reproduzem a questão legada; referências web herdadas não foram reconsultadas."
+        }
+      ],
+      "currentBookRecheck": [],
+      "supplementaryVerification": [],
+      "newTheoryStatus": "Texto autoral completo de demonstração; nível introdutório ou intermediário conforme o tema, não transcrição integral de obra."
+    }
+  ]
+}

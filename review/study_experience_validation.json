@@ -1,0 +1,21 @@
+{
+  "test_environment": "Node.js VM and deterministic DOM, actual generated scripts and handlers; no browser-layout assertions.",
+  "draft": false,
+  "passed": 13,
+  "checks": [
+    "New learners have no preselected exam goal or seeded study status",
+    "The initial route is a balanced suggestion with no fixed stages or durations",
+    "Opening the route never writes a plan, hours, selections, or progress",
+    "A selected discipline is saved explicitly and limits the displayed suggestions",
+    "Goal options use the actual recommendation contract and clearing resets only route filters",
+    "A recommendation opens its real Lab and the bank remains reachable from the route",
+    "A wrong answer changes the recommendation using its real question and reason",
+    "Question-only study appears on the home page without fictitious hours",
+    "Simulados has an honest internal empty state with no dates or external-score form",
+    "Practice shortcuts in Simulados open the matching discipline in Questões",
+    "Existing goals, statuses, results and original dates survive compatible backup import",
+    "Route preferences and prior data survive reload while recommendations remain a view",
+    "Every visible area can be opened with the integrated scripts"
+  ],
+  "console_errors": []
+}

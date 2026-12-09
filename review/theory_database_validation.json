@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "schemaOnly": false,
+  "engine": "PostgreSQL 19.0 (PGlite 0.6.2) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+  "execution": "Local PostgreSQL/WASM using PGlite 0.6.2; Supabase Auth role fixture; no hosted integration tested",
+  "migration": "20261207101906_labs_theory_tutor.sql",
+  "migrationSha256": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+  "seedSha256": "585267d59afcc3d8aab10b888193b2e52e9fcbe9e3169928f434bcaa38320f81",
+  "corpusHash": "0c3347bf40d12a4c2cff6769d74839692c9b4c9951789740c805490c48a8d0c7",
+  "topicsJsonbFingerprint": "a98c43bcb078c1f831c9bc9e45a6dd7afec7c0e56fc55c3c7a60529a36595844",
+  "passed": 11,
+  "checks": [
+    {
+      "name": "Migration executes with explicit roles and RLS",
+      "status": "passed"
+    },
+    {
+      "name": "Complete authored corpus imports with canonical IDs",
+      "status": "passed",
+      "detail": {
+        "lessons": 321,
+        "chunks": 2247
+      }
+    },
+    {
+      "name": "Anonymous and authenticated readers cannot see unpublished lessons or passages",
+      "status": "passed"
+    },
+    {
+      "name": "Content writes and private budgets are unavailable to browser roles",
+      "status": "passed"
+    },
+    {
+      "name": "Portuguese search is bounded and restricted to the requested published topic",
+      "status": "passed"
+    },
+    {
+      "name": "Hourly quota stops at twenty, rejected calls roll back, and users have separate quotas",
+      "status": "passed"
+    },
+    {
+      "name": "Daily learner and global project ceilings are enforced",
+      "status": "passed"
+    },
+    {
+      "name": "Unknown users are rejected and expired usage counters are pruned",
+      "status": "passed"
+    },
+    {
+      "name": "Exposed functions do not elevate caller privileges",
+      "status": "passed"
+    },
+    {
+      "name": "Reimport is idempotent and preserves usage counters",
+      "status": "passed"
+    },
+    {
+      "name": "Every stored passage matches its authored content hash",
+      "status": "passed"
+    }
+  ]
+}

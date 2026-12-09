@@ -1,0 +1,14 @@
+{
+  "test_environment": "Node.js VM with deterministic DOM. All actual Lab handlers are exercised; no browser layout or assistive-technology assertions.",
+  "draft": false,
+  "labs_passed": 321,
+  "original_specialized_labs": 30,
+  "expanded_labs": 291,
+  "preserved_scientific_states": 2824,
+  "reachable_guided_missions": 873,
+  "changed_controls": 321,
+  "shared_questions_checked": 963,
+  "plots_checked": 245,
+  "errors": [],
+  "console_errors": []
+}

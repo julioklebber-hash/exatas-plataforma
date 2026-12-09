@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "passed": 25,
+  "total": 25,
+  "checks": [
+    {
+      "name": "Public initialization negotiates only implemented revisions and needs no backend credential",
+      "status": "passed"
+    },
+    {
+      "name": "Public discovery advertises one capability-checked write tool and a minimal receipt",
+      "status": "passed"
+    },
+    {
+      "name": "Notifications and client responses return empty 202 and never write",
+      "status": "passed"
+    },
+    {
+      "name": "Ping and method errors preserve JSON-RPC envelopes without echoing unknown values",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed JSON, UTF-8, envelopes, batches and unsupported protocol headers fail closed",
+      "status": "passed"
+    },
+    {
+      "name": "Absent Origin permits server calls; explicit origins require exact configured HTTPS allowlist",
+      "status": "passed"
+    },
+    {
+      "name": "HTTP methods and content negotiation follow the declared JSON-only Streamable HTTP subset",
+      "status": "passed"
+    },
+    {
+      "name": "Valid delivery uses only hashed capability RPCs and returns no learner context or answer",
+      "status": "passed"
+    },
+    {
+      "name": "Identical retries produce alreadySaved true and preserve the first result",
+      "status": "passed"
+    },
+    {
+      "name": "Concurrent equal callbacks use atomic finalization receipt instead of lookup-state inference",
+      "status": "passed"
+    },
+    {
+      "name": "Real SQL delivery remains readable and idempotent when the stored row grows beyond 256 KiB",
+      "status": "passed"
+    },
+    {
+      "name": "Different answer cannot replace a completed result",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed UUIDs and delivery tokens are rejected before any RPC",
+      "status": "passed"
+    },
+    {
+      "name": "Wrong request, wrong token and invisible request share the same generic authorization failure",
+      "status": "passed"
+    },
+    {
+      "name": "Expired or terminal requests and expiration between lookup and commit cannot save",
+      "status": "passed"
+    },
+    {
+      "name": "Snapshot authorization rejects unrelated or non-retrieved citation IDs",
+      "status": "passed"
+    },
+    {
+      "name": "Substantive content needs a source and abstention uses shared safe teaching text",
+      "status": "passed"
+    },
+    {
+      "name": "Capability reproduction in any output field is rejected even for an abstention",
+      "status": "passed"
+    },
+    {
+      "name": "Argument shape and answer bounds are enforced before data access",
+      "status": "passed"
+    },
+    {
+      "name": "Declared and streamed request byte limits prevent oversized parsing",
+      "status": "passed"
+    },
+    {
+      "name": "Stored result byte limit also covers source metadata from the authorized snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "Backend configuration uses the server default secret or explicit override only",
+      "status": "passed"
+    },
+    {
+      "name": "Upstream details, invalid JSON and thrown messages never escape through errors",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed authorized snapshot or completion receipt is never acknowledged as saved",
+      "status": "passed"
+    },
+    {
+      "name": "Aborted requests stop before RPC and tokens cannot be reflected through JSON-RPC IDs",
+      "status": "passed"
+    }
+  ],
+  "environment": "Node Web APIs executing the shipped MCP handler and shared teaching validator, with bounded in-memory RPC fixtures plus one real PostgreSQL/WASM PGlite regression of the complete-row response size. No live agent, hosted write, MCP account connection or OAuth flow was exercised.",
+  "protocol": {
+    "transport": "Streamable HTTP; stateless; JSON responses only",
+    "implementedRevisions": [
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26"
+    ],
+    "sse": false,
+    "sessions": false,
+    "batches": false,
+    "latest2026RevisionImplemented": false,
+    "chatgptConnectionTested": false,
+    "chatgptFallbackConfirmed": false,
+    "compatibilityNote": "OpenAI documents Streamable HTTP and public initialize/list-tools discovery. Official MCP SDKs document fallback between protocol eras, but the consulted OpenAI pages do not promise a particular ChatGPT fallback algorithm. Live connection is pending."
+  },
+  "authentication": {
+    "discovery": "public",
+    "delivery": "request-specific UUID and capability token; SHA-256-only lookup",
+    "incomingJWT": false,
+    "oauthImplemented": false,
+    "globalInboundSecret": false
+  },
+  "limits": {
+    "requestBytes": 65536,
+    "rpcResponseBytes": 1048576,
+    "storedResultBytes": 32768,
+    "httpResponseBytes": 16384,
+    "timeoutMs": 12000,
+    "executionExpiryMinutes": 30
+  },
+  "atomicity": "Handler invokes lab_agent_complete_request and trusts its already_saved receipt. Concurrent callback behavior uses an atomic fixture. The size regression executes the real RPCs on one PGlite connection; it does not test multi-connection PostgreSQL concurrency. SQL locking/RLS have a separate database suite.",
+  "sqlBoundaryRegression": {
+    "lookupBytesBeforeDelivery": 251625,
+    "rowBytesAfterDelivery": 277751,
+    "engine": "PostgreSQL 19.0 (PGlite 0.6.2) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+    "migrationFiles": {
+      "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+      "supabase/migrations/20261207225420_labs_workspace_agent.sql": "eeac89366c655c1f4e9c4a4e45658f8eb50fb38b51c4a63834eecaa052677c98"
+    }
+  },
+  "liveTriggerCalled": false,
+  "liveMCPConnection": false,
+  "deployedByThisTest": false,
+  "files": {
+    "supabase/functions/labs-agent-output/index.ts": "d836382be25330a364d09bff9185dbabcf5e8a33f036815ce558d168d152ce3b",
+    "supabase/functions/labs-agent-output/handler.mjs": "fb28938d992f81d28cafd600607b9c46f56095d6047744404ccccfd34f6e9e0a",
+    "supabase/functions/_shared/tutor_contract.mjs": "275dd558311308ecfec150fb5037b32a3f8ee352399d95f8e8f40aa667759831",
+    "tests/workspace_agent_output.test.mjs": "eec682716292647d8746b86e60043366cc9986f8ba80c71e3d7bf7a493f74acb"
+  },
+  "sources": [
+    {
+      "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server",
+      "scope": "OpenAI custom MCP support, streaming HTTP, connection configuration and public discovery."
+    },
+    {
+      "url": "https://developers.openai.com/plugins/build/auth",
+      "scope": "Per-tool _meta.securitySchemes noauth; metadata does not enforce server authorization."
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports",
+      "scope": "Origin validation, Accept headers, JSON responses, notifications 202, GET 405 and optional sessions."
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
+      "scope": "Version negotiation, initialization and capability declarations."
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+      "scope": "Tool schema, minimal results, protocol errors versus isError tool execution failures."
+    },
+    {
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+      "scope": "Newer protocol replaces initialization with per-request metadata; not claimed as implemented."
+    },
+    {
+      "url": "https://ts.sdk.modelcontextprotocol.io/v2/api/%40modelcontextprotocol/server/server/createMcpHandler.html",
+      "scope": "Official SDK legacy fallback; does not establish ChatGPT live-client behavior."
+    }
+  ],
+  "reviewedAt": "2026-12-07"
+}

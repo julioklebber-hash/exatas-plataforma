@@ -1,0 +1,678 @@
+[
+ {
+  "id": "t_125",
+  "titulo3d": "Movimento uniforme (MU) e gráfico s × t",
+  "oQueObservar": [
+   "Na pista em primeiro plano, o marco verde fixa a posição inicial s₀, as esferas amarelas mostram posições em intervalos iguais de 1 s e a seta laranja indica o deslocamento Δs.",
+   "O carrinho azul exibe o vetor velocidade ciano apontando para a direita (v > 0) ou para a esquerda (v < 0), mantendo módulo constante durante todo o percurso.",
+   "No painel ao fundo, o gráfico s × t traça uma reta cuja inclinação corresponde exatamente à velocidade v; o ponto amarelo acompanha em sincronia o movimento do carrinho."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "s0": -20,
+     "v": 5,
+     "t": 6
+    },
+    "observe": "O carrinho parte à esquerda da origem (s₀ = −20 m), cruza o marco 0 m em t = 4 s e chega a +10 m; a reta do gráfico s × t sobe com inclinação constante.",
+    "porque": "Posição negativa não impede velocidade positiva: com v > 0 o móvel caminha sempre no sentido positivo do eixo, somando 5 m a cada segundo."
+   },
+   {
+    "ajuste": {
+     "s0": 20,
+     "v": -10,
+     "t": 4
+    },
+    "observe": "A seta ciano de velocidade aponta para a esquerda, o deslocamento Δs vale −40 m e a reta no gráfico s × t desce com inclinação negativa.",
+    "porque": "Velocidade negativa caracteriza movimento retrógrado, fazendo a posição diminuir linearmente no tempo (s = 20 − 10·4 = −20 m)."
+   },
+   {
+    "ajuste": {
+     "s0": 15,
+     "v": 0,
+     "t": 8
+    },
+    "observe": "O carrinho permanece imóvel em 15 m sem vetor velocidade e o gráfico s × t torna-se uma reta horizontal.",
+    "porque": "Com v = 0 não há variação de posição (Δs = 0), caso limite do movimento uniforme correspondente ao repouso."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Referencial, orientação do eixo e classificação do movimento",
+    "texto": "Na Cinemática unidimensional, o sinal da posição informa apenas de que lado da origem o móvel está, enquanto o sinal da velocidade informa o sentido em que ele se desloca. Por isso, um corpo em s = −20 m com v = +5 m/s executa movimento progressivo mesmo estando na região negativa, e ao cruzar a origem em t = 4 s continua no mesmo movimento sem nenhuma mudança física. Em problemas de encontro de dois móveis no MU, igualar sA(t) = sB(t) determina o instante de passagem pela mesma coordenada; a velocidade relativa v_rel = vA − vB permite resolver o mesmo problema diretamente sem precisar escolher uma origem fixa."
+   },
+   {
+    "titulo": "Inclinação no gráfico s × t e interpretação da velocidade média",
+    "texto": "Como s(t) = s₀ + v·t é uma função afim, o coeficiente angular Δs/Δt é idêntico em qualquer intervalo de tempo escolhido — ou seja, no MU a velocidade média em qualquer trecho coincide com a velocidade instantânea. Uma armadilha frequente em provas de vestibular é comparar graficamente dois móveis olhando apenas o ângulo visual da reta: o valor da velocidade não é a tangente geométrica medida com transferidor, mas sim a razão entre as variações lidas nas escalas numéricas dos eixos de posição e tempo."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que posição negativa significa que o corpo está andando para trás.",
+    "correcao": "Ajuste s₀ = −20 m e v = +5 m/s na cena: o carrinho está à esquerda de 0 m, mas a seta ciano aponta para a direita e a posição cresce."
+   },
+   {
+    "erro": "Confundir deslocamento (Δs) com distância percorrida quando v é negativo.",
+    "correcao": "Com v < 0, a seta laranja de Δs aponta no sentido negativo (valor negativo), enquanto a distância percorrida é sempre positiva (|Δs|)."
+   }
+  ],
+  "noMundoReal": [
+   "Trens de alta velocidade em trechos retilíneos com piloto automático mantêm velocidade de cruzeiro praticamente constante, permitindo prever horários de passagem por estações pela função horária do MU.",
+   "Em exames de radar de velocidade média em rodovias, o sistema divide a distância fixa entre dois pórticos pelo tempo de percurso para verificar se a velocidade média ultrapassou o limite."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Na cena 3D do MU, o que mostra visualmente que a velocidade permanece constante?",
+    "opcoes": [
+     "O aumento progressivo da altura do carrinho na pista.",
+     "O espaçamento idêntico entre as esferas amarelas marcadas a cada 1 s e a forma retilínea do gráfico s × t.",
+     "A mudança contínua de direção da seta ciano.",
+     "O fato de a reta passar obrigatoriamente pela origem (0, 0)."
+    ],
+    "correta": 1,
+    "explicacao": "No MU, intervalos iguais de tempo produzem deslocamentos iguais, resultando em marcas equidistantes na pista e uma reta no gráfico s × t."
+   },
+   {
+    "pergunta": "Um móvel parte de s₀ = −10 m com velocidade constante v = 5 m/s. Em que instante ele cruza a origem (s = 0)?",
+    "opcoes": [
+     "0,5 s",
+     "2 s",
+     "5 s",
+     "Nunca cruza a origem."
+    ],
+    "correta": 1,
+    "explicacao": "Fazendo 0 = −10 + 5t, obtém-se 5t = 10, logo t = 2 s."
+   },
+   {
+    "pergunta": "Se dois carros em MU têm gráficos s × t paralelos e inclinados para cima, porém partindo de s₀ diferentes, eles possuem:",
+    "opcoes": [
+     "A mesma posição em todos os instantes.",
+     "A mesma velocidade e nunca se encontram.",
+     "Acelerações iguais e não nulas.",
+     "Velocidades opostas."
+    ],
+    "correta": 1,
+    "explicacao": "Retas paralelas têm a mesma inclinação (mesma velocidade) e mantêm distância constante entre si, sem ponto de interseção."
+   }
+  ],
+  "escala": "Comprimento da pista e eixos do gráfico s × t usam escala adaptativa para manter a trajetória completa visível.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "3.1–3.2"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "2.1–2.3"
+   }
+  ]
+ },
+ {
+  "id": "t_126",
+  "titulo3d": "Movimento uniformemente variado (MUV)",
+  "oQueObservar": [
+   "Na pista à frente, as esferas amarelas registradas em intervalos iguais de tempo ficam cada vez mais afastadas quando o movimento é acelerado e mais próximas quando é retardado.",
+   "Sobre o carrinho roxo, a seta ciano indica a velocidade v e a seta laranja acima indica a aceleração constante a, permitindo comparar seus sinais.",
+   "Quando v₀ e a têm sinais opostos e o tempo ultrapassa −v₀/a, surge um pino vermelho na pista marcando o ponto exato de inversão de sentido (v = 0).",
+   "No painel ao fundo, o gráfico v × t é uma reta e a área sombreada (verde acima de zero, vermelha abaixo) corresponde ao deslocamento líquido Δs."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "v0": 0,
+     "a": 2,
+     "t": 6
+    },
+    "observe": "Partindo do repouso, as marcas amarelas se afastam seguindo a proporção dos números ímpares (1, 3, 5…) e a área verde sob v(t) forma um triângulo de 36 m.",
+    "porque": "Com v₀ = 0, s = a·t²/2 cresce quadraticamente com o tempo enquanto v = a·t cresce linearmente."
+   },
+   {
+    "ajuste": {
+     "v0": 8,
+     "a": -2,
+     "t": 8
+    },
+    "observe": "Surge o pino vermelho de inversão em t = 4 s (s = 16 m); depois o carrinho retorna até s = 0 m em t = 8 s, pois a área verde (+16 m) cancela a área vermelha (−16 m).",
+    "porque": "O deslocamento líquido zera ao voltar à origem, mas a distância percorrida soma os dois trechos (16 m + 16 m = 32 m)."
+   },
+   {
+    "ajuste": {
+     "v0": -6,
+     "a": -2,
+     "t": 4
+    },
+    "observe": "Tanto v quanto a apontam para a esquerda, o módulo da velocidade sobe de 6 para 14 m/s e a área vermelha abaixo do eixo chega a −40 m.",
+    "porque": "Mesmo com aceleração negativa, o movimento é acelerado porque v e a têm o mesmo sentido (ambos negativos)."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Movimento acelerado versus retardado e o papel dos sinais",
+    "texto": "Um dos conceitos mais cobrados em vestibulares é que o sinal da aceleração sozinho não define se o corpo está acelerando ou freando. O movimento é acelerado (módulo da velocidade crescente) sempre que o produto v·a > 0, isto é, quando velocidade e aceleração apontam no mesmo sentido — sejam ambos positivos ou ambos negativos. Quando v·a < 0, o movimento é retardado até o instante t = −v₀/a em que v se anula momentaneamente. Nesse instante de inversão, a aceleração continua diferente de zero; caso contrário, o corpo permaneceria em repouso indefinidamente."
+   },
+   {
+    "titulo": "Equação de Torricelli e a regra dos números ímpares de Galileu",
+    "texto": "No MUV, quando o problema não fornece nem pede o tempo, combina-se v = v₀ + a·t com s = s₀ + v₀·t + a·t²/2 para eliminar t, obtendo v² = v₀² + 2·a·Δs (Torricelli). Outra propriedade geométrica visível nas marcas estroboscópicas da cena é a razão de Galileu: partindo do repouso (v₀ = 0), os deslocamentos em intervalos sucessivos e iguais de tempo Δt obedecem à proporção 1 : 3 : 5 : 7…, pois correspondem às áreas de faixas consecutivas sob o triângulo do gráfico v × t."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Dizer que aceleração negativa significa sempre frenagem.",
+    "correcao": "Teste v₀ = −6 m/s e a = −2 m/s² na cena: as setas ciano e laranja apontam juntas para a esquerda e a rapidez aumenta de 6 para 14 m/s."
+   },
+   {
+    "erro": "Achar que no instante em que o corpo inverte o sentido a aceleração é zero.",
+    "correcao": "No pino vermelho de inversão (v = 0), a seta laranja de aceleração continua com o mesmo tamanho e sentido; é ela que faz o corpo ganhar velocidade no sentido oposto."
+   },
+   {
+    "erro": "Usar diretamente Δs como distância percorrida quando há inversão de sentido.",
+    "correcao": "Na cena com v₀ = 8, a = −2 e t = 8, o deslocamento é 0 m (área verde anula a vermelha), mas a legenda mostra distância percorrida igual a 32 m."
+   }
+  ],
+  "noMundoReal": [
+   "Cálculos de distância de frenagem de automóveis usam a equação de Torricelli (Δs = v₀²/(2|a|)), explicando por que dobrar a velocidade quadruplica a distância necessária para parar.",
+   "Em pistas de decolagem de aeronaves, a aceleração constante das turbinas determina o comprimento mínimo de pista exigido para atingir a velocidade de rotação."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Na cena do MUV, quando ocorre inversão de sentido dentro do intervalo [0, t]?",
+    "opcoes": [
+     "Sempre que a aceleração for negativa.",
+     "Quando v₀ e a têm sinais opostos e o tempo t supera −v₀/a.",
+     "Sempre que v₀ for igual a zero.",
+     "Apenas quando o gráfico v × t é horizontal."
+    ],
+    "correta": 1,
+    "explicacao": "A velocidade v(t) = v₀ + at só cruza zero em t > 0 quando v₀ e a têm sinais opostos, no instante t = −v₀/a."
+   },
+   {
+    "pergunta": "Um carro com v₀ = 10 m/s freia com aceleração constante a = −2 m/s². Quanto tempo leva para parar e qual distância percorre até parar?",
+    "opcoes": [
+     "5 s e 25 m",
+     "5 s e 50 m",
+     "10 s e 50 m",
+     "2 s e 20 m"
+    ],
+    "correta": 0,
+    "explicacao": "De 0 = 10 − 2t vem t = 5 s; a área do triângulo sob v(t) é Δs = (10 × 5)/2 = 25 m."
+   },
+   {
+    "pergunta": "No gráfico v × t ao fundo da cena, o que acontece com o deslocamento líquido quando a área verde acima do eixo é igual em módulo à área vermelha abaixo do eixo?",
+    "opcoes": [
+     "A velocidade final é zero.",
+     "O móvel retornou à posição inicial (Δs = 0).",
+     "A distância percorrida é zero.",
+     "A aceleração mudou de sinal."
+    ],
+    "correta": 1,
+    "explicacao": "As áreas têm sinais opostos e se cancelam na soma algébrica, resultando em deslocamento líquido nulo, embora a distância percorrida seja a soma dos módulos."
+   }
+  ],
+  "escala": "Pista e gráfico v × t usam escala adaptativa para acomodar grandes deslocamentos e velocidades.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "3.4"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "2.5"
+   }
+  ]
+ },
+ {
+  "id": "t_127",
+  "titulo3d": "Queda livre e lançamento vertical",
+  "oQueObservar": [
+   "À esquerda, a torre roxa marca a altura inicial h₀ e a régua vertical indica a altura máxima h_máx destacada pela linha tracejada amarela.",
+   "A esfera azul mostra a pose exata na fração selecionada do voo, acompanhada pela seta ciano da velocidade vertical vy e pela seta vermelha constante de g sempre apontando para baixo.",
+   "As esferas estroboscópicas verdes (subida) e laranjas (descida) revelam o espaçamento quadrático em intervalos iguais de tempo.",
+   "À direita, a esfera verde executa continuamente o voo completo em tempo real para comparação dinâmica."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "h0": 20,
+     "v0": 0,
+     "pct": 50
+    },
+    "observe": "Na metade do tempo total de queda (50%), o corpo ainda está a 15 m do solo — percorreu apenas 1/4 da altura total (5 m de 20 m).",
+    "porque": "Na queda livre a partir do repouso, a distância caída cresce com t²: em metade do tempo cai (1/2)² = 1/4 da altura."
+   },
+   {
+    "ajuste": {
+     "h0": 1,
+     "v0": 20,
+     "pct": 49
+    },
+    "observe": "Perto do topo (h_máx ≈ 21,4 m), a seta ciano de velocidade quase desaparece (vy ≈ 0), mas a seta vermelha de g continua com o mesmo tamanho para baixo.",
+    "porque": "No ponto mais alto apenas a velocidade instantânea zera; a aceleração gravitacional permanece igual a 9,81 m/s² para baixo."
+   },
+   {
+    "ajuste": {
+     "h0": 40,
+     "v0": 15,
+     "pct": 100
+    },
+    "observe": "Ao tocar o solo (pct = 100%), a velocidade vertical supera em módulo a velocidade inicial de lançamento (vy ≈ −31,8 m/s).",
+    "porque": "Ao passar novamente pelo nível h₀ na descida o corpo já recuperou −15 m/s, e ainda ganha mais velocidade caindo os 40 m restantes até y = 0."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Simetria temporal e energética no lançamento vertical",
+    "texto": "Sem resistência do ar e com gravidade uniforme, o movimento vertical é perfeitamente simétrico em relação ao ponto mais alto para qualquer par de instantes situados na mesma altura y: o módulo da velocidade na descida é idêntico ao da subida (com sinal invertido), e o tempo gasto para subir de y até h_máx é igual ao tempo para descer de h_máx até y. Contudo, quando o lançamento ocorre de uma plataforma elevada (h₀ > 0), a trajetória total não é simétrica: a descida dura mais que a subida e a velocidade de impacto no solo é dada por |v_solo| = √(v₀² + 2gh₀)."
+   },
+   {
+    "titulo": "Independência da massa e limites do modelo sem arrasto",
+    "texto": "Na queda livre ideal, a aceleração g = 9,81 m/s² não depende da massa do objeto porque, na Segunda Lei de Newton (m·a = m·g), a massa inercial cancela a massa gravitacional. No vácuo, uma pena e uma esfera de chumbo soltas juntas atingem o solo no mesmo instante. Na atmosfera real, porém, a força de arrasto do ar cresce com a área frontal e com o quadrado da velocidade, fazendo objetos leves ou abertos atingirem rapidamente uma velocidade terminal constante, limite no qual o modelo parabólico deixa de ser válido."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que no ponto mais alto do lançamento vertical a aceleração é zero.",
+    "correcao": "Observe na cena: no topo a seta ciano de vy desaparece, mas a seta vermelha de g permanece constante para baixo durante todo o voo."
+   },
+   {
+    "erro": "Pensar que na metade do tempo de queda livre o objeto está na metade da altura.",
+    "correcao": "Com h₀ = 20 m, v₀ = 0 e pct = 50%, a cena mostra y = 15 m (caiu apenas 5 m); os outros 15 m são percorridos na segunda metade do tempo."
+   },
+   {
+    "erro": "Multiplicar o tempo de subida por 2 para achar o tempo total quando h₀ > 0.",
+    "correcao": "A simetria 2·t_subida só vale quando o ponto de chegada está no mesmo nível da partida; acima do solo é preciso resolver h₀ + v₀t − gt²/2 = 0."
+   }
+  ],
+  "noMundoReal": [
+   "Torres de queda livre em parques de diversões e laboratórios de microgravidade (como a torre de Bremen) exploram a queda livre para gerar segundos de imponderabilidade aparente.",
+   "No salto vertical de atletas ou no lançamento de sondas meteorológicas de curto alcance, a velocidade inicial define diretamente a altura máxima alcançada (Δh = v₀²/(2g))."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Soltando um objeto do repouso a partir de h₀ = 60 m na cena, qual altura ele ainda tem quando se passa exatamente 50% do tempo total de queda?",
+    "opcoes": [
+     "30 m",
+     "45 m",
+     "15 m",
+     "20 m"
+    ],
+    "correta": 1,
+    "explicacao": "Na primeira metade do tempo ele cai 1/4 de 60 m (15 m), permanecendo a 60 − 15 = 45 m do solo."
+   },
+   {
+    "pergunta": "No lançamento vertical para cima a partir de uma torre (h₀ > 0), qual grandeza permanece rigorosamente constante em módulo e sentido durante todo o voo?",
+    "opcoes": [
+     "A velocidade vertical vy.",
+     "A altura y.",
+     "A aceleração gravitacional g.",
+     "A distância percorrida por segundo."
+    ],
+    "correta": 2,
+    "explicacao": "No modelo ideal sem arrasto, a aceleração é sempre g = 9,81 m/s² orientada para baixo, tanto na subida quanto no topo e na descida."
+   },
+   {
+    "pergunta": "Se a velocidade inicial para cima v₀ dobra (partindo de h₀ próximo de 0), o ganho de altura adicional Δh = v₀²/(2g):",
+    "opcoes": [
+     "Dobra.",
+     "Triplica.",
+     "Quadruplica.",
+     "Permanece o mesmo."
+    ],
+    "correta": 2,
+    "explicacao": "Como Δh é proporcional ao quadrado de v₀, dobrar v₀ multiplica a altura ganha por 2² = 4."
+   }
+  ],
+  "escala": "A escala vertical se adapta à altura máxima h_máx; há um pequeno deslocamento horizontal artificial entre subida e descida apenas para evitar sobreposição visual.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "3.5"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "2.7"
+   }
+  ]
+ },
+ {
+  "id": "t_128",
+  "titulo3d": "Gráficos s×t, v×t e a×t: inclinação e área",
+  "oQueObservar": [
+   "O painel em primeiro plano destaca o gráfico escolhido (s×t em azul, v×t em ciano ou a×t em laranja), enquanto um segundo gráfico complementar aparece ao fundo para comparação.",
+   "Em s×t, a linha ciano tangente no instante final mostra que a inclinação da curva é a velocidade instantânea; em v×t, a área colorida (verde positiva, vermelha negativa) dá o deslocamento Δs.",
+   "Em a×t, a área do retângulo sob a reta horizontal representa a variação total de velocidade Δv = a·t.",
+   "Na base da cena, a esfera roxa percorre o trilho retilíneo em sincronia com o cursor amarelo do gráfico, mostrando que uma parábola em s×t descreve um movimento em linha reta."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "v0": -4,
+     "a": 2,
+     "t": 5,
+     "view": "v"
+    },
+    "observe": "O gráfico v×t cruza o zero em t = 2 s: antes disso a área é vermelha (−4 m) e depois é verde (+9 m), resultando em deslocamento líquido de +5 m.",
+    "porque": "A área orientada sob v(t) soma valores negativos quando o móvel anda no sentido negativo e positivos quando inverte para o sentido positivo."
+   },
+   {
+    "ajuste": {
+     "v0": -4,
+     "a": 2,
+     "t": 5,
+     "view": "s"
+    },
+    "observe": "A curva s×t é uma parábola com concavidade para cima cujo vértice ocorre exatamente em t = 2 s (s = −4 m), onde a esfera roxa no trilho muda de sentido.",
+    "porque": "No vértice da parábola s(t), a tangente é horizontal (inclinação nula), correspondendo ao instante em que v(t) = 0."
+   },
+   {
+    "ajuste": {
+     "v0": 6,
+     "a": -2,
+     "t": 6,
+     "view": "a"
+    },
+    "observe": "O gráfico a×t é uma reta constante em −2 m/s² com área vermelha igual a −12 m/s, levando a velocidade de +6 m/s até −6 m/s.",
+    "porque": "Integrar a aceleração constante no tempo fornece a variação de velocidade Δv = a·t = −12 m/s."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "A hierarquia diferencial e integral entre s(t), v(t) e a(t)",
+    "texto": "Os três gráficos da Cinemática formam uma cadeia matemática exata: descendo na hierarquia (s → v → a), toma-se a inclinação da reta tangente (derivada temporal); subindo na hierarquia (a → v → s), calcula-se a área algébrica sob a curva (integral definida). Essa leitura vale mesmo fora do MUV, quando a aceleração varia no tempo. Em provas como ENEM e Fuvest, calcular áreas de triângulos e trapézios no gráfico v×t costuma ser muito mais rápido e menos sujeito a erros do que dividir o problema em várias equações algébricas."
+   },
+   {
+    "titulo": "Concavidade de s×t e identificação de trechos acelerados ou retardados",
+    "texto": "No gráfico posição × tempo, a concavidade indica o sinal da aceleração: concavidade voltada para cima significa a > 0 e para baixo significa a < 0. Já a inclinação da tangente indica o sinal da velocidade. Cruzando essas duas informações visuais, identifica-se imediatamente o tipo de movimento sem fazer contas: se a curva sobe (v > 0) com concavidade para cima (a > 0), o movimento é progressivo acelerado; se sobe (v > 0) com concavidade para baixo (a < 0), é progressivo retardado. O mesmo raciocínio separa o movimento retrógrado acelerado do retardado."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Confundir a forma parabólica do gráfico s×t com a trajetória física do objeto.",
+    "correcao": "Observe o trilho roxo na base da cena: enquanto o cursor desenha uma parábola em s×t, o móvel anda estritamente em linha reta (vai e volta no mesmo eixo)."
+   },
+   {
+    "erro": "Somar áreas abaixo do eixo do tempo em v×t como se fossem positivas ao calcular deslocamento.",
+    "correcao": "No modo v×t com v₀ = −4 e a = 2, a área vermelha abaixo do eixo t conta como −4 m, descontando da área verde (+9 m) para dar Δs = +5 m."
+   }
+  ],
+  "noMundoReal": [
+   "Sistemas de telemetria da Fórmula 1 analisam continuamente gráficos sincronizados de velocidade e aceleração longitudinal por tempo para otimizar pontos de frenagem e retomada.",
+   "Acelerômetros em smartphones integram numericamente o sinal de a(t) para estimar variações de velocidade e detectar passos, quedas ou gestos."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "No modo s×t da cena, o que representa o ponto de mínimo (vértice) da parábola quando a > 0?",
+    "opcoes": [
+     "O instante de aceleração máxima.",
+     "O instante em que a velocidade instantânea é zero e o móvel inverte o sentido.",
+     "O instante em que a aceleração é zero.",
+     "O ponto onde a distância percorrida zera."
+    ],
+    "correta": 1,
+    "explicacao": "No vértice, a reta tangente ao gráfico s×t é horizontal, o que significa inclinação (velocidade) igual a zero e troca de sinal de v."
+   },
+   {
+    "pergunta": "Qual grandeza física é obtida diretamente pela área sob o gráfico a×t entre t = 0 e t = 5 s?",
+    "opcoes": [
+     "A posição final s(5).",
+     "O deslocamento Δs.",
+     "A variação de velocidade Δv = v(5) − v(0).",
+     "A velocidade média."
+    ],
+    "correta": 2,
+    "explicacao": "Como a = dv/dt, a área sob a(t) no intervalo fornece Δv = ∫a dt."
+   },
+   {
+    "pergunta": "Se no gráfico v×t a reta está acima do eixo horizontal mas inclinada para baixo, o movimento é:",
+    "opcoes": [
+     "Progressivo e retardado.",
+     "Progressivo e acelerado.",
+     "Retrógrado e retardado.",
+     "Uniforme."
+    ],
+    "correta": 0,
+    "explicacao": "Acima do eixo significa v > 0 (progressivo) e inclinação negativa significa a < 0 (sinais opostos, logo retardado)."
+   }
+  ],
+  "escala": "Eixos verticais dos gráficos e trilho 1D usam escala adaptativa ao intervalo selecionado.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "3.2–3.6"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "2.8"
+   }
+  ]
+ },
+ {
+  "id": "t_129",
+  "titulo3d": "Lançamento horizontal e oblíquo com projeções",
+  "oQueObservar": [
+   "A curva azul desenha a trajetória parabólica real no plano XY, com esferas cianas marcando intervalos iguais de tempo e o ponto amarelo destacando a altura máxima h_máx.",
+   "Duas esferas-sombra acompanham o projétil em tempo real: a verde no eixo X executa MU com velocidade constante vx, e a roxa no eixo Y executa MUV sob gravidade g.",
+   "Na saída do lançador, as setas verde e roxa decompõem a velocidade inicial v₀ em vx = v₀ cos θ e vy₀ = v₀ sen θ, enquanto a seta laranja no solo mede o alcance."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "v": 20,
+     "theta": 45,
+     "h0": 0
+    },
+    "observe": "Partindo do solo (h₀ = 0), o alcance chega a 40,8 m e h_máx a 10,2 m — exatamente 1/4 do alcance.",
+    "porque": "Em terreno plano e sem ar, o alcance R = v₀² sen(2θ)/g é máximo em θ = 45°, onde R = 4·h_máx."
+   },
+   {
+    "ajuste": {
+     "v": 20,
+     "theta": 30,
+     "h0": 0
+    },
+    "observe": "O alcance cai para 35,3 m; se você trocar θ para 60° mantendo v = 20 e h₀ = 0, o projétil sobe muito mais alto mas cai exatamente no mesmo alcance de 35,3 m.",
+    "porque": "Ângulos complementares (θ e 90° − θ) têm o mesmo valor de sen(2θ), produzindo alcances iguais com tempos de voo e alturas máximas diferentes."
+   },
+   {
+    "ajuste": {
+     "v": 20,
+     "theta": 0,
+     "h0": 20
+    },
+    "observe": "No lançamento horizontal (θ = 0°), vy₀ é zero, a trajetória é meia parábola e o tempo de voo (2,02 s) coincide exatamente com uma queda livre de 20 m.",
+    "porque": "A independência dos movimentos garante que a velocidade horizontal vx não atrasa nem acelera a queda vertical."
+   },
+   {
+    "ajuste": {
+     "v": 20,
+     "theta": 35,
+     "h0": 25
+    },
+    "observe": "Partindo de uma plataforma elevada (h₀ = 25 m), o alcance em 35° (59,2 m) supera o alcance obtido em 45° (57,8 m).",
+    "porque": "Quando h₀ > 0, o ângulo de alcance máximo é sempre menor que 45°, pois priorizar vx aproveita o tempo extra de queda da plataforma."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Princípio da independência de Galileu e equação da trajetória",
+    "texto": "A grande sacada de Galileu foi perceber que um lançamento bidimensional sem resistência do ar é a superposição simultânea de um MU horizontal (x = v₀ cos θ · t) e um MUV vertical (y = h₀ + v₀ sen θ · t − gt²/2), conectados exclusivamente pelo mesmo relógio t. Eliminando o tempo entre as duas equações, obtém-se a equação cartesiana da trajetória y(x) = h₀ + x·tan θ − g·x² / (2·v₀²·cos²θ), que é uma função quadrática em x (parábola). No vértice dessa parábola, a velocidade resultante não é zero: ela atinge seu valor mínimo igual à componente horizontal vx = v₀ cos θ."
+   },
+   {
+    "titulo": "Ângulos complementares e o impacto da altura inicial no alcance máximo",
+    "texto": "Com h₀ = 0, a simetria da parábola garante que ângulos complementares (como 30° e 60°) alcançam o mesmo ponto horizontal, pois sen(2·30°) = sen(60°) = sen(120°) = sen(2·60°). Contudo, essa simetria desaparece quando o lançamento ocorre de um desnível (h₀ > 0) ou em direção a um alvo elevado. No lançamento de cima para baixo (h₀ > 0), o ângulo ótimo que maximiza o alcance fica abaixo de 45° e aproxima-se de 0° à medida que a razão gh₀/v₀² cresce, como ocorre no arremesso de peso no atletismo (ângulo ótimo em torno de 42°)."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que a velocidade total do projétil é zero no ponto mais alto da parábola.",
+    "correcao": "Na cena, enquanto a esfera roxa (Y) para momentaneamente no topo, a esfera verde (X) continua avançando com velocidade constante vx = v₀ cos θ."
+   },
+   {
+    "erro": "Aplicar a regra de alcance máximo em 45° mesmo quando h₀ > 0.",
+    "correcao": "Compare θ = 35° e θ = 45° com h₀ = 25 m na cena: 35° gera alcance maior porque o desnível altera a condição ótima."
+   },
+   {
+    "erro": "Acreditar que uma bala disparada horizontalmente demora mais para cair do que uma solta da mesma altura.",
+    "correcao": "Com θ = 0° e h₀ = 20 m, o tempo de voo é 2,02 s — idêntico ao da queda livre na cena anterior, pois a queda depende apenas do eixo vertical."
+   }
+  ],
+  "noMundoReal": [
+   "No atletismo (arremesso de peso e lançamento de dardo), o ponto de soltura acima do solo faz o ângulo ideal ficar ligeiramente abaixo de 45°.",
+   "Em sistemas de irrigação agrícola e jatos de combate a incêndio, o ajuste do ângulo do bico controla o alcance e a altura do jato d'água."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "No ponto mais alto de um lançamento oblíquo com v₀ = 20 m/s e θ = 60° (sem ar), qual é o módulo da velocidade do projétil?",
+    "opcoes": [
+     "0 m/s",
+     "10 m/s",
+     "17,3 m/s",
+     "20 m/s"
+    ],
+    "correta": 1,
+    "explicacao": "No topo vy = 0, restando apenas a componente horizontal constante vx = 20 · cos 60° = 20 · 0,5 = 10 m/s."
+   },
+   {
+    "pergunta": "Na cena 3D, qual o movimento executado pela esfera-sombra verde no eixo horizontal durante o voo do projétil?",
+    "opcoes": [
+     "Movimento uniformemente acelerado.",
+     "Movimento uniforme com velocidade vx = v₀ cos θ.",
+     "Movimento retardado até o ponto mais alto.",
+     "Repouso."
+    ],
+    "correta": 1,
+    "explicacao": "Sem resistência do ar não há aceleração horizontal (ax = 0), logo a projeção em X realiza MU."
+   },
+   {
+    "pergunta": "Mantendo v₀ = 20 m/s e h₀ = 0, qual outro ângulo de lançamento produz exatamente o mesmo alcance horizontal que θ = 25°?",
+    "opcoes": [
+     "45°",
+     "50°",
+     "65°",
+     "75°"
+    ],
+    "correta": 2,
+    "explicacao": "Ângulos complementares (25° + 65° = 90°) possuem o mesmo sen(2θ), resultando no mesmo alcance em solo plano."
+   }
+  ],
+  "escala": "Eixos X e Y mantêm a mesma escala entre si (parábola sem distorção), ajustada dinamicamente para caber na tela.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "4.3"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "3.4"
+   }
+  ]
+ },
+ {
+  "id": "t_130",
+  "titulo3d": "Movimento circular uniforme: v, ω e a_c",
+  "oQueObservar": [
+   "A esfera azul gira na circunferência de raio r com seta ciano tangente à trajetória (velocidade v) e seta vermelha apontando sempre para o centro (aceleração centrípeta a_c), formando 90° entre si.",
+   "No centro do disco, o vetor roxo vertical representa a velocidade angular ω pela regra da mão direita.",
+   "A esfera verde situada à metade do raio (r/2) gira solidária ao mesmo braço radial: ela tem o mesmo ω e o mesmo período T, mas metade da velocidade tangencial.",
+   "O arco amarelo no plano destaca o ângulo percorrido, enquanto o rótulo superior indica o ângulo acumulado total em radianos e o número de voltas."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "r": 2,
+     "freq": 0.5,
+     "t": 2
+    },
+    "observe": "Como f = 0,5 Hz (período T = 2 s), em t = 2 s o móvel completa exatamente 1 volta (6,28 rad), com v = 6,28 m/s e a_c = 19,74 m/s².",
+    "porque": "O período T = 1/f é o tempo de uma volta completa (2π rad); logo, em t = T o deslocamento angular acumulado é 2π rad."
+   },
+   {
+    "ajuste": {
+     "r": 4,
+     "freq": 0.5,
+     "t": 2
+    },
+    "observe": "Ao dobrar o raio de 2 m para 4 m mantendo a frequência em 0,5 Hz, ω não muda (3,14 rad/s), mas v dobra (12,57 m/s) e a_c dobra (39,48 m/s²).",
+    "porque": "Com ω fixo, tanto v = ω·r quanto a_c = ω²·r são diretamente proporcionais ao raio r."
+   },
+   {
+    "ajuste": {
+     "r": 2,
+     "freq": 1,
+     "t": 1
+    },
+    "observe": "Ao dobrar a frequência de 0,5 Hz para 1 Hz mantendo r = 2 m, v dobra (12,57 m/s), mas a aceleração centrípeta quadruplica para 78,96 m/s².",
+    "porque": "A aceleração centrípeta a_c = ω²·r = (2πf)²·r cresce com o quadrado da frequência."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Por que existe aceleração quando a rapidez é constante?",
+    "texto": "Aceleração é a taxa de variação do vetor velocidade, e um vetor pode mudar em módulo, em direção ou em ambos. No MCU, a rapidez |v| não se altera (aceleração tangencial nula), mas a direção do vetor velocidade gira continuamente a uma taxa ω. Calculando o limite de Δv/Δt para um pequeno ângulo Δθ = ω·Δt, obtém-se um vetor dirigido exatamente para o centro da curva de módulo a_c = v·ω = v²/r = ω²·r. Essa aceleração não é uma força nova da natureza: ela precisa ser produzida pela resultante radial das forças reais (tração, atrito, gravidade ou normal)."
+   },
+   {
+    "titulo": "Acoplamento de polias e pontos de um corpo rígido",
+    "texto": "Na cena, o ponto verde a r/2 e o ponto azul em r ilustram o acoplamento coaxial (mesmo eixo, como um disco rígido ou duas engrenagens solidárias): ambos compartilham o mesmo período T, a mesma frequência f e a mesma velocidade angular ω, de modo que v₁/r₁ = v₂/r₂. Em contraste, quando duas polias de raios diferentes são ligadas por uma correia que não desliza (ou engrenagens em contato pelos dentes), os pontos periféricos compartilham a mesma velocidade tangencial v, resultando em ω₁·r₁ = ω₂·r₂ — a polia menor gira com maior frequência."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que no MCU a aceleração é zero porque o velocímetro marca sempre o mesmo número.",
+    "correcao": "Na cena, a seta ciano gira continuamente de direção; essa rotação do vetor velocidade exige a seta vermelha a_c apontando sempre para o centro."
+   },
+   {
+    "erro": "Confundir a dependência de a_c com o raio entre v²/r e ω²·r.",
+    "correcao": "Aumentar r reduz a_c somente se v for mantido constante; na cena, os controles fixam a frequência (logo ω constante), por isso aumentar r aumenta a_c = ω²·r."
+   }
+  ],
+  "noMundoReal": [
+   "Centrífugas de laboratório giram tubos em altíssima frequência para gerar acelerações centrípetas milhares de vezes maiores que g, separando componentes do sangue por densidade.",
+   "Satélites geoestacionários mantêm período orbital de 24 h (mesmo ω da rotação terrestre), permanecendo fixos sobre o mesmo ponto do equador para telecomunicações."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Na cena do MCU, qual é o ângulo entre o vetor velocidade tangencial (ciano) e o vetor aceleração centrípeta (vermelho) em qualquer instante?",
+    "opcoes": [
+     "0°",
+     "45°",
+     "90°",
+     "180°"
+    ],
+    "correta": 2,
+    "explicacao": "A velocidade é sempre tangente à circunferência e a aceleração centrípeta aponta ao longo do raio para o centro, mantendo 90° entre si."
+   },
+   {
+    "pergunta": "Comparando o ponto verde (a r/2) com o ponto azul (a r) no mesmo disco rígido em rotação na cena, pode-se afirmar que o ponto azul tem:",
+    "opcoes": [
+     "O dobro da velocidade angular ω e o dobro da velocidade tangencial v.",
+     "A mesma velocidade angular ω e o dobro da velocidade tangencial v.",
+     "A metade da velocidade angular ω e a mesma velocidade tangencial v.",
+     "A mesma velocidade tangencial v e o dobro do período T."
+    ],
+    "correta": 1,
+    "explicacao": "Pontos do mesmo disco rígido giram juntos com o mesmo ω e T; como v = ω·r, dobrar o raio dobra a velocidade tangencial."
+   },
+   {
+    "pergunta": "Mantendo o raio r fixo, o que acontece com a aceleração centrípeta a_c se a frequência f for multiplicada por 3?",
+    "opcoes": [
+     "É multiplicada por 3.",
+     "É multiplicada por 6.",
+     "É multiplicada por 9.",
+     "É dividida por 3."
+    ],
+    "correta": 2,
+    "explicacao": "Como a_c = (2πf)²·r, multiplicar f por 3 multiplica a_c por 3² = 9."
+   }
+  ],
+  "escala": "O raio visual do disco varia proporcionalmente a r; os vetores v, ω e a_c usam escala logarítmica para permanecerem legíveis em toda a faixa.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "4.4"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "6.1–6.2"
+   }
+  ]
+ }
+]

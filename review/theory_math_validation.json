@@ -1,0 +1,254 @@
+{
+  "status": "passed",
+  "theoryRecords": 121,
+  "checks": 48,
+  "results": [
+    {
+      "name": "canonical_coverage",
+      "passed": true,
+      "evidence": "121 IDs matemáticos canônicos, sem duplicação."
+    },
+    {
+      "name": "standalone_sections",
+      "passed": true,
+      "evidence": "Cada aula tem três seções e ao menos 180 palavras no conjunto."
+    },
+    {
+      "name": "section_minima",
+      "passed": true,
+      "evidence": "Cada parágrafo/seção supera 35 palavras."
+    },
+    {
+      "name": "worked_example_integrity",
+      "passed": true,
+      "evidence": "Enunciados e passos dos 121 exemplos preservados dos exercícios autorais validados."
+    },
+    {
+      "name": "no_duplicate_sections",
+      "passed": true,
+      "evidence": "363 parágrafos de seções distintos, sem template textual repetido."
+    },
+    {
+      "name": "decimal_decomposition",
+      "passed": true,
+      "evidence": "45.307 = 4×10.000+5×1.000+3×100+0×10+7."
+    },
+    {
+      "name": "coprime_criterion_boundary",
+      "passed": true,
+      "evidence": "Ser divisível por 2 e 4 não garante divisibilidade por 8."
+    },
+    {
+      "name": "gcd_lcm_identity",
+      "passed": true,
+      "evidence": "841 pares positivos conferidos."
+    },
+    {
+      "name": "fraction_sum",
+      "passed": true,
+      "evidence": "Soma de frações conferida em casos com sinais e denominadores distintos."
+    },
+    {
+      "name": "root_principal",
+      "passed": true,
+      "evidence": "√(x²)=|x| para x real."
+    },
+    {
+      "name": "successive_percentages",
+      "passed": true,
+      "evidence": "Aumento de 20% seguido de desconto de 20% produz 96% do original."
+    },
+    {
+      "name": "linear_example",
+      "passed": true,
+      "evidence": "4x−7=13 tem x=5."
+    },
+    {
+      "name": "notable_products",
+      "passed": true,
+      "evidence": "Quadrado da soma e diferença de quadrados conferidos simbolicamente."
+    },
+    {
+      "name": "quadratic_completion",
+      "passed": true,
+      "evidence": "Completamento de quadrado válido para a≠0, condição explícita no texto."
+    },
+    {
+      "name": "modulus_counterexample",
+      "passed": true,
+      "evidence": "Módulo de soma não distribui como soma dos módulos."
+    },
+    {
+      "name": "right_triangle_relations",
+      "passed": true,
+      "evidence": "Triângulo 3–4–5: projeções 9/5 e 16/5, altura 12/5."
+    },
+    {
+      "name": "affine_slope",
+      "passed": true,
+      "evidence": "Taxa média da função afim é a para h≠0."
+    },
+    {
+      "name": "composition_noncommutative",
+      "passed": true,
+      "evidence": "f(x)=2x e g(x)=x+1: f(g(3))=8 e g(f(3))=7."
+    },
+    {
+      "name": "decreasing_log_inequality",
+      "passed": true,
+      "evidence": "log base 1/2 de x > 2 corresponde a 0<x<1/4."
+    },
+    {
+      "name": "arithmetic_sum",
+      "passed": true,
+      "evidence": "99 somas finitas de PA conferidas."
+    },
+    {
+      "name": "geometric_sum",
+      "passed": true,
+      "evidence": "PG de razão negativa −1/3 conferida em 29 somas parciais."
+    },
+    {
+      "name": "trig_addition",
+      "passed": true,
+      "evidence": "Fórmula de adição de cosseno verificada simbolicamente."
+    },
+    {
+      "name": "sum_product_identity",
+      "passed": true,
+      "evidence": "Transformação da soma de senos em produto."
+    },
+    {
+      "name": "law_cosines_pythagoras",
+      "passed": true,
+      "evidence": "Lei dos cossenos recupera Pitágoras no ângulo reto."
+    },
+    {
+      "name": "matrix_multiplication_order",
+      "passed": true,
+      "evidence": "Exemplo de AB≠BA."
+    },
+    {
+      "name": "determinant_triangular",
+      "passed": true,
+      "evidence": "Determinante triangular é produto 2×(−3)×5."
+    },
+    {
+      "name": "singular_compatibility",
+      "passed": true,
+      "evidence": "Mesmo determinante nulo pode dar infinitas soluções ou nenhuma."
+    },
+    {
+      "name": "binomial_normalization",
+      "passed": true,
+      "evidence": "Distribuição binomial n=8,p=1/3 soma exatamente 1."
+    },
+    {
+      "name": "pyramid_frustum_example",
+      "passed": true,
+      "evidence": "Tronco com bases 36,9 e altura 4 tem volume 84."
+    },
+    {
+      "name": "sphere_inscribed_cube",
+      "passed": true,
+      "evidence": "Cubo de aresta 2: R=√3 e volume esférico 4π√3."
+    },
+    {
+      "name": "variance_translation_scaling",
+      "passed": true,
+      "evidence": "Translação preserva variância; escala −3 multiplica por 9."
+    },
+    {
+      "name": "polynomial_remainder",
+      "passed": true,
+      "evidence": "Resto de P por x−2 é P(2)=12, recalculado independentemente."
+    },
+    {
+      "name": "complex_conjugate",
+      "passed": true,
+      "evidence": "z·conjugado(z)=a²+b²."
+    },
+    {
+      "name": "lagrange_interpolation",
+      "passed": true,
+      "evidence": "Interpolação dos três pontos reproduz x²+x+1."
+    },
+    {
+      "name": "parabola_focus_directrix",
+      "passed": true,
+      "evidence": "Igualdade das distâncias gera x²=4py."
+    },
+    {
+      "name": "rotation_preserves_norm",
+      "passed": true,
+      "evidence": "Rotação ortogonal preserva x²+y²."
+    },
+    {
+      "name": "diophantine_family",
+      "passed": true,
+      "evidence": "Família x=2+5t, y=−1−3t satisfaz 3x+5y=1."
+    },
+    {
+      "name": "fermat_modular",
+      "passed": true,
+      "evidence": "Fermat conferido em bases e primos pequenos com hipótese respeitada."
+    },
+    {
+      "name": "euler_coprime_boundary",
+      "passed": true,
+      "evidence": "Base 2 e módulo 8 violam coprimalidade, mostrando por que a hipótese importa."
+    },
+    {
+      "name": "cauchy_schwarz_slack",
+      "passed": true,
+      "evidence": "Em dimensão 2, a folga de Cauchy-Schwarz é um quadrado."
+    },
+    {
+      "name": "nonadditive_counterexample",
+      "passed": true,
+      "evidence": "f(t)=t² fornece defeito aditivo 4 em 1 e 2."
+    },
+    {
+      "name": "telescoping",
+      "passed": true,
+      "evidence": "49 somas telescópicas verificadas exatamente."
+    },
+    {
+      "name": "stewart_identity",
+      "passed": true,
+      "evidence": "Coordenadas B=(0,0),C=(m+n,0),D=(m,0),A=(x,y) verificam Stewart."
+    },
+    {
+      "name": "menelaus_signed_convention",
+      "passed": true,
+      "evidence": "Exemplo colinear em triângulo com uma interseção externa produz produto orientado −1."
+    },
+    {
+      "name": "eigenvector_diagonalization_boundary",
+      "passed": true,
+      "evidence": "Matriz com autovalor duplo 1 pode ter apenas uma direção própria independente."
+    },
+    {
+      "name": "limit_removable",
+      "passed": true,
+      "evidence": "Limite em 2 é 4, independente da falta de valor do quociente no ponto."
+    },
+    {
+      "name": "derivative_integral_examples",
+      "passed": true,
+      "evidence": "Derivada de x² e integral de 0 a 3 conferidas simbolicamente."
+    },
+    {
+      "name": "baseline_preserved",
+      "passed": true,
+      "evidence": {
+        "src/topics.json": true,
+        "Banco_Questoes_Exatas.json": true,
+        "src/content_math.json": true,
+        "src/platform_observatorio_original.html": true
+      }
+    }
+  ],
+  "contentSha256": "9f8c6dd3df796f9f3e63c89b25378cbfc76f65f1b877ae48cf69b3c9fc2a39d6",
+  "scope": "Verificações estruturais, exemplos preservados e identidades/condições matemáticas de maior risco. Não equivale à revisão docente integral nem teste com alunos."
+}

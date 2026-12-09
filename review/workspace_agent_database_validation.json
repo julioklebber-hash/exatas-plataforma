@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "passed": 14,
+  "total": 14,
+  "execution": "PostgreSQL/WASM PGlite 0.6.2 with local Supabase role fixtures. No hosted database or Auth calls.",
+  "concurrencyLimit": "Promise scheduling overlaps callers, but PGlite executes on one connection. This is not a claim of multi-connection PostgreSQL concurrency testing.",
+  "engine": "PostgreSQL 19.0 (PGlite 0.6.2) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+  "checks": [
+    {
+      "name": "Migration executes and all seven RPC signatures are server-only SECURITY INVOKER",
+      "status": "passed"
+    },
+    {
+      "name": "Browser roles cannot read request rows or call any request/delivery RPC",
+      "status": "passed"
+    },
+    {
+      "name": "Creation freezes input and context and reserves exactly one quota for repeated UUID",
+      "status": "passed"
+    },
+    {
+      "name": "Owner isolation and payload collisions reject without exposing or changing another request",
+      "status": "passed"
+    },
+    {
+      "name": "A dispatch claim leases thirty seconds and only an expired lease can be reclaimed",
+      "status": "passed"
+    },
+    {
+      "name": "Confirmed states do not regress and provider completion only awaits a separate delivery",
+      "status": "passed"
+    },
+    {
+      "name": "Delivery requires the matching token and persists a result exactly once",
+      "status": "passed"
+    },
+    {
+      "name": "Delivery may arrive before trigger acknowledgement; a later queue update preserves it",
+      "status": "passed"
+    },
+    {
+      "name": "Overlapping scheduled calls create once, claim once and report duplicate delivery atomically",
+      "status": "passed"
+    },
+    {
+      "name": "Failed requests are terminal and reject even an otherwise matching delivery token",
+      "status": "passed"
+    },
+    {
+      "name": "Execution expires at thirty minutes and delivery rechecks the deadline",
+      "status": "passed"
+    },
+    {
+      "name": "A transaction opened before the deadline cannot deliver after wall-clock expiry",
+      "status": "passed"
+    },
+    {
+      "name": "Latest is scoped by learner, topic and corpus; cleanup removes records older than retention",
+      "status": "passed"
+    },
+    {
+      "name": "Quota failure rolls back request creation and repeats do not reserve again",
+      "status": "passed"
+    }
+  ],
+  "files": {
+    "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+    "supabase/migrations/20261207225420_labs_workspace_agent.sql": "eeac89366c655c1f4e9c4a4e45658f8eb50fb38b51c4a63834eecaa052677c98",
+    "tests/check_workspace_agent_database.mjs": "7874f200f6b52afeb1263de40de25bb8649766eef9cb525eb3ea2ce9de393e40"
+  }
+}

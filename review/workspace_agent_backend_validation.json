@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "passed": 23,
+  "total": 23,
+  "checks": [
+    {
+      "name": "Server deployment selects the workspace provider; no Responses credential is needed",
+      "status": "passed"
+    },
+    {
+      "name": "Origin, Supabase identity and request contract reject before billable dispatch",
+      "status": "passed"
+    },
+    {
+      "name": "Single-account restriction also protects every legacy Workspace Agent action",
+      "status": "passed"
+    },
+    {
+      "name": "Workspace provider session check uses Auth only without dispatch or SQL state",
+      "status": "passed"
+    },
+    {
+      "name": "Trigger uses dedicated access token, beta and idempotency headers with server-fixed destination",
+      "status": "passed"
+    },
+    {
+      "name": "Per-request HMAC capability is derived independently and only its hash is persisted",
+      "status": "passed"
+    },
+    {
+      "name": "Repeating ask reserves once and recovers its accepted run without another trigger",
+      "status": "passed"
+    },
+    {
+      "name": "Request UUID collision with another payload or learner does not charge or leak context",
+      "status": "passed"
+    },
+    {
+      "name": "A simultaneous ask/status cannot acquire the active dispatch lease or trigger twice",
+      "status": "passed"
+    },
+    {
+      "name": "An uncertain trigger requires explicit retry with exactly the same frozen body and idempotency key",
+      "status": "passed"
+    },
+    {
+      "name": "Status and latest use only GET runs and never dispatch a queued or completed provider event",
+      "status": "passed"
+    },
+    {
+      "name": "Provider completed means awaiting_delivery, never a fabricated final explanation",
+      "status": "passed"
+    },
+    {
+      "name": "Only a delivered validated result becomes completed and its citations resolve against the snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "A forged persisted citation is not forwarded as a verified explanation",
+      "status": "passed"
+    },
+    {
+      "name": "Early MCP delivery is preserved if trigger acknowledgement arrives later",
+      "status": "passed"
+    },
+    {
+      "name": "Lease expiry enables retry, while a live lease and confirmed run cannot be redispatched",
+      "status": "passed"
+    },
+    {
+      "name": "Provider authentication refusal is not a student 401 and cannot clear the Supabase session",
+      "status": "passed"
+    },
+    {
+      "name": "Run polling auth errors and unrelated run metadata fail closed without relaunching",
+      "status": "passed"
+    },
+    {
+      "name": "Failed provider run and expired request are terminal and never invoke a new trigger",
+      "status": "passed"
+    },
+    {
+      "name": "Rotated delivery key or changed request configuration refuses to mutate an uncertain retry",
+      "status": "passed"
+    },
+    {
+      "name": "Missing credentials, wrong corpus, empty context and quota exhaustion never reach the provider",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed, oversized or uncertain acknowledgements stay retryable without leaking provider data",
+      "status": "passed"
+    },
+    {
+      "name": "Abort or timeout cancels a pending provider body even when its cancel promise never resolves",
+      "status": "passed"
+    }
+  ],
+  "liveProviderTested": false,
+  "hostedSupabaseTested": false,
+  "execution": "Node Web APIs, mocked Auth and Workspace Agent HTTP, real PostgreSQL/WASM RPCs with local service-role fixtures. No trigger was sent to an external service.",
+  "files": {
+    "supabase/functions/labs-tutor/workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+    "supabase/functions/labs-tutor/handler.mjs": "6ca1bddabf7d002aec7d4b51209a7e2d9040b3b055101489d5547115de673927",
+    "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+    "supabase/functions/labs-tutor/deployment_config.mjs": "929997fb2de89153f07e6fcb6577e02268abb98f7ae099ff439719cd51d2ad84",
+    "supabase/functions/_shared/tutor_contract.mjs": "275dd558311308ecfec150fb5037b32a3f8ee352399d95f8e8f40aa667759831",
+    "tests/workspace_agent_backend.test.mjs": "7c77cc5f25fc5f53cb001dfdcf2cfe3c164b38e7daadd94b32f30fb8057cac47",
+    "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+    "supabase/migrations/20261207225420_labs_workspace_agent.sql": "eeac89366c655c1f4e9c4a4e45658f8eb50fb38b51c4a63834eecaa052677c98"
+  }
+}

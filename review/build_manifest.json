@@ -1,0 +1,28 @@
+{
+  "source": "platform_observatorio_original.html",
+  "source_sha256": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380",
+  "output": "Exatas_Labs_Questoes_Integradas.html",
+  "sha256": "baa52952235c4b9f104f65afb88abdaf1d70129c1b427a52c4466aa13234b3f0",
+  "bytes": 7820462,
+  "version": 1,
+  "topics": 321,
+  "expandedTopics": 321,
+  "questions": 1047,
+  "choice": 1023,
+  "numeric": 24,
+  "questionsWithContext": 54,
+  "bySubject": {
+    "Matemática": 383,
+    "Física": 299,
+    "Química": 179,
+    "Biologia": 186
+  },
+  "draft": false,
+  "warnings": [],
+  "theory": {
+    "topics": 321,
+    "sections": 963,
+    "chunks": 2247,
+    "corpusHash": "0c3347bf40d12a4c2cff6769d74839692c9b4c9951789740c805490c48a8d0c7"
+  }
+}

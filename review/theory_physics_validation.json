@@ -1,0 +1,1809 @@
+{
+  "status": "passed",
+  "topics": 85,
+  "sections": 255,
+  "newSectionWords": {
+    "min": 212,
+    "max": 236,
+    "total": 19157
+  },
+  "preservedWorkedExamples": 85,
+  "independentPhysicsIdentityChecks": 19,
+  "checksRun": 446,
+  "checksPassed": 446,
+  "errors": [],
+  "sha256": "8d390ab1ce2df4bbd6a880f6be56a39c828d8278f88f33e79b91941422242fbc",
+  "existingContentSha256": "3c9d6eb23ee8d905f36238e654f8487bee78ddff44796aed9df1444586d16857",
+  "checks": [
+    {
+      "check": "85 IDs únicos, canônicos e em ordem",
+      "passed": true
+    },
+    {
+      "check": "t_122: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_122: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_122: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_122: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_122: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_123: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_123: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_123: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_123: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_123: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_124: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_124: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_124: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_124: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_124: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_125: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_125: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_125: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_125: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_125: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_126: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_126: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_126: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_126: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_126: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_127: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_127: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_127: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_127: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_127: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_128: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_128: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_128: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_128: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_128: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_129: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_129: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_129: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_129: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_129: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_130: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_130: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_130: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_130: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_130: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_131: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_131: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_131: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_131: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_131: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_132: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_132: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_132: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_132: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_132: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_133: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_133: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_133: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_133: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_133: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_134: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_134: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_134: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_134: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_134: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_135: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_135: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_135: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_135: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_135: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_136: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_136: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_136: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_136: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_136: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_137: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_137: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_137: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_137: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_137: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_138: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_138: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_138: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_138: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_138: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_139: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_139: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_139: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_139: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_139: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_140: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_140: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_140: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_140: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_140: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_141: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_141: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_141: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_141: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_141: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_142: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_142: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_142: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_142: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_142: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_143: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_143: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_143: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_143: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_143: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_144: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_144: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_144: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_144: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_144: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_145: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_145: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_145: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_145: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_145: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_146: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_146: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_146: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_146: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_146: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_147: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_147: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_147: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_147: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_147: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_148: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_148: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_148: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_148: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_148: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_149: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_149: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_149: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_149: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_149: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_150: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_150: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_150: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_150: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_150: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_151: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_151: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_151: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_151: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_151: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_152: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_152: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_152: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_152: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_152: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_153: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_153: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_153: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_153: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_153: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_154: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_154: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_154: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_154: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_154: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_155: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_155: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_155: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_155: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_155: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_156: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_156: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_156: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_156: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_156: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_157: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_157: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_157: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_157: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_157: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_158: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_158: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_158: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_158: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_158: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_159: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_159: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_159: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_159: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_159: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_160: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_160: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_160: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_160: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_160: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_161: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_161: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_161: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_161: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_161: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_162: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_162: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_162: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_162: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_162: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_163: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_163: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_163: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_163: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_163: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_164: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_164: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_164: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_164: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_164: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_165: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_165: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_165: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_165: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_165: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_166: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_166: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_166: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_166: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_166: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_167: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_167: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_167: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_167: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_167: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_168: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_168: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_168: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_168: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_168: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_169: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_169: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_169: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_169: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_169: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_170: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_170: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_170: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_170: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_170: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_171: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_171: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_171: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_171: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_171: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_172: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_172: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_172: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_172: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_172: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_173: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_173: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_173: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_173: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_173: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_174: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_174: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_174: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_174: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_174: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_175: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_175: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_175: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_175: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_175: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_176: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_176: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_176: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_176: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_176: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_177: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_177: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_177: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_177: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_177: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_178: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_178: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_178: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_178: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_178: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_179: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_179: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_179: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_179: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_179: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_180: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_180: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_180: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_180: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_180: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_181: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_181: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_181: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_181: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_181: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_182: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_182: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_182: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_182: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_182: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_183: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_183: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_183: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_183: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_183: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_184: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_184: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_184: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_184: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_184: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_185: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_185: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_185: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_185: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_185: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_186: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_186: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_186: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_186: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_186: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_187: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_187: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_187: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_187: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_187: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_188: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_188: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_188: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_188: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_188: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_189: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_189: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_189: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_189: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_189: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_190: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_190: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_190: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_190: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_190: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_191: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_191: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_191: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_191: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_191: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_192: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_192: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_192: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_192: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_192: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_193: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_193: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_193: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_193: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_193: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_194: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_194: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_194: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_194: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_194: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_195: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_195: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_195: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_195: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_195: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_196: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_196: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_196: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_196: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_196: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_197: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_197: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_197: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_197: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_197: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_198: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_198: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_198: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_198: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_198: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_199: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_199: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_199: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_199: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_199: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_200: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_200: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_200: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_200: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_200: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_201: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_201: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_201: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_201: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_201: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_202: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_202: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_202: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_202: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_202: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_203: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_203: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_203: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_203: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_203: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_204: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_204: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_204: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_204: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_204: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_205: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_205: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_205: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_205: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_205: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "t_206: três seções substantivas independentes",
+      "passed": true
+    },
+    {
+      "check": "t_206: glossário objetivos síntese e relações",
+      "passed": true
+    },
+    {
+      "check": "t_206: exemplo preservado do conteúdo validado",
+      "passed": true
+    },
+    {
+      "check": "t_206: conexões canônicas",
+      "passed": true
+    },
+    {
+      "check": "t_206: leitura sem dependência de controles",
+      "passed": true
+    },
+    {
+      "check": "255 textos de seção distintos",
+      "passed": true
+    },
+    {
+      "check": "MUV: derivadas da posição fornecem velocidade e aceleração",
+      "passed": true
+    },
+    {
+      "check": "Torricelli: eliminação do tempo",
+      "passed": true
+    },
+    {
+      "check": "Mola: força deriva da energia potencial",
+      "passed": true
+    },
+    {
+      "check": "MHS: aceleração restauradora",
+      "passed": true
+    },
+    {
+      "check": "Órbita circular: energia cinética mais potencial",
+      "passed": true
+    },
+    {
+      "check": "Órbita circular: Kepler resulta de período e velocidade",
+      "passed": true
+    },
+    {
+      "check": "Escape: energia final marginal é zero",
+      "passed": true
+    },
+    {
+      "check": "RC: solução satisfaz equação de malha para fonte unitária",
+      "passed": true
+    },
+    {
+      "check": "RL: solução satisfaz equação de malha para fonte unitária",
+      "passed": true
+    },
+    {
+      "check": "Uma constante de tempo completa cerca de 63,2% da mudança",
+      "passed": true
+    },
+    {
+      "check": "Decaimento: redução à metade em ln2/lambda",
+      "passed": true
+    },
+    {
+      "check": "Atividade do exemplo de t_206",
+      "passed": true
+    },
+    {
+      "check": "Índice e comprimento: frequência mantida preserva v=lambda*f",
+      "passed": true
+    },
+    {
+      "check": "Rendimento máximo do exemplo de fontes 600K e300K",
+      "passed": true
+    },
+    {
+      "check": "RC: dimensão de R*C é tempo",
+      "passed": true
+    },
+    {
+      "check": "RL: dimensão de L/R é tempo",
+      "passed": true
+    },
+    {
+      "check": "Energia relativística recupera termo clássico em baixa velocidade",
+      "passed": true
+    },
+    {
+      "check": "Fluxo de Coulomb em esfera independe de raio",
+      "passed": true
+    },
+    {
+      "check": "Trabalho magnético é nulo por produto vetorial",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "A revisão automatizada não demonstra a completude de cada tema nem substitui a leitura editorial da equipe.",
+    "Os exemplos são os mesmos itens autorais já validados: não são85 questões novas.",
+    "Apostila Física2 tem cobertura direta16,parcial25 e ausente44 nos capítulos fornecidos; conteúdo autoral não elimina essa lacuna documental.",
+    "Não houve releitura integral dos livros nem renderização em navegador."
+  ]
+}

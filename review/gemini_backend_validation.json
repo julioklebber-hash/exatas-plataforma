@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "passed": 38,
+  "total": 38,
+  "checks": [
+    {
+      "name": "Gemini uses its own server credentials and returns the existing cited tutor contract",
+      "status": "passed"
+    },
+    {
+      "name": "Origin and learner authentication are verified before any quota or Google request",
+      "status": "passed"
+    },
+    {
+      "name": "Single-account access is the fail-closed default and rejects malformed team configuration",
+      "status": "passed"
+    },
+    {
+      "name": "Only the confirmed configured account can reach Gemini and its user quota",
+      "status": "passed"
+    },
+    {
+      "name": "Other accounts and unconfirmed or malformed emails stop before retrieval and quota",
+      "status": "passed"
+    },
+    {
+      "name": "A configured team UUID is required in addition to the confirmed email",
+      "status": "passed"
+    },
+    {
+      "name": "Client-supplied identity or access-mode fields cannot override server authorization",
+      "status": "passed"
+    },
+    {
+      "name": "Session action returns the authorized Auth identity without content retrieval or a billable call",
+      "status": "passed"
+    },
+    {
+      "name": "Session authorization does not require provider or service credentials",
+      "status": "passed"
+    },
+    {
+      "name": "Session action rejects extra body fields and cannot be used to transmit a claimed identity",
+      "status": "passed"
+    },
+    {
+      "name": "Session action preserves origin, JWT, live Auth, and single-account checks",
+      "status": "passed"
+    },
+    {
+      "name": "Missing or invalid Gemini configuration fails before Auth and cannot alter the fixed URL",
+      "status": "passed"
+    },
+    {
+      "name": "Input bounds, history roles and mode validation remain common to every provider",
+      "status": "passed"
+    },
+    {
+      "name": "Missing, stale and unavailable theory never reaches a provider or consumes a quota",
+      "status": "passed"
+    },
+    {
+      "name": "Retrieval carries learner identity while quota reservation carries only server authorization",
+      "status": "passed"
+    },
+    {
+      "name": "Quota rejection prevents a billable call and keeps database errors private",
+      "status": "passed"
+    },
+    {
+      "name": "Google transport fixes the origin and model and sends a header key without redirects or tools",
+      "status": "passed"
+    },
+    {
+      "name": "Question context reaches Gemini and the key is withheld until a second attempt or an explicit step-by-step",
+      "status": "passed"
+    },
+    {
+      "name": "Oversized or malformed question context is refused before Auth, budget or Gemini",
+      "status": "passed"
+    },
+    {
+      "name": "A leaked key is corrected once and otherwise refused, without false alarms on one-character keys",
+      "status": "passed"
+    },
+    {
+      "name": "Out-of-base questions may point to a related lesson, chosen only from the authored graph",
+      "status": "passed"
+    },
+    {
+      "name": "The Gemini prompt retains the existing topic, seven-chunk and total context limits",
+      "status": "passed"
+    },
+    {
+      "name": "Gemini cannot cite a retrieved seventh passage when the text budget excludes it",
+      "status": "passed"
+    },
+    {
+      "name": "Unknown or absent citations and malformed teaching fields fail shared validation",
+      "status": "passed"
+    },
+    {
+      "name": "Abstention strips unsupported generated content through the common teaching policy",
+      "status": "passed"
+    },
+    {
+      "name": "Safety and recitation blocks produce a local refusal without exposing provider text",
+      "status": "passed"
+    },
+    {
+      "name": "Partial, empty, multiple and unexpected candidate states never become an explanation",
+      "status": "passed"
+    },
+    {
+      "name": "Thought parts and opaque signatures never reach the learner or contaminate JSON parsing",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed JSON, invalid UTF-8, wrong media type and oversized output are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "Unicode-escaped credentials in decoded learner-visible fields never reach the browser",
+      "status": "passed"
+    },
+    {
+      "name": "Declared and streamed byte bounds cancel upstream bodies even without a resolving cancellation",
+      "status": "passed"
+    },
+    {
+      "name": "Provider rate limits are distinct from student quota and provider auth failures never return student 401",
+      "status": "passed"
+    },
+    {
+      "name": "A transient 503 followed by a valid answer reaches the learner",
+      "status": "passed"
+    },
+    {
+      "name": "Thrown transport details and upstream error codes cannot leak into public responses",
+      "status": "passed"
+    },
+    {
+      "name": "Request cancellation interrupts a stalled provider body without waiting for stream cancellation",
+      "status": "passed"
+    },
+    {
+      "name": "A streamed read error is sanitized independently of the initial fetch",
+      "status": "passed"
+    },
+    {
+      "name": "Personal book excerpts join the material as citable chunks, server-side and within budget",
+      "status": "passed"
+    },
+    {
+      "name": "A failing book library never blocks the tutor",
+      "status": "passed"
+    }
+  ],
+  "liveProviderTested": false,
+  "hostedSupabaseTested": false,
+  "execution": "Node Web APIs using the shipped tutor handler, with mocked Auth, database REST and Gemini HTTP. No real key or external provider call.",
+  "files": {
+    "supabase/functions/labs-tutor/handler.mjs": "6ca1bddabf7d002aec7d4b51209a7e2d9040b3b055101489d5547115de673927",
+    "supabase/functions/labs-tutor/books.mjs": "b7e6951e3d1f8a0d89054840e660e38af719dce5bb745585a2a541a80ffb8b23",
+    "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+    "supabase/functions/labs-tutor/deployment_config.mjs": "929997fb2de89153f07e6fcb6577e02268abb98f7ae099ff439719cd51d2ad84",
+    "supabase/functions/labs-tutor/gemini.mjs": "e680bca21359f17d420e3ac865f42e15ce3e486bf2854341186b034649755fde",
+    "supabase/functions/_shared/tutor_contract.mjs": "275dd558311308ecfec150fb5037b32a3f8ee352399d95f8e8f40aa667759831",
+    "tests/gemini_backend.test.mjs": "5731d4ebd2bce5cda99c07f730774be427f11bc3141976f7cb89ddaeac47e947"
+  }
+}

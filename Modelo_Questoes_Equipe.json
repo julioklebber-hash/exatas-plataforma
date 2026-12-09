@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "equipe_exemplo_comprimento_001",
+      "topicId": "t_122",
+      "kind": "choice",
+      "difficulty": "Fundamentos",
+      "skill": "Converter uma medida de comprimento",
+      "stem": "Uma haste mede 1,8 m. Qual é seu comprimento em centímetros?",
+      "options": ["18 cm", "180 cm", "1.800 cm", "0,018 cm"],
+      "answer": 1,
+      "hint": "Cada metro contém 100 centímetros.",
+      "steps": [
+        "Escreva a equivalência entre as unidades: 1 m = 100 cm.",
+        "Multiplique o valor em metros por 100: 1,8 × 100 = 180. A unidade final é cm."
+      ],
+      "explanation": "A haste conserva seu comprimento. Ao expressá-lo em uma unidade cem vezes menor, o número que acompanha a unidade fica cem vezes maior.",
+      "feedback": [
+        "18 cm equivalem a 0,18 m. O fator necessário é 100, e não 10.",
+        "Correto. A conversão preserva a medida física: 1,8 m = 180 cm.",
+        "1.800 cm equivalem a 18 m. Esse resultado tem um fator 10 a mais.",
+        "O número deve aumentar quando a mesma medida é expressa em centímetros."
+      ],
+      "sources": [{"title": "Autoria da equipe", "pages": "", "coverage": "Exemplo de cadastro", "note": "Substitua este registro por conteúdo revisado e use um novo ID estável."}],
+      "version": 1
+    },
+    {
+      "id": "equipe_exemplo_volume_001",
+      "topicId": "t_122",
+      "kind": "numeric",
+      "difficulty": "Aplicação",
+      "skill": "Relacionar metro cúbico e litro",
+      "stem": "Um reservatório contém 0,032 m³ de água. Expresse esse volume em litros. Digite apenas o valor numérico.",
+      "answer": 32,
+      "unit": "L",
+      "toleranceAbs": 0.00000001,
+      "toleranceRel": 0,
+      "hint": "Use 1 m³ = 1.000 L.",
+      "steps": [
+        "O litro corresponde a um decímetro cúbico; como 1 m = 10 dm, então 1 m³ = 1.000 dm³ = 1.000 L.",
+        "Converta: 0,032 × 1.000 = 32. O volume é 32 L."
+      ],
+      "explanation": "A conversão usa um fator de volume. O resultado de 32 L representa a mesma quantidade de água que 0,032 m³.",
+      "sources": [{"title": "Autoria da equipe", "pages": "", "coverage": "Exemplo de cadastro", "note": "A tolerância serve apenas para comparação numérica; não representa incerteza de medição."}],
+      "version": 1
+    }
+  ]
+}

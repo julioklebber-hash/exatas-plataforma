@@ -1,0 +1,376 @@
+[
+ {
+  "id": "t_122",
+  "titulo3d": "Grandezas do SI e análise dimensional",
+  "oQueObservar": [
+   "No fundo da cena, os três blocos verticais M (roxo), L (azul) e T (verde) sobem para expoentes positivos e descem para expoentes negativos, montando a fórmula dimensional da grandeza ativa.",
+   "No trilho em primeiro plano, o experimento físico muda conforme a grandeza escolhida: movimento uniforme para velocidade, dinamômetro com mola para força e colisão em mola com coluna de energia para energia cinética.",
+   "Em Velocidade, os pontos cianos dividem o trajeto Δs em intervalos iguais de tempo, mostrando que v é a razão entre espaço percorrido e duração.",
+   "Em Força e Energia cinética, o tamanho do bloco acompanha a raiz cúbica da massa m, enquanto setas coloridas exibem a direção e a intensidade de a, v e F."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "mode": "speed",
+     "a": 100,
+     "b": 10
+    },
+    "observe": "O trilho se alonga até o máximo e o carrinho percorre 100 m em 10 intervalos iguais, marcando 10 m/s (36 km/h) com dimensão L·T⁻¹.",
+    "porque": "A velocidade média é diretamente proporcional ao deslocamento e inversamente proporcional ao tempo; multiplicar por 3,6 converte m/s em km/h sem alterar o fenômeno físico."
+   },
+   {
+    "ajuste": {
+     "mode": "force",
+     "a": 20,
+     "b": 5
+    },
+    "observe": "O bloco cresce em volume, a seta laranja de força aumenta para 100 N e os pontos verdes no trilho ficam progressivamente mais espaçados, com dimensão M·L·T⁻².",
+    "porque": "Pela Segunda Lei de Newton (F = m·a), uma força constante gera aceleração constante, fazendo o deslocamento crescer com o quadrado do tempo."
+   },
+   {
+    "ajuste": {
+     "mode": "energy",
+     "a": 10,
+     "b": 4
+    },
+    "observe": "A coluna de energia marca 80 J e o pilar L da matriz dimensional sobe para o expoente +2, exibindo M·L²·T⁻².",
+    "porque": "A energia cinética E = m·v²/2 eleva a velocidade (L·T⁻¹) ao quadrado, duplicando o expoente de L e de T em relação à velocidade."
+   },
+   {
+    "ajuste": {
+     "mode": "energy",
+     "a": 10,
+     "b": 8
+    },
+    "observe": "Ao dobrar a velocidade de 4 m/s para 8 m/s mantendo a massa em 10 kg, a energia salta de 80 J para 320 J e a mola sofre compressão bem maior.",
+    "porque": "A dependência quadrática com v faz com que dobrar a velocidade multiplique a energia cinética por quatro."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Homogeneidade dimensional e o Teorema de Buckingham",
+    "texto": "A análise dimensional vai além de conferir unidades no final de uma conta: ela impõe restrições estruturais às leis físicas. Em qualquer equação válida, todos os termos somados e argumentos de funções transcendentes (seno, logaritmo, exponencial) precisam ser dimensionalmente homogêneos ou adimensionais. Em vestibulares exigentes como ITA e IME, isso permite deduzir a forma funcional de grandezas desconhecidas — como o período de um pêndulo simples ou a força de arrasto aerodinâmico — igualando os expoentes de M, L e T nos dois lados da relação. O limite do método é que ele nunca determina constantes puras (como o fator 1/2 na energia cinética ou 2π no pêndulo), que dependem da integração ou do experimento."
+   },
+   {
+    "titulo": "Conversão de grandezas compostas e potências de unidades",
+    "texto": "Converter uma grandeza derivada exige transformar cada unidade fundamental com seu respectivo expoente. No caso clássico de velocidade, 1 m/s equivale a (10⁻³ km)/(1/3600 h) = 3,6 km/h. Já em aceleração, o tempo aparece ao quadrado no denominador: passar de m/s² para km/h² multiplica o valor por 12.960, e não por 3,6. O mesmo vale para área e volume, onde 1 m² equivale a 10⁴ cm² e 1 m³ equivale a 10⁶ cm³. Escrever a conversão como um produto de frações iguais a 1 (método do fator unitário) elimina erros de inversão e permite cancelar simbolicamente as unidades antigas antes de operar os números."
+   },
+   {
+    "titulo": "Unidades coerentes do SI e definições modernas",
+    "texto": "O Sistema Internacional de Unidades é coerente porque as unidades derivadas são formadas por produtos e quocientes das sete unidades de base sem fatores numéricos extras: 1 N é exatamente 1 kg·m/s² e 1 J é exatamente 1 kg·m²/s². Desde a redefinição de 2019, todas as unidades de base deixaram de depender de artefatos físicos (como o antigo cilindro de platina-irídio do quilograma) e passaram a ser fixadas por constantes universais da natureza, como a velocidade da luz no vácuo (c) e a constante de Planck (h), garantindo reprodutibilidade universal em qualquer laboratório."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que análise dimensional prova que uma fórmula está completamente correta.",
+    "correcao": "Na cena de Energia cinética, m·v² e m·v²/2 possuem exatamente a mesma matriz dimensional M·L²·T⁻²; a análise dimensional descarta fórmulas impossíveis, mas não detecta fatores numéricos adimensionais."
+   },
+   {
+    "erro": "Converter m/s para km/h dividindo por 3,6 em vez de multiplicar por 3,6.",
+    "correcao": "No modo Velocidade, confira a legenda: 5 m/s corresponde a 18 km/h, pois em uma hora (3600 s) o corpo percorre 3,6 vezes mais quilômetros do que metros por segundo."
+   },
+   {
+    "erro": "Confundir massa (kg) com força peso (N) ou força em kgf.",
+    "correcao": "No modo Força, a matriz mostra que força inclui L·T⁻² além de M; a legenda separa o valor em newtons (SI) da equivalência aproximada em kgf."
+   }
+  ],
+  "noMundoReal": [
+   "Na engenharia aeroespacial, a falha de conversão entre unidades imperiais (libra-força·segundo) e o SI (newton·segundo) causou a perda da sonda Mars Climate Orbiter em 1999.",
+   "Em ensaios em túnel de vento, engenheiros usam números adimensionais (como o número de Reynolds) obtidos por análise dimensional para testar modelos em escala reduzida de aviões e carros."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Na cena 3D, qual conjunto de blocos na matriz dimensional representa a energia cinética?",
+    "opcoes": [
+     "M elevado a +1, L elevado a +2 e T elevado a −2.",
+     "M elevado a +1, L elevado a +1 e T elevado a −2.",
+     "M elevado a 0, L elevado a +1 e T elevado a −1.",
+     "M elevado a +2, L elevado a +1 e T elevado a −2."
+    ],
+    "correta": 0,
+    "explicacao": "Como Ec = m·v²/2 e [v] = L·T⁻¹, temos [Ec] = M·(L·T⁻¹)² = M·L²·T⁻²."
+   },
+   {
+    "pergunta": "Se a massa de um bloco dobra e sua velocidade também dobra no modo Energia cinética, o valor de Ec é multiplicado por:",
+    "opcoes": [
+     "2",
+     "4",
+     "6",
+     "8"
+    ],
+    "correta": 3,
+    "explicacao": "Ec é proporcional a m·v²; dobrando m (×2) e dobrando v (×2² = ×4), o produto multiplica a energia por 8."
+   },
+   {
+    "pergunta": "Uma equação hipotética propõe x = v·t + a·t³, onde x é posição, v é velocidade, a é aceleração e t é tempo. Pela análise dimensional, essa equação é:",
+    "opcoes": [
+     "Correta, pois todos os termos contêm tempo.",
+     "Incorreta, pois a·t³ tem dimensão L·T, diferente de L.",
+     "Incorreta apenas pela falta do fator 1/2.",
+     "Correta somente quando a aceleração for constante."
+    ],
+    "correta": 1,
+    "explicacao": "Como [a] = L·T⁻², o termo a·t³ resulta em L·T⁻²·T³ = L·T, que não pode ser somado a um comprimento L."
+   }
+  ],
+  "escala": "Comprimento da pista, volume do bloco, comprimento dos vetores e altura da coluna de energia (logarítmica) estão fora de escala real para caberem na mesma cena.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "1.2–1.4"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "1.2"
+   }
+  ]
+ },
+ {
+  "id": "t_123",
+  "titulo3d": "Notação científica e precisão da medida",
+  "oQueObservar": [
+   "No alto ao fundo, o eixo logarítmico de 10⁻⁹ a 10⁹ destaca com uma esfera roxa a ordem de grandeza da medida e projeta essa década sobre a régua linear abaixo.",
+   "Na régua central (de 1 a 10), o pino azul marca a mantissa exata e a seta laranja mostra o valor arredondado dentro de uma faixa amarela de incerteza.",
+   "À esquerda em primeiro plano, os blocos mostram cada algarismo significativo: os corretos em verde e o último (duvidoso) em amarelo.",
+   "À direita, a lupa circular amplia o intervalo em torno do valor arredondado para tornar visível o erro absoluto de arredondamento (seta vermelha)."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "a": 3.141,
+     "n": 3,
+     "sig": 2
+    },
+    "observe": "A mantissa passa para 3,1 × 10³, a faixa amarela na régua se alarga e a lupa mostra o ponto azul deslocado do centro laranja.",
+    "porque": "Reduzir de 3 para 2 algarismos significativos aumenta o passo de resolução de 0,01 para 0,1 na mantissa, ampliando a incerteza de arredondamento."
+   },
+   {
+    "ajuste": {
+     "a": 3.141,
+     "n": 3,
+     "sig": 4
+    },
+    "observe": "Surgem 4 blocos de dígitos (3 verdes e 1 amarelo), a faixa amarela na régua fica bem estreita e o erro absoluto cai a zero.",
+    "porque": "Com 4 algarismos significativos, todos os dígitos informados em 3,141 são preservados sem descarte."
+   },
+   {
+    "ajuste": {
+     "a": 9.999,
+     "n": 2,
+     "sig": 2
+    },
+    "observe": "O arredondamento eleva a mantissa para 1,0 e o expoente salta automaticamente de 10² para 10³.",
+    "porque": "A notação científica normalizada exige mantissa estritamente menor que 10; ao arredondar 9,999 para 10,0, renormaliza-se para 1,0 × 10³."
+   },
+   {
+    "ajuste": {
+     "a": 2.5,
+     "n": -6,
+     "sig": 3
+    },
+    "observe": "A esfera roxa desloca-se para o lado esquerdo do eixo (escala celular, ~µm) e a mantissa aparece como 2,50 × 10⁻⁶ com três blocos de dígitos.",
+    "porque": "O expoente negativo representa uma fração pequena da unidade (micrômetros), e o zero final em 2,50 é significativo por indicar maior resolução."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Algarismos corretos, duvidoso e incerteza instrumental",
+    "texto": "Em física experimental, escrever uma medida como 3,14 × 10³ m significa que os dígitos 3 e 1 são lidos com certeza na escala do instrumento e o dígito 4 é o algarismo duvidoso, estimado na última casa decimal. A resolução implícita dessa escrita é de ±0,005 × 10³ m (metade da última divisão). Por isso, 2,5 m e 2,50 m não representam a mesma informação experimental: o zero à direita declara que o instrumento conseguiu distinguir centésimos de metro. Acrescentar zeros inventados ou copiar todas as casas da calculadora cria uma falsa impressão de precisão que o experimento não sustenta."
+   },
+   {
+    "titulo": "Propagação de algarismos significativos e ordem de grandeza",
+    "texto": "Ao operar medidas, a precisão do resultado não pode superar a dos dados de entrada. Na multiplicação e na divisão, o resultado retém a quantidade de algarismos significativos do fator menos preciso; na adição e na subtração, prevalece a casa decimal mais grosseira (a última casa comum). Além disso, em questões de estimativa (como problemas de Fermi no ENEM e vestibulares), usa-se a ordem de grandeza: a potência de 10 mais próxima da medida. Pelo critério da média geométrica (√10 ≈ 3,16), se a mantissa for menor que 3,16 mantém-se 10ⁿ; se for igual ou maior que 3,16, adota-se 10ⁿ⁺¹."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que 0,0025 tem quatro algarismos significativos por ter quatro casas decimais.",
+    "correcao": "Em notação científica, 0,0025 = 2,5 × 10⁻³: os zeros à esquerda apenas posicionam a vírgula (ficam no expoente 10⁻³), restando apenas 2 algarismos significativos nos blocos."
+   },
+   {
+    "erro": "Confundir expoente negativo com número negativo.",
+    "correcao": "No eixo logarítmico da cena, valores com n = −6 ou n = −9 continuam positivos, apenas muito pequenos (frações da unidade), como dimensões celulares e atômicas."
+   },
+   {
+    "erro": "Arredondar etapas intermediárias de um cálculo longo.",
+    "correcao": "Na lupa da cena, cada arredondamento introduz um erro absoluto; acumular arredondamentos parciais distorce o resultado final, por isso só se arredonda na resposta final."
+   }
+  ],
+  "noMundoReal": [
+   "Na fabricação de semicondutores, dimensões de transistores são expressas na escala nanométrica (10⁻⁹ m), onde cada algarismo significativo extra na litografia representa tolerâncias críticas de projeto.",
+   "Em astronomia e telecomunicações espaciais, distâncias de milhões de quilômetros (10⁹ m ou mais) exigem notação científica e controle rigoroso de precisão para evitar erros de trajetória em sondas."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Na cena 3D, o que indica o bloco amarelo à direita dos blocos verdes na fileira de algarismos?",
+    "opcoes": [
+     "O expoente da potência de dez.",
+     "O último algarismo significativo, que representa o dígito duvidoso da medida.",
+     "Um zero não significativo que pode ser descartado.",
+     "O erro percentual da calibração do instrumento."
+    ],
+    "correta": 1,
+    "explicacao": "Em toda medida física válida, o último algarismo significativo é o algarismo duvidoso, onde se concentra a incerteza da leitura."
+   },
+   {
+    "pergunta": "Ao arredondar 9,999 × 10⁴ para 3 algarismos significativos em notação científica normalizada, obtém-se:",
+    "opcoes": [
+     "10,0 × 10⁴",
+     "9,99 × 10⁴",
+     "1,00 × 10⁵",
+     "1,0 × 10⁵"
+    ],
+    "correta": 2,
+    "explicacao": "9,999 arredondado a 3 algarismos significativos vai para 10,0; renormalizando a mantissa para [1, 10) e mantendo os 3 significativos, obtém-se 1,00 × 10⁵."
+   },
+   {
+    "pergunta": "Aumentar o expoente n de 3 para 6, mantendo a mantissa e o número de algarismos significativos constantes, altera:",
+    "opcoes": [
+     "A quantidade de algarismos significativos e a precisão relativa.",
+     "Apenas a ordem de grandeza da medida, sem mudar a precisão relativa.",
+     "O número de blocos verdes na mantissa.",
+     "O sinal da medida, tornando-a negativa."
+    ],
+    "correta": 1,
+    "explicacao": "O expoente fixa a escala (ordem de grandeza), enquanto a mantissa e sua quantidade de algarismos significativos definem a precisão relativa."
+   }
+  ],
+  "escala": "O eixo de potências de dez está em escala logarítmica (cada divisão multiplica o valor por 10) e a lupa de erro aplica ampliação proporcional ao passo de arredondamento.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "1.5–1.6"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "1.3"
+   }
+  ]
+ },
+ {
+  "id": "t_124",
+  "titulo3d": "Soma vetorial, decomposição e produto escalar",
+  "oQueObservar": [
+   "No plano XY, o vetor A (azul) fica fixo no eixo horizontal e o vetor B (verde) gira conforme o ângulo θ, projetando suas componentes Bx (ciano) e By (roxo) sobre os eixos.",
+   "As linhas tracejadas fecham o paralelogramo cuja diagonal é o vetor resultante R = A + B (laranja), enquanto uma cópia animada de B desliza até a ponta de A mostrando a regra da poligonal.",
+   "No canto esquerdo ao fundo, a coluna 3D exibe o produto escalar A·B: cresce para cima em verde quando o ângulo é agudo, zera a 90° ou 270° e desce em vermelho quando o ângulo é obtuso.",
+   "O arco amarelo na origem marca θ e transforma-se no símbolo de ângulo reto sempre que A e B ficam perpendiculares."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "A": 8,
+     "B": 6,
+     "theta": 0
+    },
+    "observe": "Os vetores A e B alinham-se no mesmo sentido, a resultante atinge o máximo (14) e a coluna de A·B sobe ao pico positivo (48).",
+    "porque": "Com θ = 0°, cos 0° = 1: toda a magnitude de B reforça A tanto na soma vetorial quanto no produto escalar."
+   },
+   {
+    "ajuste": {
+     "A": 8,
+     "B": 6,
+     "theta": 90
+    },
+    "observe": "Aparece o símbolo de 90° na origem, Bx zera, a resultante mede exatamente 10 e a coluna do produto escalar desaparece em 0.",
+    "porque": "Para vetores perpendiculares, o módulo da soma segue Pitágoras (√(8² + 6²) = 10) e o produto escalar é nulo porque cos 90° = 0."
+   },
+   {
+    "ajuste": {
+     "A": 8,
+     "B": 6,
+     "theta": 180
+    },
+    "observe": "B aponta em sentido oposto a A, a resultante cai para o mínimo (2) e a coluna do produto escalar desce em vermelho até −48.",
+    "porque": "Com θ = 180°, cos 180° = −1: os módulos se subtraem na resultante e o produto escalar assume o valor mínimo −AB."
+   },
+   {
+    "ajuste": {
+     "A": 10,
+     "B": 10,
+     "theta": 120
+    },
+    "observe": "Com dois vetores de módulo 10 formando 120°, a resultante também mede exatamente 10 e o produto escalar vale −50.",
+    "porque": "Pela lei dos cossenos, R = √(A² + B² + 2AB cos 120°); como cos 120° = −1/2, resulta R = A = 10."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Lei dos cossenos para soma vetorial e invariância por rotação",
+    "texto": "Na cena, o módulo da soma obedece à expressão R² = A² + B² + 2AB cos θ — atenção ao sinal positivo, pois θ é o ângulo entre os dois vetores quando saem da mesma origem, e não o ângulo interno suplementar (180° − θ) do triângulo da regra da poligonal. Uma propriedade fundamental dos vetores é que tanto o módulo da resultante quanto o produto escalar são invariantes por rotação dos eixos coordenados: mesmo que você gire o sistema cartesiano, as componentes Ax, Ay, Bx e By mudam, mas AxBx + AyBy continua idêntico a AB cos θ."
+   },
+   {
+    "titulo": "Produto escalar na Física: trabalho, fluxo e projeção ortogonal",
+    "texto": "O produto escalar mede o quanto um vetor atua na direção do outro, pois A·B = A(B cos θ) multiplica o módulo de A pela projeção de B sobre A. Na Mecânica, o trabalho de uma força constante é W = F·d = Fd cos θ: forças perpendiculares ao deslocamento (como a normal em um plano fixo ou a força centrípeta) não realizam trabalho porque cos 90° = 0, enquanto forças de atrito cinético opostas ao movimento realizam trabalho negativo (resistente). No Eletromagnetismo, a mesma operação define a diferença de potencial em campo uniforme e o fluxo elétrico ou magnético através de uma superfície."
+   },
+   {
+    "titulo": "Extensão para três dimensões e ângulo entre vetores espaciais",
+    "texto": "Embora o laboratório represente A e B no plano XY, a soma por componentes e o produto escalar estendem-se diretamente ao espaço 3D acrescentando o termo da coordenada z: A·B = AxBx + AyBy + AzBz. Essa forma algébrica é indispensável em questões avançadas porque permite descobrir o ângulo entre quaisquer dois vetores no espaço sem precisar desenhá-los, bastando calcular cos θ = (A·B)/(|A|·|B|). Dois vetores não nulos são ortogonais no espaço se, e somente se, a soma dos produtos de suas componentes correspondentes for zero."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Somar diretamente os módulos (|A + B| = A + B) para qualquer ângulo.",
+    "correcao": "Na cena, o paralelogramo mostra que a diagonal R só iguala A + B quando θ = 0°; para qualquer outro ângulo, R é estritamente menor que A + B (desigualdade triangular)."
+   },
+   {
+    "erro": "Acreditar que o produto escalar gera um novo vetor.",
+    "correcao": "Observe que A·B é exibido como uma única barra numérica com sinal (+, 0 ou −), e não como uma seta no plano: o resultado do produto escalar é sempre um escalar."
+   },
+   {
+    "erro": "Trocar o sinal na lei dos cossenos ao usar o ângulo entre as origens dos vetores.",
+    "correcao": "Teste θ = 120° com A = B = 10 na cena: R vale 10, confirmando o sinal + em R = √(A² + B² + 2AB cos θ) quando θ é medido entre as caudas dos vetores."
+   }
+  ],
+  "noMundoReal": [
+   "Na navegação aérea e marítima, a velocidade real em relação ao solo é a soma vetorial da velocidade da aeronave com o vetor vento, exigindo correção contínua de proa.",
+   "Em motores de jogos 3D e computação gráfica, o produto escalar entre o vetor normal de uma superfície e o vetor da fonte de luz determina a intensidade de iluminação de cada face."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Para dois vetores não nulos A e B na cena, em quais ângulos θ a coluna do produto escalar A·B zera?",
+    "opcoes": [
+     "0° e 180°",
+     "45° e 135°",
+     "90° e 270°",
+     "120° e 240°"
+    ],
+    "correta": 2,
+    "explicacao": "O produto escalar AB cos θ se anula para vetores não nulos quando cos θ = 0, isto é, em θ = 90° e θ = 270°."
+   },
+   {
+    "pergunta": "Quando θ está entre 90° e 270° (excluindo os extremos), como se comportam a componente Bx e o produto escalar A·B (para A > 0 e B > 0)?",
+    "opcoes": [
+     "Ambos são positivos.",
+     "Bx é negativo e A·B é negativo.",
+     "Bx é positivo e A·B é negativo.",
+     "Bx é negativo e A·B é zero."
+    ],
+    "correta": 1,
+    "explicacao": "Nesse intervalo cos θ < 0, logo Bx = B cos θ < 0 e A·B = A·Bx < 0."
+   },
+   {
+    "pergunta": "Se A = 8 e B = 6, qual é o menor valor possível para o módulo da resultante |A + B| ao variar θ de 0° a 360°?",
+    "opcoes": [
+     "0",
+     "2",
+     "6",
+     "10"
+    ],
+    "correta": 1,
+    "explicacao": "O módulo mínimo ocorre quando os vetores são opostos (θ = 180°), resultando em |A − B| = |8 − 6| = 2."
+   }
+  ],
+  "escala": "Vetores no plano XY estão em escala proporcional entre si (ajustada dinamicamente para caber na tela); a coluna vertical de A·B usa escala própria de área/escalar.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "2.1–2.4"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "3.2–3.3"
+   }
+  ]
+ }
+]

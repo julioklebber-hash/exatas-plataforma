@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "comparison": "Previous delivered ZIP versus current canonical content",
+  "unchangedFiles": {
+    "Banco_Questoes_Exatas.json": true,
+    "Catalogo_Ampliacoes_Labs.json": true,
+    "src/content_math.json": true,
+    "src/content_physics.json": true,
+    "src/content_chem_bio.json": true,
+    "src/conversion_workshop.json": true
+  },
+  "previousArchiveSha256": "d43fd2995f70abd139d098048dcdeb31eeb8100064bff1eacf6308917a7af081"
+}

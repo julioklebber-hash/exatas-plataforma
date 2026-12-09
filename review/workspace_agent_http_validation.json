@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "projectId": "ttgldhjpivfpbqwyugkp",
+  "checks": [
+    {
+      "name": "mcp_initialize_revision_2025_11_25",
+      "status": "passed",
+      "httpStatus": 200,
+      "protocolVersion": "2025-11-25",
+      "serverInfo": {
+        "name": "exatas-labs-agent-output",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "mcp_tools_discovery",
+      "status": "passed",
+      "httpStatus": 200,
+      "tools": [
+        "deliver_tutor_answer"
+      ]
+    },
+    {
+      "name": "unauthorized_delivery_rejected",
+      "status": "passed",
+      "httpStatus": 200,
+      "code": "DELIVERY_NOT_AUTHORIZED"
+    },
+    {
+      "name": "student_jwt_required",
+      "status": "passed",
+      "httpStatus": 401
+    }
+  ],
+  "liveTriggerCalled": false,
+  "realMCPAccountConnection": false,
+  "studentEmailFlowTested": false,
+  "note": "Direct HTTPS protocol probes only. The delivery probe used a random nonexistent request and an invalid token; it could not store an answer.",
+  "passed": 4
+}

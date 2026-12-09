@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "topics": 321,
+  "expandedTopics": 321,
+  "questions": 1047,
+  "choice": 1023,
+  "numeric": 24,
+  "questionsWithContext": 54,
+  "bySubject": {
+    "Matemática": 383,
+    "Física": 299,
+    "Química": 179,
+    "Biologia": 186
+  },
+  "draft": false,
+  "warnings": []
+}

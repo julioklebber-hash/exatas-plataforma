@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+<meta charset="utf-8">
+<title>Vitrine dos kits 3D</title>
+<link rel="stylesheet" href="../../src/lab_scenes.css">
+<style>
+  :root{--v-line:#2a3550;--v-muted:#9aa8c4;--v-surface:#141b2d;--v-ink:#e8edf7;--v-accent:#5b8cff;--v-paper:#0d1322}
+  body{margin:0;background:#0b1020;color:#e8edf7;font:14px/1.45 system-ui,sans-serif}
+  header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid #2a3550}
+  header h1{font-size:16px;margin:0 12px 0 0}
+  select,button{background:#141b2d;color:#e8edf7;border:1px solid #2a3550;border-radius:8px;padding:6px 10px;font:inherit}
+  #labsRoot{padding:12px 16px}
+  #palco{height:560px;border:1px solid #2a3550;border-radius:12px;overflow:hidden;background:#0d1322}
+  #palco .x3d,#palco .x3d-stage{height:100%}
+  #info{color:#9aa8c4;margin-top:8px;min-height:20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Vitrine 3D</h1>
+  <select id="lista" aria-label="Escolha a peça"></select>
+  <button id="ant" type="button">◀</button><button id="prox" type="button">▶</button>
+  <span id="pos"></span>
+</header>
+<div id="labsRoot"><div id="palco"></div><p id="info"></p></div>
+<script src="../../src/vendor_three.js"></script>
+<script>window.EXATAS_SCENES3D = {}; window.EXATAS_SCENES2D = {};</script>
+<script src="../../src/lab_scene_engine.js"></script>
+<script src="../../src/lab_scene_kits3d.js"></script>
+<script>
+// Peças dos kits. Para ver cenas de um lote: vitrine.html?lote=01 (lê respostas/lote_01.js).
+const D = [
+  ['Geral · vetor com componentes', k => {k.geral.eixos(3); k.geral.vetor([0, 0, 0], [2.5, 2, 1.5], k.cores.amarelo, {decompor: true, unidade: 'N'});}],
+  ['Geral · gráfico + barra', k => {k.geral.grafico({at: [-1.5, 0.5, 0], series: [{pontos: Array.from({length: 30}, (_, i) => [i / 3, Math.sin(i / 3) + 1.2])}], marcador: [4, Math.sin(4) + 1.2], rotX: 't (s)', rotY: 'x (m)', titulo: 'posição × tempo'}); k.geral.barra([3, -1.5, 0], 7, 10, k.cores.verde, {rotulo: 'Ec', unidade: 'J'});}],
+  ['Física · plano inclinado', k => {const r = k.fis.rampa(30, 6); const p = r.ponto(3.2, 0.5); const b = k.fis.bloco(p, 1, k.cores.azul, {rot: [0, 0, -30 * Math.PI / 180], rotulo: 'm'}); k.geral.seta(p, k.v.add(p, [0, -2, 0]), k.cores.vermelho, {rotulo: 'P'}); k.geral.seta(p, k.v.add(p, k.v.mul(r.normal, 1.7)), k.cores.verde, {rotulo: 'N'});}],
+  ['Física · pêndulo e mola', k => {k.fis.pendulo([-2, 2.5, 0], 3, 25, {animar: {amplitude: 25}}); k.fis.mola([1, 2.5, 0], [1, -0.5, 0], {espiras: 12}); k.fis.bloco([1, -0.9, 0], 0.8, k.cores.laranja);}],
+  ['Física · lançamento oblíquo', k => k.fis.projetil({v0: 20, angulo: 50, h0: 3})],
+  ['Física · campo de um dipolo', k => k.fis.campoCargas([{p: [-1.6, 0, 0], q: 1}, {p: [1.6, 0, 0], q: -1}])],
+  ['Física · ímã e bobina', k => {k.fis.ima({at: [0, 1.6, 0]}); k.fis.bobina({at: [0, -1.8, 0], espiras: 12, corrente: 2});}],
+  ['Física · ondas', k => {k.fis.onda({at: [0, 1.8, 0], amplitude: 0.7, lambda: 2.5}); k.fis.onda({tipo: 'estacionaria', at: [0, -0.4, 0], amplitude: 0.5, lambda: 3}); k.fis.onda({tipo: 'longitudinal', at: [0, -2.4, 0], lambda: 2});}],
+  ['Física · lente convergente', k => {k.fis.lente({focal: 2}); k.fis.raio([[-5, 1, 0], [0, 1, 0], [4, -1, 0]]); k.fis.raio([[-5, 0.4, 0], [0, 0.4, 0], [4, -0.4, 0]], k.cores.laranja);}],
+  ['Física · espelho côncavo', k => k.fis.espelho({tipo: 'concavo', raioCurvatura: 4})],
+  ['Física · gás ideal', k => k.fis.gas({n: 250, temperatura: 500})],
+  ['Física · órbita (2ª lei de Kepler)', k => {k.fis.planeta([0, 0, 0], 0.6, k.cores.amarelo, {brilho: 0x664400, rotulo: 'Sol'}); k.fis.orbita({a: 3.5, e: 0.6});}],
+  ['Química · moléculas', k => {k.qui.molecula('H2O', {at: [-3, 1.5, 0], rotulos: true, nome: 'H₂O'}); k.qui.molecula('CH4', {at: [0, 1.5, 0], rotulos: true, nome: 'CH₄'}); k.qui.molecula('CO2', {at: [3, 1.5, 0], rotulos: true, nome: 'CO₂'}); k.qui.molecula('C6H6', {at: [0, -1.8, 0], escala: 0.9, nome: 'benzeno'});}],
+  ['Química · cadeias orgânicas', k => {k.qui.cadeia(4, 'alcool', {at: [-2.5, 1.6, 0], escala: 0.8, nome: 'butan-1-ol'}); k.qui.cadeia(3, 'acido', {at: [2.5, 1.6, 0], escala: 0.8, nome: 'ácido propanoico'}); k.qui.cadeia(4, 'cetona', {at: [-2.5, -1.8, 0], escala: 0.8, nome: 'butanona'}); k.qui.cadeia(3, 'alceno', {at: [2.5, -1.8, 0], escala: 0.8, nome: 'propeno'});}],
+  ['Química · VSEPR', k => k.qui.vsepr({central: 'N', ligantes: 3, pares: 1})],
+  ['Química · VSEPR 5 domínios', k => k.qui.vsepr({central: 'S', ligantes: ['F', 'F', 'F', 'F'], pares: 1})],
+  ['Química · orbitais', k => {k.qui.orbital('px', {at: [-3, 0, 0], eixos: false}); k.qui.orbital('dxy', {at: [0, 0, 0], eixos: false}); k.qui.orbital('dz2', {at: [3, 0, 0], eixos: false});}],
+  ['Química · camadas eletrônicas', k => k.qui.camadas(20)],
+  ['Química · cristais', k => {k.qui.cristal('nacl', {at: [-2.4, 0, 0], celulas: 1}); k.qui.cristal('cfc', {at: [2.4, 0, 0], celulas: 1});}],
+  ['Química · béquer e pH', k => {k.qui.bequer({at: [-1.8, -1.6, 0], nivel: 0.65, particulas: [{n: 25, cor: '#a066e0', rotulo: 'Na⁺'}, {n: 25, cor: '#3fbf5a', rotulo: 'Cl⁻'}]}); k.qui.escalaPh(3.2, {at: [1.2, 2.2, 0], largura: 5});}],
+  ['Química · energia da reação', k => k.qui.energiaReacao({reagentes: 2, produtos: 0.6, ativacao: 2.6, catalisador: true, unidade: 'kJ'})],
+  ['Biologia · célula animal', k => k.bio.celula({tipo: 'animal'})],
+  ['Biologia · célula vegetal (destaque)', k => k.bio.celula({tipo: 'vegetal', destaque: 'cloroplasto'})],
+  ['Biologia · bactéria', k => k.bio.celula({tipo: 'bacteria'})],
+  ['Biologia · mitocôndria e cloroplasto', k => {k.bio.mitocondria({at: [0, 1.6, 0], atp: 10}); k.bio.cloroplasto({at: [0, -2, 0], luz: true});}],
+  ['Biologia · DNA (replicação)', k => k.bio.dna({sequencia: 'ATGCGTACCGTAGCTAATGC', abertura: 0.35, girar: 0.3})],
+  ['Biologia · RNA e códons', k => k.bio.rna({sequencia: 'AUGGCUUACGGAUAA'})],
+  ['Biologia · membrana (transporte ativo)', k => k.bio.membrana({transporte: 'bomba'})],
+  ['Biologia · mitose (metáfase)', k => k.bio.divisao({tipo: 'mitose', fase: 'metafase', pares: 2})],
+  ['Biologia · meiose I (anáfase)', k => k.bio.divisao({tipo: 'meiose1', fase: 'anafase', pares: 2})],
+  ['Biologia · neurônio', k => k.bio.neuronio()],
+  ['Biologia · vírus', k => {k.bio.virus({at: [-2.4, 0, 0], envelope: true}); k.bio.virus({tipo: 'bacteriofago', at: [2.6, 0, 0]});}],
+  ['Biologia · enzima', k => {k.bio.enzima({at: [-2.8, 0, 0], encaixe: 1}); k.bio.enzima({at: [2.8, 0, 0], inibidor: 'competitivo'});}],
+  ['Biologia · pirâmide e Punnett', k => {k.bio.piramide(null, {at: [-2.6, 0, 0], largura: 4, unidade: 'kcal', titulo: 'energia'}); k.bio.punnett('AaBb', 'AaBb', {at: [2.4, 0, 0], celula: 0.6});}]
+];
+const itens = D.map(([nome, f], i) => ({id: 'demo_' + i, nome, p: {}, r: {}}));
+D.forEach(([nome, f], i) => {window.EXATAS_SCENES3D['demo_' + i] = {title: nome, distance: 12, build: api => ({update() {f(api.kit);}})};});
+
+const sel = document.getElementById('lista'), palco = document.getElementById('palco'), info = document.getElementById('info');
+function mostrar(i) {
+  const it = itens[i]; if (!it) return;
+  sel.value = String(i);
+  document.getElementById('pos').textContent = `${i + 1} de ${itens.length}`;
+  window.ExatasScenes.paint(palco, it.id, it.p, it.r, () => '<p style="padding:20px">Sem WebGL neste navegador.</p>');
+  info.textContent = it.info || '';
+}
+function montarLista() {
+  sel.innerHTML = itens.map((it, i) => `<option value="${i}">${it.nome}</option>`).join('');
+  mostrar(0);
+}
+sel.onchange = () => mostrar(+sel.value);
+document.getElementById('ant').onclick = () => mostrar((+sel.value - 1 + itens.length) % itens.length);
+document.getElementById('prox').onclick = () => mostrar((+sel.value + 1) % itens.length);
+
+const lote = new URLSearchParams(location.search).get('lote');
+if (lote) {
+  const n = String(lote).padStart(2, '0');
+  fetch('catalogo_labs3d.json').then(r => r.json()).then(cat => {
+    const s = document.createElement('script');
+    s.src = `respostas/lote_${n}.js?v=${Date.now()}`;
+    s.onload = () => {
+      itens.length = 0;
+      for (const t of cat) if (window.EXATAS_SCENES3D[t.id]) {
+        const p = Object.fromEntries(t.lab.controles.map(c => [c.key, c.padrao]));
+        itens.push({id: t.id, nome: `${t.id} · ${t.titulo}`, p, r: t.lab.resultadoComPadrao || {}, info: 'Controles no valor padrão. ' + t.lab.objetivo});
+      }
+      montarLista();
+    };
+    s.onerror = () => {info.textContent = `Não achei respostas/lote_${n}.js`;};
+    document.body.appendChild(s);
+  });
+} else montarLista();
+</script>
+</body>
+</html>

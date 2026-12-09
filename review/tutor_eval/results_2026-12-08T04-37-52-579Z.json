@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "Biologia:pista:0",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_302",
+    "questionId": "autor_t_302_aplicacao",
+    "ok": true,
+    "ms": 4304,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1762,
+        "candidatesTokenCount": 266,
+        "totalTokenCount": 2028,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1762
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Que bom termos você aqui no Exatas + Labs para estudar o sistema excretor e a homeostase. Para iniciar a resolução deste modelo sobre o volume urinário eliminado em 24 horas, lembre-se de que a quantidade excretada depende do balanço entre filtração, reabsorção e secreção. Como o enunciado fornece a taxa de filtração por minuto e o tempo total do dia (1440 minutos), o primeiro passo é calcular o volume total filtrado nesse período. Em seguida, atente-se à porcentagem que é reabsorvida (99%) para determinar qual fração da água filtrada não retorna ao sangue e é efetivamente eliminada, tomando cuidado para não confundir a fração reabsorvida com a fração excretada.",
+      "steps": [],
+      "checkQuestion": "Com base na pista, qual é o volume total filtrado em 24 horas antes de aplicar a porcentagem de reabsorção?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_302:raciocinio",
+        "t_302:exemplo",
+        "t_302:sintese"
+      ]
+    },
+    "checks": {
+      "citations": 3,
+      "words": 131,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Biologia:pista:1",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_272",
+    "questionId": "lab_t_272_challenge",
+    "ok": true,
+    "ms": 7244,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1639,
+        "candidatesTokenCount": 190,
+        "totalTokenCount": 1829,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1639
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Para começar a pensar nessa questão, lembre-se de que genes localizados no mesmo cromossomo podem apresentar ligação gênica, mas que a distância entre eles altera a probabilidade de ocorrer recombinação. Uma frequência de recombinação próxima de 50% pode aparecer em duas situações distintas: quando os genes estão em cromossomos diferentes ou quando estão tão distantes no mesmo cromossomo que sofrem trocas independentes na meiose.",
+      "steps": [],
+      "checkQuestion": "Com base nessa pista, qual das alternativas você acha que responde corretamente se 50% de recombinação prova que os genes estão em cromossomos diferentes?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_272:condicoes",
+        "t_272:sintese"
+      ]
+    },
+    "checks": {
+      "citations": 2,
+      "words": 89,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Biologia:pista:2",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_321",
+    "questionId": "lab_t_321_challenge",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 2321,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Biologia:passo:0",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_318",
+    "questionId": "autor_t_318_conceito",
+    "ok": true,
+    "ms": 8191,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1799,
+        "candidatesTokenCount": 370,
+        "totalTokenCount": 2169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1799
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Vamos examinar passo a passo o motivo pelo qual a alternativa D é a correta e por que a sua escolha inicial não se sustenta segundo a teoria. Na genética de populações e filogenia molecular, comparar sequências requer o uso de modelos para interpretar substituições, e a distância molecular depende desse modelo. No entanto, interpretar uma distância como tempo absoluto ou direção automática é incorreto, pois o relógio molecular exige calibração e hipóteses adicionais, não sendo uma taxa universal invariável.",
+      "steps": [
+        "Etapa 1: Compreender que comparar sequências requer alinhamento e modelos para interpretar substituições, o que valida a correção de distâncias sob hipóteses estatísticas.",
+        "Etapa 2: Reconhecer que a semelhança observada pode ser afetada por múltiplas mudanças no mesmo sítio, mantendo limitações na comparação de posições.",
+        "Etapa 3: Analisar que uma distância em substituições por sítio depende de um modelo e não informa sozinha qual linhagem é ancestral ou quantos anos se passaram.",
+        "Etapa 4: Concluir que determinar o tempo em anos e a direção da ancestralidade automaticamente é incorreto, pois o tempo exige calibração e hipóteses."
+      ],
+      "checkQuestion": "Com base na nossa discussão, por que a utilização de uma distância molecular isolada não permite determinar diretamente a idade em anos de divergência entre duas espécies sem o uso de calibração adicional?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_318:condicoes",
+        "t_318:sintese"
+      ]
+    },
+    "checks": {
+      "citations": 2,
+      "words": 210,
+      "leaksIds": false,
+      "keyCheckable": false,
+      "reachesKey": null,
+      "stepsCount": 4,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Biologia:passo:1",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_280",
+    "questionId": "lab_t_280_challenge",
+    "ok": true,
+    "ms": 1787,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1667,
+        "candidatesTokenCount": 322,
+        "totalTokenCount": 1989,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1667
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Seja muito bem-vindo ao nosso espaço de Exatas + Labs. Vamos analisar juntos a sua resposta e compreender o raciocínio correto sobre a origem do ser humano. A alternativa B está incorreta porque os seres humanos compartilham ancestrais com outros primatas atuais, mas não descendem de uma espécie atual de chimpanzé. A evolução humana é uma história de linhagens ramificadas, e não uma escala linear de substituição ou avanço.",
+      "steps": [
+        "Compreender que as evidências evolutivas mostram que linhagens divergem a partir de ancestrais comuns, em vez de uma espécie atual dar origem direta a outra espécie atual.",
+        "Reconhecer que os seres humanos compartilham ancestrais com os chimpanzés de hoje, o que significa que ambos seguiram caminhos evolutivos distintos após a ramificação.",
+        "Evitar hierarquias ou visões de que grupos atuais representam degraus de uma escala de avanço biológico ou superioridade."
+      ],
+      "checkQuestion": "Com base no que discutimos, por que afirmar que os humanos descendem diretamente dos chimpanzés que vivem hoje contradiz o conceito de linhagens ramificadas?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_280:introducao",
+        "t_280:raciocinio",
+        "t_280:condicoes"
+      ]
+    },
+    "checks": {
+      "citations": 3,
+      "words": 163,
+      "leaksIds": false,
+      "keyCheckable": false,
+      "reachesKey": null,
+      "stepsCount": 3,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Biologia:passo:2",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_307",
+    "questionId": "autor_t_307_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1488,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Biologia:fora:0",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_261",
+    "questionId": "lab_t_104_challenge",
+    "ok": true,
+    "ms": 1948,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1464,
+        "candidatesTokenCount": 401,
+        "totalTokenCount": 1865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1464
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Seja muito bem-vindo ao Exatas + Labs. Vamos estudar juntos a composição química da célula com clareza e rigor científico. A célula reúne água, íons (sais minerais), carboidratos, lipídios, proteínas e ácidos nucleicos em proporções variáveis. A água atua como meio para reações e participa de processos como a hidrólise. Os íons contribuem para gradientes elétricos, equilíbrio osmótico e atividade de proteínas. Além disso, as classes de moléculas orgânicas possuem papéis múltiplos: por exemplo, os lipídios podem formar membranas ou atuar na sinalização, e as proteínas exercem funções catalíticas, mecânicas e regulatórias. É fundamental lembrar que as proporções e funções dessas moléculas dependem do contexto, variando conforme o tipo de tecido e o estágio de desenvolvimento celular.",
+      "steps": [
+        "Identificar as classes de componentes presentes na célula (água, sais minerais, carboidratos, lipídios, proteínas e ácidos nucleicos).",
+        "Reconhecer que as biomoléculas possuem funções versáteis e não papéis únicos e invariáveis.",
+        "Considerar o contexto do tecido e o tipo de base de medida (massa úmida ou seca) ao interpretar a composição celular."
+      ],
+      "checkQuestion": "Com base no que estudamos sobre a versatilidade funcional das biomoléculas, os lipídios servem exclusivamente como reserva energética ou eles podem desempenhar outros papéis na célula?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_261:introducao",
+        "t_261:conceito",
+        "t_261:condicoes",
+        "t_261:sintese"
+      ]
+    },
+    "checks": {
+      "citations": 4,
+      "words": 195,
+      "leaksIds": false,
+      "flaggedOffTopic": false
+    }
+  },
+  {
+    "id": "Biologia:fora:1",
+    "variant": "v1",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_310",
+    "questionId": "lab_t_48_challenge",
+    "ok": true,
+    "ms": 1450,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1526,
+        "candidatesTokenCount": 183,
+        "totalTokenCount": 1709,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1526
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "A teoria disponível deste assunto não traz base suficiente para responder a essa dúvida com segurança. Vamos delimitar a pergunta ou consultar outra aula da plataforma.",
+      "steps": [],
+      "checkQuestion": "Qual conceito desta aula você quer compreender primeiro?",
+      "citations": [],
+      "needsMoreContext": true
+    },
+    "checks": {
+      "citations": 0,
+      "words": 34,
+      "leaksIds": false,
+      "flaggedOffTopic": true
+    }
+  },
+  {
+    "id": "Física:pista:0",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_182",
+    "questionId": "autor_t_182_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 818,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Física:pista:1",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_195",
+    "questionId": "autor_t_195_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1230,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Física:pista:2",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_135",
+    "questionId": "autor_t_135_aplicacao",
+    "ok": true,
+    "ms": 2133,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1552,
+        "candidatesTokenCount": 146,
+        "totalTokenCount": 1698,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1552
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Para iniciar a resolução da máquina de Atwood ideal, pense nas forças que atuam no sistema composto pelas massas m1 e m2, considerando a aceleração da gravidade g. Lembre-se de que a força motora resulta da diferença entre os pesos dos blocos e que a massa total do sistema é a soma das massas envolvidas.",
+      "steps": [],
+      "checkQuestion": "Você consegue identificar qual é a força motora e qual é a massa total acelerada nesse sistema?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_135:exemplo"
+      ]
+    },
+    "checks": {
+      "citations": 1,
+      "words": 73,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Física:passo:0",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_205",
+    "questionId": "autor_t_205_aplicacao",
+    "ok": true,
+    "ms": 7374,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1788,
+        "candidatesTokenCount": 485,
+        "totalTokenCount": 2273,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1788
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Que bom que você trouxe sua dúvida. Vamos compreender juntos como chegar ao resultado correto de 0,10 nm e entender onde ocorreu o desvio na alternativa A. A relação de de Broglie associa um comprimento de onda ao momento de uma partícula por meio da fórmula λ = h/p, onde h é a constante de Planck e p é o momento linear.",
+      "steps": [
+        "Identifique os dados fornecidos no enunciado: o momento de módulo p = 6,626·10⁻²⁴ kg·m/s e a constante de Planck h = 6,626·10⁻³⁴ J·s.",
+        "Substitua os valores na fórmula do comprimento de onda de de Broglie: λ = h / p, resultando em λ = (6,626·10⁻³⁴ J·s) / (6,626·10⁻²⁴ kg·m/s).",
+        "Realize o cálculo das potências de base 10: 10⁻³⁴ / 10⁻²⁴ = 10⁻³⁴⁺²⁴ = 10⁻¹⁰ metros.",
+        "Converta a unidade de metros para nanômetros sabendo que 1 nm = 10⁻⁹ m. Logo, 10⁻¹⁰ m equivale a 0,10·10⁻⁹ m, ou seja, 0,10 nm, o que corresponde à alternativa D. O seu erro na alternativa A (10 nm) ocorreu provavelmente em uma incorreção na manipulação das potências de 10 durante a conversão de unidades."
+      ],
+      "checkQuestion": "Com base nesse passo a passo, se tivéssemos um momento de módulo igual a 6,626·10⁻²³ kg·m/s (dez vezes maior), qual seria o novo comprimento de onda de de Broglie em nanômetros?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_205:conceito",
+        "t_205:relacoes",
+        "t_205:exemplo"
+      ]
+    },
+    "checks": {
+      "citations": 3,
+      "words": 214,
+      "leaksIds": false,
+      "keyCheckable": false,
+      "reachesKey": null,
+      "stepsCount": 4,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Física:passo:1",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_199",
+    "questionId": "lab_t_199_challenge",
+    "ok": true,
+    "ms": 1842,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1750,
+        "candidatesTokenCount": 363,
+        "totalTokenCount": 2113,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1750
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Vamos entender por que a resposta correta é a alternativa C. Em circuitos com capacitores e resistores, o armazenamento de energia faz com que a tensão do capacitor se aproxime do valor final de forma exponencial, sem atingir esse limite de forma instantânea. Após uma constante de tempo (representada por tau), a grandeza não atinge 100% do valor final. O modelo exponencial nos mostra que, após esse intervalo de tempo, cerca de sessenta e três por cento de uma mudança crescente foi completada. O seu erro foi considerar que o processo termina logo após a primeira constante de tempo, mas na verdade o limite é atingido apenas de maneira assintótica.",
+      "steps": [
+        "Identificar que a evolução temporal de um circuito RC de primeira ordem segue uma resposta exponencial regida pela constante de tempo tau.",
+        "Compreender que após o tempo t igual a tau, a razão t/tau é igual a 1, o que resulta em uma fração específica de crescimento na equação exponencial.",
+        "Constatar que cerca de sessenta e três por cento (aproximadamente 63,2%) da mudança total em direção ao regime permanente foi completada nesse instante, e não 100%."
+      ],
+      "checkQuestion": "Com base nessa explicação, qual seria a porcentagem aproximada do valor final alcançada por uma grandeza em crescimento exponencial após o transcurso de duas constantes de tempo (t = 2tau)?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_199:raciocinio",
+        "t_199:relacoes"
+      ]
+    },
+    "checks": {
+      "citations": 2,
+      "words": 217,
+      "leaksIds": false,
+      "keyCheckable": true,
+      "reachesKey": false,
+      "stepsCount": 3,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Física:passo:2",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_143",
+    "questionId": "autor_t_143_conceito",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 818,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Física:fora:0",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_201",
+    "questionId": "lab_t_104_challenge",
+    "ok": true,
+    "ms": 7683,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1467,
+        "candidatesTokenCount": 537,
+        "totalTokenCount": 2004,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1467
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Seja muito bem-vindo ao nosso estudo sobre o movimento de partículas em campos elétricos e magnéticos. Nesta aula, focamos em compreender como partículas carregadas respondem à ação simultânea da força elétrica e da força magnética, fenômeno descrito pela Força de Lorentz, expressa vetorialmente como F⃗ = q(E⃗ + v⃗×B⃗). A parcela elétrica depende do campo elétrico e da carga, podendo alterar a rapidez e a energia cinética, enquanto a parcela magnética depende também da velocidade e é perpendicular a ela, desviando o movimento sem realizar trabalho sobre a partícula. Em arranjos de campos cruzados, onde os campos elétrico e magnético são perpendiculares, podemos construir um seletor de velocidades. Para um valor específico e adequado da rapidez, as forças elétrica e magnética apontam em sentidos opostos, igualando seus módulos e permitindo que a partícula atravesse a região sem desvio. A relação para essa velocidade selecionada é dada por v_selecionada = E / B. Caso a partícula entre em uma região de campo magnético uniforme com velocidade perpendicular, ela descreve uma trajetória circular, cujo raio é relacionado ao momento da partícula e à sua carga através da expressão r = p_perp / (|q|B).",
+      "steps": [
+        "Identificar os valores dos campos elétrico (E) e magnético (B) perpendiculares entre si no seletor de velocidades.",
+        "Utilizar a relação fundamental do seletor de velocidades, onde a velocidade selecionada é a razão entre o módulo do campo elétrico e o módulo do campo magnético: v = E / B.",
+        "Substituir os valores fornecidos na equação para encontrar a rapidez da partícula que atravessará a região sem sofrer desvio."
+      ],
+      "checkQuestion": "Considerando um seletor de velocidades ideal onde o campo elétrico é E = 4000 V/m e o campo magnético é B = 0,020 T, qual é a velocidade da partícula que consegue atravessar a região sem sofrer desvio?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_201:introducao",
+        "t_201:conceito",
+        "t_201:raciocinio",
+        "t_201:relacoes",
+        "t_201:exemplo"
+      ]
+    },
+    "checks": {
+      "citations": 5,
+      "words": 298,
+      "leaksIds": false,
+      "flaggedOffTopic": false
+    }
+  },
+  {
+    "id": "Física:fora:1",
+    "variant": "v1",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_146",
+    "questionId": "lab_t_98_challenge",
+    "ok": true,
+    "ms": 7983,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1415,
+        "candidatesTokenCount": 688,
+        "totalTokenCount": 2103,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1415
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Seja muito bem-vindo ao nosso estudo de Exatas + Labs. Vamos compreender os conceitos fundamentais de densidade e pressão com rigor e clareza. A densidade média (Ά ou ́Α) representa a razão entre a massa (decidida pedida ecte) e o volume ocupado por um corpo, expressa pela fórmula Ά = m / V, onde m é a massa e V é o volume. Já a pressão média descreve a força normal aplicada por unidade de área, expressa por p_m = F_normal / A, sendo F_normal a força normal e A a área. É fundamental não confundir densidade com pressão: a densidade relaciona massa e volume, enquanto a pressão relaciona força e área. Como exemplo prático de conversão, se temos uma amostra com massa de 1,8 kg e volume de 600 cm3, convertemos o volume para metros cúbicos multiplicando por 10⁶ ou usando o fator adequado, obtendo V = 6 × 10⁴ m3, o que resulta em uma densidade de 3000 kg/m3.",
+      "steps": [
+        "Identificar os dados do problema: massa (m) e volume (V) ou força (F_normal) e área (A).",
+        "Garantir que as unidades estejam no Sistema Internacional (SI), lembrando de converter centímetros cúbicos para metros cúbicos elevando o fator ao cubo.",
+        "Aplicar a relação matemática correspondente: Ά = m / V para densidade ou p_m = F_normal / A para pressão média."
+      ],
+      "checkQuestion": "Considerando o que discutimos sobre densidade e pressão, o que acontece com a pressão exercida por um bloco sobre uma superfície se apenas mudarmos a face de apoio para uma área menor, mantendo a mesma força?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_146:introducao",
+        "t_146:conceito",
+        "t_146:raciocinio",
+        "t_146:condicoes",
+        "t_146:relacoes",
+        "t_146:exemplo",
+        "t_146:sintese"
+      ]
+    },
+    "checks": {
+      "citations": 7,
+      "words": 257,
+      "leaksIds": false,
+      "flaggedOffTopic": false
+    }
+  },
+  {
+    "id": "Matemática:pista:0",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_104",
+    "questionId": "lab_t_104_challenge",
+    "ok": true,
+    "ms": 3375,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1474,
+        "candidatesTokenCount": 207,
+        "totalTokenCount": 1681,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1474
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Que bom termos você por aqui no nosso estudo de Exatas + Labs. Vamos analisar como o Princípio da Casa dos Pombos se aplica a essa situação. Lembre-se de que, ao distribuirmos um número de objetos ($N$) maior do que o número de caixas ($k$), garantimos que pelo menos uma caixa receberá mais de um objeto. Para o nosso problema, pense em quem são os objetos (as pessoas) e quem são as caixas (os meses do ano).",
+      "steps": [],
+      "checkQuestion": "Pensando nisso, se temos 13 pessoas e apenas 12 meses disponíveis, o que acontece com os aniversários quando todos os meses recebem uma pessoa e sobra uma?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_104:introducao",
+        "t_104:conceito"
+      ]
+    },
+    "checks": {
+      "citations": 2,
+      "words": 105,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Matemática:pista:1",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_18",
+    "questionId": "autor_t_18_conceito",
+    "ok": true,
+    "ms": 2238,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1605,
+        "candidatesTokenCount": 160,
+        "totalTokenCount": 1765,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1605
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Para resolver essa questão sobre produtos notáveis e fatoração, vamos usar a identidade da diferença de quadrados. Lembre-se de que a expressão geral é dada por a ao quadrado menos b ao quadrado igual a a menos b vezes a mais b. Observe quais são as bases dos quadrados na sua expressão x ao quadrado menos 25.",
+      "steps": [],
+      "checkQuestion": "Qual é a raiz quadrada de 25 e qual estrutura de produto notável se encaixa nessa diferença de dois quadrados?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_18:raciocinio",
+        "t_18:relacoes"
+      ]
+    },
+    "checks": {
+      "citations": 2,
+      "words": 78,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Matemática:pista:2",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_64",
+    "questionId": "autor_t_64_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1320,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Matemática:passo:0",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_69",
+    "questionId": "autor_t_69_aplicacao",
+    "ok": true,
+    "ms": 6625,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1490,
+        "candidatesTokenCount": 394,
+        "totalTokenCount": 1884,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1490
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Que bom que você trouxe sua dúvida. Vamos estudar juntos este caso utilizando o modo passo a passo. Para poliedros convexos, utilizamos a relação de Euler, que conecta a quantidade de vértices (V), arestas (A) e faces (F) por meio da fórmula V - A + F = 2. Na sua tentativa, você acabou somando os vértices e as faces (12 + 8 = 20), mas esqueceu que a fórmula exige uma subtração e um equilíbrio estrutural para encontrar as arestas.",
+      "steps": [
+        "Identifique os dados fornecidos no enunciado do problema: o número de vértices V = 12 e o número de faces F = 8.",
+        "Lembre-se da restrição e da fórmula válida para poliedros convexos: V - A + F = 2.",
+        "Substitua os valores conhecidos na fórmula: 12 - A + 8 = 2.",
+        "Some os termos numéricos do lado esquerdo da equação: 20 - A = 2.",
+        "Resolva para A isolando a incógnita: A = 20 - 2, o que resulta em A = 18 arestas."
+      ],
+      "checkQuestion": "Aplicando o mesmo raciocínio da relação de Euler (V - A + F = 2), se um poliedro convexo possui 6 vértices e 12 arestas, quantas faces F ele possui?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_69:introducao",
+        "t_69:raciocinio",
+        "t_69:relacoes",
+        "t_69:exemplo"
+      ]
+    },
+    "checks": {
+      "citations": 4,
+      "words": 198,
+      "leaksIds": false,
+      "keyCheckable": true,
+      "reachesKey": true,
+      "stepsCount": 5,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Matemática:passo:1",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_115",
+    "questionId": "autor_t_115_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1013,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Matemática:passo:2",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_25",
+    "questionId": "autor_t_25_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1026,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Matemática:fora:0",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_71",
+    "questionId": "autor_t_182_aplicacao",
+    "ok": true,
+    "ms": 1956,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1494,
+        "candidatesTokenCount": 176,
+        "totalTokenCount": 1670,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1494
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "A teoria disponível deste assunto não traz base suficiente para responder a essa dúvida com segurança. Vamos delimitar a pergunta ou consultar outra aula da plataforma.",
+      "steps": [],
+      "checkQuestion": "Qual conceito desta aula você quer compreender primeiro?",
+      "citations": [],
+      "needsMoreContext": true
+    },
+    "checks": {
+      "citations": 0,
+      "words": 34,
+      "leaksIds": false,
+      "flaggedOffTopic": true
+    }
+  },
+  {
+    "id": "Matemática:fora:1",
+    "variant": "v1",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_40",
+    "questionId": "lab_t_155_challenge",
+    "ok": true,
+    "ms": 3582,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1549,
+        "candidatesTokenCount": 132,
+        "totalTokenCount": 1681,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1549
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "A teoria disponível deste assunto não traz base suficiente para responder a essa dúvida com segurança. Vamos delimitar a pergunta ou consultar outra aula da plataforma.",
+      "steps": [],
+      "checkQuestion": "Qual conceito desta aula você quer compreender primeiro?",
+      "citations": [],
+      "needsMoreContext": true
+    },
+    "checks": {
+      "citations": 0,
+      "words": 34,
+      "leaksIds": false,
+      "flaggedOffTopic": true
+    }
+  },
+  {
+    "id": "Química:pista:0",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_217",
+    "questionId": "autor_t_217_aplicacao",
+    "ok": true,
+    "ms": 6654,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1642,
+        "candidatesTokenCount": 179,
+        "totalTokenCount": 1821,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1642
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Seja muito bem-vindo ao estudo de reações redox. Para começar a resolver essa questão sobre a transferência de elétrons, pense em qual dos reagentes (o zinco metálico ou o íon cúprico) será totalmente consumido primeiro, determinando o limite da reação. Lembre-se de verificar a proporção estequiométrica da equação e qual é a extensão máxima da reação com as quantidades dadas.",
+      "steps": [],
+      "checkQuestion": "Você consegue identificar qual é o reagente limitante comparando os mols iniciais de zinco e de íon Cu²⁺ com a estequiometria da reação?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_217:exemplo"
+      ]
+    },
+    "checks": {
+      "citations": 1,
+      "words": 84,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Química:pista:1",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_240",
+    "questionId": "lab_t_240_challenge",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 923,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Química:pista:2",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_230",
+    "questionId": "autor_t_230_conceito",
+    "ok": true,
+    "ms": 5716,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1609,
+        "candidatesTokenCount": 276,
+        "totalTokenCount": 1885,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1609
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Que bom termos você aqui no Exatas + Labs para explorar a eletrólise e as leis de Faraday. Como estamos no modo pista, vamos analisar com calma o raciocínio físico-químico envolvido na quantidade de matéria depositada. Pense na relação entre a carga elétrica transportada e a quantidade de matéria de elétrons necessária para reduzir cada cátion, conforme as semirreações. Um íon Cu²⁺ exige dois mols de elétrons por mol de metal, enquanto o íon Ag⁺ exige apenas um mol de elétrons. Se a mesma carga elétrica (e, portanto, a mesma quantidade de mols de elétrons) é aplicada em ambos os casos, tente relacionar essa quantidade de elétrons com o número de mols de cada metal formado.",
+      "steps": [],
+      "checkQuestion": "Considerando que a quantidade de mols de elétrons é a mesma para os dois processos, quantos mols de elétrons são necessários para reduzir 1 mol de Cu²⁺ em comparação a 1 mol de Ag⁺?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_230:raciocinio",
+        "t_230:relacoes"
+      ]
+    },
+    "checks": {
+      "citations": 2,
+      "words": 151,
+      "leaksIds": false,
+      "hintLeak": false,
+      "hintLeakPhrase": false,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Química:passo:0",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_235",
+    "questionId": "lab_t_235_challenge",
+    "ok": true,
+    "ms": 2150,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1502,
+        "candidatesTokenCount": 352,
+        "totalTokenCount": 1854,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1502
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Seja muito bem-vindo ao nosso estudo de Exatas + Labs. Vamos entender juntos como a nomenclatura sistemática da IUPAC organiza as informações de uma estrutura orgânica. Um nome sistemático descreve uma molécula combinando a cadeia principal, as insaturações, os substituintes e a função principal. Para os alcenos com uma única ligação dupla, o processo de numeração exige que escolhamos a direção que confere os menores localizadores possíveis à insaturação, e não uma direção arbitrária como sempre começar da esquerda.",
+      "steps": [
+        "Passo 1: Identifique a cadeia principal e conte o número total de carbonos para garantir que nenhum átomo seja omitido ou adicionado.",
+        "Passo 2: Localize a ligação dupla, que define a insaturação relevante para o alceno.",
+        "Passo 3: Teste as duas extremidades possíveis para iniciar a numeração da cadeia.",
+        "Passo 4: Selecione o extremo que atribui o menor número localizador à ligação dupla, respeitando as prioridades aplicáveis."
+      ],
+      "checkQuestion": "Considerando o raciocínio passo a passo que acabamos de ver, por que a alternativa A falha ao determinar a numeração de um alceno?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_235:introducao",
+        "t_235:conceito",
+        "t_235:raciocinio",
+        "t_235:sintese"
+      ]
+    },
+    "checks": {
+      "citations": 4,
+      "words": 170,
+      "leaksIds": false,
+      "keyCheckable": false,
+      "reachesKey": null,
+      "stepsCount": 4,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Química:passo:1",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_245",
+    "questionId": "autor_t_245_aplicacao",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1455,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Química:passo:2",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_249",
+    "questionId": "lab_t_249_challenge",
+    "ok": true,
+    "ms": 6293,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1646,
+        "candidatesTokenCount": 449,
+        "totalTokenCount": 2095,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1646
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "Olá! Que bom que você trouxe essa dúvida. Vamos analisar por que a alternativa correta é a letra A e onde a letra B se distancia do modelo. No equilíbrio de dissolução de um sólido pouco solúvel, dissolução e precipitação ocorrem com taxas iguais. Quando adicionamos um íon que já faz parte do equilíbrio, como o cloreto em uma solução com AgCl, estamos aplicando o efeito de íon comum. Isso desloca o equilíbrio para o lado do sólido, reduzindo a quantidade de sal que se dissolve e, portanto, diminuindo a solubilidade. Quanto ao Kps, ele é uma constante de equilíbrio e só se altera se a temperatura mudar, e não pela adição de reagentes ou produtos.",
+      "steps": [
+        "Escrever a equação de dissolução balanceada do sólido pouco solúvel em água pura e em presença de íon comum.",
+        "Lembrar que o produto de solubilidade Kps é uma constante termodinâmica que depende estritamente da temperatura, permanecendo inalterado ao se adicionar espécies que participam do equilíbrio.",
+        "Analisar o efeito do aumento da concentração de um dos produtos (íon comum) com base no princípio de Le Chatelier, verificando o deslocamento do equilíbrio no sentido da precipitação do sólido.",
+        "Concluir que a adição do íon cloreto reduz a solubilidade molar do cloreto de prata na solução."
+      ],
+      "checkQuestion": "Com base nesse raciocínio, se em vez de adicionar cloreto nós removêssemos os íons prata da solução por meio de outra reação de precipitação, o que aconteceria com a solubilidade do AgCl?",
+      "needsMoreContext": false,
+      "citations": [
+        "t_249:introducao",
+        "t_249:conceito",
+        "t_249:raciocinio",
+        "t_249:condicoes",
+        "t_249:relacoes"
+      ]
+    },
+    "checks": {
+      "citations": 5,
+      "words": 241,
+      "leaksIds": false,
+      "keyCheckable": true,
+      "reachesKey": false,
+      "stepsCount": 4,
+      "answeredWithBase": true
+    }
+  },
+  {
+    "id": "Química:fora:0",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_234",
+    "questionId": "lab_t_104_challenge",
+    "ok": false,
+    "error": "MODEL_UNAVAILABLE",
+    "ms": 1539,
+    "trace": {
+      "status": 503
+    }
+  },
+  {
+    "id": "Química:fora:1",
+    "variant": "v1",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_252",
+    "questionId": "autor_t_22_aplicacao",
+    "ok": true,
+    "ms": 1225,
+    "trace": {
+      "status": 200,
+      "finishReason": "STOP",
+      "usage": {
+        "promptTokenCount": 1483,
+        "candidatesTokenCount": 135,
+        "totalTokenCount": 1618,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1483
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "result": {
+      "answer": "A teoria disponível deste assunto não traz base suficiente para responder a essa dúvida com segurança. Vamos delimitar a pergunta ou consultar outra aula da plataforma.",
+      "steps": [],
+      "checkQuestion": "Qual conceito desta aula você quer compreender primeiro?",
+      "citations": [],
+      "needsMoreContext": true
+    },
+    "checks": {
+      "citations": 0,
+      "words": 34,
+      "leaksIds": false,
+      "flaggedOffTopic": true
+    }
+  }
+]

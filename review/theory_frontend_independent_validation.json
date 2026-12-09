@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "environment": "Deterministic Node DOM. No browser rendering, local server or external service.",
+  "htmlSha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+  "checks": [
+    {
+      "name": "BFCache return remounts tutor and clears prior conversation and draft",
+      "status": "passed"
+    },
+    {
+      "name": "Signing out clears unsent private question and conversation",
+      "status": "passed"
+    }
+  ],
+  "files": {
+    "src/theory_ui.js": "3a91172149a9e8a59fbf4cc2d0ebe2f12ed86b84f113e341c0942ba7f389fec1",
+    "src/theory_core.js": "cd340b36074bf3f83e9bc79ea01b2420bc92e88ba2fbdb42713c2bb5860cfc11",
+    "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+    "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+    "src/theory.css": "dfaf5722fc77ca6edadd31a09ed7234cb8168daf32c10e00c99e1a30c9fb66c1"
+  }
+}

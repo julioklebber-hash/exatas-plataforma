@@ -1,0 +1,25 @@
+{
+  "environment": "Node.js VM, pure state/grading tests",
+  "questions": 1047,
+  "passed": 17,
+  "checks": [
+    "Every incorporated question validates; all 321 topics have a question",
+    "Decimal, fraction and scientific inputs are parsed without eval",
+    "Numeric grading applies declared absolute and relative tolerance",
+    "One canonical question creates only one curriculum credit across retries",
+    "Duplicate event keys and identical consecutive Lab checks are idempotent",
+    "Review intervals progress on different days and reset after an error or assisted attempt",
+    "Same-day successes do not inflate spacing; an identical Lab answer counts on a later day",
+    "Invalid answer or date does not create a record",
+    "Filters are accent-insensitive and respect canonical subject and topic",
+    "Adaptive queue prioritizes due reviews and balances available subjects",
+    "Malformed saved records are bounded and unknown IDs are removed",
+    "Custom import validates an entire batch before state mutation",
+    "The distributed editorial template is accepted by the application contract",
+    "Option identity preserves letter case in genotypes and chemical formulas",
+    "Impossible zero-attempt credits and inflated session scores are sanitized",
+    "Backup round-trip keeps answers, notes, imported questions, and an unfinished session",
+    "Migrating existing Lab ledger does not produce another first-answer credit"
+  ],
+  "errors": []
+}

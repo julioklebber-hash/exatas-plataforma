@@ -1,0 +1,1733 @@
+{
+  "status": "passed",
+  "scope": "Extensões editoriais de Química e Biologia; execução da interface verificada pela integração do projeto, não por este script.",
+  "topics": 115,
+  "chemistryTopics": 53,
+  "biologyTopics": 62,
+  "newQuestions": 230,
+  "feedbackEntries": 920,
+  "legacySolutions": 105,
+  "legacyChemistrySolutions": 43,
+  "legacyBiologySolutions": 62,
+  "preservedLegacyStems": true,
+  "preservedLegacyAnswerIndices": true,
+  "answerPositionDistribution": {
+    "0": 58,
+    "1": 57,
+    "2": 58,
+    "3": 57
+  },
+  "overviewWordRange": [
+    75,
+    95
+  ],
+  "pitfallWordRange": [
+    27,
+    38
+  ],
+  "sourcesByStrongestRecordedCoverage": {
+    "Direta": 15,
+    "Parcial": 4,
+    "Base existente": 96
+  },
+  "biologyBookProvided": false,
+  "newExternalConsultations": 0,
+  "newQuestionsNumericChecks": 92,
+  "legacyChemistryIndependentNumericChecks": 15,
+  "legacyBiologyNumericChecks": 16,
+  "investigationTopicsWithLegalCases": 115,
+  "investigationStatesWithControlsAndDomainsChecked": 277,
+  "exactDuplicatesAgainstAllLegacyQuestions": [],
+  "uniqueNewStems": 230,
+  "editorialReview": {
+    "newAnswersAndDistractorsReviewed": 230,
+    "legacyAnswersReviewed": 105,
+    "scientificLegacyAnswerErrorsFound": [],
+    "revisionsAfterComparison": [
+      "t_223/aplicacao: cálculo de pH após excesso de base, substituindo questão com mesma tarefa e números diferentes do legado.",
+      "t_238/aplicacao: distinção entre aceitar e doar ligação de hidrogênio em éter, substituindo repetição de comparação de cadeias.",
+      "t_320/aplicacao: variação do potencial e conversão de unidades, ampliando a tarefa além de tudo ou nada."
+    ],
+    "remainingSimilaritiesReviewed": [
+      "t_217: reação Zn/Cu é a mesma do Lab; conceito identifica papel oxidante de Cu²⁺, legado identifica quem perde elétrons, e aplicação inclui limitante.",
+      "t_241: legado verifica proporcionalidade; aplicação calcula massa com unidade repetitiva e hipótese de terminais desprezados.",
+      "t_250: aplicação compara ácidos de pKa distintos na equivalência; o legado pergunta sobre o pH nessa etapa."
+    ],
+    "limits": [
+      "Revisão técnica editorial desta implementação; revisão pedagógica e bibliográfica pela equipe permanece pertinente.",
+      "Biologia usa explicitamente a base existente. Nenhum livro de Biologia foi fornecido ou declarado como consultado nesta etapa.",
+      "Casos de investigação validam controles, opções e domínio. Não são testes de renderização do navegador.",
+      "Não foram expandidos os modelos numéricos legados nem cobertas todas as lacunas disciplinares apontadas no mapa de fontes."
+    ]
+  },
+  "contentSha256": "ea23b331ee018f03283b61510bc543490a6748fd4edbd2e067e5112275101468",
+  "errors": [],
+  "topicChecks": [
+    {
+      "topicId": "t_207",
+      "newQuestions": 2,
+      "overviewWords": 78,
+      "pitfallWords": 31,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_208",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 30,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_209",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 29,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_210",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 31,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_211",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 31,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_212",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 30,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_213",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 31,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_214",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 32,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_215",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 33,
+      "sourceCoverage": "Parcial",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_216",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 33,
+      "sourceCoverage": "Direta",
+      "legacySolution": false
+    },
+    {
+      "topicId": "t_217",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 31,
+      "sourceCoverage": "Parcial",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_218",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 35,
+      "sourceCoverage": "Direta",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_219",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 34,
+      "sourceCoverage": "Direta",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_220",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 33,
+      "sourceCoverage": "Direta",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_221",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 30,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_222",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_223",
+      "newQuestions": 2,
+      "overviewWords": 78,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_224",
+      "newQuestions": 2,
+      "overviewWords": 86,
+      "pitfallWords": 33,
+      "sourceCoverage": "Direta",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_225",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 38,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_226",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 27,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_227",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_228",
+      "newQuestions": 2,
+      "overviewWords": 84,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_229",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_230",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_231",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_232",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 28,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_233",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_234",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_235",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_236",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_237",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_238",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_239",
+      "newQuestions": 2,
+      "overviewWords": 77,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_240",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_241",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 29,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_242",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_243",
+      "newQuestions": 2,
+      "overviewWords": 84,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_244",
+      "newQuestions": 2,
+      "overviewWords": 84,
+      "pitfallWords": 31,
+      "sourceCoverage": "Direta",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_245",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_246",
+      "newQuestions": 2,
+      "overviewWords": 86,
+      "pitfallWords": 35,
+      "sourceCoverage": "Direta",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_247",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 32,
+      "sourceCoverage": "Parcial",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_248",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_249",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_250",
+      "newQuestions": 2,
+      "overviewWords": 85,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_251",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_252",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 34,
+      "sourceCoverage": "Parcial",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_253",
+      "newQuestions": 2,
+      "overviewWords": 76,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_254",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_255",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_256",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_257",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 36,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_258",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_259",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_260",
+      "newQuestions": 2,
+      "overviewWords": 85,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_261",
+      "newQuestions": 2,
+      "overviewWords": 86,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_262",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_263",
+      "newQuestions": 2,
+      "overviewWords": 78,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_264",
+      "newQuestions": 2,
+      "overviewWords": 76,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_265",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 29,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_266",
+      "newQuestions": 2,
+      "overviewWords": 82,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_267",
+      "newQuestions": 2,
+      "overviewWords": 80,
+      "pitfallWords": 29,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_268",
+      "newQuestions": 2,
+      "overviewWords": 75,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_269",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_270",
+      "newQuestions": 2,
+      "overviewWords": 79,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_271",
+      "newQuestions": 2,
+      "overviewWords": 75,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_272",
+      "newQuestions": 2,
+      "overviewWords": 81,
+      "pitfallWords": 30,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_273",
+      "newQuestions": 2,
+      "overviewWords": 84,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_274",
+      "newQuestions": 2,
+      "overviewWords": 83,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_275",
+      "newQuestions": 2,
+      "overviewWords": 85,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_276",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_277",
+      "newQuestions": 2,
+      "overviewWords": 86,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_278",
+      "newQuestions": 2,
+      "overviewWords": 86,
+      "pitfallWords": 29,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_279",
+      "newQuestions": 2,
+      "overviewWords": 87,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_280",
+      "newQuestions": 2,
+      "overviewWords": 88,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_281",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_282",
+      "newQuestions": 2,
+      "overviewWords": 89,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_283",
+      "newQuestions": 2,
+      "overviewWords": 88,
+      "pitfallWords": 30,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_284",
+      "newQuestions": 2,
+      "overviewWords": 89,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_285",
+      "newQuestions": 2,
+      "overviewWords": 94,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_286",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_287",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_288",
+      "newQuestions": 2,
+      "overviewWords": 93,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_289",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_290",
+      "newQuestions": 2,
+      "overviewWords": 85,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_291",
+      "newQuestions": 2,
+      "overviewWords": 85,
+      "pitfallWords": 29,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_292",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_293",
+      "newQuestions": 2,
+      "overviewWords": 89,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_294",
+      "newQuestions": 2,
+      "overviewWords": 91,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_295",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_296",
+      "newQuestions": 2,
+      "overviewWords": 91,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_297",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 32,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_298",
+      "newQuestions": 2,
+      "overviewWords": 86,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_299",
+      "newQuestions": 2,
+      "overviewWords": 89,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_300",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 36,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_301",
+      "newQuestions": 2,
+      "overviewWords": 88,
+      "pitfallWords": 37,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_302",
+      "newQuestions": 2,
+      "overviewWords": 91,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_303",
+      "newQuestions": 2,
+      "overviewWords": 89,
+      "pitfallWords": 36,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_304",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_305",
+      "newQuestions": 2,
+      "overviewWords": 91,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_306",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_307",
+      "newQuestions": 2,
+      "overviewWords": 91,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_308",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 29,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_309",
+      "newQuestions": 2,
+      "overviewWords": 88,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_310",
+      "newQuestions": 2,
+      "overviewWords": 88,
+      "pitfallWords": 35,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_311",
+      "newQuestions": 2,
+      "overviewWords": 93,
+      "pitfallWords": 37,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_312",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_313",
+      "newQuestions": 2,
+      "overviewWords": 91,
+      "pitfallWords": 36,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_314",
+      "newQuestions": 2,
+      "overviewWords": 93,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_315",
+      "newQuestions": 2,
+      "overviewWords": 89,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_316",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 37,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_317",
+      "newQuestions": 2,
+      "overviewWords": 95,
+      "pitfallWords": 33,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_318",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 36,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_319",
+      "newQuestions": 2,
+      "overviewWords": 90,
+      "pitfallWords": 31,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_320",
+      "newQuestions": 2,
+      "overviewWords": 94,
+      "pitfallWords": 34,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    },
+    {
+      "topicId": "t_321",
+      "newQuestions": 2,
+      "overviewWords": 92,
+      "pitfallWords": 30,
+      "sourceCoverage": "Base existente",
+      "legacySolution": true
+    }
+  ],
+  "legacyAnswers": [
+    {
+      "topicId": "t_217",
+      "answerIndex": 0,
+      "answerText": "Zn",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_218",
+      "answerIndex": 2,
+      "answerText": "3",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_219",
+      "answerIndex": 0,
+      "answerText": "Usar metade como massa efetiva do reagente, se a impureza for inerte.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_220",
+      "answerIndex": 1,
+      "answerText": "Cai à metade.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_221",
+      "answerIndex": 2,
+      "answerText": "A quantidade de soluto.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_222",
+      "answerIndex": 0,
+      "answerText": "CaCl₂ completamente dissociado.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_223",
+      "answerIndex": 1,
+      "answerText": "12,5 mL",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_224",
+      "answerIndex": 2,
+      "answerText": "Troca o sinal, mantendo a magnitude.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_225",
+      "answerIndex": 0,
+      "answerText": "Dobrar.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_226",
+      "answerIndex": 1,
+      "answerText": "A para B.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_227",
+      "answerIndex": 2,
+      "answerText": "Diminui 100 vezes.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_228",
+      "answerIndex": 0,
+      "answerText": "Porque as espécies que neutralizam o ácido podem ser esgotadas.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_229",
+      "answerIndex": 1,
+      "answerText": "Do Zn para Cu.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_230",
+      "answerIndex": 2,
+      "answerText": "2",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_231",
+      "answerIndex": 0,
+      "answerText": "1/8",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_232",
+      "answerIndex": 1,
+      "answerText": "CₙH₂ₙ",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_233",
+      "answerIndex": 2,
+      "answerText": "C=O ligado a dois carbonos",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_234",
+      "answerIndex": 0,
+      "answerText": "N da amida está ligado a um carbono carbonílico.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_235",
+      "answerIndex": 1,
+      "answerText": "Pelo extremo que dá menor locante à dupla.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_236",
+      "answerIndex": 2,
+      "answerText": "Mesma fórmula molecular e conectividade diferente.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_237",
+      "answerIndex": 0,
+      "answerText": "Não; cada carbono da dupla deve ter dois substituintes distintos.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_238",
+      "answerIndex": 1,
+      "answerText": "Sua porção apolar é maior.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_239",
+      "answerIndex": 2,
+      "answerText": "Consome uma ligação π por adição de H₂.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_240",
+      "answerIndex": 0,
+      "answerText": "Favorecer a formação de éster.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_241",
+      "answerIndex": 1,
+      "answerText": "Dobrar.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_242",
+      "answerIndex": 2,
+      "answerText": "O tipo de ligação entre glicoses e a organização diferem.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_243",
+      "answerIndex": 0,
+      "answerText": "Concentração menor, sem destruição da massa.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_244",
+      "answerIndex": 1,
+      "answerText": "Duas",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_245",
+      "answerIndex": 2,
+      "answerText": "Possui elétrons desemparelhados em orbitais π*.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_246",
+      "answerIndex": 0,
+      "answerText": "Não; a barreira de ativação pode ser alta.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_247",
+      "answerIndex": 1,
+      "answerText": "Não; estequiometria e coordenação são conceitos diferentes.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_248",
+      "answerIndex": 2,
+      "answerText": "6",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_249",
+      "answerIndex": 0,
+      "answerText": "Diminuir a solubilidade do AgCl.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_250",
+      "answerIndex": 1,
+      "answerText": "Maior que 7, pela hidrólise da base conjugada.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_251",
+      "answerIndex": 2,
+      "answerText": "2",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_252",
+      "answerIndex": 0,
+      "answerText": "A constante de equilíbrio.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_253",
+      "answerIndex": 1,
+      "answerText": "Diminuir.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_254",
+      "answerIndex": 2,
+      "answerText": "Zero",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_255",
+      "answerIndex": 0,
+      "answerText": "SN2",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_256",
+      "answerIndex": 1,
+      "answerText": "Não; planaridade e conjugação contínua também importam.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_257",
+      "answerIndex": 2,
+      "answerText": "Outra conformação com a mesma conectividade.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_258",
+      "answerIndex": 0,
+      "answerText": "Propan-2-ol.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_259",
+      "answerIndex": 1,
+      "answerText": "Não; é necessário combinar outras evidências.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_260",
+      "answerIndex": 0,
+      "answerText": "Produção de moléculas orgânicas nessas condições.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_261",
+      "answerIndex": 1,
+      "answerText": "Fosfolipídios",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_262",
+      "answerIndex": 2,
+      "answerText": "O lado de maior concentração efetiva de soluto.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_263",
+      "answerIndex": 0,
+      "answerText": "RER → Golgi → vesícula → exterior.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_264",
+      "answerIndex": 1,
+      "answerText": "Mantém-se, embora o DNA duplique.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_265",
+      "answerIndex": 2,
+      "answerText": "Separação de cromossomos homólogos na meiose I.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_266",
+      "answerIndex": 0,
+      "answerText": "Regenerar NAD⁺ para permitir continuidade da glicólise.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_267",
+      "answerIndex": 1,
+      "answerText": "Da água oxidada.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_268",
+      "answerIndex": 2,
+      "answerText": "25%",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_269",
+      "answerIndex": 0,
+      "answerText": "2/3",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_270",
+      "answerIndex": 1,
+      "answerText": "aaB_ e aabb.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_271",
+      "answerIndex": 2,
+      "answerText": "Sim, ii tem probabilidade de 25%.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_272",
+      "answerIndex": 0,
+      "answerText": "Não; genes distantes no mesmo cromossomo também podem dar 50%.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_273",
+      "answerIndex": 1,
+      "answerText": "mRNA usa U no lugar de T.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_274",
+      "answerIndex": 0,
+      "answerText": "Mudar o quadro de leitura a partir da alteração.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_275",
+      "answerIndex": 1,
+      "answerText": "PCR.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_276",
+      "answerIndex": 2,
+      "answerText": "Seus portadores deixam mais descendentes no contexto.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_277",
+      "answerIndex": 0,
+      "answerText": "Permanece constante.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_278",
+      "answerIndex": 1,
+      "answerText": "Pré-zigótica temporal.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_279",
+      "answerIndex": 2,
+      "answerText": "p=q=0,5.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_280",
+      "answerIndex": 0,
+      "answerText": "Compartilham ancestrais, com linhagens que divergiram.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_281",
+      "answerIndex": 1,
+      "answerText": "Ecossistema.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_282",
+      "answerIndex": 2,
+      "answerText": "100 kJ",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_283",
+      "answerIndex": 0,
+      "answerText": "Fixação de nitrogênio.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_284",
+      "answerIndex": 1,
+      "answerText": "−/−",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_285",
+      "answerIndex": 2,
+      "answerText": "Sucessão secundária.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_286",
+      "answerIndex": 0,
+      "answerText": "Zero.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_287",
+      "answerIndex": 1,
+      "answerText": "Não, abundâncias relativas também importam.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_288",
+      "answerIndex": 0,
+      "answerText": "Um ancestral e todos os seus descendentes.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_289",
+      "answerIndex": 1,
+      "answerText": "Formação de DNA a partir de RNA.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_290",
+      "answerIndex": 2,
+      "answerText": "Bactérias e arqueias são linhagens diferentes com organização procariótica.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_291",
+      "answerIndex": 0,
+      "answerText": "Não; reúne várias linhagens de eucariontes.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_292",
+      "answerIndex": 1,
+      "answerText": "Absorção após digestão extracelular.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_293",
+      "answerIndex": 2,
+      "answerText": "Musgos: gametófito dominante; samambaias: esporófito dominante.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_294",
+      "answerIndex": 0,
+      "answerText": "Fruto derivado do ovário.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_295",
+      "answerIndex": 1,
+      "answerText": "Cestódeos como tênias não possuem tubo digestório.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_296",
+      "answerIndex": 2,
+      "answerText": "Polvo.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_297",
+      "answerIndex": 0,
+      "answerText": "Inseto.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_298",
+      "answerIndex": 1,
+      "answerText": "Não; caracteres larvais e ancestralidade sustentam a classificação.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_299",
+      "answerIndex": 2,
+      "answerText": "Agente de emulsificação que facilita ação sobre lipídios.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_300",
+      "answerIndex": 0,
+      "answerText": "4,2 L/min",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_301",
+      "answerIndex": 1,
+      "answerText": "Dobrar.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_302",
+      "answerIndex": 2,
+      "answerText": "Porque grande parte da água filtrada é reabsorvida.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_303",
+      "answerIndex": 0,
+      "answerText": "Não; o potencial de ação segue o princípio de tudo ou nada no modelo.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_304",
+      "answerIndex": 1,
+      "answerText": "Reduz sinais que promovem sua produção quando elevado.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_305",
+      "answerIndex": 2,
+      "answerText": "Vacina induz resposta ativa; soro fornece anticorpos prontos.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_306",
+      "answerIndex": 0,
+      "answerText": "Sim, pois o mesmo torque pode ser produzido com menor força.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_307",
+      "answerIndex": 1,
+      "answerText": "Não; mecanismos de barreira e hormonais diferem nesse aspecto.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_308",
+      "answerIndex": 2,
+      "answerText": "Reorganização celular e estabelecimento de folhetos germinativos.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_309",
+      "answerIndex": 0,
+      "answerText": "Epitelial.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_310",
+      "answerIndex": 1,
+      "answerText": "Xilema.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_311",
+      "answerIndex": 2,
+      "answerText": "Do potencial maior para o menor.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_312",
+      "answerIndex": 0,
+      "answerText": "Endosperma.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_313",
+      "answerIndex": 1,
+      "answerText": "Antibióticos não têm a replicação viral como alvo direto.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_314",
+      "answerIndex": 2,
+      "answerText": "A cercária liberada na água.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_315",
+      "answerIndex": 0,
+      "answerText": "25%",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_316",
+      "answerIndex": 0,
+      "answerText": "Km aparente.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_317",
+      "answerIndex": 1,
+      "answerText": "Modificar o estado de acetilação de histonas.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_318",
+      "answerIndex": 2,
+      "answerText": "Sim, muda a combinação dos alelos nos indivíduos.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_319",
+      "answerIndex": 0,
+      "answerText": "Sim, adaptações envolvem compromissos.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_320",
+      "answerIndex": 1,
+      "answerText": "Não; condução axonal e transmissão química são etapas distintas.",
+      "answerReviewed": true
+    },
+    {
+      "topicId": "t_321",
+      "answerIndex": 2,
+      "answerText": "O efeito negativo de espécie 2 sobre espécie 1.",
+      "answerReviewed": true
+    }
+  ],
+  "legacyBiologyCalculationChecks": [
+    {
+      "topicId": "t_268",
+      "description": "Aa×Aa: P(aa)",
+      "actual": 0.25,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "topicId": "t_269",
+      "description": "Condicional P(Aa|não afetado)",
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "passed": true
+    },
+    {
+      "topicId": "t_270",
+      "description": "Classe epistática aaB_ + aabb",
+      "actual": 0.25,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "topicId": "t_271",
+      "description": "Iᴬi×Iᴮi: P(ii)",
+      "actual": 0.25,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "topicId": "t_277",
+      "description": "p=0,35 e aptidões iguais",
+      "actual": 0.35,
+      "expected": 0.35,
+      "passed": true
+    },
+    {
+      "topicId": "t_279",
+      "description": "Máximo de 2p(1−p)",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "topicId": "t_282",
+      "description": "Duas transferências de 10%",
+      "actual": 100.0,
+      "expected": 100.0,
+      "passed": true
+    },
+    {
+      "topicId": "t_286",
+      "description": "Taxa logística em K",
+      "actual": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "topicId": "t_300",
+      "description": "Ventilação alveolar",
+      "actual": 4.199999999999999,
+      "expected": 4.2,
+      "passed": true
+    },
+    {
+      "topicId": "t_301",
+      "description": "Razão de débitos ao dobrar FC e fixar VS",
+      "actual": 2.0,
+      "expected": 2.0,
+      "passed": true
+    },
+    {
+      "topicId": "t_306",
+      "description": "Razão de forças ao dobrar braço muscular",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "topicId": "t_312",
+      "description": "Ploidia típica do endosperma em unidades n",
+      "actual": 3.0,
+      "expected": 3.0,
+      "passed": true
+    },
+    {
+      "topicId": "t_315",
+      "description": "Restante após reduções de50%",
+      "actual": 0.25,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "topicId": "t_316",
+      "description": "Km aparente com I=Ki e Km2",
+      "actual": 4.0,
+      "expected": 4.0,
+      "passed": true
+    },
+    {
+      "topicId": "t_318",
+      "description": "Redução relativa de H com F0,5",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "topicId": "t_321",
+      "description": "Variação instantânea de dN1/dt por unidade de alfa em N1=30,N2=40",
+      "actual": -3.6,
+      "expected": -3.6,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "physics_conv_01",
+    "calculated": 2750.0,
+    "expected": 2750,
+    "unit": "m",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_02",
+    "calculated": 0.084,
+    "expected": 0.084,
+    "unit": "mm",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_03",
+    "calculated": 2.05,
+    "expected": 2.05,
+    "unit": "m",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_04",
+    "calculated": 620.0,
+    "expected": 620,
+    "unit": "nm",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_05",
+    "calculated": 24000.0,
+    "expected": 24000,
+    "unit": "cm²",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_06",
+    "calculated": 65.0,
+    "expected": 65,
+    "unit": "m²",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_07",
+    "calculated": 3.5,
+    "expected": 3.5,
+    "unit": "ha",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_08",
+    "calculated": 180.0,
+    "expected": 180,
+    "unit": "L",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_09",
+    "calculated": 75.0,
+    "expected": 75,
+    "unit": "μL",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_10",
+    "calculated": 1.2,
+    "expected": 1.2,
+    "unit": "L",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_11",
+    "calculated": 300.0,
+    "expected": 300,
+    "unit": "frascos",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_12",
+    "calculated": 36.0,
+    "expected": 36,
+    "unit": "g",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_13",
+    "calculated": 0.00075,
+    "expected": 0.00075,
+    "unit": "kg",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_14",
+    "calculated": 1600.0,
+    "expected": 1600,
+    "unit": "kg",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_15",
+    "calculated": 8325,
+    "expected": 8325,
+    "unit": "s",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_16",
+    "calculated": 27.75,
+    "expected": 27.75,
+    "unit": "min",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_17",
+    "calculated": 0.125,
+    "expected": 0.125,
+    "unit": "s",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_18",
+    "calculated": 105.0,
+    "expected": 105,
+    "unit": "min",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_19",
+    "calculated": 15.0,
+    "expected": 15,
+    "unit": "m/s",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_20",
+    "calculated": 27.0,
+    "expected": 27,
+    "unit": "km/h",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_21",
+    "calculated": 360.0,
+    "expected": 360,
+    "unit": "L/min",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_22",
+    "calculated": 850.0,
+    "expected": 850,
+    "unit": "kg/m³",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_23",
+    "calculated": 3.0,
+    "expected": 3,
+    "unit": "g/cm³",
+    "passed": true
+  },
+  {
+    "id": "physics_conv_24",
+    "calculated": 1.25,
+    "expected": 1.25,
+    "unit": "g",
+    "passed": true
+  }
+]

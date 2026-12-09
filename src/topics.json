@@ -1,0 +1,3212 @@
+[
+  {
+    "id": "t_1",
+    "materia": "Matemática",
+    "num": 1,
+    "topico": "Sistema de numeração decimal: ordens e classes",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Estudando"
+  },
+  {
+    "id": "t_2",
+    "materia": "Matemática",
+    "num": 2,
+    "topico": "Operações com números naturais",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Estudando"
+  },
+  {
+    "id": "t_3",
+    "materia": "Matemática",
+    "num": 3,
+    "topico": "Múltiplos e divisores; critérios de divisibilidade",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_4",
+    "materia": "Matemática",
+    "num": 4,
+    "topico": "Números primos e fatoração; MMC e MDC",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_5",
+    "materia": "Matemática",
+    "num": 5,
+    "topico": "Frações: conceito, equivalência e operações",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_6",
+    "materia": "Matemática",
+    "num": 6,
+    "topico": "Números decimais e operações",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_7",
+    "materia": "Matemática",
+    "num": 7,
+    "topico": "Potenciação e radiciação",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_8",
+    "materia": "Matemática",
+    "num": 8,
+    "topico": "Números inteiros e racionais",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_9",
+    "materia": "Matemática",
+    "num": 9,
+    "topico": "Razão e proporção",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_10",
+    "materia": "Matemática",
+    "num": 10,
+    "topico": "Regra de três simples e composta",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_11",
+    "materia": "Matemática",
+    "num": 11,
+    "topico": "Porcentagem; aumentos e descontos",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_12",
+    "materia": "Matemática",
+    "num": 12,
+    "topico": "Juros simples",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_13",
+    "materia": "Matemática",
+    "num": 13,
+    "topico": "Notação científica e ordem de grandeza",
+    "modulo": "Números e operações",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_14",
+    "materia": "Matemática",
+    "num": 14,
+    "topico": "Expressões algébricas e valor numérico",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_15",
+    "materia": "Matemática",
+    "num": 15,
+    "topico": "Equações do 1º grau",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_16",
+    "materia": "Matemática",
+    "num": 16,
+    "topico": "Inequações do 1º grau",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_17",
+    "materia": "Matemática",
+    "num": 17,
+    "topico": "Sistemas de equações 2x2",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_18",
+    "materia": "Matemática",
+    "num": 18,
+    "topico": "Produtos notáveis e fatoração",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_19",
+    "materia": "Matemática",
+    "num": 19,
+    "topico": "Frações algébricas",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_20",
+    "materia": "Matemática",
+    "num": 20,
+    "topico": "Equação do 2º grau (Bhaskara, soma e produto)",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_21",
+    "materia": "Matemática",
+    "num": 21,
+    "topico": "Plano cartesiano e pares ordenados",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_22",
+    "materia": "Matemática",
+    "num": 22,
+    "topico": "Noções de função (variação e proporcionalidade)",
+    "modulo": "Álgebra do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_23",
+    "materia": "Matemática",
+    "num": 23,
+    "topico": "Ângulos e retas paralelas cortadas por transversal",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_24",
+    "materia": "Matemática",
+    "num": 24,
+    "topico": "Triângulos: classificação, congruência e soma dos ângulos",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_25",
+    "materia": "Matemática",
+    "num": 25,
+    "topico": "Quadriláteros e polígonos: propriedades",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_26",
+    "materia": "Matemática",
+    "num": 26,
+    "topico": "Perímetro e área de figuras planas",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_27",
+    "materia": "Matemática",
+    "num": 27,
+    "topico": "Circunferência e círculo: comprimento e área",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_28",
+    "materia": "Matemática",
+    "num": 28,
+    "topico": "Teorema de Tales e semelhança de triângulos",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_29",
+    "materia": "Matemática",
+    "num": 29,
+    "topico": "Teorema de Pitágoras",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_30",
+    "materia": "Matemática",
+    "num": 30,
+    "topico": "Relações métricas no triângulo retângulo",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_31",
+    "materia": "Matemática",
+    "num": 31,
+    "topico": "Razões trigonométricas no triângulo retângulo",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_32",
+    "materia": "Matemática",
+    "num": 32,
+    "topico": "Volume de prismas e cilindros; unidades de medida",
+    "modulo": "Geometria do fundamental",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_33",
+    "materia": "Matemática",
+    "num": 33,
+    "topico": "Leitura de tabelas e gráficos",
+    "modulo": "Dados, contagem e probabilidade básicas",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_34",
+    "materia": "Matemática",
+    "num": 34,
+    "topico": "Média, moda e mediana",
+    "modulo": "Dados, contagem e probabilidade básicas",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_35",
+    "materia": "Matemática",
+    "num": 35,
+    "topico": "Princípio multiplicativo (contagem básica)",
+    "modulo": "Dados, contagem e probabilidade básicas",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_36",
+    "materia": "Matemática",
+    "num": 36,
+    "topico": "Probabilidade básica",
+    "modulo": "Dados, contagem e probabilidade básicas",
+    "nivel": "Base (6º–9º ano)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_37",
+    "materia": "Matemática",
+    "num": 37,
+    "topico": "Teoria dos conjuntos e operações",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_38",
+    "materia": "Matemática",
+    "num": 38,
+    "topico": "Conjuntos numéricos e intervalos",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_39",
+    "materia": "Matemática",
+    "num": 39,
+    "topico": "Conceito de função: domínio, imagem, contradomínio",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_40",
+    "materia": "Matemática",
+    "num": 40,
+    "topico": "Função afim",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_41",
+    "materia": "Matemática",
+    "num": 41,
+    "topico": "Função quadrática",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_42",
+    "materia": "Matemática",
+    "num": 42,
+    "topico": "Função modular",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_43",
+    "materia": "Matemática",
+    "num": 43,
+    "topico": "Função composta e inversa",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_44",
+    "materia": "Matemática",
+    "num": 44,
+    "topico": "Função exponencial",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_45",
+    "materia": "Matemática",
+    "num": 45,
+    "topico": "Logaritmos: definição e propriedades",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_46",
+    "materia": "Matemática",
+    "num": 46,
+    "topico": "Função logarítmica; equações e inequações",
+    "modulo": "Conjuntos e funções",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_47",
+    "materia": "Matemática",
+    "num": 47,
+    "topico": "Progressão aritmética (PA)",
+    "modulo": "Sequências",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_48",
+    "materia": "Matemática",
+    "num": 48,
+    "topico": "Progressão geométrica (PG)",
+    "modulo": "Sequências",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_49",
+    "materia": "Matemática",
+    "num": 49,
+    "topico": "Soma de PA e PG; PG infinita",
+    "modulo": "Sequências",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_50",
+    "materia": "Matemática",
+    "num": 50,
+    "topico": "Arcos, radianos e ciclo trigonométrico",
+    "modulo": "Trigonometria",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_51",
+    "materia": "Matemática",
+    "num": 51,
+    "topico": "Seno, cosseno e tangente: funções e gráficos",
+    "modulo": "Trigonometria",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_52",
+    "materia": "Matemática",
+    "num": 52,
+    "topico": "Relações fundamentais e transformações básicas",
+    "modulo": "Trigonometria",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_53",
+    "materia": "Matemática",
+    "num": 53,
+    "topico": "Lei dos senos e lei dos cossenos",
+    "modulo": "Trigonometria",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_54",
+    "materia": "Matemática",
+    "num": 54,
+    "topico": "Matrizes e operações",
+    "modulo": "Matrizes, determinantes e sistemas",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_55",
+    "materia": "Matemática",
+    "num": 55,
+    "topico": "Determinantes (Sarrus, Laplace)",
+    "modulo": "Matrizes, determinantes e sistemas",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_56",
+    "materia": "Matemática",
+    "num": 56,
+    "topico": "Sistemas lineares: escalonamento e Cramer",
+    "modulo": "Matrizes, determinantes e sistemas",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_57",
+    "materia": "Matemática",
+    "num": 57,
+    "topico": "Discussão de sistemas lineares",
+    "modulo": "Matrizes, determinantes e sistemas",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_58",
+    "materia": "Matemática",
+    "num": 58,
+    "topico": "Princípio fundamental da contagem",
+    "modulo": "Análise combinatória e probabilidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_59",
+    "materia": "Matemática",
+    "num": 59,
+    "topico": "Permutações, arranjos e combinações",
+    "modulo": "Análise combinatória e probabilidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_60",
+    "materia": "Matemática",
+    "num": 60,
+    "topico": "Permutação com repetição",
+    "modulo": "Análise combinatória e probabilidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_61",
+    "materia": "Matemática",
+    "num": 61,
+    "topico": "Probabilidade: espaço amostral e eventos",
+    "modulo": "Análise combinatória e probabilidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_62",
+    "materia": "Matemática",
+    "num": 62,
+    "topico": "Probabilidade condicional e eventos independentes",
+    "modulo": "Análise combinatória e probabilidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_63",
+    "materia": "Matemática",
+    "num": 63,
+    "topico": "Binômio de Newton",
+    "modulo": "Análise combinatória e probabilidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_64",
+    "materia": "Matemática",
+    "num": 64,
+    "topico": "Áreas de figuras planas (revisão aprofundada)",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_65",
+    "materia": "Matemática",
+    "num": 65,
+    "topico": "Prismas e paralelepípedos",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_66",
+    "materia": "Matemática",
+    "num": 66,
+    "topico": "Pirâmides e troncos",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_67",
+    "materia": "Matemática",
+    "num": 67,
+    "topico": "Cilindros e cones",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_68",
+    "materia": "Matemática",
+    "num": 68,
+    "topico": "Esfera e sólidos de revolução",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_69",
+    "materia": "Matemática",
+    "num": 69,
+    "topico": "Poliedros e relação de Euler",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_70",
+    "materia": "Matemática",
+    "num": 70,
+    "topico": "Inscrição e circunscrição de sólidos",
+    "modulo": "Geometria plana e espacial",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_71",
+    "materia": "Matemática",
+    "num": 71,
+    "topico": "Ponto: distância e ponto médio",
+    "modulo": "Geometria analítica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_72",
+    "materia": "Matemática",
+    "num": 72,
+    "topico": "Reta: equações e posições relativas",
+    "modulo": "Geometria analítica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_73",
+    "materia": "Matemática",
+    "num": 73,
+    "topico": "Distância ponto-reta; área de triângulo por coordenadas",
+    "modulo": "Geometria analítica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_74",
+    "materia": "Matemática",
+    "num": 74,
+    "topico": "Circunferência: equação e posições relativas",
+    "modulo": "Geometria analítica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_75",
+    "materia": "Matemática",
+    "num": 75,
+    "topico": "Medidas de dispersão: variância e desvio padrão",
+    "modulo": "Estatística e matemática financeira",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_76",
+    "materia": "Matemática",
+    "num": 76,
+    "topico": "Leitura crítica de gráficos e tabelas",
+    "modulo": "Estatística e matemática financeira",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_77",
+    "materia": "Matemática",
+    "num": 77,
+    "topico": "Juros compostos",
+    "modulo": "Estatística e matemática financeira",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_78",
+    "materia": "Matemática",
+    "num": 78,
+    "topico": "Descontos, parcelamentos e financiamentos",
+    "modulo": "Estatística e matemática financeira",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_79",
+    "materia": "Matemática",
+    "num": 79,
+    "topico": "Polinômios: operações e Briot-Ruffini",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_80",
+    "materia": "Matemática",
+    "num": 80,
+    "topico": "Teorema do resto e raízes",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_81",
+    "materia": "Matemática",
+    "num": 81,
+    "topico": "Equações polinomiais e relações de Girard",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_82",
+    "materia": "Matemática",
+    "num": 82,
+    "topico": "Números complexos: forma algébrica",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_83",
+    "materia": "Matemática",
+    "num": 83,
+    "topico": "Números complexos: forma polar e De Moivre",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_84",
+    "materia": "Matemática",
+    "num": 84,
+    "topico": "Inequações produto e quociente",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_85",
+    "materia": "Matemática",
+    "num": 85,
+    "topico": "Equações e inequações modulares, exponenciais e logarítmicas",
+    "modulo": "Álgebra avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_86",
+    "materia": "Matemática",
+    "num": 86,
+    "topico": "Fórmulas de adição, arco duplo e arco metade",
+    "modulo": "Trigonometria avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_87",
+    "materia": "Matemática",
+    "num": 87,
+    "topico": "Transformação em soma e produto",
+    "modulo": "Trigonometria avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_88",
+    "materia": "Matemática",
+    "num": 88,
+    "topico": "Equações e inequações trigonométricas",
+    "modulo": "Trigonometria avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_89",
+    "materia": "Matemática",
+    "num": 89,
+    "topico": "Funções trigonométricas inversas",
+    "modulo": "Trigonometria avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_90",
+    "materia": "Matemática",
+    "num": 90,
+    "topico": "Aplicações em triângulos e geometria",
+    "modulo": "Trigonometria avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_91",
+    "materia": "Matemática",
+    "num": 91,
+    "topico": "Cônicas: elipse",
+    "modulo": "Geometria analítica avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_92",
+    "materia": "Matemática",
+    "num": 92,
+    "topico": "Cônicas: hipérbole",
+    "modulo": "Geometria analítica avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_93",
+    "materia": "Matemática",
+    "num": 93,
+    "topico": "Cônicas: parábola",
+    "modulo": "Geometria analítica avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_94",
+    "materia": "Matemática",
+    "num": 94,
+    "topico": "Lugares geométricos",
+    "modulo": "Geometria analítica avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_95",
+    "materia": "Matemática",
+    "num": 95,
+    "topico": "Translação e rotação de eixos",
+    "modulo": "Geometria analítica avançada",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_96",
+    "materia": "Matemática",
+    "num": 96,
+    "topico": "Permutação circular e combinação completa",
+    "modulo": "Combinatória e probabilidade avançadas",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_97",
+    "materia": "Matemática",
+    "num": 97,
+    "topico": "Princípio da inclusão-exclusão",
+    "modulo": "Combinatória e probabilidade avançadas",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_98",
+    "materia": "Matemática",
+    "num": 98,
+    "topico": "Probabilidade com distribuição binomial",
+    "modulo": "Combinatória e probabilidade avançadas",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_99",
+    "materia": "Matemática",
+    "num": 99,
+    "topico": "Probabilidade geométrica",
+    "modulo": "Combinatória e probabilidade avançadas",
+    "nivel": "Intermediário",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_100",
+    "materia": "Matemática",
+    "num": 100,
+    "topico": "Divisibilidade, algoritmo de Euclides e MDC",
+    "modulo": "Teoria dos números",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_101",
+    "materia": "Matemática",
+    "num": 101,
+    "topico": "Congruências e aritmética modular",
+    "modulo": "Teoria dos números",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_102",
+    "materia": "Matemática",
+    "num": 102,
+    "topico": "Equações diofantinas",
+    "modulo": "Teoria dos números",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_103",
+    "materia": "Matemática",
+    "num": 103,
+    "topico": "Teorema de Fermat e função de Euler",
+    "modulo": "Teoria dos números",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_104",
+    "materia": "Matemática",
+    "num": 104,
+    "topico": "Princípio da casa dos pombos",
+    "modulo": "Teoria dos números",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_105",
+    "materia": "Matemática",
+    "num": 105,
+    "topico": "Indução matemática",
+    "modulo": "Álgebra de competição",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_106",
+    "materia": "Matemática",
+    "num": 106,
+    "topico": "Desigualdades: médias (AM-GM) e Cauchy-Schwarz",
+    "modulo": "Álgebra de competição",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_107",
+    "materia": "Matemática",
+    "num": 107,
+    "topico": "Equações funcionais",
+    "modulo": "Álgebra de competição",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_108",
+    "materia": "Matemática",
+    "num": 108,
+    "topico": "Recorrências lineares",
+    "modulo": "Álgebra de competição",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_109",
+    "materia": "Matemática",
+    "num": 109,
+    "topico": "Somatórios e produtórios; séries telescópicas",
+    "modulo": "Álgebra de competição",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_110",
+    "materia": "Matemática",
+    "num": 110,
+    "topico": "Polinômios: raízes racionais e complexas, interpolação",
+    "modulo": "Álgebra de competição",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_111",
+    "materia": "Matemática",
+    "num": 111,
+    "topico": "Potência de ponto e eixo radical",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_112",
+    "materia": "Matemática",
+    "num": 112,
+    "topico": "Teoremas de Ceva, Menelau e Stewart",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_113",
+    "materia": "Matemática",
+    "num": 113,
+    "topico": "Pontos notáveis do triângulo e circunferências associadas",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_114",
+    "materia": "Matemática",
+    "num": 114,
+    "topico": "Quadriláteros inscritíveis e circunscritíveis",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_115",
+    "materia": "Matemática",
+    "num": 115,
+    "topico": "Princípio de Cavalieri e seções de sólidos",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_116",
+    "materia": "Matemática",
+    "num": 116,
+    "topico": "Geometria analítica no espaço: retas, planos e distâncias",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_117",
+    "materia": "Matemática",
+    "num": 117,
+    "topico": "Quádricas e transformações geométricas",
+    "modulo": "Geometria avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_118",
+    "materia": "Matemática",
+    "num": 118,
+    "topico": "Matrizes inversas, posto e discussão avançada de sistemas",
+    "modulo": "Álgebra linear e cálculo introdutório",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_119",
+    "materia": "Matemática",
+    "num": 119,
+    "topico": "Autovalores e determinantes de ordem superior (noções)",
+    "modulo": "Álgebra linear e cálculo introdutório",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_120",
+    "materia": "Matemática",
+    "num": 120,
+    "topico": "Limites e continuidade (noções)",
+    "modulo": "Álgebra linear e cálculo introdutório",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_121",
+    "materia": "Matemática",
+    "num": 121,
+    "topico": "Derivadas e integrais (noções, opcional)",
+    "modulo": "Álgebra linear e cálculo introdutório",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_122",
+    "materia": "Física",
+    "num": 1,
+    "topico": "Grandezas, unidades (SI) e análise dimensional",
+    "modulo": "Introdução e vetores",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Estudando"
+  },
+  {
+    "id": "t_123",
+    "materia": "Física",
+    "num": 2,
+    "topico": "Notação científica e algarismos significativos",
+    "modulo": "Introdução e vetores",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Estudando"
+  },
+  {
+    "id": "t_124",
+    "materia": "Física",
+    "num": 3,
+    "topico": "Vetores: soma, decomposição e produto escalar",
+    "modulo": "Introdução e vetores",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_125",
+    "materia": "Física",
+    "num": 4,
+    "topico": "Movimento uniforme (MU)",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_126",
+    "materia": "Física",
+    "num": 5,
+    "topico": "Movimento uniformemente variado (MUV)",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_127",
+    "materia": "Física",
+    "num": 6,
+    "topico": "Queda livre e lançamento vertical",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_128",
+    "materia": "Física",
+    "num": 7,
+    "topico": "Gráficos do movimento",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_129",
+    "materia": "Física",
+    "num": 8,
+    "topico": "Lançamento horizontal e oblíquo",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_130",
+    "materia": "Física",
+    "num": 9,
+    "topico": "Movimento circular uniforme",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_131",
+    "materia": "Física",
+    "num": 10,
+    "topico": "Velocidade relativa e composição de movimentos",
+    "modulo": "Cinemática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_132",
+    "materia": "Física",
+    "num": 11,
+    "topico": "Leis de Newton",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_133",
+    "materia": "Física",
+    "num": 12,
+    "topico": "Força peso, normal e tração",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_134",
+    "materia": "Física",
+    "num": 13,
+    "topico": "Força de atrito",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_135",
+    "materia": "Física",
+    "num": 14,
+    "topico": "Plano inclinado e sistemas de blocos",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_136",
+    "materia": "Física",
+    "num": 15,
+    "topico": "Força elástica (Lei de Hooke)",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_137",
+    "materia": "Física",
+    "num": 16,
+    "topico": "Resultante centrípeta",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_138",
+    "materia": "Física",
+    "num": 17,
+    "topico": "Gravitação universal e leis de Kepler",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_139",
+    "materia": "Física",
+    "num": 18,
+    "topico": "Estática do ponto material e do corpo extenso (torque)",
+    "modulo": "Dinâmica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_140",
+    "materia": "Física",
+    "num": 19,
+    "topico": "Trabalho de uma força",
+    "modulo": "Energia e quantidade de movimento",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_141",
+    "materia": "Física",
+    "num": 20,
+    "topico": "Energia cinética e potencial",
+    "modulo": "Energia e quantidade de movimento",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_142",
+    "materia": "Física",
+    "num": 21,
+    "topico": "Conservação da energia mecânica",
+    "modulo": "Energia e quantidade de movimento",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_143",
+    "materia": "Física",
+    "num": 22,
+    "topico": "Potência e rendimento",
+    "modulo": "Energia e quantidade de movimento",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_144",
+    "materia": "Física",
+    "num": 23,
+    "topico": "Impulso e quantidade de movimento",
+    "modulo": "Energia e quantidade de movimento",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_145",
+    "materia": "Física",
+    "num": 24,
+    "topico": "Colisões elásticas e inelásticas",
+    "modulo": "Energia e quantidade de movimento",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_146",
+    "materia": "Física",
+    "num": 25,
+    "topico": "Densidade e pressão",
+    "modulo": "Hidrostática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_147",
+    "materia": "Física",
+    "num": 26,
+    "topico": "Teorema de Stevin e vasos comunicantes",
+    "modulo": "Hidrostática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_148",
+    "materia": "Física",
+    "num": 27,
+    "topico": "Princípio de Pascal",
+    "modulo": "Hidrostática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_149",
+    "materia": "Física",
+    "num": 28,
+    "topico": "Princípio de Arquimedes (empuxo)",
+    "modulo": "Hidrostática",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_150",
+    "materia": "Física",
+    "num": 29,
+    "topico": "Temperatura e escalas termométricas",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_151",
+    "materia": "Física",
+    "num": 30,
+    "topico": "Dilatação térmica",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_152",
+    "materia": "Física",
+    "num": 31,
+    "topico": "Calorimetria: calor sensível e latente",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_153",
+    "materia": "Física",
+    "num": 32,
+    "topico": "Mudanças de estado físico",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_154",
+    "materia": "Física",
+    "num": 33,
+    "topico": "Propagação do calor",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_155",
+    "materia": "Física",
+    "num": 34,
+    "topico": "Gases ideais e transformações gasosas",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_156",
+    "materia": "Física",
+    "num": 35,
+    "topico": "1ª e 2ª leis da termodinâmica; ciclo de Carnot",
+    "modulo": "Termologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_157",
+    "materia": "Física",
+    "num": 36,
+    "topico": "Princípios da óptica e sombra/penumbra",
+    "modulo": "Óptica geométrica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_158",
+    "materia": "Física",
+    "num": 37,
+    "topico": "Reflexão e espelhos planos",
+    "modulo": "Óptica geométrica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_159",
+    "materia": "Física",
+    "num": 38,
+    "topico": "Espelhos esféricos",
+    "modulo": "Óptica geométrica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_160",
+    "materia": "Física",
+    "num": 39,
+    "topico": "Refração e lei de Snell; reflexão total",
+    "modulo": "Óptica geométrica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_161",
+    "materia": "Física",
+    "num": 40,
+    "topico": "Lentes esféricas",
+    "modulo": "Óptica geométrica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_162",
+    "materia": "Física",
+    "num": 41,
+    "topico": "Instrumentos ópticos e olho humano",
+    "modulo": "Óptica geométrica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_163",
+    "materia": "Física",
+    "num": 42,
+    "topico": "Ondas: conceitos e equação fundamental",
+    "modulo": "Ondulatória e acústica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_164",
+    "materia": "Física",
+    "num": 43,
+    "topico": "Reflexão, refração, difração e interferência",
+    "modulo": "Ondulatória e acústica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_165",
+    "materia": "Física",
+    "num": 44,
+    "topico": "Ondas sonoras e qualidade do som",
+    "modulo": "Ondulatória e acústica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_166",
+    "materia": "Física",
+    "num": 45,
+    "topico": "Efeito Doppler",
+    "modulo": "Ondulatória e acústica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_167",
+    "materia": "Física",
+    "num": 46,
+    "topico": "Cordas vibrantes e tubos sonoros (ondas estacionárias)",
+    "modulo": "Ondulatória e acústica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_168",
+    "materia": "Física",
+    "num": 47,
+    "topico": "Carga elétrica e Lei de Coulomb",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_169",
+    "materia": "Física",
+    "num": 48,
+    "topico": "Campo elétrico",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_170",
+    "materia": "Física",
+    "num": 49,
+    "topico": "Potencial elétrico e trabalho da força elétrica",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_171",
+    "materia": "Física",
+    "num": 50,
+    "topico": "Capacitores",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_172",
+    "materia": "Física",
+    "num": 51,
+    "topico": "Corrente elétrica e resistência (Leis de Ohm)",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_173",
+    "materia": "Física",
+    "num": 52,
+    "topico": "Associação de resistores",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_174",
+    "materia": "Física",
+    "num": 53,
+    "topico": "Geradores, receptores e circuitos",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_175",
+    "materia": "Física",
+    "num": 54,
+    "topico": "Leis de Kirchhoff",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_176",
+    "materia": "Física",
+    "num": 55,
+    "topico": "Potência elétrica e consumo de energia",
+    "modulo": "Eletricidade",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_177",
+    "materia": "Física",
+    "num": 56,
+    "topico": "Campo magnético e ímãs",
+    "modulo": "Magnetismo",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_178",
+    "materia": "Física",
+    "num": 57,
+    "topico": "Força magnética sobre cargas e fios",
+    "modulo": "Magnetismo",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_179",
+    "materia": "Física",
+    "num": 58,
+    "topico": "Campo de fio, espira e solenoide",
+    "modulo": "Magnetismo",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_180",
+    "materia": "Física",
+    "num": 59,
+    "topico": "Indução eletromagnética: Faraday e Lenz",
+    "modulo": "Magnetismo",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_181",
+    "materia": "Física",
+    "num": 60,
+    "topico": "Transformadores",
+    "modulo": "Magnetismo",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_182",
+    "materia": "Física",
+    "num": 61,
+    "topico": "Efeito fotoelétrico e dualidade onda-partícula",
+    "modulo": "Física moderna",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_183",
+    "materia": "Física",
+    "num": 62,
+    "topico": "Modelos atômicos e espectros",
+    "modulo": "Física moderna",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_184",
+    "materia": "Física",
+    "num": 63,
+    "topico": "Relatividade restrita",
+    "modulo": "Física moderna",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_185",
+    "materia": "Física",
+    "num": 64,
+    "topico": "Física nuclear e radioatividade",
+    "modulo": "Física moderna",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_186",
+    "materia": "Física",
+    "num": 65,
+    "topico": "Movimento harmônico simples (MHS)",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_187",
+    "materia": "Física",
+    "num": 66,
+    "topico": "Pêndulo simples, massa-mola e energia no MHS",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_188",
+    "materia": "Física",
+    "num": 67,
+    "topico": "Dinâmica do corpo rígido: momento de inércia e rolamento",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_189",
+    "materia": "Física",
+    "num": 68,
+    "topico": "Momento angular e sua conservação",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_190",
+    "materia": "Física",
+    "num": 69,
+    "topico": "Gravitação avançada: órbitas e energia",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_191",
+    "materia": "Física",
+    "num": 70,
+    "topico": "Referenciais não inerciais e forças fictícias",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_192",
+    "materia": "Física",
+    "num": 71,
+    "topico": "Hidrodinâmica: equação da continuidade e Bernoulli",
+    "modulo": "Mecânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_193",
+    "materia": "Física",
+    "num": 72,
+    "topico": "Teoria cinética dos gases",
+    "modulo": "Termodinâmica e óptica avançadas",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_194",
+    "materia": "Física",
+    "num": 73,
+    "topico": "Máquinas térmicas e entropia",
+    "modulo": "Termodinâmica e óptica avançadas",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_195",
+    "materia": "Física",
+    "num": 74,
+    "topico": "Dilatação e calorimetria em problemas combinados",
+    "modulo": "Termodinâmica e óptica avançadas",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_196",
+    "materia": "Física",
+    "num": 75,
+    "topico": "Óptica ondulatória: Young, difração e polarização",
+    "modulo": "Termodinâmica e óptica avançadas",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_197",
+    "materia": "Física",
+    "num": 76,
+    "topico": "Sistemas ópticos compostos",
+    "modulo": "Termodinâmica e óptica avançadas",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_198",
+    "materia": "Física",
+    "num": 77,
+    "topico": "Lei de Gauss",
+    "modulo": "Eletromagnetismo avançado",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_199",
+    "materia": "Física",
+    "num": 78,
+    "topico": "Circuitos RC e RL; regime transitório",
+    "modulo": "Eletromagnetismo avançado",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_200",
+    "materia": "Física",
+    "num": 79,
+    "topico": "Circuitos de corrente alternada",
+    "modulo": "Eletromagnetismo avançado",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_201",
+    "materia": "Física",
+    "num": 80,
+    "topico": "Movimento de partículas em campos E e B",
+    "modulo": "Eletromagnetismo avançado",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_202",
+    "materia": "Física",
+    "num": 81,
+    "topico": "Ondas eletromagnéticas",
+    "modulo": "Eletromagnetismo avançado",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_203",
+    "materia": "Física",
+    "num": 82,
+    "topico": "Relatividade: dilatação do tempo, contração e energia relativística",
+    "modulo": "Física moderna avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_204",
+    "materia": "Física",
+    "num": 83,
+    "topico": "Átomo de Bohr e quantização",
+    "modulo": "Física moderna avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_205",
+    "materia": "Física",
+    "num": 84,
+    "topico": "Física quântica: de Broglie e incerteza",
+    "modulo": "Física moderna avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_206",
+    "materia": "Física",
+    "num": 85,
+    "topico": "Radioatividade: lei do decaimento e energia de ligação",
+    "modulo": "Física moderna avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_207",
+    "materia": "Química",
+    "num": 1,
+    "topico": "Matéria, propriedades e transformações",
+    "modulo": "Fundamentos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_208",
+    "materia": "Química",
+    "num": 2,
+    "topico": "Misturas e métodos de separação",
+    "modulo": "Fundamentos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_209",
+    "materia": "Química",
+    "num": 3,
+    "topico": "Modelos atômicos",
+    "modulo": "Fundamentos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_210",
+    "materia": "Química",
+    "num": 4,
+    "topico": "Distribuição eletrônica e números quânticos básicos",
+    "modulo": "Fundamentos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_211",
+    "materia": "Química",
+    "num": 5,
+    "topico": "Tabela periódica e propriedades periódicas",
+    "modulo": "Fundamentos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_212",
+    "materia": "Química",
+    "num": 6,
+    "topico": "Ligações iônica, covalente e metálica",
+    "modulo": "Ligações e estrutura",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_213",
+    "materia": "Química",
+    "num": 7,
+    "topico": "Geometria molecular e polaridade",
+    "modulo": "Ligações e estrutura",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_214",
+    "materia": "Química",
+    "num": 8,
+    "topico": "Forças intermoleculares e propriedades físicas",
+    "modulo": "Ligações e estrutura",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_215",
+    "materia": "Química",
+    "num": 9,
+    "topico": "Funções inorgânicas: ácidos, bases, sais e óxidos",
+    "modulo": "Ligações e estrutura",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_216",
+    "materia": "Química",
+    "num": 10,
+    "topico": "Reações inorgânicas e balanceamento",
+    "modulo": "Ligações e estrutura",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_217",
+    "materia": "Química",
+    "num": 11,
+    "topico": "Número de oxidação e reações redox",
+    "modulo": "Ligações e estrutura",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_218",
+    "materia": "Química",
+    "num": 12,
+    "topico": "Mol, massa molar e constante de Avogadro",
+    "modulo": "Cálculos químicos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_219",
+    "materia": "Química",
+    "num": 13,
+    "topico": "Estequiometria: pureza, rendimento e reagente limitante",
+    "modulo": "Cálculos químicos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_220",
+    "materia": "Química",
+    "num": 14,
+    "topico": "Gases: leis e equação de Clapeyron",
+    "modulo": "Cálculos químicos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_221",
+    "materia": "Química",
+    "num": 15,
+    "topico": "Soluções: concentrações e diluição",
+    "modulo": "Cálculos químicos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_222",
+    "materia": "Química",
+    "num": 16,
+    "topico": "Propriedades coligativas",
+    "modulo": "Cálculos químicos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_223",
+    "materia": "Química",
+    "num": 17,
+    "topico": "Misturas de soluções e titulação",
+    "modulo": "Cálculos químicos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_224",
+    "materia": "Química",
+    "num": 18,
+    "topico": "Termoquímica: entalpia e Lei de Hess",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_225",
+    "materia": "Química",
+    "num": 19,
+    "topico": "Cinética química: velocidade e fatores",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_226",
+    "materia": "Química",
+    "num": 20,
+    "topico": "Equilíbrio químico e Le Chatelier",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_227",
+    "materia": "Química",
+    "num": 21,
+    "topico": "Equilíbrio iônico: pH, pOH e indicadores",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_228",
+    "materia": "Química",
+    "num": 22,
+    "topico": "Hidrólise salina e solução-tampão",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_229",
+    "materia": "Química",
+    "num": 23,
+    "topico": "Eletroquímica: pilhas",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_230",
+    "materia": "Química",
+    "num": 24,
+    "topico": "Eletroquímica: eletrólise e Faraday",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_231",
+    "materia": "Química",
+    "num": 25,
+    "topico": "Radioatividade",
+    "modulo": "Físico-química",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_232",
+    "materia": "Química",
+    "num": 26,
+    "topico": "Cadeias carbônicas e hidrocarbonetos",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_233",
+    "materia": "Química",
+    "num": 27,
+    "topico": "Funções orgânicas oxigenadas",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_234",
+    "materia": "Química",
+    "num": 28,
+    "topico": "Funções orgânicas nitrogenadas e halogenadas",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_235",
+    "materia": "Química",
+    "num": 29,
+    "topico": "Nomenclatura IUPAC",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_236",
+    "materia": "Química",
+    "num": 30,
+    "topico": "Isomeria plana",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_237",
+    "materia": "Química",
+    "num": 31,
+    "topico": "Isomeria espacial (geométrica e óptica)",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_238",
+    "materia": "Química",
+    "num": 32,
+    "topico": "Propriedades físicas de compostos orgânicos",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_239",
+    "materia": "Química",
+    "num": 33,
+    "topico": "Reações de substituição, adição e eliminação",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_240",
+    "materia": "Química",
+    "num": 34,
+    "topico": "Reações de oxirredução e esterificação",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_241",
+    "materia": "Química",
+    "num": 35,
+    "topico": "Polímeros",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_242",
+    "materia": "Química",
+    "num": 36,
+    "topico": "Bioquímica: carboidratos, lipídios, proteínas",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_243",
+    "materia": "Química",
+    "num": 37,
+    "topico": "Química ambiental e sustentabilidade",
+    "modulo": "Química orgânica",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_244",
+    "materia": "Química",
+    "num": 38,
+    "topico": "Hibridização e teoria da ligação de valência",
+    "modulo": "Estrutura e termodinâmica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_245",
+    "materia": "Química",
+    "num": 39,
+    "topico": "Teoria do orbital molecular (noções)",
+    "modulo": "Estrutura e termodinâmica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_246",
+    "materia": "Química",
+    "num": 40,
+    "topico": "Termodinâmica química: entropia e energia livre de Gibbs",
+    "modulo": "Estrutura e termodinâmica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_247",
+    "materia": "Química",
+    "num": 41,
+    "topico": "Cristais e sólidos iônicos",
+    "modulo": "Estrutura e termodinâmica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_248",
+    "materia": "Química",
+    "num": 42,
+    "topico": "Compostos de coordenação",
+    "modulo": "Estrutura e termodinâmica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_249",
+    "materia": "Química",
+    "num": 43,
+    "topico": "Produto de solubilidade (Kps)",
+    "modulo": "Equilíbrio, cinética e eletroquímica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_250",
+    "materia": "Química",
+    "num": 44,
+    "topico": "Equilíbrios simultâneos e curvas de titulação",
+    "modulo": "Equilíbrio, cinética e eletroquímica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_251",
+    "materia": "Química",
+    "num": 45,
+    "topico": "Cinética: ordem de reação e Arrhenius",
+    "modulo": "Equilíbrio, cinética e eletroquímica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_252",
+    "materia": "Química",
+    "num": 46,
+    "topico": "Mecanismos de reação e catálise",
+    "modulo": "Equilíbrio, cinética e eletroquímica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_253",
+    "materia": "Química",
+    "num": 47,
+    "topico": "Equação de Nernst e eletroquímica avançada",
+    "modulo": "Equilíbrio, cinética e eletroquímica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_254",
+    "materia": "Química",
+    "num": 48,
+    "topico": "Eletrólise quantitativa e células de concentração",
+    "modulo": "Equilíbrio, cinética e eletroquímica",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_255",
+    "materia": "Química",
+    "num": 49,
+    "topico": "Mecanismos de reação: SN1, SN2, E1 e E2",
+    "modulo": "Orgânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_256",
+    "materia": "Química",
+    "num": 50,
+    "topico": "Aromaticidade e substituição eletrofílica",
+    "modulo": "Orgânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_257",
+    "materia": "Química",
+    "num": 51,
+    "topico": "Estereoquímica e análise conformacional",
+    "modulo": "Orgânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_258",
+    "materia": "Química",
+    "num": 52,
+    "topico": "Química de carbonila: aldeídos, cetonas e ácidos",
+    "modulo": "Orgânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_259",
+    "materia": "Química",
+    "num": 53,
+    "topico": "Síntese orgânica e análise espectroscópica (noções)",
+    "modulo": "Orgânica avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ITA/IME",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_260",
+    "materia": "Biologia",
+    "num": 1,
+    "topico": "Origem da vida e níveis de organização",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_261",
+    "materia": "Biologia",
+    "num": 2,
+    "topico": "Composição química da célula",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_262",
+    "materia": "Biologia",
+    "num": 3,
+    "topico": "Membrana plasmática e transporte",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_263",
+    "materia": "Biologia",
+    "num": 4,
+    "topico": "Organelas celulares",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_264",
+    "materia": "Biologia",
+    "num": 5,
+    "topico": "Núcleo, cromossomos e ciclo celular",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_265",
+    "materia": "Biologia",
+    "num": 6,
+    "topico": "Mitose e meiose",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_266",
+    "materia": "Biologia",
+    "num": 7,
+    "topico": "Metabolismo energético: respiração e fermentação",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_267",
+    "materia": "Biologia",
+    "num": 8,
+    "topico": "Fotossíntese e quimiossíntese",
+    "modulo": "Citologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_268",
+    "materia": "Biologia",
+    "num": 9,
+    "topico": "Primeira e segunda leis de Mendel",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_269",
+    "materia": "Biologia",
+    "num": 10,
+    "topico": "Heredograma e probabilidade em genética",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_270",
+    "materia": "Biologia",
+    "num": 11,
+    "topico": "Interações gênicas e herança quantitativa",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_271",
+    "materia": "Biologia",
+    "num": 12,
+    "topico": "Sistema ABO, Rh e herança ligada ao sexo",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_272",
+    "materia": "Biologia",
+    "num": 13,
+    "topico": "Linkage e mapeamento genético",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_273",
+    "materia": "Biologia",
+    "num": 14,
+    "topico": "DNA, RNA, replicação e síntese de proteínas",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_274",
+    "materia": "Biologia",
+    "num": 15,
+    "topico": "Mutações e doenças genéticas",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_275",
+    "materia": "Biologia",
+    "num": 16,
+    "topico": "Biotecnologia: engenharia genética, clonagem, transgênicos, CRISPR",
+    "modulo": "Genética e biologia molecular",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_276",
+    "materia": "Biologia",
+    "num": 17,
+    "topico": "Teorias evolutivas: Lamarck e Darwin",
+    "modulo": "Evolução",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_277",
+    "materia": "Biologia",
+    "num": 18,
+    "topico": "Teoria sintética e seleção natural",
+    "modulo": "Evolução",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_278",
+    "materia": "Biologia",
+    "num": 19,
+    "topico": "Especiação e isolamento reprodutivo",
+    "modulo": "Evolução",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_279",
+    "materia": "Biologia",
+    "num": 20,
+    "topico": "Genética de populações (Hardy-Weinberg)",
+    "modulo": "Evolução",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_280",
+    "materia": "Biologia",
+    "num": 21,
+    "topico": "Evidências da evolução e origem do ser humano",
+    "modulo": "Evolução",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_281",
+    "materia": "Biologia",
+    "num": 22,
+    "topico": "Conceitos: população, comunidade e ecossistema",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_282",
+    "materia": "Biologia",
+    "num": 23,
+    "topico": "Cadeias e teias alimentares; pirâmides",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_283",
+    "materia": "Biologia",
+    "num": 24,
+    "topico": "Ciclos biogeoquímicos",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_284",
+    "materia": "Biologia",
+    "num": 25,
+    "topico": "Relações ecológicas",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_285",
+    "materia": "Biologia",
+    "num": 26,
+    "topico": "Sucessão ecológica e biomas brasileiros",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_286",
+    "materia": "Biologia",
+    "num": 27,
+    "topico": "Dinâmica de populações",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_287",
+    "materia": "Biologia",
+    "num": 28,
+    "topico": "Impactos ambientais e sustentabilidade",
+    "modulo": "Ecologia",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_288",
+    "materia": "Biologia",
+    "num": 29,
+    "topico": "Taxonomia e sistemática filogenética",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_289",
+    "materia": "Biologia",
+    "num": 30,
+    "topico": "Vírus",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_290",
+    "materia": "Biologia",
+    "num": 31,
+    "topico": "Bactérias e arqueias",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_291",
+    "materia": "Biologia",
+    "num": 32,
+    "topico": "Protistas e protozoários",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_292",
+    "materia": "Biologia",
+    "num": 33,
+    "topico": "Fungos",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_293",
+    "materia": "Biologia",
+    "num": 34,
+    "topico": "Algas e plantas: briófitas e pteridófitas",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_294",
+    "materia": "Biologia",
+    "num": 35,
+    "topico": "Gimnospermas e angiospermas",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_295",
+    "materia": "Biologia",
+    "num": 36,
+    "topico": "Poríferos, cnidários e platelmintos",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_296",
+    "materia": "Biologia",
+    "num": 37,
+    "topico": "Nematódeos, anelídeos e moluscos",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_297",
+    "materia": "Biologia",
+    "num": 38,
+    "topico": "Artrópodes",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_298",
+    "materia": "Biologia",
+    "num": 39,
+    "topico": "Equinodermos e cordados",
+    "modulo": "Seres vivos",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_299",
+    "materia": "Biologia",
+    "num": 40,
+    "topico": "Digestão e nutrição",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_300",
+    "materia": "Biologia",
+    "num": 41,
+    "topico": "Sistema respiratório",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_301",
+    "materia": "Biologia",
+    "num": 42,
+    "topico": "Sistema circulatório e sangue",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_302",
+    "materia": "Biologia",
+    "num": 43,
+    "topico": "Sistema excretor e homeostase",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_303",
+    "materia": "Biologia",
+    "num": 44,
+    "topico": "Sistema nervoso",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_304",
+    "materia": "Biologia",
+    "num": 45,
+    "topico": "Sistema endócrino",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_305",
+    "materia": "Biologia",
+    "num": 46,
+    "topico": "Sistema imunológico: vacinas e soros",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_306",
+    "materia": "Biologia",
+    "num": 47,
+    "topico": "Sistema locomotor e sensorial",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_307",
+    "materia": "Biologia",
+    "num": 48,
+    "topico": "Reprodução humana e métodos contraceptivos",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_308",
+    "materia": "Biologia",
+    "num": 49,
+    "topico": "Embriologia e anexos embrionários",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_309",
+    "materia": "Biologia",
+    "num": 50,
+    "topico": "Histologia animal",
+    "modulo": "Fisiologia humana",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_310",
+    "materia": "Biologia",
+    "num": 51,
+    "topico": "Histologia vegetal e morfologia",
+    "modulo": "Botânica e saúde",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_311",
+    "materia": "Biologia",
+    "num": 52,
+    "topico": "Fisiologia vegetal: transporte de seiva e hormônios",
+    "modulo": "Botânica e saúde",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_312",
+    "materia": "Biologia",
+    "num": 53,
+    "topico": "Reprodução das angiospermas: flor, fruto e semente",
+    "modulo": "Botânica e saúde",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_313",
+    "materia": "Biologia",
+    "num": 54,
+    "topico": "Doenças causadas por vírus e bactérias",
+    "modulo": "Botânica e saúde",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_314",
+    "materia": "Biologia",
+    "num": 55,
+    "topico": "Parasitoses: protozoários e verminoses",
+    "modulo": "Botânica e saúde",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_315",
+    "materia": "Biologia",
+    "num": 56,
+    "topico": "Saúde pública e saneamento básico",
+    "modulo": "Botânica e saúde",
+    "nivel": "Básico (Ensino Médio)",
+    "foco": "ENEM",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_316",
+    "materia": "Biologia",
+    "num": 57,
+    "topico": "Bioquímica: enzimas e cinética enzimática",
+    "modulo": "Biologia avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_317",
+    "materia": "Biologia",
+    "num": 58,
+    "topico": "Regulação gênica e epigenética",
+    "modulo": "Biologia avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_318",
+    "materia": "Biologia",
+    "num": 59,
+    "topico": "Genética de populações avançada e filogenia molecular",
+    "modulo": "Biologia avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_319",
+    "materia": "Biologia",
+    "num": 60,
+    "topico": "Fisiologia comparada e adaptação",
+    "modulo": "Biologia avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_320",
+    "materia": "Biologia",
+    "num": 61,
+    "topico": "Neurofisiologia: potencial de ação e sinapse",
+    "modulo": "Biologia avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  },
+  {
+    "id": "t_321",
+    "materia": "Biologia",
+    "num": 62,
+    "topico": "Ecologia avançada: nichos e modelos populacionais",
+    "modulo": "Biologia avançada",
+    "nivel": "Avançado (ITA/IME)",
+    "foco": "ENEM + Vestibulares",
+    "status": "Não iniciado"
+  }
+]

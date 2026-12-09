@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "date": "2026-12-08",
+  "scope": "Current team magic-link frontend with deterministic DOM and mocked Supabase Auth and Edge responses; no live login, email or provider request.",
+  "htmlSha256": "baa52952235c4b9f104f65afb88abdaf1d70129c1b427a52c4466aa13234b3f0",
+  "tutorSourcesMatchHtml": true,
+  "files": {
+    "src/tutor_auth_callback.js": "cc177caba484faed08ebcfd6cdad0662e8c49cd54d3cfe7e3fe3c9e7feeedb6e",
+    "src/tutor_client.js": "c931d63d274f3eaa0790357f221a329c814acb1b2be91d92559ee8db1dedddec",
+    "src/tutor_ui.js": "a83d82a75907b47b64b393e17134a5f9f7a98d178ac3fdcbd2405b2b33a21229",
+    "tests/check_team_access_ui.js": "ccb9a1c5a1a79b87658b167fd06c346a24b88eaf2aae803e6d6db19a76b27901"
+  },
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Auth fragments disappear before application code and refresh tokens are discarded",
+      "status": "passed"
+    },
+    {
+      "name": "Team callback verifies Auth and server authorization before enabling the tutor",
+      "status": "passed"
+    },
+    {
+      "name": "Team login requests a same-origin magic link and never asks for a numeric code",
+      "status": "passed"
+    },
+    {
+      "name": "Invalid, duplicate, expired and error callbacks stay signed out without network",
+      "status": "passed",
+      "rejectedCases": 7
+    },
+    {
+      "name": "Invalid or anonymous Auth identities never reach the team authorization endpoint",
+      "status": "passed"
+    },
+    {
+      "name": "A real Auth identity rejected by the team gate cannot invoke Gemini",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed team-session responses cannot substitute another identity or access mode",
+      "status": "passed"
+    },
+    {
+      "name": "Logout during callback verification prevents a late request from establishing a session",
+      "status": "passed"
+    },
+    {
+      "name": "Starting a new login suppresses the previous callback result",
+      "status": "passed"
+    },
+    {
+      "name": "Private callback, session and conversation data stay out of backups and reloads",
+      "status": "passed"
+    },
+    {
+      "name": "Server revocation clears the current team session and its visible conversation",
+      "status": "passed"
+    },
+    {
+      "name": "Session expiry and BFCache keep memory-only access private without automatic refresh",
+      "status": "passed"
+    },
+    {
+      "name": "Unknown access settings and non-HTTPS magic-link pages fail closed",
+      "status": "passed"
+    }
+  ]
+}

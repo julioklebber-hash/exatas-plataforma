@@ -1,0 +1,2059 @@
+[
+  {
+    "topicId": "t_207",
+    "action": "Mantenha 200 g e compare q=100, 300 e 500 kJ/kg.",
+    "states": [
+      {
+        "q": 100,
+        "m": 200
+      },
+      {
+        "q": 300,
+        "m": 200
+      },
+      {
+        "q": 500,
+        "m": 200
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_208",
+    "action": "Selecione Areia + água e Ferro + areia, compare Filtração e Separação magnética e avance Etapa do processo até 3, produtos.",
+    "states": [
+      {
+        "mix": "sand",
+        "method": "filter",
+        "stage": 3
+      },
+      {
+        "mix": "sand",
+        "method": "magnet",
+        "stage": 3
+      },
+      {
+        "mix": "iron",
+        "method": "filter",
+        "stage": 3
+      },
+      {
+        "mix": "iron",
+        "method": "magnet",
+        "stage": 3
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_209",
+    "action": "No modelo Bohr, fixe n final=1 e compare n inicial=2 e 3.",
+    "states": [
+      {
+        "model": "bohr",
+        "evidence": "nucleus",
+        "from": 2,
+        "to": 1
+      },
+      {
+        "model": "bohr",
+        "evidence": "nucleus",
+        "from": 3,
+        "to": 1
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_210",
+    "action": "Use Z=7, carga zero e destaque 2p; depois aumente Z para 8.",
+    "states": [
+      {
+        "z": 7,
+        "charge": 0,
+        "focus": "2p"
+      },
+      {
+        "z": 8,
+        "charge": 0,
+        "focus": "2p"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_211",
+    "action": "Selecione Na e Cl e alterne a propriedade entre raio e eletronegatividade.",
+    "states": [
+      {
+        "target": "a",
+        "a": 11,
+        "b": 17,
+        "property": "en"
+      },
+      {
+        "target": "a",
+        "a": 11,
+        "b": 17,
+        "property": "radius"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_212",
+    "action": "Selecione MgO e avance de componentes para elétrons e estrutura; compare com NaCl.",
+    "states": [
+      {
+        "system": "MgO",
+        "stage": 0,
+        "phase": "solid"
+      },
+      {
+        "system": "MgO",
+        "stage": 1,
+        "phase": "solid"
+      },
+      {
+        "system": "MgO",
+        "stage": 2,
+        "phase": "solid"
+      },
+      {
+        "system": "NaCl",
+        "stage": 2,
+        "phase": "solid"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_213",
+    "action": "Selecione Modelo AB₂ e compare ângulos de 60°, 120° e 180°.",
+    "states": [
+      {
+        "molecule": "model",
+        "view": "dipoles",
+        "angle": 60
+      },
+      {
+        "molecule": "model",
+        "view": "dipoles",
+        "angle": 120
+      },
+      {
+        "molecule": "model",
+        "view": "dipoles",
+        "angle": 180
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_214",
+    "action": "Selecione H₂O e NH₃ nos controles Substância A e B; compare Temperatura comum de −50 °C e 20 °C.",
+    "states": [
+      {
+        "a": "water",
+        "b": "ammonia",
+        "temp": -50,
+        "links": "yes"
+      },
+      {
+        "a": "water",
+        "b": "ammonia",
+        "temp": 20,
+        "links": "yes"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_215",
+    "action": "Compare HCl e NaOH na representação em água; depois escolha CO₂.",
+    "states": [
+      {
+        "compound": "HCl",
+        "view": "water"
+      },
+      {
+        "compound": "NaOH",
+        "view": "water"
+      },
+      {
+        "compound": "CO2",
+        "view": "water"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_216",
+    "action": "Selecione combustão do propano e varie separadamente os quatro coeficientes.",
+    "states": [
+      {
+        "reaction": "propane",
+        "a": 1,
+        "b": 4,
+        "c": 3,
+        "d": 4
+      },
+      {
+        "reaction": "propane",
+        "a": 1,
+        "b": 5,
+        "c": 3,
+        "d": 4
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_217",
+    "action": "Fixe Cu²⁺ em 1 mol e compare Zn em 0,5, 1 e 2 mol.",
+    "states": [
+      {
+        "zn": 0.5,
+        "cu": 1
+      },
+      {
+        "zn": 1,
+        "cu": 1
+      },
+      {
+        "zn": 2,
+        "cu": 1
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_218",
+    "action": "Compare 18 g de água e de glicose no seletor de substância.",
+    "states": [
+      {
+        "sub": "0",
+        "mass": 18
+      },
+      {
+        "sub": "2",
+        "mass": 18
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_219",
+    "action": "Fixe H₂ nominal em 4 mol e O₂ em 1 mol; compare purezas de 100%, 75% e 50%.",
+    "states": [
+      {
+        "h": 4,
+        "o": 1,
+        "pur": 100,
+        "eta": 80
+      },
+      {
+        "h": 4,
+        "o": 1,
+        "pur": 75,
+        "eta": 80
+      },
+      {
+        "h": 4,
+        "o": 1,
+        "pur": 50,
+        "eta": 80
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_220",
+    "action": "Use n=1 mol e compare T=300 K,V=10 L com T=600 K,V=20 L.",
+    "states": [
+      {
+        "n": 1,
+        "t": 300,
+        "v": 10
+      },
+      {
+        "n": 1,
+        "t": 600,
+        "v": 20
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_221",
+    "action": "Compare n=0,5 mol,V=1 L com n=1 mol,V=2 L, sem diluição adicional.",
+    "states": [
+      {
+        "n": 0.5,
+        "v": 1,
+        "factor": 1
+      },
+      {
+        "n": 1,
+        "v": 2,
+        "factor": 1
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_222",
+    "action": "Selecione Glicose: i≈1 com Molalidade 0,20 mol/kg; depois NaCl: i≈2 com Molalidade 0,10 mol/kg.",
+    "states": [
+      {
+        "b": 0.2,
+        "i": "1"
+      },
+      {
+        "b": 0.1,
+        "i": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_223",
+    "action": "No modo Misturar NaCl, compare adicionar 25 mL de 0,05 M e de 0,30 M.",
+    "states": [
+      {
+        "mode": "0",
+        "c": 0.05,
+        "v": 25
+      },
+      {
+        "mode": "0",
+        "c": 0.3,
+        "v": 25
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_224",
+    "action": "Compare 1 e 2 mol no sentido de formar CO₂ e depois inverta o sentido.",
+    "states": [
+      {
+        "n": 1,
+        "dir": "0"
+      },
+      {
+        "n": 2,
+        "dir": "0"
+      },
+      {
+        "n": 2,
+        "dir": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_225",
+    "action": "Mantenha A=0,4 mol/L e T=300 K; compare rota sem e com catalisador.",
+    "states": [
+      {
+        "a": 0.4,
+        "t": 300,
+        "cat": "0"
+      },
+      {
+        "a": 0.4,
+        "t": 300,
+        "cat": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_226",
+    "action": "Use K=2 e compare A=1,B=3 com A=3,B=1 mol/L.",
+    "states": [
+      {
+        "a": 1,
+        "b": 3,
+        "k": 2
+      },
+      {
+        "a": 3,
+        "b": 1,
+        "k": 2
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_227",
+    "action": "Fixe pH=7 e compare azul de bromotimol, fenolftaleína e alaranjado de metila.",
+    "states": [
+      {
+        "ph": 7,
+        "ind": "0"
+      },
+      {
+        "ph": 7,
+        "ind": "1"
+      },
+      {
+        "ph": 7,
+        "ind": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_228",
+    "action": "Compare HA=A⁻=20 mmol e HA=A⁻=100 mmol, antes e após adicionar 5 mmol de ácido.",
+    "states": [
+      {
+        "mode": "0",
+        "acid": 20,
+        "base": 20,
+        "h": 0
+      },
+      {
+        "mode": "0",
+        "acid": 20,
+        "base": 20,
+        "h": 5
+      },
+      {
+        "mode": "0",
+        "acid": 100,
+        "base": 100,
+        "h": 0
+      },
+      {
+        "mode": "0",
+        "acid": 100,
+        "base": 100,
+        "h": 5
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_229",
+    "action": "Compare Zn/Cu, Mg/Ag e Cu/Ag nos dois seletores.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "3",
+        "b": "2"
+      },
+      {
+        "a": "1",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_230",
+    "action": "Mantenha corrente, tempo e eficiência e troque o íon reduzido.",
+    "states": [
+      {
+        "metal": "0",
+        "i": 2,
+        "t": 30,
+        "eta": 100
+      },
+      {
+        "metal": "1",
+        "i": 2,
+        "t": 30,
+        "eta": 100
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_231",
+    "action": "Fixe 800 núcleos e meia-vida de 5 anos; compare tempos de 5, 10 e 15 anos.",
+    "states": [
+      {
+        "n": 800,
+        "half": 5,
+        "t": 5
+      },
+      {
+        "n": 800,
+        "half": 5,
+        "t": 10
+      },
+      {
+        "n": 800,
+        "half": 5,
+        "t": 15
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_232",
+    "action": "Fixe quatro carbonos e alterne alcano, alceno, alcino e cicloalcano.",
+    "states": [
+      {
+        "n": 4,
+        "kind": "0"
+      },
+      {
+        "n": 4,
+        "kind": "1"
+      },
+      {
+        "n": 4,
+        "kind": "2"
+      },
+      {
+        "n": 4,
+        "kind": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_233",
+    "action": "Compare Álcool, Fenol e Ácido carboxílico nos seletores A/B.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "0",
+        "b": "5"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_234",
+    "action": "Compare Amina, Nitrila e Nitrocomposto usando os seletores.",
+    "states": [
+      {
+        "a": "0",
+        "b": "2"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_235",
+    "action": "Selecione seis carbonos, ligação dupla e posição proposta 4; compare com posição 2.",
+    "states": [
+      {
+        "n": 6,
+        "bond": "1",
+        "pos": 4
+      },
+      {
+        "n": 6,
+        "bond": "1",
+        "pos": 2
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_236",
+    "action": "Compare But-1-eno/but-2-eno e depois Butano/metilpropano.",
+    "states": [
+      {
+        "a": "1",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_237",
+    "action": "Compare os enantiômeros do ácido lático com a forma meso do ácido tartárico.",
+    "states": [
+      {
+        "a": "1",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_238",
+    "action": "Compare Hexano, Etanol e Ácido etanoico nos seletores.",
+    "states": [
+      {
+        "a": "2",
+        "b": "0"
+      },
+      {
+        "a": "0",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_239",
+    "action": "Compare os cartões Substituição e Eliminação, depois troque um deles por Adição.",
+    "states": [
+      {
+        "a": "0",
+        "b": "2"
+      },
+      {
+        "a": "1",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_240",
+    "action": "Compare Oxidação moderada e Álcool secundário nos seletores.",
+    "states": [
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_241",
+    "action": "Compare 100 unidades de Polietileno com 50 unidades de PET.",
+    "states": [
+      {
+        "n": 100,
+        "poly": "0"
+      },
+      {
+        "n": 50,
+        "poly": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_242",
+    "action": "Compare esses dois exemplos e depois compare Proteína e Amido.",
+    "states": [
+      {
+        "a": "2",
+        "b": "4"
+      },
+      {
+        "a": "3",
+        "b": "0"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_243",
+    "action": "Mantenha a concentração e remoção fixas e compare vazões de efluente de 5 e 10 L/s.",
+    "states": [
+      {
+        "c": 50,
+        "q": 5,
+        "r": 50,
+        "eta": 80
+      },
+      {
+        "c": 50,
+        "q": 10,
+        "r": 50,
+        "eta": 80
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_244",
+    "action": "Compare Eteno e Etino, depois Metano, nos seletores.",
+    "states": [
+      {
+        "a": "1",
+        "b": "2"
+      },
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_245",
+    "action": "Compare N₂ e O₂, depois H₂ e He₂ no modelo simples.",
+    "states": [
+      {
+        "a": "2",
+        "b": "3"
+      },
+      {
+        "a": "0",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_246",
+    "action": "Use ΔH=40 kJ/mol e ΔS=100 J/(mol·K); compare 300, 400 e 500 K.",
+    "states": [
+      {
+        "h": 40,
+        "s": 100,
+        "t": 300
+      },
+      {
+        "h": 40,
+        "s": 100,
+        "t": 400
+      },
+      {
+        "h": 40,
+        "s": 100,
+        "t": 500
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_247",
+    "action": "Compare NaCl e CsCl e depois CaF₂ e ZnS nos seletores.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_248",
+    "action": "Compare [Fe(CN)₆]⁴⁻ e [Co(NH₃)₆]³⁺ nos seletores.",
+    "states": [
+      {
+        "a": "1",
+        "b": "0"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_249",
+    "action": "Varie log₁₀[Cl⁻] inicial de −8 a −3, mantendo o teste de Ag⁺ fixo.",
+    "states": [
+      {
+        "logc": -8,
+        "loga": -4
+      },
+      {
+        "logc": -3,
+        "loga": -4
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_250",
+    "action": "Compare pKa=4 e 6 e percorra volumes de 12,5 e 25 mL.",
+    "states": [
+      {
+        "v": 12.5,
+        "pka": 4
+      },
+      {
+        "v": 25,
+        "pka": 4
+      },
+      {
+        "v": 12.5,
+        "pka": 6
+      },
+      {
+        "v": 25,
+        "pka": 6
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_251",
+    "action": "A 300 K, compare A=1 e 3 mol/L nos modos zero, primeira e segunda ordem.",
+    "states": [
+      {
+        "order": "0",
+        "a": 1,
+        "t": 300
+      },
+      {
+        "order": "0",
+        "a": 3,
+        "t": 300
+      },
+      {
+        "order": "1",
+        "a": 1,
+        "t": 300
+      },
+      {
+        "order": "1",
+        "a": 3,
+        "t": 300
+      },
+      {
+        "order": "2",
+        "a": 1,
+        "t": 300
+      },
+      {
+        "order": "2",
+        "a": 3,
+        "t": 300
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_252",
+    "action": "Compare as duas rotas e leia as energias de reagentes, pico e produtos.",
+    "states": [
+      {
+        "cat": "0",
+        "t": 300
+      },
+      {
+        "cat": "1",
+        "t": 300
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_253",
+    "action": "Compare logs de Zn²⁺ e Cu²⁺ iguais a −2 e depois ambos iguais a −1, na mesma temperatura.",
+    "states": [
+      {
+        "lz": -2,
+        "lc": -2,
+        "t": 300
+      },
+      {
+        "lz": -1,
+        "lc": -1,
+        "t": 300
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_254",
+    "action": "Fixe corrente e tempo; compare razões 10 e 100. Depois mantenha a razão e dobre o tempo.",
+    "states": [
+      {
+        "ratio": 10,
+        "i": 1,
+        "t": 10
+      },
+      {
+        "ratio": 100,
+        "i": 1,
+        "t": 10
+      },
+      {
+        "ratio": 100,
+        "i": 1,
+        "t": 20
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_255",
+    "action": "Compare SN1 e SN2 e leia as respectivas leis de velocidade.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_256",
+    "action": "Compare Benzeno e Ânion ciclopentadienila, observando conjugação e elétrons pi.",
+    "states": [
+      {
+        "a": "0",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_257",
+    "action": "Compare 0°, 180° e 360° no controle de diedro, na visão de energia.",
+    "states": [
+      {
+        "angle": 0,
+        "view": "0"
+      },
+      {
+        "angle": 180,
+        "view": "0"
+      },
+      {
+        "angle": 360,
+        "view": "0"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_258",
+    "action": "Compare Aldeído + redução e Cetona + redução nos seletores.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_259",
+    "action": "Compare Etanol com Propanona nos seletores; depois compare Ácido etanoico com Etanoato de etila.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_260",
+    "action": "Compare Protocélula hipotética e Célula, depois Moléculas prebióticas.",
+    "states": [
+      {
+        "a": "1",
+        "b": "2"
+      },
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_261",
+    "action": "Compare Água e Proteínas; depois Íons e Ácidos nucleicos.",
+    "states": [
+      {
+        "a": "0",
+        "b": "4"
+      },
+      {
+        "a": "1",
+        "b": "5"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_262",
+    "action": "No modo difusão, use externo=8 e interno=2; compare permeabilidade 0 e 0,5.",
+    "states": [
+      {
+        "ext": 8,
+        "inside": 2,
+        "perm": 0,
+        "mode": "0"
+      },
+      {
+        "ext": 8,
+        "inside": 2,
+        "perm": 0.5,
+        "mode": "0"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_263",
+    "action": "Compare Ribossomo e Complexo de Golgi; depois Mitocôndria e Cloroplasto.",
+    "states": [
+      {
+        "a": "0",
+        "b": "2"
+      },
+      {
+        "a": "3",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_264",
+    "action": "Use n=3 e compare G2/metáfase, anáfase antes da citocinese e cada célula filha.",
+    "states": [
+      {
+        "n": 3,
+        "phase": "1"
+      },
+      {
+        "n": 3,
+        "phase": "2"
+      },
+      {
+        "n": 3,
+        "phase": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_265",
+    "action": "Fixe n=4 e compare após meiose I e após meiose II.",
+    "states": [
+      {
+        "n": 4,
+        "step": "1"
+      },
+      {
+        "n": 4,
+        "step": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_266",
+    "action": "Compare Fermentação lática e alcoólica com a mesma quantidade de glicoses. Depois selecione respiração de 30 ATP.",
+    "states": [
+      {
+        "glucose": 5,
+        "route": "0"
+      },
+      {
+        "glucose": 5,
+        "route": "1"
+      },
+      {
+        "glucose": 5,
+        "route": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_267",
+    "action": "Alterne Fotossíntese oxigênica e Quimioautotrofia nitrificante.",
+    "states": [
+      {
+        "mode": "0",
+        "n": 6
+      },
+      {
+        "mode": "1",
+        "n": 6
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_268",
+    "action": "Selecione Aa e aa no gene A e compare um gene com dois independentes.",
+    "states": [
+      {
+        "p": "0.5",
+        "q": "0",
+        "genes": "0"
+      },
+      {
+        "p": "0.5",
+        "q": "0",
+        "genes": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_269",
+    "action": "Compare um genitor AA confirmado com um portador Aa e depois substitua AA por um não afetado de Aa×Aa.",
+    "states": [
+      {
+        "parent": "2",
+        "partner": "0",
+        "n": 2
+      },
+      {
+        "parent": "1",
+        "partner": "0",
+        "n": 2
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_270",
+    "action": "Compare os três modelos com 160 descendentes esperados.",
+    "states": [
+      {
+        "mode": "0",
+        "n": 160
+      },
+      {
+        "mode": "1",
+        "n": 160
+      },
+      {
+        "mode": "2",
+        "n": 160
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_271",
+    "action": "Selecione IᴬIᴮ×ii e depois compare com Iᴬi×Iᴮi.",
+    "states": [
+      {
+        "cross": "1",
+        "n": 20
+      },
+      {
+        "cross": "0",
+        "n": 20
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_272",
+    "action": "Fixe recombinação em 20% e compare as duas fases com 1.000 descendentes.",
+    "states": [
+      {
+        "r": 20,
+        "phase": "0",
+        "n": 1000
+      },
+      {
+        "r": 20,
+        "phase": "1",
+        "n": 1000
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_273",
+    "action": "Compare ATG GAA TTT TGA e ATG GAG TTT TGA na etapa Tradução.",
+    "states": [
+      {
+        "seq": "0",
+        "stage": "2"
+      },
+      {
+        "seq": "1",
+        "stage": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_274",
+    "action": "Compare Referência, Sinônima e Missense no seletor de alteração.",
+    "states": [
+      {
+        "change": "0"
+      },
+      {
+        "change": "1"
+      },
+      {
+        "change": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_275",
+    "action": "Selecione Clonagem molecular no Sistema A e Clonagem por transferência nuclear em Comparar com; depois compare Transgenia com CRISPR–Cas (recorte).",
+    "states": [
+      {
+        "a": "1",
+        "b": "2"
+      },
+      {
+        "a": "3",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_276",
+    "action": "Compare Lamarck (recorte histórico) com Darwin–Wallace e depois substitua a segunda seleção por Síntese moderna.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_277",
+    "action": "Fixe Frequência inicial de A em 0,20 e Gerações em 10; compare Desvantagem de aa igual a 0,10 e 0,60. Depois repita com frequência inicial 0,80.",
+    "states": [
+      {
+        "p": 0.2,
+        "s": 0.1,
+        "g": 10
+      },
+      {
+        "p": 0.2,
+        "s": 0.6,
+        "g": 10
+      },
+      {
+        "p": 0.8,
+        "s": 0.1,
+        "g": 10
+      },
+      {
+        "p": 0.8,
+        "s": 0.6,
+        "g": 10
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_278",
+    "action": "Compare Inviabilidade híbrida com Esterilidade híbrida; depois compare Geográfica com Comportamental.",
+    "states": [
+      {
+        "a": "3",
+        "b": "4"
+      },
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_279",
+    "action": "Fixe Frequência do alelo A em 0,70 e compare Indivíduos igual a 500 e 1000; depois varie apenas p para 0,30.",
+    "states": [
+      {
+        "p": 0.7,
+        "n": 500
+      },
+      {
+        "p": 0.7,
+        "n": 1000
+      },
+      {
+        "p": 0.3,
+        "n": 1000
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_280",
+    "action": "Compare Homologia com Sequências moleculares; depois compare Registro fóssil com Evolução humana.",
+    "states": [
+      {
+        "a": "1",
+        "b": "2"
+      },
+      {
+        "a": "0",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_281",
+    "action": "Compare População de peixes com Comunidade do lago e depois com Organismo individual.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "0",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_282",
+    "action": "Fixe Energia nos produtores em 10000 kJ e Nível consumidor em 3; compare Eficiência por transferência de 10% e 20%.",
+    "states": [
+      {
+        "e": 10000,
+        "eta": 10,
+        "n": 3
+      },
+      {
+        "e": 10000,
+        "eta": 20,
+        "n": 3
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_283",
+    "action": "Compare Nitrificação com Desnitrificação; depois compare Fixação de carbono com Respiração.",
+    "states": [
+      {
+        "a": "3",
+        "b": "4"
+      },
+      {
+        "a": "0",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_284",
+    "action": "Compare Predação com Parasitismo; depois compare Mutualismo com Comensalismo.",
+    "states": [
+      {
+        "a": "2",
+        "b": "3"
+      },
+      {
+        "a": "0",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_285",
+    "action": "Compare Sucessão primária com Sucessão secundária; depois compare Caatinga com Amazônia.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "3",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_286",
+    "action": "Fixe População inicial em 100 e compare Exponencial e Logístico em Tempo 0, 5 e 10; repita com população inicial 500.",
+    "states": [
+      {
+        "n": 100,
+        "t": 0,
+        "mode": "0"
+      },
+      {
+        "n": 100,
+        "t": 0,
+        "mode": "1"
+      },
+      {
+        "n": 100,
+        "t": 5,
+        "mode": "0"
+      },
+      {
+        "n": 100,
+        "t": 5,
+        "mode": "1"
+      },
+      {
+        "n": 100,
+        "t": 10,
+        "mode": "0"
+      },
+      {
+        "n": 100,
+        "t": 10,
+        "mode": "1"
+      },
+      {
+        "n": 500,
+        "t": 0,
+        "mode": "0"
+      },
+      {
+        "n": 500,
+        "t": 0,
+        "mode": "1"
+      },
+      {
+        "n": 500,
+        "t": 5,
+        "mode": "0"
+      },
+      {
+        "n": 500,
+        "t": 5,
+        "mode": "1"
+      },
+      {
+        "n": 500,
+        "t": 10,
+        "mode": "0"
+      },
+      {
+        "n": 500,
+        "t": 10,
+        "mode": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_287",
+    "action": "Compare A=B=C=D=25 com A=B=C=D=50; depois ajuste A=97 e B=C=D=1.",
+    "states": [
+      {
+        "a": 25,
+        "b": 25,
+        "c": 25,
+        "d": 25
+      },
+      {
+        "a": 50,
+        "b": 50,
+        "c": 50,
+        "d": 50
+      },
+      {
+        "a": 97,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_288",
+    "action": "Compare Ave com Mamífero; depois mantenha Ave e selecione Anfíbio em Comparar com.",
+    "states": [
+      {
+        "a": "2",
+        "b": "3"
+      },
+      {
+        "a": "2",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_289",
+    "action": "Compare Vírus influenza com Coronavírus; depois compare Bacteriófago DNA com Retrovírus.",
+    "states": [
+      {
+        "a": "1",
+        "b": "3"
+      },
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_290",
+    "action": "Compare Cianobactéria com Levedura; depois compare Bactéria comum com Arqueia metanogênica.",
+    "states": [
+      {
+        "a": "2",
+        "b": "3"
+      },
+      {
+        "a": "0",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_291",
+    "action": "Compare Ameba livre com Paramécio; depois compare Euglena com Plasmodium.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_292",
+    "action": "Compare Levedura com Bolor filamentoso; depois compare Cogumelo com Fungo micorrízico.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_293",
+    "action": "Compare Samambaia com Musgo; depois compare Samambaia com Licófita.",
+    "states": [
+      {
+        "a": "2",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_294",
+    "action": "Compare Pinheiro com Feijoeiro; depois compare Cica com Milho.",
+    "states": [
+      {
+        "a": "0",
+        "b": "2"
+      },
+      {
+        "a": "1",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_295",
+    "action": "Compare Esponja com Hidra; depois compare Planária com Tênia.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_296",
+    "action": "Compare Nematódeo com Minhoca; depois compare Caracol com Polvo.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_297",
+    "action": "Compare Aranha com Caranguejo decápode; depois compare Lacraia (quilópode) com Piolho-de-cobra.",
+    "states": [
+      {
+        "a": "1",
+        "b": "2"
+      },
+      {
+        "a": "3",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_298",
+    "action": "Compare Estrela-do-mar com Anfioxo; depois compare Ascídia com Vertebrado.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_299",
+    "action": "Compare Amido com Celulose; depois compare Proteína com Triacilglicerol.",
+    "states": [
+      {
+        "a": "0",
+        "b": "3"
+      },
+      {
+        "a": "1",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_300",
+    "action": "Fixe Espaço morto em 0,15 L. Compare Frequência 20 e Volume corrente 0,30 L com Frequência 10 e Volume corrente 0,60 L.",
+    "states": [
+      {
+        "f": 20,
+        "vt": 0.3,
+        "vd": 0.15
+      },
+      {
+        "f": 10,
+        "vt": 0.6,
+        "vd": 0.15
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_301",
+    "action": "Fixe Frequência cardíaca em 80 bat/min e Volume sistólico em 75 mL/bat; compare Conteúdo de O₂ no sangue de 150 e 200 mL O₂/L.",
+    "states": [
+      {
+        "fc": 80,
+        "vs": 75,
+        "o": 150
+      },
+      {
+        "fc": 80,
+        "vs": 75,
+        "o": 200
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_302",
+    "action": "Fixe Taxa de filtração ilustrativa em 120 mL/min e compare Água reabsorvida de 99% e 99,5%.",
+    "states": [
+      {
+        "gfr": 120,
+        "reabs": 99
+      },
+      {
+        "gfr": 120,
+        "reabs": 99.5
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_303",
+    "action": "Fixe Despolarização excitadora total em 20 mV e compare Efeito hiperpolarizante total de 0, 5 e 10 mV.",
+    "states": [
+      {
+        "ex": 20,
+        "inh": 0
+      },
+      {
+        "ex": 20,
+        "inh": 5
+      },
+      {
+        "ex": 20,
+        "inh": 10
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_304",
+    "action": "Compare Eixo tireoidiano com Ocitocina no parto; depois compare Insulina com Glucagon.",
+    "states": [
+      {
+        "a": "2",
+        "b": "4"
+      },
+      {
+        "a": "0",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_305",
+    "action": "Compare Soro/imunoglobulina com Resposta adaptativa; depois compare Imunidade inata com Vacinação (princípio).",
+    "states": [
+      {
+        "a": "3",
+        "b": "1"
+      },
+      {
+        "a": "0",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_306",
+    "action": "Fixe Força da carga em 20 N e Braço muscular em 5 cm; compare Braço da carga em 15 e 30 cm.",
+    "states": [
+      {
+        "load": 20,
+        "dc": 15,
+        "dm": 5
+      },
+      {
+        "load": 20,
+        "dc": 30,
+        "dm": 5
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_307",
+    "action": "Compare Preservativo com Métodos hormonais; depois compare DIU de cobre com Esterilização tubária/vasectomia.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_308",
+    "action": "Compare Clivagem com Gastrulação; depois compare Âmnio com Placenta humana.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_309",
+    "action": "Compare Músculo esquelético com Músculo cardíaco; depois compare Conjuntivo com Epitélio.",
+    "states": [
+      {
+        "a": "2",
+        "b": "3"
+      },
+      {
+        "a": "1",
+        "b": "0"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_310",
+    "action": "Compare Meristema com Xilema; depois compare Floema com Epiderme.",
+    "states": [
+      {
+        "a": "0",
+        "b": "3"
+      },
+      {
+        "a": "4",
+        "b": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_311",
+    "action": "Fixe Potencial do solo em −0,2 MPa, Potencial da folha em −1,0 MPa e Abertura estomática relativa em 0,8; alterne o Sinal de ABA entre baixo e alto.",
+    "states": [
+      {
+        "soil": -0.2,
+        "leaf": -1,
+        "open": 0.8,
+        "aba": "0"
+      },
+      {
+        "soil": -0.2,
+        "leaf": -1,
+        "open": 0.8,
+        "aba": "1"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_312",
+    "action": "Compare Estigma e pólen com Oosfera; depois compare Óvulo com Ovário.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "3",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_313",
+    "action": "Compare Dengue com Influenza; depois compare Cólera com Tuberculose.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "3",
+        "b": "2"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_314",
+    "action": "Compare Malária com Doença de Chagas; depois selecione Teníase / cisticercose e compare com Ascaridíase.",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "4",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_315",
+    "action": "Fixe Exposições potenciais na escala em 1000, Redução na origem em 40% e Redução entre exposições restantes em 25%; depois varie apenas a segunda redução.",
+    "states": [
+      {
+        "n": 1000,
+        "s": 40,
+        "w": 25
+      },
+      {
+        "n": 1000,
+        "s": 40,
+        "w": 50
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_316",
+    "action": "Fixe Vmax em 10 µmol/min e Inibidor em 0 mM; compare Substrato em 2, 4 e 20 mM. Depois ajuste Inibidor para 1 mM e repita.",
+    "states": [
+      {
+        "s": 2,
+        "v": 10,
+        "i": 0
+      },
+      {
+        "s": 4,
+        "v": 10,
+        "i": 0
+      },
+      {
+        "s": 20,
+        "v": 10,
+        "i": 0
+      },
+      {
+        "s": 2,
+        "v": 10,
+        "i": 1
+      },
+      {
+        "s": 4,
+        "v": 10,
+        "i": 1
+      },
+      {
+        "s": 20,
+        "v": 10,
+        "i": 1
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_317",
+    "action": "Compare Ativador transcricional com microRNA; depois compare Metilação de promotor com Mutação regulatória.",
+    "states": [
+      {
+        "a": "0",
+        "b": "3"
+      },
+      {
+        "a": "1",
+        "b": "4"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_318",
+    "action": "Fixe Frequência inicial de A em 0,20, Fração de migrantes em 0,25 e Coeficiente F em 0,20; varie apenas Diferença observada entre sequências de 0,10 a 0,30.",
+    "states": [
+      {
+        "p": 0.2,
+        "m": 0.25,
+        "f": 0.2,
+        "d": 0.1
+      },
+      {
+        "p": 0.2,
+        "m": 0.25,
+        "f": 0.2,
+        "d": 0.3
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_319",
+    "action": "Compare Peixe ósseo dulcícola com Peixe ósseo marinho; depois compare Ave terrestre com Mamífero desértico (exemplo).",
+    "states": [
+      {
+        "a": "0",
+        "b": "1"
+      },
+      {
+        "a": "2",
+        "b": "3"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_320",
+    "action": "Fixe Despolarização do estímulo em 20 mV e Liberação sináptica em Permitida; percorra Tempo após início entre 0 e 8 ms. Depois compare estímulos de 20 e 30 mV no mesmo instante.",
+    "states": [
+      {
+        "stim": 20,
+        "t": 0,
+        "syn": "0"
+      },
+      {
+        "stim": 20,
+        "t": 1.5,
+        "syn": "0"
+      },
+      {
+        "stim": 20,
+        "t": 3,
+        "syn": "0"
+      },
+      {
+        "stim": 20,
+        "t": 8,
+        "syn": "0"
+      },
+      {
+        "stim": 30,
+        "t": 1.5,
+        "syn": "0"
+      }
+    ],
+    "controlsAndRangesChecked": true
+  },
+  {
+    "topicId": "t_321",
+    "action": "Fixe Efeito de espécie 1 em 2 (β) em 1,5 e compare Efeito de espécie 2 em 1 (α) igual a 0 e 1,5 em Tempo 10 e 30.",
+    "states": [
+      {
+        "alpha": 0,
+        "beta": 1.5,
+        "t": 10
+      },
+      {
+        "alpha": 0,
+        "beta": 1.5,
+        "t": 30
+      },
+      {
+        "alpha": 1.5,
+        "beta": 1.5,
+        "t": 10
+      },
+      {
+        "alpha": 1.5,
+        "beta": 1.5,
+        "t": 30
+      }
+    ],
+    "controlsAndRangesChecked": true
+  }
+]

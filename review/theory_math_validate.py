@@ -1,0 +1,71 @@
+"""Independent algebraic and boundary checks for newly authored theory."""
+from pathlib import Path
+from fractions import Fraction
+import json, hashlib, math, re
+import sympy as s
+ROOT=Path(__file__).resolve().parents[1]
+data=json.loads((ROOT/'src/theory_math.json').read_text())
+byid={r['topicId']:r for r in data}
+prior={r['topicId']:r for r in json.loads((ROOT/'src/content_math.json').read_text())}
+checks=[]
+def check(name,ok,evidence):
+    assert bool(ok),(name,evidence)
+    checks.append({'name':name,'passed':True,'evidence':evidence})
+x,y,a,b,c,h,p,q,r=s.symbols('x y a b c h p q r',real=True)
+n,k=s.symbols('n k',integer=True,positive=True)
+check('canonical_coverage',len(byid)==121 and set(byid)=={f't_{i}' for i in range(1,122)},'121 IDs matemáticos canônicos, sem duplicação.')
+check('standalone_sections',all(len(row['sections'])==3 and sum(len(p.split()) for sec in row['sections'] for p in sec['paragraphs'])>=180 for row in data),'Cada aula tem três seções e ao menos 180 palavras no conjunto.')
+check('section_minima',all(len(p.split())>=35 for row in data for sec in row['sections'] for p in sec['paragraphs']),'Cada parágrafo/seção supera 35 palavras.')
+check('worked_example_integrity',all(row['workedExample']['statement']==prior[row['topicId']]['questions'][1]['stem'] and row['workedExample']['steps']==prior[row['topicId']]['questions'][1]['steps'] for row in data),'Enunciados e passos dos 121 exemplos preservados dos exercícios autorais validados.')
+check('no_duplicate_sections',len({p for row in data for sec in row['sections'] for p in sec['paragraphs']})==363,'363 parágrafos de seções distintos, sem template textual repetido.')
+check('decimal_decomposition',4*10000+5*1000+3*100+7==45307,'45.307 = 4×10.000+5×1.000+3×100+0×10+7.')
+check('coprime_criterion_boundary',12%2==0 and 12%4==0 and 12%8!=0,'Ser divisível por 2 e 4 não garante divisibilidade por 8.')
+check('gcd_lcm_identity',all(math.gcd(i,j)*math.lcm(i,j)==i*j for i in range(1,30) for j in range(1,30)),'841 pares positivos conferidos.')
+check('fraction_sum',all(Fraction(i,j)+Fraction(k,l)==Fraction(i*l+k*j,j*l) for i,j,k,l in [(3,7,2,5),(-2,3,7,4),(1,-2,5,6)]),'Soma de frações conferida em casos com sinais e denominadores distintos.')
+check('root_principal',s.simplify(s.sqrt(x*x)-s.Abs(x))==0,'√(x²)=|x| para x real.')
+check('successive_percentages',Fraction(6,5)*Fraction(4,5)==Fraction(24,25),'Aumento de 20% seguido de desconto de 20% produz 96% do original.')
+check('linear_example',4*5-7==13,'4x−7=13 tem x=5.')
+check('notable_products',s.expand((a+b)**2-(a*a+2*a*b+b*b))==0 and s.expand((a-b)*(a+b)-(a*a-b*b))==0,'Quadrado da soma e diferença de quadrados conferidos simbolicamente.')
+check('quadratic_completion',s.simplify((a*x*x+b*x+c)-(a*(x+b/(2*a))**2-(b*b-4*a*c)/(4*a)))==0,'Completamento de quadrado válido para a≠0, condição explícita no texto.')
+check('modulus_counterexample',abs(2-2)!=abs(2)+abs(-2),'Módulo de soma não distribui como soma dos módulos.')
+check('right_triangle_relations',Fraction(3**2,5)+Fraction(4**2,5)==5 and Fraction(3*4,5)**2==Fraction(9,5)*Fraction(16,5),'Triângulo 3–4–5: projeções 9/5 e 16/5, altura 12/5.')
+check('affine_slope',s.simplify(((a*(x+h)+b)-(a*x+b))/h-a)==0,'Taxa média da função afim é a para h≠0.')
+check('composition_noncommutative',2*(3+1)!=(2*3)+1,'f(x)=2x e g(x)=x+1: f(g(3))=8 e g(f(3))=7.')
+check('decreasing_log_inequality',math.log(0.125,0.5)>2 and math.log(0.5,0.5)<2,'log base 1/2 de x > 2 corresponde a 0<x<1/4.')
+check('arithmetic_sum',all(sum(3+2*j for j in range(m))==m*(3+(3+2*(m-1)))/2 for m in range(1,100)),'99 somas finitas de PA conferidas.')
+check('geometric_sum',all(sum(Fraction(2)*Fraction(-1,3)**j for j in range(m))==Fraction(2)*(1-Fraction(-1,3)**m)/(1-Fraction(-1,3)) for m in range(1,30)),'PG de razão negativa −1/3 conferida em 29 somas parciais.')
+check('trig_addition',s.trigsimp(s.cos(a+b)-(s.cos(a)*s.cos(b)-s.sin(a)*s.sin(b)))==0,'Fórmula de adição de cosseno verificada simbolicamente.')
+check('sum_product_identity',s.trigsimp(s.expand_trig(2*s.sin((a+b)/2)*s.cos((a-b)/2))-(s.sin(a)+s.sin(b)))==0,'Transformação da soma de senos em produto.')
+check('law_cosines_pythagoras',s.simplify(b*b+c*c-2*b*c*s.cos(s.pi/2)-(b*b+c*c))==0,'Lei dos cossenos recupera Pitágoras no ângulo reto.')
+check('matrix_multiplication_order',s.Matrix([[1,1],[0,1]])*s.Matrix([[1,0],[1,1]])!=s.Matrix([[1,0],[1,1]])*s.Matrix([[1,1],[0,1]]),'Exemplo de AB≠BA.')
+check('determinant_triangular',s.Matrix([[2,3,1],[0,-3,2],[0,0,5]]).det()==-30,'Determinante triangular é produto 2×(−3)×5.')
+check('singular_compatibility',s.linsolve([x+y-3,2*x+2*y-6],(x,y))!=s.EmptySet and s.linsolve([x+y-3,2*x+2*y-7],(x,y))==s.EmptySet,'Mesmo determinante nulo pode dar infinitas soluções ou nenhuma.')
+check('binomial_normalization',all(sum(Fraction(math.comb(8,j))*Fraction(1,3)**j*Fraction(2,3)**(8-j) for j in range(9))==1 for _ in [0]),'Distribuição binomial n=8,p=1/3 soma exatamente 1.')
+check('pyramid_frustum_example',4*(36+9+math.sqrt(36*9))/3==84,'Tronco com bases 36,9 e altura 4 tem volume 84.')
+check('sphere_inscribed_cube',s.simplify(4*s.pi*s.sqrt(3)**3/3-4*s.pi*s.sqrt(3))==0,'Cubo de aresta 2: R=√3 e volume esférico 4π√3.')
+vals=[Fraction(1),Fraction(2),Fraction(5),Fraction(8)];mu=sum(vals)/len(vals);v=sum((z-mu)**2 for z in vals)/len(vals)
+shift=[z+7 for z in vals];ms=sum(shift)/len(shift);scale=[-3*z for z in vals];mc=sum(scale)/len(scale)
+check('variance_translation_scaling',sum((z-ms)**2 for z in shift)/len(shift)==v and sum((z-mc)**2 for z in scale)/len(scale)==9*v,'Translação preserva variância; escala −3 multiplica por 9.')
+check('polynomial_remainder',s.rem(x**3+5*x-6,x-2,x)==12,'Resto de P por x−2 é P(2)=12, recalculado independentemente.')
+check('complex_conjugate',s.expand((a+s.I*b)*(a-s.I*b))==a*a+b*b,'z·conjugado(z)=a²+b².')
+check('lagrange_interpolation',s.interpolate([(0,1),(1,3),(2,7)],x)==x*x+x+1,'Interpolação dos três pontos reproduz x²+x+1.')
+check('parabola_focus_directrix',s.expand((x*x+(y-p)**2)-(y+p)**2)==x*x-4*p*y,'Igualdade das distâncias gera x²=4py.')
+check('rotation_preserves_norm',s.trigsimp((x*s.cos(a)-y*s.sin(a))**2+(x*s.sin(a)+y*s.cos(a))**2-x*x-y*y)==0,'Rotação ortogonal preserva x²+y².')
+check('diophantine_family',s.expand(3*(2+5*x)+5*(-1-3*x))==1,'Família x=2+5t, y=−1−3t satisfaz 3x+5y=1.')
+check('fermat_modular',all(pow(aa,pp-1,pp)==1 for pp in [2,3,5,7,11,13] for aa in range(1,30) if aa%pp!=0),'Fermat conferido em bases e primos pequenos com hipótese respeitada.')
+check('euler_coprime_boundary',pow(2,int(s.totient(8)),8)!=1,'Base 2 e módulo 8 violam coprimalidade, mostrando por que a hipótese importa.')
+check('cauchy_schwarz_slack',s.expand((a*a+b*b)*(c*c+x*x)-(a*c+b*x)**2-(a*x-b*c)**2)==0,'Em dimensão 2, a folga de Cauchy-Schwarz é um quadrado.')
+check('nonadditive_counterexample',3**2-1**2-2**2==4,'f(t)=t² fornece defeito aditivo 4 em 1 e 2.')
+check('telescoping',all(sum(Fraction(1,j*(j+1)) for j in range(1,m+1))==1-Fraction(1,m+1) for m in range(1,50)),'49 somas telescópicas verificadas exatamente.')
+m,nn,yy=s.symbols('m n y',real=True);bb=(m+nn-x)**2+yy**2;cc=x*x+yy**2;dd=(x-m)**2+yy**2
+check('stewart_identity',s.expand(bb*m+cc*nn-(m+nn)*(dd+m*nn))==0,'Coordenadas B=(0,0),C=(m+n,0),D=(m,0),A=(x,y) verificam Stewart.')
+check('menelaus_signed_convention',Fraction(1)*Fraction(3)*Fraction(-3,9)==-1,'Exemplo colinear em triângulo com uma interseção externa produz produto orientado −1.')
+check('eigenvector_diagonalization_boundary',len(s.Matrix([[1,1],[0,1]]).eigenvects()[0][2])==1,'Matriz com autovalor duplo 1 pode ter apenas uma direção própria independente.')
+check('limit_removable',s.limit((x*x-4)/(x-2),x,2)==4,'Limite em 2 é 4, independente da falta de valor do quociente no ponto.')
+check('derivative_integral_examples',s.diff(x*x,x)==2*x and s.integrate(x*x,(x,0,3))==9,'Derivada de x² e integral de 0 a 3 conferidas simbolicamente.')
+baseline=json.loads((ROOT/'review/baseline_before_theory.json').read_text())
+unchanged={name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==sha for name,sha in baseline['files'].items() if name in ['src/content_math.json','src/topics.json','Banco_Questoes_Exatas.json','src/platform_observatorio_original.html']}
+check('baseline_preserved',all(unchanged.values()),unchanged)
+report={'status':'passed','theoryRecords':121,'checks':len(checks),'results':checks,'contentSha256':hashlib.sha256((ROOT/'src/theory_math.json').read_bytes()).hexdigest(),'scope':'Verificações estruturais, exemplos preservados e identidades/condições matemáticas de maior risco. Não equivale à revisão docente integral nem teste com alunos.'}
+(ROOT/'review/theory_math_validation.json').write_text(newline='\n',data=json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps({'status':'passed','checks':len(checks),'theoryRecords':121,'contentSha256':report['contentSha256']},ensure_ascii=False,indent=2))

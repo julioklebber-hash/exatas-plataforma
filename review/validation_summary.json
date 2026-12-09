@@ -1,0 +1,3782 @@
+{
+  "build_manifest": {
+    "source": "platform_observatorio_original.html",
+    "source_sha256": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380",
+    "output": "Exatas_Labs_Questoes_Integradas.html",
+    "sha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+    "bytes": 6692066,
+    "version": 1,
+    "topics": 321,
+    "expandedTopics": 321,
+    "questions": 1047,
+    "choice": 1023,
+    "numeric": 24,
+    "questionsWithContext": 54,
+    "bySubject": {
+      "Matemática": 383,
+      "Física": 299,
+      "Química": 179,
+      "Biologia": 186
+    },
+    "draft": false,
+    "warnings": [],
+    "theory": {
+      "topics": 321,
+      "sections": 963,
+      "chunks": 2247,
+      "corpusHash": "0c3347bf40d12a4c2cff6769d74839692c9b4c9951789740c805490c48a8d0c7"
+    }
+  },
+  "question_core_validation": {
+    "environment": "Node.js VM, pure state/grading tests",
+    "questions": 1047,
+    "passed": 17,
+    "checks": [
+      "Every incorporated question validates; all 321 topics have a question",
+      "Decimal, fraction and scientific inputs are parsed without eval",
+      "Numeric grading applies declared absolute and relative tolerance",
+      "One canonical question creates only one curriculum credit across retries",
+      "Duplicate event keys and identical consecutive Lab checks are idempotent",
+      "Review intervals progress on different days and reset after an error or assisted attempt",
+      "Same-day successes do not inflate spacing; an identical Lab answer counts on a later day",
+      "Invalid answer or date does not create a record",
+      "Filters are accent-insensitive and respect canonical subject and topic",
+      "Adaptive queue prioritizes due reviews and balances available subjects",
+      "Malformed saved records are bounded and unknown IDs are removed",
+      "Custom import validates an entire batch before state mutation",
+      "The distributed editorial template is accepted by the application contract",
+      "Option identity preserves letter case in genotypes and chemical formulas",
+      "Impossible zero-attempt credits and inflated session scores are sanitized",
+      "Backup round-trip keeps answers, notes, imported questions, and an unfinished session",
+      "Migrating existing Lab ledger does not produce another first-answer credit"
+    ],
+    "errors": []
+  },
+  "application_validation": {
+    "test_environment": "Node.js VM and deterministic DOM. Actual generated scripts and event handlers; no browser layout claims.",
+    "draft": false,
+    "questions": 1047,
+    "passed": 21,
+    "checks": [
+      "The original 321-topic curriculum and all eleven areas remain available",
+      "Question submission is required and arrow keys select a named radio option",
+      "First wrong answer increments the topic once and creates a linked error record",
+      "Retry preserves first accuracy and updates the same error and Labs answer",
+      "Rascunho, favorite and flag survive leaving and reopening a question",
+      "The same canonical question answered in its Lab produces no extra topic credit",
+      "A legacy Lab and the central bank also share one first-answer credit",
+      "Search, subject and status filters work on the shared bank",
+      "A training retry changes learning history but preserves the session first response",
+      "An unfinished training resumes after navigating to the catalog",
+      "A completed training records its session result and clears the active session",
+      "Resuming a training restores its own answer even after a later individual revision",
+      "A valid editorial batch is previewed before it is added and duplicates are skipped",
+      "Invalid batch import rejects every item without mutating the question bank",
+      "All numeric workshop answers accept decimal commas and reject incomplete expressions",
+      "Legacy scenario context appears before answering in both the bank and its Lab",
+      "The actual backup export flushes pending Lab edits and includes the common question state",
+      "Import restores questions, custom bank, history and original curriculum together",
+      "Incomplete, duplicated or incompatible backup catalogs cannot replace valid progress",
+      "A backup that fails while rendering is rolled back before it can replace stored progress",
+      "Reloading the generated HTML preserves the complete saved question state"
+    ],
+    "console_errors": []
+  },
+  "study_route_core_validation": {
+    "status": "passed",
+    "environment": "Node.js VM; pure recommendation policy, without browser layout claims",
+    "checkedAtDay": "2026-12-07",
+    "passed": 21,
+    "total": 21,
+    "canonical": {
+      "topics": 321,
+      "questions": 1047,
+      "initialSuggestionIds": [
+        "t_1",
+        "t_122",
+        "t_207",
+        "t_260",
+        "t_2",
+        "t_123",
+        "t_208",
+        "t_261"
+      ],
+      "initialHistoryTopics": 0,
+      "subjectsCovered": 4
+    },
+    "decisions": [
+      "Only explicit preferences select a subject or goal. Config defaults and optional flags do not select a route.",
+      "A view computes suggestions without saving preferences, status, hours, answers or a chosen plan.",
+      "Due question reviews, unresolved mistakes and real study activity determine the reasons displayed.",
+      "A new subject waits behind lower levels without either marked mastery or sufficient current practice; a previously worked advanced subject can still be reviewed.",
+      "One subject per selection round prevents a large single-subject backlog from hiding all other disciplines.",
+      "At least three recent known answers can update reinforcement priority while preserving the first-answer totals.",
+      "At least three distinct current results at the configured target, with valid future reviews and no pending errors, release further exploration without changing mastery, hours or status. One repeatedly answered question does not qualify.",
+      "A catalog marked mastered produces explicitly optional maintenance; those statuses alone do not count as activity history."
+    ],
+    "checks": [
+      {
+        "name": "A fresh canonical catalog yields balanced suggestions without treating seeded statuses as study history",
+        "passed": true
+      },
+      {
+        "name": "Configuration defaults and computed optional flags never act as a student-selected goal",
+        "passed": true
+      },
+      {
+        "name": "Only explicit valid subject and goal preferences constrain the catalog",
+        "passed": true
+      },
+      {
+        "name": "A known overdue question is explained and linked before a new subject in the same discipline",
+        "passed": true
+      },
+      {
+        "name": "Due today, current errors and unfinished real study are distinct recommendation reasons",
+        "passed": true
+      },
+      {
+        "name": "A single-subject backlog does not hide the other available disciplines",
+        "passed": true
+      },
+      {
+        "name": "Unstarted advanced topics wait behind unfinished foundational levels",
+        "passed": true
+      },
+      {
+        "name": "A due review of an already worked advanced topic remains accessible while new advanced starts wait",
+        "passed": true
+      },
+      {
+        "name": "Completing the lower recorded levels makes the next level eligible without changing its status",
+        "passed": true
+      },
+      {
+        "name": "Recent successful corrections can remove reinforcement priority without rewriting initial accuracy",
+        "passed": true
+      },
+      {
+        "name": "Completing the available questions moves suggestions beyond the first studying topics without marking mastery",
+        "passed": true
+      },
+      {
+        "name": "Repeated success on only one distinct question does not release the next recommendation",
+        "passed": true
+      },
+      {
+        "name": "Sufficient practice across a lower level opens exploration of the next level, and overdue work regains priority",
+        "passed": true
+      },
+      {
+        "name": "Undated or future-dated successful records cannot silently open a higher level",
+        "passed": true
+      },
+      {
+        "name": "Low manual accuracy needs sufficient evidence, while an explicit unresolved error remains actionable",
+        "passed": true
+      },
+      {
+        "name": "Resolved errors and favorites or notes without attempts do not manufacture review or performance history",
+        "passed": true
+      },
+      {
+        "name": "Recorded topic review dates are supported without depending on computed topic fields",
+        "passed": true
+      },
+      {
+        "name": "Invalid dates never create calendar urgency or silently fall back to the execution clock",
+        "passed": true
+      },
+      {
+        "name": "A fully mastered catalog is labeled maintenance and never marked incomplete to create a plan",
+        "passed": true
+      },
+      {
+        "name": "Malformed, duplicate and out-of-curriculum records are bounded and empty input is handled",
+        "passed": true
+      },
+      {
+        "name": "Repeated computation and output edits cannot mutate a frozen learner state or canonical content",
+        "passed": true
+      }
+    ],
+    "errors": []
+  },
+  "activity_insights_validation": {
+    "status": "passed",
+    "environment": "Node.js VM; pure read-only activity summaries tested with the actual question core and incorporated bank.",
+    "passed": 14,
+    "checks": [
+      "Empty or invalid inputs produce no activity and never read an implicit current day",
+      "Notes, favorites, a view and a pending session are not attempts",
+      "A question is real activity with zero hours, deduplicated against its first-credit log",
+      "Retries do not inflate distinct questions; a later review counts on its own day",
+      "Actual time and different questions are grouped by topic and day without inventing time",
+      "The saved local day of the latest answer wins over a UTC midnight boundary",
+      "Legacy records without an actual timestamp do not fabricate a current-day streak",
+      "Legacy Lab first-credit IDs and migrated question records identify the same question",
+      "Team questions use their canonical subject, and unknown records do not become activity",
+      "Dated manual history is preserved, and repeated identified log entries are counted once",
+      "Invalid, negative, unknown-topic and future entries cannot create activity",
+      "Consecutive activity can end yesterday; gaps and calendar boundaries are respected",
+      "Recent activity is limited to four topic/day groups and follows known event times",
+      "Summarizing does not mutate any question, log, curriculum record or input order"
+    ],
+    "errors": [],
+    "limits": [
+      "Question history retains the latest 20 attempts per question; older review days without a retained event or study log are not reconstructed.",
+      "Dates in studyLog and latest lastDay are authoritative. Earlier question-history timestamps use the browser local day, as in the question core.",
+      "No browser layout assertions."
+    ]
+  },
+  "study_experience_validation": {
+    "test_environment": "Node.js VM and deterministic DOM, actual generated scripts and handlers; no browser-layout assertions.",
+    "draft": false,
+    "passed": 13,
+    "checks": [
+      "New learners have no preselected exam goal or seeded study status",
+      "The initial route is a balanced suggestion with no fixed stages or durations",
+      "Opening the route never writes a plan, hours, selections, or progress",
+      "A selected discipline is saved explicitly and limits the displayed suggestions",
+      "Goal options use the actual recommendation contract and clearing resets only route filters",
+      "A recommendation opens its real Lab and the bank remains reachable from the route",
+      "A wrong answer changes the recommendation using its real question and reason",
+      "Question-only study appears on the home page without fictitious hours",
+      "Simulados has an honest internal empty state with no dates or external-score form",
+      "Practice shortcuts in Simulados open the matching discipline in Questões",
+      "Existing goals, statuses, results and original dates survive compatible backup import",
+      "Route preferences and prior data survive reload while recommendations remain a view",
+      "Every visible area can be opened with the integrated scripts"
+    ],
+    "console_errors": []
+  },
+  "legacy_upgrade_validation": {
+    "environment": "Node.js VM with deterministic DOM, upgrading state produced by the unmodified source HTML",
+    "draft": false,
+    "migrated_questions": [
+      "lab_t_1_visual_0",
+      "lab_t_1_visual_1",
+      "lab_t_132_challenge",
+      "lab_t_260_challenge"
+    ],
+    "preserved_first_results": true,
+    "preserved_topic_totals": true,
+    "preserved_manual_hours_and_notes": true,
+    "console_errors": []
+  },
+  "expanded_labs_validation": {
+    "test_environment": "Node.js VM with deterministic DOM. All actual Lab handlers are exercised; no browser layout or assistive-technology assertions.",
+    "draft": false,
+    "labs_passed": 321,
+    "original_specialized_labs": 30,
+    "expanded_labs": 291,
+    "preserved_scientific_states": 2824,
+    "reachable_guided_missions": 873,
+    "changed_controls": 321,
+    "shared_questions_checked": 963,
+    "plots_checked": 245,
+    "errors": [],
+    "console_errors": []
+  },
+  "theory_content_validation": {
+    "status": "passed",
+    "topics": 321,
+    "bySubject": {
+      "Matemática": 121,
+      "Física": 85,
+      "Química": 53,
+      "Biologia": 62
+    },
+    "sections": 963,
+    "chunks": 2247,
+    "sectionWords": 68450,
+    "corpusHash": "0c3347bf40d12a4c2cff6769d74839692c9b4c9951789740c805490c48a8d0c7",
+    "topicChecks": [
+      {
+        "topicId": "t_1",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "c60e9e6c21dc147e17c25e2c6152b4b47f279ebdd028492352ecc43598ee9760"
+      },
+      {
+        "topicId": "t_2",
+        "subject": "Matemática",
+        "sectionWords": 196,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b41f5a776717d8d1cd8b72b4646fa76c343490bfde147c995fc7652ff5771249"
+      },
+      {
+        "topicId": "t_3",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "a5e9c165a360e36ce35ddaae5df5aad8cb1ec60cf768b399b357597e1216dc49"
+      },
+      {
+        "topicId": "t_4",
+        "subject": "Matemática",
+        "sectionWords": 190,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "c3fc7bcfbbaca1672f65a01e7dd5e4cfbdff2db9acf0be8ac4bb309eaea28926"
+      },
+      {
+        "topicId": "t_5",
+        "subject": "Matemática",
+        "sectionWords": 202,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2b29d499fa4477cd931b76e52353bf2bac67ab55b66e53027308902fe73a5504"
+      },
+      {
+        "topicId": "t_6",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "86c4282fa9a2cc1112a19df082c8ef07e1ac5e0625709cd2f0fbd28a38cf93aa"
+      },
+      {
+        "topicId": "t_7",
+        "subject": "Matemática",
+        "sectionWords": 192,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c5b7bcb864386c0c6e8494f12b0f6a988fed44215fa58d8ca714677e5c8305ac"
+      },
+      {
+        "topicId": "t_8",
+        "subject": "Matemática",
+        "sectionWords": 200,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "eaef2e94e0279f376003670ac7e32445dafd3b405840f290ef23a2d4e3aaa168"
+      },
+      {
+        "topicId": "t_9",
+        "subject": "Matemática",
+        "sectionWords": 198,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "78c3ab7b08b795dcfce2dad6317b0aa27ede25cce35c04ac63540db45507fa7e"
+      },
+      {
+        "topicId": "t_10",
+        "subject": "Matemática",
+        "sectionWords": 213,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "20d38f1c4ef5d892de9ac0dd53199d169c29d30c0377f6091ef65c1c4784c16f"
+      },
+      {
+        "topicId": "t_11",
+        "subject": "Matemática",
+        "sectionWords": 190,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "ea733c3bd1d1660154f779a96675cee2c5dce9ae2ee70ab956d1035b09e30a5f"
+      },
+      {
+        "topicId": "t_12",
+        "subject": "Matemática",
+        "sectionWords": 198,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8f59f227c5a518de84c0527a433f3fcef3250d4f15e95d2efbe211e238cf2224"
+      },
+      {
+        "topicId": "t_13",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "277365dddcc05d349c32f18905f0be7ce0d47bdf68401f11425bff971645809e"
+      },
+      {
+        "topicId": "t_14",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5aaff0506955370c56e35c77c607493d5dd0b2f29f5e7fa0b6492a6743b4c707"
+      },
+      {
+        "topicId": "t_15",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c6f706b52fd3129d72d21e52b57677cd45c6e4b4bec8f2a11bfc997966b20613"
+      },
+      {
+        "topicId": "t_16",
+        "subject": "Matemática",
+        "sectionWords": 192,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "79c78c71a151fa93daa3fb19d814c5cecdc72da96d91330b3fc5e6dad185497d"
+      },
+      {
+        "topicId": "t_17",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "23920cbaaaaa01baa9243140719124011f8bcb4f4228cc8bdbd4407080e463fa"
+      },
+      {
+        "topicId": "t_18",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "4b7417a4309216d47b448634aebe184ce9d2cfd769060db1aeb4b6c52c608934"
+      },
+      {
+        "topicId": "t_19",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "b0e5f13b722d2cc970a59927b2919ee86f810b42fb2a6b0803b208f12af08777"
+      },
+      {
+        "topicId": "t_20",
+        "subject": "Matemática",
+        "sectionWords": 187,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "7736eff2485b4e2363d8a596463c4551c221599cc50bcec32f333a9c494a17e9"
+      },
+      {
+        "topicId": "t_21",
+        "subject": "Matemática",
+        "sectionWords": 202,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "03530ef0df2e54ac9b3288f5a8b693ee0fb7a4e28c361555dd8c970e788af6c7"
+      },
+      {
+        "topicId": "t_22",
+        "subject": "Matemática",
+        "sectionWords": 207,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f9c4ff854eaae0c62e89440f667fed251b873a38026ac44e2ea7cea9cdc8d832"
+      },
+      {
+        "topicId": "t_23",
+        "subject": "Matemática",
+        "sectionWords": 196,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "14b98f5e1eeff9590efe50788c8df26b18612e695b93f8949515fa59fa62f0c1"
+      },
+      {
+        "topicId": "t_24",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "28f95c3f86a6fb39a5cc1216807ac60d3c4c8a7bb8c9eebe1872f4c53513b918"
+      },
+      {
+        "topicId": "t_25",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8e2742b3cc80783f4fc26c0a3c7581fe3e6b09b1eded2a4d6007e0cc136e624a"
+      },
+      {
+        "topicId": "t_26",
+        "subject": "Matemática",
+        "sectionWords": 196,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "dbdd84301e2971218c7e91081a90d8b5248112196d6710220a72532256312d5c"
+      },
+      {
+        "topicId": "t_27",
+        "subject": "Matemática",
+        "sectionWords": 200,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "1920796d1969e159d394c05aa2c809a2efb29e811a0712d1d3ed5f1017a99855"
+      },
+      {
+        "topicId": "t_28",
+        "subject": "Matemática",
+        "sectionWords": 193,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3fa34bfe28f491d06f167ac95895a58282af7d622f5570a4516190d596b2c88c"
+      },
+      {
+        "topicId": "t_29",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "96005de480d0c25203d9312d61158203f1a1cd5a5abe05c7b32f55b612b8a70e"
+      },
+      {
+        "topicId": "t_30",
+        "subject": "Matemática",
+        "sectionWords": 188,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5b05d64ee80c9b9db82cb7554eb003f01795c40389ec75647bb53d3aec936053"
+      },
+      {
+        "topicId": "t_31",
+        "subject": "Matemática",
+        "sectionWords": 193,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "ad977f451e901e59a3b3a9d3ff67847210a9090a08581b5b8f246551ce21600b"
+      },
+      {
+        "topicId": "t_32",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2a72049326b06d968d821e5f54a45be84233c292e151951571434d831b187229"
+      },
+      {
+        "topicId": "t_33",
+        "subject": "Matemática",
+        "sectionWords": 204,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8337a812f6486b9918905fc7cb83800fd780a9105a733bf60e0fbbdae7b2a782"
+      },
+      {
+        "topicId": "t_34",
+        "subject": "Matemática",
+        "sectionWords": 208,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "dbbe18c3a8c975b4c18fb6de53d5822da69c06fe0a4190fe70b84311b98ae6eb"
+      },
+      {
+        "topicId": "t_35",
+        "subject": "Matemática",
+        "sectionWords": 198,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "cc53b00777ae70c79cc96ff70c45881c8d336e220fe034f706951f6bb5afe6da"
+      },
+      {
+        "topicId": "t_36",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "74fe0cb7e6b6989c74f25d198834122a3b6ce27e1aaf01fa88629a5e4a707f42"
+      },
+      {
+        "topicId": "t_37",
+        "subject": "Matemática",
+        "sectionWords": 208,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "031db0c334d83abc788a208b6624e542b8aa12e72d0f954a5097d77c892ce3d7"
+      },
+      {
+        "topicId": "t_38",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "99e9e8390fa1b1e74a774de08eea2d4399d3c263d8f97aa00764cd0237a7fb6e"
+      },
+      {
+        "topicId": "t_39",
+        "subject": "Matemática",
+        "sectionWords": 203,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "fe04fb4bf8d981ae3fc5581af6bd8470fb23f0d0254d108b23c4065b8df40def"
+      },
+      {
+        "topicId": "t_40",
+        "subject": "Matemática",
+        "sectionWords": 192,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "72e0e4e943f15be35d534cd944ca08503c3e4880d6a8eff644ab759a71236bf0"
+      },
+      {
+        "topicId": "t_41",
+        "subject": "Matemática",
+        "sectionWords": 188,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b39eda508179e1fe3a45146189e130dbabe278eb3b333c9f773a402690210b6b"
+      },
+      {
+        "topicId": "t_42",
+        "subject": "Matemática",
+        "sectionWords": 186,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c38530c5797f518ec9fe5ffac2909784934110cba74796e4498aa9e64385da46"
+      },
+      {
+        "topicId": "t_43",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b86557f44bb7fd855f27ba88036725914ead635bd93803e567a511e270eac176"
+      },
+      {
+        "topicId": "t_44",
+        "subject": "Matemática",
+        "sectionWords": 193,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "de540d2a2e4cb3192eb974fbed13c74dfa874e9fd556a490910dba8b97e7c50a"
+      },
+      {
+        "topicId": "t_45",
+        "subject": "Matemática",
+        "sectionWords": 187,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "a4f13e2c26b9eed162106fe0c524e0f606bf8a1f6d163b4adc9c3331404bbfef"
+      },
+      {
+        "topicId": "t_46",
+        "subject": "Matemática",
+        "sectionWords": 194,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "18b161f1c1ba2e078961eb9a46beb41531e4a33f3ee68b1d824240626e1137b8"
+      },
+      {
+        "topicId": "t_47",
+        "subject": "Matemática",
+        "sectionWords": 199,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "5090a3ce5296ce58206c52d0962d6603e96444d08c4cc4685b3283f6a615484a"
+      },
+      {
+        "topicId": "t_48",
+        "subject": "Matemática",
+        "sectionWords": 188,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2c8b453fc66959ec43000c2884e0e3dde49e7210c617de988600f006ab8a208f"
+      },
+      {
+        "topicId": "t_49",
+        "subject": "Matemática",
+        "sectionWords": 188,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e3027495fc83d3c4ceb2c191576d4906d775597e4fdb3e132d1e78be766a19e6"
+      },
+      {
+        "topicId": "t_50",
+        "subject": "Matemática",
+        "sectionWords": 193,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "6146be5d49272b66b4973f19f5f8b743b03a67a94a7fd31b7ea19b0c0826445b"
+      },
+      {
+        "topicId": "t_51",
+        "subject": "Matemática",
+        "sectionWords": 192,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "cca18ef943380985cfa8d94a9f32813de10b171351d1352d8a4eb1e18882ff9a"
+      },
+      {
+        "topicId": "t_52",
+        "subject": "Matemática",
+        "sectionWords": 183,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "5ca1b9e6e4d4692feec931fe9b50f94d932803aed41213197fab86ad76958009"
+      },
+      {
+        "topicId": "t_53",
+        "subject": "Matemática",
+        "sectionWords": 194,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e486a49e70d6d3df7e8362e73c9130b61dbd822c1292dd33df27157a4e8957ca"
+      },
+      {
+        "topicId": "t_54",
+        "subject": "Matemática",
+        "sectionWords": 203,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "42ed2634f8b6ddb309f565c02e8a7295beabb816cfeba5f2918629ff63ccc111"
+      },
+      {
+        "topicId": "t_55",
+        "subject": "Matemática",
+        "sectionWords": 199,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "28b04f212d5e6e85ed1abbd7e256b72fb45eccc2515c6a7be54d20c090b43aa0"
+      },
+      {
+        "topicId": "t_56",
+        "subject": "Matemática",
+        "sectionWords": 202,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5642fc252a92cf5cc2c49cd7a92202e6b98eedb0f286d50b9ea3f5811b96fd67"
+      },
+      {
+        "topicId": "t_57",
+        "subject": "Matemática",
+        "sectionWords": 194,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "02d78d5102db7b25cd767c2066351bca4ccf06bae01b7fe4dce0de70a5467b94"
+      },
+      {
+        "topicId": "t_58",
+        "subject": "Matemática",
+        "sectionWords": 210,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "ce6ae71974b58ac38d3d6a3071a78684735e4b7786a536b26e1b54a885bb8f04"
+      },
+      {
+        "topicId": "t_59",
+        "subject": "Matemática",
+        "sectionWords": 203,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "d04ded19b7d9cb11bd253fdf0e4196c9effa7dd254cdd3ba5398f5a4fc0a9b26"
+      },
+      {
+        "topicId": "t_60",
+        "subject": "Matemática",
+        "sectionWords": 199,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "924bc39dfad2337c2e8e33525eb8c448f21a67d5004ca6d73ba3fd1d43e4909c"
+      },
+      {
+        "topicId": "t_61",
+        "subject": "Matemática",
+        "sectionWords": 196,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "78ed1bf0d946dee94bc3c24550c3adce2a354e2e40fa858073ef61164593ebcd"
+      },
+      {
+        "topicId": "t_62",
+        "subject": "Matemática",
+        "sectionWords": 187,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "308544e4717b62c50dfe3141fbd417c05ecd7b2ba33073da30f13e92f21b5222"
+      },
+      {
+        "topicId": "t_63",
+        "subject": "Matemática",
+        "sectionWords": 193,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "7e70238545fc1486bf1eb0f5399fe20f58815f5dccec42a6a56b33ffc805bcca"
+      },
+      {
+        "topicId": "t_64",
+        "subject": "Matemática",
+        "sectionWords": 196,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "18aae3282847d538dce842f07354d4d4a13ae145174bb1642ec5ca3c74e9f40e"
+      },
+      {
+        "topicId": "t_65",
+        "subject": "Matemática",
+        "sectionWords": 200,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "4eb5fbfa8534df4a11a9a99dec6f279f3e28418cae98eb4b2571083b61e1eaf7"
+      },
+      {
+        "topicId": "t_66",
+        "subject": "Matemática",
+        "sectionWords": 201,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e1daf70f23593ca1cfb25bec81c997afd6b788813b1ddc687d692f3cd087f96f"
+      },
+      {
+        "topicId": "t_67",
+        "subject": "Matemática",
+        "sectionWords": 202,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b5b063d22e1d79dea7e27cd62abe152132857806749fe88c99880e5ed5153fa1"
+      },
+      {
+        "topicId": "t_68",
+        "subject": "Matemática",
+        "sectionWords": 204,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "19577755217c6020ae632fd6932b0c589041ec63b854bd870175b40ec8a16b37"
+      },
+      {
+        "topicId": "t_69",
+        "subject": "Matemática",
+        "sectionWords": 198,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "d20f19a76746511cb0c747097084f951eb1ca4192815fbe36c13d45aff254851"
+      },
+      {
+        "topicId": "t_70",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "613ec759cb268a54240ee0d9b8f755fda22420eb0ce72f86669c5e1d4c7d5e8c"
+      },
+      {
+        "topicId": "t_71",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "7d3289c0fdd3b9fd584a88af76012fb7eb6cb40ea7f3317bf2d31b2b5c700104"
+      },
+      {
+        "topicId": "t_72",
+        "subject": "Matemática",
+        "sectionWords": 187,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "602df241dba317b40d7eaeec1ed0d2c2cac8616b8254beff0732268d1965f8de"
+      },
+      {
+        "topicId": "t_73",
+        "subject": "Matemática",
+        "sectionWords": 198,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "31a00c63ed48031bdd336464de57faba3ea5967c6d69d91abf33346b79c53e77"
+      },
+      {
+        "topicId": "t_74",
+        "subject": "Matemática",
+        "sectionWords": 180,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8cf777bd40a25db272cecf5f67e749e461ca217de7469b9e16b7875e37f27877"
+      },
+      {
+        "topicId": "t_75",
+        "subject": "Matemática",
+        "sectionWords": 207,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "caeaab1ed8fceabc7d3ee4d11f89330a6ab6ac66d95f5c4658d1400a08ee4fd2"
+      },
+      {
+        "topicId": "t_76",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "38887722433aab3c435d398c58395ff01feb12dde114094b73efc7ac3c29d05a"
+      },
+      {
+        "topicId": "t_77",
+        "subject": "Matemática",
+        "sectionWords": 203,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "a4f35b51f6f7c334032b6fe8c9c633cbcf5235883623a28098364508cfd243f5"
+      },
+      {
+        "topicId": "t_78",
+        "subject": "Matemática",
+        "sectionWords": 193,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3164b94289851d6bd73a0634dc37537e81fa9803f668ca9c89eb9777237dd59e"
+      },
+      {
+        "topicId": "t_79",
+        "subject": "Matemática",
+        "sectionWords": 201,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "2f000ae5448570ea3a1aaa78e8ddf402b71541665c1ea02dd5ea36f7ab057d2f"
+      },
+      {
+        "topicId": "t_80",
+        "subject": "Matemática",
+        "sectionWords": 190,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "028a611738ec614b236e2a530c429ffea4ba5d7cf30245f0f6892785bcdf5595"
+      },
+      {
+        "topicId": "t_81",
+        "subject": "Matemática",
+        "sectionWords": 188,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "1e5d9276eab1decaf9d532e9a5a0f5efeab59107fa8557644d5797c0414b8caf"
+      },
+      {
+        "topicId": "t_82",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "95e19dd745040ad616d796a226a31956d4aee8ef0bb3b4cef0355102d10ae7bb"
+      },
+      {
+        "topicId": "t_83",
+        "subject": "Matemática",
+        "sectionWords": 187,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "a4678c62386f2cc08d51ccb6870df45dce360afe5636e4a3d1be7311c60e45ca"
+      },
+      {
+        "topicId": "t_84",
+        "subject": "Matemática",
+        "sectionWords": 203,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c1014b4b25b4a3c9774e396ac59a3d751fc72842ef82fca969232bdeb2055989"
+      },
+      {
+        "topicId": "t_85",
+        "subject": "Matemática",
+        "sectionWords": 199,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "e467237cda2ec5216182a28c54b04dc6b5c0fd8778decc9826685ef0f5a7523f"
+      },
+      {
+        "topicId": "t_86",
+        "subject": "Matemática",
+        "sectionWords": 190,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2781b65f75b991f1f236216eccddf09314102a4adfc2b6aef7c60e594291baea"
+      },
+      {
+        "topicId": "t_87",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8dc324a0380f0cf864a3aafd591b84aa38c0d27bfe666035f191ad15dcd6c72f"
+      },
+      {
+        "topicId": "t_88",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "9d1876b1f189bec35bade2639757f3d45682f9fb52a2f6ca96d6d8fd74135bb8"
+      },
+      {
+        "topicId": "t_89",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "80fcc822f2f10379081fba79c6033e69f6e1900670f354d386ba8cca68cf9e14"
+      },
+      {
+        "topicId": "t_90",
+        "subject": "Matemática",
+        "sectionWords": 206,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "cca3ada5176654e0958fb89989567a94efefd9b1571f8eafef1de30843a1eace"
+      },
+      {
+        "topicId": "t_91",
+        "subject": "Matemática",
+        "sectionWords": 200,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "79b2a2803b201d42e76bd0b6db64cbfc46b54fa5c2e49bd622e743e71f142439"
+      },
+      {
+        "topicId": "t_92",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "08c152f381d5882a23cd8b08123dfd972586055fbb074ac2138f1b5149edc13a"
+      },
+      {
+        "topicId": "t_93",
+        "subject": "Matemática",
+        "sectionWords": 183,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "6d394206dda60534edaa7182094a360756aaee3fa094a52ef8128201dd868f02"
+      },
+      {
+        "topicId": "t_94",
+        "subject": "Matemática",
+        "sectionWords": 202,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5ac4a6e7742d8d5967ceee24748c56546087f0a3e78bd59848a9e1fc2c8dec5b"
+      },
+      {
+        "topicId": "t_95",
+        "subject": "Matemática",
+        "sectionWords": 191,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "2f9160e32433f0c07dd28f0ab09d9fccf980448a069a0c0032302886071c5c16"
+      },
+      {
+        "topicId": "t_96",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "26b6042e4ec7aaa75f2719245b72caa2623b5e5597ff30f28867ec256eaa16e2"
+      },
+      {
+        "topicId": "t_97",
+        "subject": "Matemática",
+        "sectionWords": 209,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "d8fc38189099bbf1a3e3fbd72b9e16c28bbd533f1ff154d62b28e38263f8bd35"
+      },
+      {
+        "topicId": "t_98",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e26481533c97de3883ebb8df20925776a4810d4e45ab58965c69d9221a11daec"
+      },
+      {
+        "topicId": "t_99",
+        "subject": "Matemática",
+        "sectionWords": 215,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "da4aa5e73cb35991d2181a7273d96223d8633dae995932a11405e41b6ae51986"
+      },
+      {
+        "topicId": "t_100",
+        "subject": "Matemática",
+        "sectionWords": 186,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "a283519546e39a84b6ed447b556443399d0872efb7fcdac1a10318fc0d8fbb5d"
+      },
+      {
+        "topicId": "t_101",
+        "subject": "Matemática",
+        "sectionWords": 199,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "333126b7f47ef02ff9ef5958ff5c783d4f4687d549ca879f07cab33a16ac3c75"
+      },
+      {
+        "topicId": "t_102",
+        "subject": "Matemática",
+        "sectionWords": 187,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e69d303de564e94c7175b8134b30410df8a0c9a5a9d896c62f2123d4b2e134e1"
+      },
+      {
+        "topicId": "t_103",
+        "subject": "Matemática",
+        "sectionWords": 189,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8d02b40d51129bfc0d6872e5947169ffb31031b835a7945d9b39071900089fff"
+      },
+      {
+        "topicId": "t_104",
+        "subject": "Matemática",
+        "sectionWords": 212,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "61ee908ffdd1607d91b7b945ca2806eb25ab9e01b2f5944eb531d0e65d1c8734"
+      },
+      {
+        "topicId": "t_105",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "9fc39201dcdf065b0138a5bad5d197f809e4207d7ca98d80eb373a14a2f7758a"
+      },
+      {
+        "topicId": "t_106",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "852544586054b9ccec27ef2080bb99d05f5c796b09294b5beb1f050f53a35ae0"
+      },
+      {
+        "topicId": "t_107",
+        "subject": "Matemática",
+        "sectionWords": 199,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "fd54d206904baff500947037ba47f56cdd5e52b5bc560666f4d3e5e0efa46d47"
+      },
+      {
+        "topicId": "t_108",
+        "subject": "Matemática",
+        "sectionWords": 192,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "c9f8fbda62bb72630c61cb795946abbc269d82e390b4c53c6d56b8c9e5faf1f9"
+      },
+      {
+        "topicId": "t_109",
+        "subject": "Matemática",
+        "sectionWords": 206,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3d80f8401fa1d6db394114722da163966d58332f1921bacd5b188905914b49d8"
+      },
+      {
+        "topicId": "t_110",
+        "subject": "Matemática",
+        "sectionWords": 207,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "fded95c77f0e12fd861cfd492a0651b05648f19386b842ff6f2f838bae6100d6"
+      },
+      {
+        "topicId": "t_111",
+        "subject": "Matemática",
+        "sectionWords": 198,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "d0a1f69149efef54bfc00645a479ff3376ff5290d50088e6242f4a7f78b34ab7"
+      },
+      {
+        "topicId": "t_112",
+        "subject": "Matemática",
+        "sectionWords": 194,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "91d0520a6773199684931f408db42b28d3fa7db7ee929a11f9c86ab12245ee96"
+      },
+      {
+        "topicId": "t_113",
+        "subject": "Matemática",
+        "sectionWords": 197,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "f79cda6d4a661abdaf30ff88bcdeaa239e00ef3cb0178ec7ae7cdda2f9a4831d"
+      },
+      {
+        "topicId": "t_114",
+        "subject": "Matemática",
+        "sectionWords": 208,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "fa07051df15be60fdc0da407ed6fc68918d8fa1ed59725a991f2342c340efff7"
+      },
+      {
+        "topicId": "t_115",
+        "subject": "Matemática",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8d6eb37458a0db8656aa6b402a00f664df53780b65a3941c8414949e37b7c969"
+      },
+      {
+        "topicId": "t_116",
+        "subject": "Matemática",
+        "sectionWords": 190,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b7d7e59a789a7556bc6ed6ab27c27f8e46e16d05512c85e4a10c052a55adf8da"
+      },
+      {
+        "topicId": "t_117",
+        "subject": "Matemática",
+        "sectionWords": 195,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "05d5aabce490e2c025ae6faea68ad4ac461c8e9042fc2525fbe88a166902e68b"
+      },
+      {
+        "topicId": "t_118",
+        "subject": "Matemática",
+        "sectionWords": 188,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5790c1509c5d2ded8f44f9f747de44c21c4b138cc5bab74fed345c923c4309b9"
+      },
+      {
+        "topicId": "t_119",
+        "subject": "Matemática",
+        "sectionWords": 186,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "478bfc50b48a23beb80e2a5359ee23d94ce6fd8acd9c0db6348acb33bc91dd3e"
+      },
+      {
+        "topicId": "t_120",
+        "subject": "Matemática",
+        "sectionWords": 202,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "92f5bb7a67bb6019746c1bb6a5af5deb321968c6476cc068fb23186a7b37fd35"
+      },
+      {
+        "topicId": "t_121",
+        "subject": "Matemática",
+        "sectionWords": 208,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "11bcbd656e81c567a727ec271661788ee165330c637376ff0ad81256fb599259"
+      },
+      {
+        "topicId": "t_122",
+        "subject": "Física",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 4,
+        "contentHash": "9a4885b63b71982ff534aef4356bd4cb9f06feb7926764efe596314105656278"
+      },
+      {
+        "topicId": "t_123",
+        "subject": "Física",
+        "sectionWords": 212,
+        "sections": 3,
+        "sources": 4,
+        "contentHash": "f62bf5584650162b8a516cd39698330299e3fa4767050379381aaf6f8eb3a389"
+      },
+      {
+        "topicId": "t_124",
+        "subject": "Física",
+        "sectionWords": 214,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "c2b447044b4bbf5ec58e4b037f85691ba1ad206acdb0b3a4a497485317a1aaa4"
+      },
+      {
+        "topicId": "t_125",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 4,
+        "contentHash": "4aea11d57e6458894f745f3afb68143488b541a295187812872b4edc24f2abe8"
+      },
+      {
+        "topicId": "t_126",
+        "subject": "Física",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "f867aaedd1319a81c670011d81c1fdf1f720820d9b90bf5d788f24f192ad0425"
+      },
+      {
+        "topicId": "t_127",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "0ca91c276b5ca018002dfbe71191da50a7c5f97a289de25575cd41f160ca6a6e"
+      },
+      {
+        "topicId": "t_128",
+        "subject": "Física",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "e512b2ee1b16401b17ad66bdf0f749d622b07104e0b1d93a806ab02b7964fbb9"
+      },
+      {
+        "topicId": "t_129",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "79208fb21c154b773238f317de97342a282e8924075a5d8fff3f392660d2b02e"
+      },
+      {
+        "topicId": "t_130",
+        "subject": "Física",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "740987f27ab6b591bdbca1d3ab19db0306015b6eb7a8082f668c3c3edd0fe1e0"
+      },
+      {
+        "topicId": "t_131",
+        "subject": "Física",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 4,
+        "contentHash": "0738947f8d8d521e013e1faf7a3e62bbd37225f77b238c17534480e17c41dcce"
+      },
+      {
+        "topicId": "t_132",
+        "subject": "Física",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "0c97b818a0217041b607213492cc8c0884a5fdbd3089ad0ed935a3e5f2ac1d68"
+      },
+      {
+        "topicId": "t_133",
+        "subject": "Física",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "7d6948e65bdd6b2d3284f20c849740f66192db4990b8cca2d4801503fbca61a1"
+      },
+      {
+        "topicId": "t_134",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "7de379953743e2e6424cf3fd1bac673a51ca69e55bf93fdb31a5814c608f3788"
+      },
+      {
+        "topicId": "t_135",
+        "subject": "Física",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "412cada2cb1efa2d97477e36531e8c4619d4b45738cd79beb7fcc698a87d041c"
+      },
+      {
+        "topicId": "t_136",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "23be67f3b4672ffcc7d12e316a7054bc9bb9022ccc46520d42a214cb00718a9b"
+      },
+      {
+        "topicId": "t_137",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "3655818b9972b8e7267e0a89726e6fca3ec1f9800f32c52ec7ef625baf806abe"
+      },
+      {
+        "topicId": "t_138",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "4e02a997cd9e554a63c0162cd72e56c246335908bcdf72af5736fd05fa56ac6c"
+      },
+      {
+        "topicId": "t_139",
+        "subject": "Física",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e557ddd0cee9a407d55e21e924f9c2e2f161dedf0dfc0d82fdaa1fc4d9af55e8"
+      },
+      {
+        "topicId": "t_140",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "ca552be4a90243b4727bd75703098d8b81b56465e85c896598d4fdc71dbe96c2"
+      },
+      {
+        "topicId": "t_141",
+        "subject": "Física",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "f3f621314ef57cc887ec1df928c9359ce12eb6d041c33076090c74aa71f3efcd"
+      },
+      {
+        "topicId": "t_142",
+        "subject": "Física",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "67770a01421b99ded94c93386ce4b737f43f232fd83bc7888d7280b602fc514e"
+      },
+      {
+        "topicId": "t_143",
+        "subject": "Física",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "38f13328f8713e6d1403051369da77a78cb0a020e20566eac37a515addb1f793"
+      },
+      {
+        "topicId": "t_144",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "44c5a825d014b01dc91a6aa80c193f2da5bfbd2d11f325cc1654e1090ccc5f79"
+      },
+      {
+        "topicId": "t_145",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "01543e0f4dd48f5e0043d3fac9f05bc8fa0a47beb517a297574beecf62b37dde"
+      },
+      {
+        "topicId": "t_146",
+        "subject": "Física",
+        "sectionWords": 230,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f717fc24da79f762f3c8ab023403899d6cdc429b61a8e01938b04749e486757b"
+      },
+      {
+        "topicId": "t_147",
+        "subject": "Física",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "98ea4496047e2787e41ab98a5eea676c2cde8f64ddc0422df72e1cb8d2f23121"
+      },
+      {
+        "topicId": "t_148",
+        "subject": "Física",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "542c50d78a921600da1742cdc285cff148eb7b011e76cbbace7459edef399bcb"
+      },
+      {
+        "topicId": "t_149",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e9d3465742d0d377c8ae3a05f1b327b7549e18c2384fd2810619c8c64fa64e8e"
+      },
+      {
+        "topicId": "t_150",
+        "subject": "Física",
+        "sectionWords": 229,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b3133a4535a46d7044972ba1185558d75992f44282b21d2ac71ab4ecd8afecfb"
+      },
+      {
+        "topicId": "t_151",
+        "subject": "Física",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "45528b872e6d53512c42a55a1eada68eca43f12d7f5483f8830455551291e37e"
+      },
+      {
+        "topicId": "t_152",
+        "subject": "Física",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "835b93bca30b02ae8d34bac2d41321e44953a94f44f449c4b52c7775a777b3d9"
+      },
+      {
+        "topicId": "t_153",
+        "subject": "Física",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "9086e4cc1d7cbfa3b339a600a0a2a420c218ae18d38ca853ceff4cef87389d4f"
+      },
+      {
+        "topicId": "t_154",
+        "subject": "Física",
+        "sectionWords": 218,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "f595a10aa0d38d18508c5e0c7b6cb5817eb49c13f9d392daac09aace20f75637"
+      },
+      {
+        "topicId": "t_155",
+        "subject": "Física",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "1e8658fb941ea2bafa21de2e0dacd6f416316ea312204e26730b7e070baaf4c2"
+      },
+      {
+        "topicId": "t_156",
+        "subject": "Física",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "33974e7be41ae9dd7b2b42faf7414ab7d069af4aa284868bbedefa4d10c8c4e9"
+      },
+      {
+        "topicId": "t_157",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e4892ec3d8189e0a4760cd7682f3f6abe79d86951732bcbaec68dd96c3a7fdac"
+      },
+      {
+        "topicId": "t_158",
+        "subject": "Física",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "0f84399f60b4caa34b78046cbafd60d3fa5bc6a2a4f09c4eb69c0c1705248196"
+      },
+      {
+        "topicId": "t_159",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "9e5cd72b3ff3599bd2c037fa7b0be74df785e6db88f6a174e77cb20ad00f683b"
+      },
+      {
+        "topicId": "t_160",
+        "subject": "Física",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "fbd27e016218dee38cbfb18eee3e41c384f2341c1a98379e4cf5689c73b0091e"
+      },
+      {
+        "topicId": "t_161",
+        "subject": "Física",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c09ca6d537bb1e566708873d1f667391ffc6a318b55fa7102e1256a39e44e56f"
+      },
+      {
+        "topicId": "t_162",
+        "subject": "Física",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "3a73d6498e6a93c18f7c337b542d7f928aa2d32b713250614dba3cb66c0fc486"
+      },
+      {
+        "topicId": "t_163",
+        "subject": "Física",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f0602d5cbe9da2a975fadc21c9aa0d928620111d5b60185f1e076951c43d262f"
+      },
+      {
+        "topicId": "t_164",
+        "subject": "Física",
+        "sectionWords": 213,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "35ea522bf8149eee42d6f801f03c70090c5cc4422bd60f0cb01c50a9afe6e2c6"
+      },
+      {
+        "topicId": "t_165",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "da8407cea476a79d954982fbba598bbfe91e9f5faa0735252e9ad17bb80556f2"
+      },
+      {
+        "topicId": "t_166",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "49fe727998532a9c3ad7f08bc88da1d722a2da0eae54bb8e8e8ed30e5b9469ba"
+      },
+      {
+        "topicId": "t_167",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "9744dfd25010764bf4d1b950ed89efff4bec49c76cefedc4e59b201d2c88adaf"
+      },
+      {
+        "topicId": "t_168",
+        "subject": "Física",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "ff3c29785dc430cd79c79e74b5df7687ac5d35a6980a392d26679f04ed95883c"
+      },
+      {
+        "topicId": "t_169",
+        "subject": "Física",
+        "sectionWords": 233,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "faddac0d77c1e6b68160cdee099f868cb564bf958c6c45892df2576eaa9f341a"
+      },
+      {
+        "topicId": "t_170",
+        "subject": "Física",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e8876c3e9d46adacd8195f799478d05eb23165c7b1cfe63e22e88b713ab5f3c8"
+      },
+      {
+        "topicId": "t_171",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "7c2337999dbf31eed6429e7c5cc044a3e171423b2c2c4d6f8d3f68e56200c992"
+      },
+      {
+        "topicId": "t_172",
+        "subject": "Física",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "21d842818fd7ce3b00d6a3dd0e99fd0372cfdbfef1256f04214d8d6d10580c24"
+      },
+      {
+        "topicId": "t_173",
+        "subject": "Física",
+        "sectionWords": 230,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "0425b13b8368bd42aa593fd0164f8f546b5aafa5ccbf113145f1b1c6e9e0539b"
+      },
+      {
+        "topicId": "t_174",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "231785cd06aa3a241a7798a149fdd575de392849a26817595e58149a82ae1583"
+      },
+      {
+        "topicId": "t_175",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "69e6e5288b0df94f93f8908f238e5f6fa63a740da1068df2de5507c9762f5d6a"
+      },
+      {
+        "topicId": "t_176",
+        "subject": "Física",
+        "sectionWords": 236,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "997fc5a98787478d44a4bfaebbafa904eba16067a18c5775d1e0d89f67356d52"
+      },
+      {
+        "topicId": "t_177",
+        "subject": "Física",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "fbf5c56f2d8a48c3b7cd0a4d5397e91d7b5ba2683d8d24e8baf30f3734480106"
+      },
+      {
+        "topicId": "t_178",
+        "subject": "Física",
+        "sectionWords": 230,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "4898882e8a4e8f9efea3c612c95beb582b47793ae016ee552ee350d40d69850b"
+      },
+      {
+        "topicId": "t_179",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "1f69e2af8cb7242249f9892b254291e4b78f0ed51b100c5eb9fd1a8535f74c4f"
+      },
+      {
+        "topicId": "t_180",
+        "subject": "Física",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8d4e3e61bc51be82d7d02158c9af5cd74dc977ecf8ac6c27d632078eb6fb6e78"
+      },
+      {
+        "topicId": "t_181",
+        "subject": "Física",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "46f4ecadd14661fba82d9ef22dd9290aae3663999600b45cf571e9e2c5052cf8"
+      },
+      {
+        "topicId": "t_182",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "90e1c868e35da35daef37f84be1edb70b745e62873079d73e0400ad4fbea7f7d"
+      },
+      {
+        "topicId": "t_183",
+        "subject": "Física",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "4c4a01a83f240da772812deef2ee1d25515b5dcfe617a7c3b0868337db7a2c47"
+      },
+      {
+        "topicId": "t_184",
+        "subject": "Física",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5ba7426f3944e772bbcbc3b86cee6df9d95cbc93fdf80f66807784c17502697c"
+      },
+      {
+        "topicId": "t_185",
+        "subject": "Física",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "de9f128399e62bfc0b8a7aa55a4d9d08b33e7d4b00fad965c84e49f8dbfe61fe"
+      },
+      {
+        "topicId": "t_186",
+        "subject": "Física",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "d7471044667ba1686ddc970fad1b0660ada10be2696d37716691bab4e6cb0f19"
+      },
+      {
+        "topicId": "t_187",
+        "subject": "Física",
+        "sectionWords": 229,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e37d47ec6275913aff4f45a0cafa983ef27b93266909cbafa36a892b50ad917d"
+      },
+      {
+        "topicId": "t_188",
+        "subject": "Física",
+        "sectionWords": 229,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c1ceed20591ae0d26de6ea2fd18ba6a9f10d2550d48a5b15f750fe7413648032"
+      },
+      {
+        "topicId": "t_189",
+        "subject": "Física",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "60caede16095b7611c19e494304e25fb439ad9e39231b253209247d37a9112e5"
+      },
+      {
+        "topicId": "t_190",
+        "subject": "Física",
+        "sectionWords": 218,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "49392b16492a6b90426b0616d5e8350ff0fb89bb791217aa7fa24d1d4bf5a53d"
+      },
+      {
+        "topicId": "t_191",
+        "subject": "Física",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "32328446f2dab96913a729977fec9d22c1c3fccd3d3f620a9196e1288b7fa704"
+      },
+      {
+        "topicId": "t_192",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "1326bb8d9dd22b29377c567b23a1c8a668a7545340db8d469952c4f8ff9ba857"
+      },
+      {
+        "topicId": "t_193",
+        "subject": "Física",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "65ef45d9c99b3fe544ddc9e9bf04f9a0432fa8b06ca2415430effb83fc48e9d3"
+      },
+      {
+        "topicId": "t_194",
+        "subject": "Física",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "a7e2a9e57f3b2cb3a717c546ed92fc8569185277d79b038500113ad9bff50f14"
+      },
+      {
+        "topicId": "t_195",
+        "subject": "Física",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "73545f71b2d5d2018a1c157c0c6b8c993875a79082903f90565ccd0550e8404a"
+      },
+      {
+        "topicId": "t_196",
+        "subject": "Física",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e00518876f0d9b74ba41915c8abfa58840db87f74a8a9e97dd4499c81b88544e"
+      },
+      {
+        "topicId": "t_197",
+        "subject": "Física",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "1caa9a42968b321d2ca4ef762941749fbbb272b899c05e3767f076b989b9d48c"
+      },
+      {
+        "topicId": "t_198",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "396c6924384ded9e2f5e1c620583904e5a8e538d9cd050388dc0e8d6cbd3e700"
+      },
+      {
+        "topicId": "t_199",
+        "subject": "Física",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "81a766eb8240e5fc43e9117f81729efd96eab147d7d0a1b1037b8b24583ad02b"
+      },
+      {
+        "topicId": "t_200",
+        "subject": "Física",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "89905347bd36b85d4561ae3d5513691c9dc527eb08a5227d54274b86a7488431"
+      },
+      {
+        "topicId": "t_201",
+        "subject": "Física",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "dff17b2d53455735d0beca15f184f6d53f1ed4af124abb3ec748d0b30fd2c893"
+      },
+      {
+        "topicId": "t_202",
+        "subject": "Física",
+        "sectionWords": 235,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "67621d8041ecca3b37afb496af9830951cf66644819c8efc0e55cd7b2ccc7595"
+      },
+      {
+        "topicId": "t_203",
+        "subject": "Física",
+        "sectionWords": 234,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "eb4b304438b9fa9d3b509633dd4215c30454245a263d24251a8e388fa977cefc"
+      },
+      {
+        "topicId": "t_204",
+        "subject": "Física",
+        "sectionWords": 235,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2b73d8114a7d8e1e4b73c4ca4d93d1f1438a622be904dfc252a635414aa86a02"
+      },
+      {
+        "topicId": "t_205",
+        "subject": "Física",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "6f1349a68bdceae0f4b6bea1a50b2583810cc7a87d70169f9de5102e653adbd0"
+      },
+      {
+        "topicId": "t_206",
+        "subject": "Física",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "009bcbb11cd0104adbda2f5a93c8ab1f0f476fff9b3089a181bd2ff5adb14ff8"
+      },
+      {
+        "topicId": "t_207",
+        "subject": "Química",
+        "sectionWords": 215,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f279bedcc0d4f1bae1dff4a693210ee361f9432b8834cd2d0b1357e76838c99c"
+      },
+      {
+        "topicId": "t_208",
+        "subject": "Química",
+        "sectionWords": 211,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "8699c7166456c724cebb525fbbf674fced537b9da1ac6c32b23f5df634be090e"
+      },
+      {
+        "topicId": "t_209",
+        "subject": "Química",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "dd3bbe68547cafa5f6aa769071b36841b66f153ba57782c02cdb373b9219c376"
+      },
+      {
+        "topicId": "t_210",
+        "subject": "Química",
+        "sectionWords": 214,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "ed38f781fc146125aaff7d71a1a39120a383357b7d591e3604411810679a4881"
+      },
+      {
+        "topicId": "t_211",
+        "subject": "Química",
+        "sectionWords": 212,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "6551e509ffc37188b807eed5cac4746d795c1a94caad4a962eb45661739f0e95"
+      },
+      {
+        "topicId": "t_212",
+        "subject": "Química",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "ffebb9338c7c873e113e4cb277fa815b722726752917b1bc804a65ecf0028644"
+      },
+      {
+        "topicId": "t_213",
+        "subject": "Química",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "ca992ef987ba88a6c3883c28d6a57f8261be7439938b7b19c82925ff0d913b93"
+      },
+      {
+        "topicId": "t_214",
+        "subject": "Química",
+        "sectionWords": 212,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "03dd7c2f7d78336f397e468019cd99e0e5f29e461c21c790f970f2e0954cb311"
+      },
+      {
+        "topicId": "t_215",
+        "subject": "Química",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "428e9489bd18ea37e4455819594a5e877aba9f3005a0c20220098352d5d4e494"
+      },
+      {
+        "topicId": "t_216",
+        "subject": "Química",
+        "sectionWords": 212,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "663d1020c24c32fa6136b13540942ca8ebf156c51afa395ce70028f6a6bd3126"
+      },
+      {
+        "topicId": "t_217",
+        "subject": "Química",
+        "sectionWords": 214,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "65c00115b5b3a010187fe0c4fbfed30d20029ccc2c3607cac52e62a96b6bbc8c"
+      },
+      {
+        "topicId": "t_218",
+        "subject": "Química",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "f5e1bb9a092bc8d4141accd60860ff80aa6947a90b3f05f2eccaa65252ef0d5c"
+      },
+      {
+        "topicId": "t_219",
+        "subject": "Química",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e16218a11060b3cdab9eae151a3f20b8f9a812de4209c32920d35d87495f173e"
+      },
+      {
+        "topicId": "t_220",
+        "subject": "Química",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "690824935babe19c14ac65c1509f99715ad527ff47fc3e89b6616678061feca5"
+      },
+      {
+        "topicId": "t_221",
+        "subject": "Química",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "c0b36643d8f6ab30b8a0c0a3e52b487a5a0a303094098ad76b3c43e447314f86"
+      },
+      {
+        "topicId": "t_222",
+        "subject": "Química",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e50a44f875f0dfb0070816d754f7ee41fdba0bcd72e11c9589142dae2a273cd3"
+      },
+      {
+        "topicId": "t_223",
+        "subject": "Química",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "286b93ad8b9247478f7ea936aa6fc753092f8e612d60837273f259eeaaf7d326"
+      },
+      {
+        "topicId": "t_224",
+        "subject": "Química",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "0edcdc3c34796266cffbb58a7373d594c03c8574454a77fbec28e3c64d49ee4e"
+      },
+      {
+        "topicId": "t_225",
+        "subject": "Química",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8101cc8b6d932f3a13da07dee730dc2c7f2288c482c64158848a934054e8e66f"
+      },
+      {
+        "topicId": "t_226",
+        "subject": "Química",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "af4827444a270feb5ce615afd9ef4f17a2d88ecd4c6b2d811a89b2418e55a51c"
+      },
+      {
+        "topicId": "t_227",
+        "subject": "Química",
+        "sectionWords": 211,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3ce08bbc17784c8a474c62d510da0eb08947d95405e96c05e84bc877bbc96a6e"
+      },
+      {
+        "topicId": "t_228",
+        "subject": "Química",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "1a7cd4ec2eed0688149c316056b8175e84b6f3f5046c7eb07ed96af4d7070bc4"
+      },
+      {
+        "topicId": "t_229",
+        "subject": "Química",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "94ef8f1f19a2e53302d1012ff6d903bad6081633e5a353820b666648750cc858"
+      },
+      {
+        "topicId": "t_230",
+        "subject": "Química",
+        "sectionWords": 215,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b8944d15f4d4a96dc4850dcc0dff68fe0ba8ee73c665557e916906f1ed21689e"
+      },
+      {
+        "topicId": "t_231",
+        "subject": "Química",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8cdc0e4f231ec2aa693e5ca9fecd4c276940b47ea43f4ca7da6e2daf5e817c70"
+      },
+      {
+        "topicId": "t_232",
+        "subject": "Química",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "0390a150bde918d25040ec5516f3ab484e5741fc20ef795e7f52c788e745b135"
+      },
+      {
+        "topicId": "t_233",
+        "subject": "Química",
+        "sectionWords": 211,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b6d61ab4c92c960a8c4741f7117093d7becd2b0179b6d360bb3c299bb4d38997"
+      },
+      {
+        "topicId": "t_234",
+        "subject": "Química",
+        "sectionWords": 214,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "e1012ec301f801be32856628238e8a83e31fc069fb0604c2e424732db7d104aa"
+      },
+      {
+        "topicId": "t_235",
+        "subject": "Química",
+        "sectionWords": 214,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8946260a7cb9d24b6501ef700722c4539bf4fd577f8b2c91671c7205dd1d43cc"
+      },
+      {
+        "topicId": "t_236",
+        "subject": "Química",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3411211f94847b6ecb6898c7e790368fd3a5d091fdfdb1dce6a99771dbe8d3a6"
+      },
+      {
+        "topicId": "t_237",
+        "subject": "Química",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2c19e55984ab281dfa2cce5e291ee73eab54e196198af498f65f21049baa5c0a"
+      },
+      {
+        "topicId": "t_238",
+        "subject": "Química",
+        "sectionWords": 215,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "732a8cdf3fa177d882071cfd210328c1b366568da4ecc616e0e465c68de4f56b"
+      },
+      {
+        "topicId": "t_239",
+        "subject": "Química",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3df7b0fe2c9370c2e83be2eb2f84adba3aea3ef8a800070ddac515d7807cbb35"
+      },
+      {
+        "topicId": "t_240",
+        "subject": "Química",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "77d745a4581aecce44a8d1d82ddd62a4c950661eb9c19fc88859565deb25d35f"
+      },
+      {
+        "topicId": "t_241",
+        "subject": "Química",
+        "sectionWords": 218,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "21ab09e26275264b8b79f57c59c9b5026d88dcfab887b55ac376edd9289d2c68"
+      },
+      {
+        "topicId": "t_242",
+        "subject": "Química",
+        "sectionWords": 218,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b734a1afdd73587c4284185deba6aa43a8ab14fa458ede023361ea18fece9ac4"
+      },
+      {
+        "topicId": "t_243",
+        "subject": "Química",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "294b5f610ae38fdbf5c484cfe6045d2bc61904f12cc3cf1f87758db2f1be7b7b"
+      },
+      {
+        "topicId": "t_244",
+        "subject": "Química",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "cab86d4a9cfe5c57fab6c473d44c83d6663ce4eb7b2150a1f62ad1739a501956"
+      },
+      {
+        "topicId": "t_245",
+        "subject": "Química",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8667b97d6a57a358ff7a8ad876d5aeb10f3e2533287a89c5172475a9d7c0a560"
+      },
+      {
+        "topicId": "t_246",
+        "subject": "Química",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "78daa759f7c2706df161c9188fa463c36cb28a6b08f3bc3e7a97ff43161e2703"
+      },
+      {
+        "topicId": "t_247",
+        "subject": "Química",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "4f606e1b1e9ce739720a5a4fd083413609c2b441733af57d09daeaa2682e3941"
+      },
+      {
+        "topicId": "t_248",
+        "subject": "Química",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "d52d352a78b30459a8b40d92d371eeb55337c2c04c940787ab6e457d3a089d45"
+      },
+      {
+        "topicId": "t_249",
+        "subject": "Química",
+        "sectionWords": 218,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "2365a4aae931f44152f0bbbca58feba53da9b3ecdd29d21f1b505c6fd02e9485"
+      },
+      {
+        "topicId": "t_250",
+        "subject": "Química",
+        "sectionWords": 212,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "15a686c9c11ac3a1697986e26c6236404372ba498c2037fb4557754a4a688b74"
+      },
+      {
+        "topicId": "t_251",
+        "subject": "Química",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "b50a49f8c131f2aa05035a89937b8cf26ea5bfadc1124e286c2fec40efdc4ccd"
+      },
+      {
+        "topicId": "t_252",
+        "subject": "Química",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f8616f9b5e575f1c7f21185fb0942f7353cfab5e8dc7439b4a34d1866f9e58dc"
+      },
+      {
+        "topicId": "t_253",
+        "subject": "Química",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "8f3d7e2a447c9390c1e24009b7d8bae3f4ee1bb5f75993ab3ccd1d25d5cff49b"
+      },
+      {
+        "topicId": "t_254",
+        "subject": "Química",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "a1366c0e353d28fd0188a316a7fac3eb2bb2efe5d23ff49f9ee5b6a9eae75722"
+      },
+      {
+        "topicId": "t_255",
+        "subject": "Química",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "06b00c407938aeb29d4f7fa1bc57e5ae0e59193f0defa323e5517df561693415"
+      },
+      {
+        "topicId": "t_256",
+        "subject": "Química",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "fbcf767e5913cd33e5b49aa7f45ef343b2a20aa54e307e1a89cf69152b623ce3"
+      },
+      {
+        "topicId": "t_257",
+        "subject": "Química",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "50438096d96694638ca25741687b5e4aa91e8e76a47c87c0cb3051a3b143db4e"
+      },
+      {
+        "topicId": "t_258",
+        "subject": "Química",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "3e65dffd9d4fe6524445fe61f701216d1b7729e0278b19f1ee6cc423ed983dfb"
+      },
+      {
+        "topicId": "t_259",
+        "subject": "Química",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 1,
+        "contentHash": "47f3efa3a4c553047632c8263041718ef5e40097ab7bd770c6170ddc23a803fc"
+      },
+      {
+        "topicId": "t_260",
+        "subject": "Biologia",
+        "sectionWords": 234,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b60d86027a2fe51cf68cc138157b00e707f79ff40b5a4f94074592717969e572"
+      },
+      {
+        "topicId": "t_261",
+        "subject": "Biologia",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "0de94cdddb2ba3511fe6fa9f6c33fde2a59b07bf1468f842dbe9d1a8c811d94e"
+      },
+      {
+        "topicId": "t_262",
+        "subject": "Biologia",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "09502e5bc103067ff6d9be8cb3b66fcff6300b20f6103e57870c52c64c3d9294"
+      },
+      {
+        "topicId": "t_263",
+        "subject": "Biologia",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "2e559d0cde75ba1c12b7b67546afe1a55a94e21873327c6b6b2e9dae8b2400d0"
+      },
+      {
+        "topicId": "t_264",
+        "subject": "Biologia",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "87eb625daf1f8255b0b068f1a6ead85d75f873f2d9d38e9e0b0bae42182e4f95"
+      },
+      {
+        "topicId": "t_265",
+        "subject": "Biologia",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "862e9e7e28cbd09be1725bef8e5673beae92c61df3c5058dd8d7955a041aaeec"
+      },
+      {
+        "topicId": "t_266",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "31d70fb34681e9a2f9527d19208f2b38ab5ac783e75554ef8a8eacc242fbc982"
+      },
+      {
+        "topicId": "t_267",
+        "subject": "Biologia",
+        "sectionWords": 229,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "ec48c20405c9b45b66f60b99e68272d5238b9eb35779370b9e21ca74d30a7a76"
+      },
+      {
+        "topicId": "t_268",
+        "subject": "Biologia",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "8788192230dcac19897ad4b4b0fd9557abb5d11da9466fd79849ee50de7fcc33"
+      },
+      {
+        "topicId": "t_269",
+        "subject": "Biologia",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "6edee5077d2d95e89d823ccc05a164b7ffafc24685bdd121c7377027c4c19302"
+      },
+      {
+        "topicId": "t_270",
+        "subject": "Biologia",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "a02b227e9109583a8c1beae7d105fa60b59300e03955f350a415ddef023511a8"
+      },
+      {
+        "topicId": "t_271",
+        "subject": "Biologia",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "4c2d696a85ceac0a8881a9377d8102ed0037abeba3cbf868141c24d9e2d5f0f6"
+      },
+      {
+        "topicId": "t_272",
+        "subject": "Biologia",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "34061d7141c011ee821a397e514cb2008b9e4fe6167428fefcc765c3c516b452"
+      },
+      {
+        "topicId": "t_273",
+        "subject": "Biologia",
+        "sectionWords": 249,
+        "sections": 3,
+        "sources": 3,
+        "contentHash": "a19ac52b0740a8dab1142b6050ae24340207bcb159f7016aa30453774b0f6dd8"
+      },
+      {
+        "topicId": "t_274",
+        "subject": "Biologia",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "4891f97a896af91cddae66c68007d75c608d053bcf925ba4687068f8700d207b"
+      },
+      {
+        "topicId": "t_275",
+        "subject": "Biologia",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "2183d98eb2516878afa76cd61fa559698664eaeabb7c4050ad664070213408ba"
+      },
+      {
+        "topicId": "t_276",
+        "subject": "Biologia",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "1c74e3c3f9ace32a3da38f80b9d9fbbe3d3d32f355125e5afc8cc4e085e1c251"
+      },
+      {
+        "topicId": "t_277",
+        "subject": "Biologia",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f30fb190911a3d9b0503a17914498d33d2333776a088ca551bfc4ae96b353fac"
+      },
+      {
+        "topicId": "t_278",
+        "subject": "Biologia",
+        "sectionWords": 211,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b27661778cea097ef40361787385c841263d3192b8098d4e2622204beb91d4a9"
+      },
+      {
+        "topicId": "t_279",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "ac7e78223036214785932657016fb16ec541fdc650b2cfda0a0e569846517e3e"
+      },
+      {
+        "topicId": "t_280",
+        "subject": "Biologia",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "3484727b99264fb66994dbf42f930edd2c7f37a1f2c8899c16d76546ea8d49b9"
+      },
+      {
+        "topicId": "t_281",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "61b3b308b7d57b37508694a9d0dc8c042dc30279050352986a69680685a6a74b"
+      },
+      {
+        "topicId": "t_282",
+        "subject": "Biologia",
+        "sectionWords": 230,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "896435c54334284d54bed875ba4334095eee3519437059e5c3410b5d3d09c2e7"
+      },
+      {
+        "topicId": "t_283",
+        "subject": "Biologia",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "a2fceb23d4ede638bf85e24864793bbafd8de7da2cf99b682f806f55eff47a99"
+      },
+      {
+        "topicId": "t_284",
+        "subject": "Biologia",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "4754a0b4fc03985f35268bae629cc0fe572e2c50ff14c7781f51a4926a477983"
+      },
+      {
+        "topicId": "t_285",
+        "subject": "Biologia",
+        "sectionWords": 219,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "41b6ac5b2c03c08e8e949826abc616eeec08e302a5adebc66c1cdf14de098b49"
+      },
+      {
+        "topicId": "t_286",
+        "subject": "Biologia",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "23367c18e6e08b628844b48310a9ae97f44f61342df09a0424aa17d26af4bc2a"
+      },
+      {
+        "topicId": "t_287",
+        "subject": "Biologia",
+        "sectionWords": 216,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "46793f393eb68d0e89cb0a67cff48ce8a4d5fe4be687e18e314a6e54730800c4"
+      },
+      {
+        "topicId": "t_288",
+        "subject": "Biologia",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5a525df0910d045ee3ac662bea4fcfb532954fe0000dd211b485048a8a9a0fa6"
+      },
+      {
+        "topicId": "t_289",
+        "subject": "Biologia",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "db1462c3f24d7eb6c844a62f517dab82ab76d5027cb729f97a609fa9e1d84c5c"
+      },
+      {
+        "topicId": "t_290",
+        "subject": "Biologia",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 4,
+        "contentHash": "c838169695afecdb10dac9d1622270d28602ae38bb99a5382417204b6b4fadb5"
+      },
+      {
+        "topicId": "t_291",
+        "subject": "Biologia",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e0512a0ccfee6f907c491b342c17b2122da4f925e5f44c18bb3dde4f599e2f2b"
+      },
+      {
+        "topicId": "t_292",
+        "subject": "Biologia",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "963013ef7372a97c41f5b7c2f06fd0a0ebd4f91c2d8d167345eaeb251a86475d"
+      },
+      {
+        "topicId": "t_293",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b7030b817a99c35b5c09cd94270e33b8a5b98bffaa58de86cc9fc10a75fac835"
+      },
+      {
+        "topicId": "t_294",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e66875ae2b20bbbdb583ca5c992631364315f5f7d9cc90d2e14bc235d3dbab50"
+      },
+      {
+        "topicId": "t_295",
+        "subject": "Biologia",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b4263759cb7a752d326442994af279bd57900a6849a8381d7c87338bbae4746b"
+      },
+      {
+        "topicId": "t_296",
+        "subject": "Biologia",
+        "sectionWords": 217,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "9d9c1e1da259345fbcf5d4348d4cd41cc6bf8d258d69aee2f2d34d47e7c09a25"
+      },
+      {
+        "topicId": "t_297",
+        "subject": "Biologia",
+        "sectionWords": 220,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "c8c64d33609ad0b129a83afa8c817e8e9e73a9d5117187794d972714c06a93f4"
+      },
+      {
+        "topicId": "t_298",
+        "subject": "Biologia",
+        "sectionWords": 210,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "68d1a2db9925e22cf6482a5ea7d6fc3440c7f12d16538904f69f7619a46fcfd2"
+      },
+      {
+        "topicId": "t_299",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "879cbcd23cbfbbfd1adf817c6b7a45c1b1bc941bcd8f65c52a47eaa01e83be6e"
+      },
+      {
+        "topicId": "t_300",
+        "subject": "Biologia",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "ca87d96ed3429a40f979f5d23a4f17ea5461bc4a145dd71cdfc05830b99cb266"
+      },
+      {
+        "topicId": "t_301",
+        "subject": "Biologia",
+        "sectionWords": 232,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "5059f1323d7f38be781003b5e87e4ee7add91eba94eec8e8c1b9d92f05848251"
+      },
+      {
+        "topicId": "t_302",
+        "subject": "Biologia",
+        "sectionWords": 213,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "721c4620a81bc5fb0aa43ab1fe6c7830d27b4b768b9b76aad605e69ba1af1938"
+      },
+      {
+        "topicId": "t_303",
+        "subject": "Biologia",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "f2f09433b2fc135cc7b3131316cdca25b44ffcbf0f498c9f960bfecd2043e57c"
+      },
+      {
+        "topicId": "t_304",
+        "subject": "Biologia",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "16199699dc1d9a638c4600ba61838c4961a4bd30392c703cf7c9600f3883f6af"
+      },
+      {
+        "topicId": "t_305",
+        "subject": "Biologia",
+        "sectionWords": 231,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "73cf8a762fbde31baa92247bec2af93acf3488957867f99068880d7633f39a83"
+      },
+      {
+        "topicId": "t_306",
+        "subject": "Biologia",
+        "sectionWords": 225,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "1fc10d33d20705ead5497fcfa19728ba03c32b1b7111302e9a4fe005e8716bd6"
+      },
+      {
+        "topicId": "t_307",
+        "subject": "Biologia",
+        "sectionWords": 223,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e138253ef1df349d3c9b2388701923d55a2a3f34b821f8ba0d010878d8884d62"
+      },
+      {
+        "topicId": "t_308",
+        "subject": "Biologia",
+        "sectionWords": 226,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "2c527f87604296cab16063106b4f63418dc34d054f4bd62404361f9cca83175a"
+      },
+      {
+        "topicId": "t_309",
+        "subject": "Biologia",
+        "sectionWords": 218,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "b86d1af0e38cf1abd78bcfdf0de4825e31560611c0d9ef82b003560d3a386805"
+      },
+      {
+        "topicId": "t_310",
+        "subject": "Biologia",
+        "sectionWords": 215,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "de1e25e79923239cec49e7fd77123e819d20f180415b0e09e091f5720276460f"
+      },
+      {
+        "topicId": "t_311",
+        "subject": "Biologia",
+        "sectionWords": 229,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "577db83a090bce532bc994f6de8675de4ad4f37ed17b7cce8e1d39898102f437"
+      },
+      {
+        "topicId": "t_312",
+        "subject": "Biologia",
+        "sectionWords": 224,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "7b6e3c9ae52732ca9ae6e47a73e53177e98b035a266db9f690355572954746ce"
+      },
+      {
+        "topicId": "t_313",
+        "subject": "Biologia",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "61ef6d07d2f6d25b0231b998ed4518c082109f345e1d8b3dade6a02b8ed53767"
+      },
+      {
+        "topicId": "t_314",
+        "subject": "Biologia",
+        "sectionWords": 230,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "99c2de5ee2b4e9bf4db1ac3dead50c1900809e1b626a9c336669caa140ed46b8"
+      },
+      {
+        "topicId": "t_315",
+        "subject": "Biologia",
+        "sectionWords": 235,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "541cdea71ddcfe17dbc91a4d33fdc1a59f832698b2673d183ed27059998872f1"
+      },
+      {
+        "topicId": "t_316",
+        "subject": "Biologia",
+        "sectionWords": 227,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "6e0b96d9f4f3bd2f5d15b2b3c9ef8d1762013121d518f8a33dfcf0b335ab4495"
+      },
+      {
+        "topicId": "t_317",
+        "subject": "Biologia",
+        "sectionWords": 228,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "cc3629b6b09b5b4d154ffa5cd823a3ad595798316ea16b7fecc860a2f00146c5"
+      },
+      {
+        "topicId": "t_318",
+        "subject": "Biologia",
+        "sectionWords": 222,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "e0d135b3d8721ff88fe86233e8f3d7e88360e00dffb1deb31fe4eea3c9153937"
+      },
+      {
+        "topicId": "t_319",
+        "subject": "Biologia",
+        "sectionWords": 221,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "a19c3ffb732fb77b313e0760162d126f11c00c60f76b470dc5c5a431c43b2767"
+      },
+      {
+        "topicId": "t_320",
+        "subject": "Biologia",
+        "sectionWords": 240,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "55ccda9a083e484a923395c782242beea3d3680ee559616a6d7ef36c91c8da0c"
+      },
+      {
+        "topicId": "t_321",
+        "subject": "Biologia",
+        "sectionWords": 240,
+        "sections": 3,
+        "sources": 2,
+        "contentHash": "495309762e339892d306f0829f62fb5dd5a874b1065603a8c0a32f54236c581b"
+      }
+    ]
+  },
+  "theory_ui_validation": {
+    "status": "passed",
+    "sha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+    "passed": 9,
+    "checks": [
+      {
+        "name": "Every one of the 321 shipped Labs has substantial theory and a separate tutor panel",
+        "status": "passed",
+        "topics": 321,
+        "sections": 963,
+        "automaticLearningCredit": false
+      },
+      {
+        "name": "Six-tab keyboard navigation, source jumps and experiment state are preserved",
+        "status": "passed"
+      },
+      {
+        "name": "Reading marks and notes persist in backup without hours, question credits or automatic mastery",
+        "status": "passed"
+      },
+      {
+        "name": "Backup import replaces unsaved notes deliberately and filters malformed reader state",
+        "status": "passed"
+      },
+      {
+        "name": "Offline search respects scope, accents and source destinations across all subjects",
+        "status": "passed"
+      },
+      {
+        "name": "Catalog theory entry and links to prerequisites, questions and experiments use canonical topics",
+        "status": "passed"
+      },
+      {
+        "name": "Connected tutor authenticates, sends only the requested context, escapes output and opens verified sources",
+        "status": "passed",
+        "service": "mocked Auth and Edge HTTP responses; no live AI request"
+      },
+      {
+        "name": "Account changes and expired sessions do not expose another account conversation",
+        "status": "passed"
+      },
+      {
+        "name": "Navigation cancels pending tutor output, and unavailable/stale service remains explicit",
+        "status": "passed"
+      }
+    ],
+    "environment": "Node VM deterministic DOM; no rendered browser or live provider validation"
+  },
+  "tutor_backend_validation": {
+    "status": "passed",
+    "passed": 19,
+    "total": 19,
+    "liveProviderTested": false,
+    "hostedSupabaseTested": false,
+    "environment": "Node Web APIs with mocked Auth, database REST and Responses API; local execution of the shipped handler",
+    "files": {
+      "supabase/functions/labs-tutor/handler.mjs": "ca9e600f17c33b021b4c57b4216b82088eae23b5689f6638ad5160fea3f61618",
+      "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+      "supabase/functions/labs-tutor/deployment_config.mjs": "929997fb2de89153f07e6fcb6577e02268abb98f7ae099ff439719cd51d2ad84",
+      "supabase/functions/labs-tutor/workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+      "supabase/functions/labs-tutor/gemini.mjs": "e680bca21359f17d420e3ac865f42e15ce3e486bf2854341186b034649755fde",
+      "supabase/functions/_shared/tutor_contract.mjs": "a8757116a5b83bc963304b354a2c6aea4f57a332b36533ac14621579f9be5f1a",
+      "tests/tutor_backend.test.mjs": "f27ccba259d43a42015d316d8703b6962a1a96b7cae5f9a53aa766ada2acc76c"
+    }
+  },
+  "editorial_corrections_validation": {
+    "status": "passed",
+    "environment": "Node.js VM with the original platform DOM harness, compiled content, editorial overlay and actual Labs expansion/reader; no browser layout assertion.",
+    "checks": 9,
+    "results": [
+      {
+        "name": "490_control_combinations_keep_every_numerical_output",
+        "passed": true
+      },
+      {
+        "name": "cyclic_angle_range_preserved",
+        "passed": true
+      },
+      {
+        "name": "question_ids_answers_and_entire_bank_preserved",
+        "passed": true
+      },
+      {
+        "name": "controls_storage_and_other_models_unchanged",
+        "passed": true
+      },
+      {
+        "name": "editorial_source_does_not_mutate_question_sources",
+        "passed": true
+      },
+      {
+        "name": "overlay_is_idempotent",
+        "passed": true
+      },
+      {
+        "name": "expanded_lesson_and_feedback_use_corrected_text",
+        "passed": true
+      },
+      {
+        "name": "actual_legacy_reader_renders_revised_surfaces",
+        "passed": true
+      },
+      {
+        "name": "archived_source_content_and_question_file_preserved",
+        "passed": true
+      }
+    ],
+    "numericalCombinations": 490,
+    "branchCounts": {
+      "positive": 406,
+      "zero": 28,
+      "negative": 56
+    },
+    "cyclicAngleCases": 25,
+    "canonicalQuestionsPreserved": 3,
+    "entireQuestionBankPreserved": true,
+    "noStoredProgressMutatedByOverlay": true,
+    "sourceSha256": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380",
+    "correctionSha256": "ef1c936329e8b62bddeece5077c78dab3bd2112acbc915b28d7a83d58b7f4ccf",
+    "archivedFiles": {
+      "src/platform_observatorio_original.html": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380",
+      "src/content_math.json": "775cfdb3205c64357053c45a2c70f8909d37e87c3435387d349edd8bc99b016e",
+      "Banco_Questoes_Exatas.json": "843525c77848f55e687271c0a048575b51866264cc7a964d02113ef139237e4c"
+    }
+  },
+  "theory_backend_independent_validation": {
+    "status": "passed",
+    "date": "2026-12-07",
+    "scope": "Local independent regression of three review findings; no remote services called",
+    "checks": [
+      {
+        "check": "abstention_replaces_unverified_checkQuestion",
+        "status": "passed"
+      },
+      {
+        "check": "old_signout_401_preserves_new_account_session",
+        "status": "passed"
+      },
+      {
+        "check": "invalid_otp_identified_with_actionable_message",
+        "status": "passed"
+      }
+    ],
+    "files": {
+      "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+      "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+      "supabase/functions/labs-tutor/handler.mjs": "ca9e600f17c33b021b4c57b4216b82088eae23b5689f6638ad5160fea3f61618",
+      "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae"
+    }
+  },
+  "theory_frontend_independent_validation": {
+    "status": "passed",
+    "date": "2026-12-07",
+    "environment": "Deterministic Node DOM. No browser rendering, local server or external service.",
+    "htmlSha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+    "checks": [
+      {
+        "name": "BFCache return remounts tutor and clears prior conversation and draft",
+        "status": "passed"
+      },
+      {
+        "name": "Signing out clears unsent private question and conversation",
+        "status": "passed"
+      }
+    ],
+    "files": {
+      "src/theory_ui.js": "3a91172149a9e8a59fbf4cc2d0ebe2f12ed86b84f113e341c0942ba7f389fec1",
+      "src/theory_core.js": "cd340b36074bf3f83e9bc79ea01b2420bc92e88ba2fbdb42713c2bb5860cfc11",
+      "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+      "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+      "src/theory.css": "dfaf5722fc77ca6edadd31a09ed7234cb8168daf32c10e00c99e1a30c9fb66c1"
+    }
+  },
+  "workspace_agent_backend_validation": {
+    "status": "passed",
+    "passed": 23,
+    "total": 23,
+    "checks": [
+      {
+        "name": "Server deployment selects the workspace provider; no Responses credential is needed",
+        "status": "passed"
+      },
+      {
+        "name": "Origin, Supabase identity and request contract reject before billable dispatch",
+        "status": "passed"
+      },
+      {
+        "name": "Single-account restriction also protects every legacy Workspace Agent action",
+        "status": "passed"
+      },
+      {
+        "name": "Workspace provider session check uses Auth only without dispatch or SQL state",
+        "status": "passed"
+      },
+      {
+        "name": "Trigger uses dedicated access token, beta and idempotency headers with server-fixed destination",
+        "status": "passed"
+      },
+      {
+        "name": "Per-request HMAC capability is derived independently and only its hash is persisted",
+        "status": "passed"
+      },
+      {
+        "name": "Repeating ask reserves once and recovers its accepted run without another trigger",
+        "status": "passed"
+      },
+      {
+        "name": "Request UUID collision with another payload or learner does not charge or leak context",
+        "status": "passed"
+      },
+      {
+        "name": "A simultaneous ask/status cannot acquire the active dispatch lease or trigger twice",
+        "status": "passed"
+      },
+      {
+        "name": "An uncertain trigger requires explicit retry with exactly the same frozen body and idempotency key",
+        "status": "passed"
+      },
+      {
+        "name": "Status and latest use only GET runs and never dispatch a queued or completed provider event",
+        "status": "passed"
+      },
+      {
+        "name": "Provider completed means awaiting_delivery, never a fabricated final explanation",
+        "status": "passed"
+      },
+      {
+        "name": "Only a delivered validated result becomes completed and its citations resolve against the snapshot",
+        "status": "passed"
+      },
+      {
+        "name": "A forged persisted citation is not forwarded as a verified explanation",
+        "status": "passed"
+      },
+      {
+        "name": "Early MCP delivery is preserved if trigger acknowledgement arrives later",
+        "status": "passed"
+      },
+      {
+        "name": "Lease expiry enables retry, while a live lease and confirmed run cannot be redispatched",
+        "status": "passed"
+      },
+      {
+        "name": "Provider authentication refusal is not a student 401 and cannot clear the Supabase session",
+        "status": "passed"
+      },
+      {
+        "name": "Run polling auth errors and unrelated run metadata fail closed without relaunching",
+        "status": "passed"
+      },
+      {
+        "name": "Failed provider run and expired request are terminal and never invoke a new trigger",
+        "status": "passed"
+      },
+      {
+        "name": "Rotated delivery key or changed request configuration refuses to mutate an uncertain retry",
+        "status": "passed"
+      },
+      {
+        "name": "Missing credentials, wrong corpus, empty context and quota exhaustion never reach the provider",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed, oversized or uncertain acknowledgements stay retryable without leaking provider data",
+        "status": "passed"
+      },
+      {
+        "name": "Abort or timeout cancels a pending provider body even when its cancel promise never resolves",
+        "status": "passed"
+      }
+    ],
+    "liveProviderTested": false,
+    "hostedSupabaseTested": false,
+    "execution": "Node Web APIs, mocked Auth and Workspace Agent HTTP, real PostgreSQL/WASM RPCs with local service-role fixtures. No trigger was sent to an external service.",
+    "files": {
+      "supabase/functions/labs-tutor/workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+      "supabase/functions/labs-tutor/handler.mjs": "ca9e600f17c33b021b4c57b4216b82088eae23b5689f6638ad5160fea3f61618",
+      "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+      "supabase/functions/labs-tutor/deployment_config.mjs": "929997fb2de89153f07e6fcb6577e02268abb98f7ae099ff439719cd51d2ad84",
+      "supabase/functions/_shared/tutor_contract.mjs": "a8757116a5b83bc963304b354a2c6aea4f57a332b36533ac14621579f9be5f1a",
+      "tests/workspace_agent_backend.test.mjs": "7c77cc5f25fc5f53cb001dfdcf2cfe3c164b38e7daadd94b32f30fb8057cac47",
+      "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+      "supabase/migrations/20261207225420_labs_workspace_agent.sql": "eeac89366c655c1f4e9c4a4e45658f8eb50fb38b51c4a63834eecaa052677c98"
+    }
+  },
+  "workspace_agent_output_validation": {
+    "status": "passed",
+    "passed": 25,
+    "total": 25,
+    "checks": [
+      {
+        "name": "Public initialization negotiates only implemented revisions and needs no backend credential",
+        "status": "passed"
+      },
+      {
+        "name": "Public discovery advertises one capability-checked write tool and a minimal receipt",
+        "status": "passed"
+      },
+      {
+        "name": "Notifications and client responses return empty 202 and never write",
+        "status": "passed"
+      },
+      {
+        "name": "Ping and method errors preserve JSON-RPC envelopes without echoing unknown values",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed JSON, UTF-8, envelopes, batches and unsupported protocol headers fail closed",
+        "status": "passed"
+      },
+      {
+        "name": "Absent Origin permits server calls; explicit origins require exact configured HTTPS allowlist",
+        "status": "passed"
+      },
+      {
+        "name": "HTTP methods and content negotiation follow the declared JSON-only Streamable HTTP subset",
+        "status": "passed"
+      },
+      {
+        "name": "Valid delivery uses only hashed capability RPCs and returns no learner context or answer",
+        "status": "passed"
+      },
+      {
+        "name": "Identical retries produce alreadySaved true and preserve the first result",
+        "status": "passed"
+      },
+      {
+        "name": "Concurrent equal callbacks use atomic finalization receipt instead of lookup-state inference",
+        "status": "passed"
+      },
+      {
+        "name": "Real SQL delivery remains readable and idempotent when the stored row grows beyond 256 KiB",
+        "status": "passed"
+      },
+      {
+        "name": "Different answer cannot replace a completed result",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed UUIDs and delivery tokens are rejected before any RPC",
+        "status": "passed"
+      },
+      {
+        "name": "Wrong request, wrong token and invisible request share the same generic authorization failure",
+        "status": "passed"
+      },
+      {
+        "name": "Expired or terminal requests and expiration between lookup and commit cannot save",
+        "status": "passed"
+      },
+      {
+        "name": "Snapshot authorization rejects unrelated or non-retrieved citation IDs",
+        "status": "passed"
+      },
+      {
+        "name": "Substantive content needs a source and abstention uses shared safe teaching text",
+        "status": "passed"
+      },
+      {
+        "name": "Capability reproduction in any output field is rejected even for an abstention",
+        "status": "passed"
+      },
+      {
+        "name": "Argument shape and answer bounds are enforced before data access",
+        "status": "passed"
+      },
+      {
+        "name": "Declared and streamed request byte limits prevent oversized parsing",
+        "status": "passed"
+      },
+      {
+        "name": "Stored result byte limit also covers source metadata from the authorized snapshot",
+        "status": "passed"
+      },
+      {
+        "name": "Backend configuration uses the server default secret or explicit override only",
+        "status": "passed"
+      },
+      {
+        "name": "Upstream details, invalid JSON and thrown messages never escape through errors",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed authorized snapshot or completion receipt is never acknowledged as saved",
+        "status": "passed"
+      },
+      {
+        "name": "Aborted requests stop before RPC and tokens cannot be reflected through JSON-RPC IDs",
+        "status": "passed"
+      }
+    ],
+    "environment": "Node Web APIs executing the shipped MCP handler and shared teaching validator, with bounded in-memory RPC fixtures plus one real PostgreSQL/WASM PGlite regression of the complete-row response size. No live agent, hosted write, MCP account connection or OAuth flow was exercised.",
+    "protocol": {
+      "transport": "Streamable HTTP; stateless; JSON responses only",
+      "implementedRevisions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "sse": false,
+      "sessions": false,
+      "batches": false,
+      "latest2026RevisionImplemented": false,
+      "chatgptConnectionTested": false,
+      "chatgptFallbackConfirmed": false,
+      "compatibilityNote": "OpenAI documents Streamable HTTP and public initialize/list-tools discovery. Official MCP SDKs document fallback between protocol eras, but the consulted OpenAI pages do not promise a particular ChatGPT fallback algorithm. Live connection is pending."
+    },
+    "authentication": {
+      "discovery": "public",
+      "delivery": "request-specific UUID and capability token; SHA-256-only lookup",
+      "incomingJWT": false,
+      "oauthImplemented": false,
+      "globalInboundSecret": false
+    },
+    "limits": {
+      "requestBytes": 65536,
+      "rpcResponseBytes": 1048576,
+      "storedResultBytes": 32768,
+      "httpResponseBytes": 16384,
+      "timeoutMs": 12000,
+      "executionExpiryMinutes": 30
+    },
+    "atomicity": "Handler invokes lab_agent_complete_request and trusts its already_saved receipt. Concurrent callback behavior uses an atomic fixture. The size regression executes the real RPCs on one PGlite connection; it does not test multi-connection PostgreSQL concurrency. SQL locking/RLS have a separate database suite.",
+    "sqlBoundaryRegression": {
+      "lookupBytesBeforeDelivery": 251628,
+      "rowBytesAfterDelivery": 277754,
+      "engine": "PostgreSQL 19.0 (PGlite 0.6.2) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "migrationFiles": {
+        "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+        "supabase/migrations/20261207225420_labs_workspace_agent.sql": "eeac89366c655c1f4e9c4a4e45658f8eb50fb38b51c4a63834eecaa052677c98"
+      }
+    },
+    "liveTriggerCalled": false,
+    "liveMCPConnection": false,
+    "deployedByThisTest": false,
+    "files": {
+      "supabase/functions/labs-agent-output/index.ts": "d836382be25330a364d09bff9185dbabcf5e8a33f036815ce558d168d152ce3b",
+      "supabase/functions/labs-agent-output/handler.mjs": "fb28938d992f81d28cafd600607b9c46f56095d6047744404ccccfd34f6e9e0a",
+      "supabase/functions/_shared/tutor_contract.mjs": "a8757116a5b83bc963304b354a2c6aea4f57a332b36533ac14621579f9be5f1a",
+      "tests/workspace_agent_output.test.mjs": "eec682716292647d8746b86e60043366cc9986f8ba80c71e3d7bf7a493f74acb"
+    },
+    "sources": [
+      {
+        "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server",
+        "scope": "OpenAI custom MCP support, streaming HTTP, connection configuration and public discovery."
+      },
+      {
+        "url": "https://developers.openai.com/plugins/build/auth",
+        "scope": "Per-tool _meta.securitySchemes noauth; metadata does not enforce server authorization."
+      },
+      {
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports",
+        "scope": "Origin validation, Accept headers, JSON responses, notifications 202, GET 405 and optional sessions."
+      },
+      {
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
+        "scope": "Version negotiation, initialization and capability declarations."
+      },
+      {
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+        "scope": "Tool schema, minimal results, protocol errors versus isError tool execution failures."
+      },
+      {
+        "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+        "scope": "Newer protocol replaces initialization with per-request metadata; not claimed as implemented."
+      },
+      {
+        "url": "https://ts.sdk.modelcontextprotocol.io/v2/api/%40modelcontextprotocol/server/server/createMcpHandler.html",
+        "scope": "Official SDK legacy fallback; does not establish ChatGPT live-client behavior."
+      }
+    ],
+    "reviewedAt": "2026-12-07"
+  },
+  "workspace_agent_ui_validation": {
+    "status": "passed",
+    "date": "2026-12-07",
+    "scope": "Actual shipped frontend handlers in deterministic Node DOM with controlled Auth, async agent envelopes and server quota/trigger counters. No real browser, server, live Auth, workspace agent or paid provider call.",
+    "htmlSha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+    "files": {
+      "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+      "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+      "src/theory.css": "dfaf5722fc77ca6edadd31a09ed7234cb8168daf32c10e00c99e1a30c9fb66c1",
+      "tests/check_workspace_agent_ui.js": "dc2964641a0b7b15c78b46daf8b8a49d7fdc79d62c73927d11144a0f3f63e03d"
+    },
+    "passed": 20,
+    "total": 20,
+    "checks": [
+      {
+        "name": "Disabled agent keeps offline material available and describes server/workspace retention accurately",
+        "status": "passed"
+      },
+      {
+        "name": "Login recovers latest without creating a request or consuming a mocked quota",
+        "status": "passed"
+      },
+      {
+        "name": "202, processing and awaiting delivery stay distinct from a validated final explanation",
+        "status": "passed",
+        "acceptedRequests": 1,
+        "statusReads": 3,
+        "quotaReservations": 1,
+        "externalTriggerCalls": 1
+      },
+      {
+        "name": "Polling uses bounded backoff and never invents a result while awaiting delivery",
+        "status": "passed",
+        "statusReads": 12,
+        "backoffMilliseconds": [
+          1000,
+          1500,
+          2250,
+          3375,
+          5063,
+          7595,
+          11393,
+          15000,
+          15000,
+          15000,
+          15000,
+          15000
+        ],
+        "maximumTrackingWindowMilliseconds": 120000
+      },
+      {
+        "name": "Stopping polling and resuming uses status with the same UUID, never another ask",
+        "status": "passed"
+      },
+      {
+        "name": "An uncertain dispatch retries only after the eligible retry button is explicitly clicked",
+        "status": "passed",
+        "explicitRetryCalls": 1,
+        "logicalTriggerEvents": 1,
+        "quotaReservations": 1
+      },
+      {
+        "name": "Suspended and nonretryable unknown states never expose retry or create a new trigger",
+        "status": "passed"
+      },
+      {
+        "name": "Reload and reopening recover latest for the authenticated owner without resending the prompt",
+        "status": "passed"
+      },
+      {
+        "name": "BFCache pagehide/pageshow clears drafts and remounts an existing request through latest",
+        "status": "passed"
+      },
+      {
+        "name": "Logout and a late result cannot expose the previous account request to the next account",
+        "status": "passed"
+      },
+      {
+        "name": "A late 401 from an old status request does not revoke the new account session",
+        "status": "passed"
+      },
+      {
+        "name": "Topic navigation ignores stale results and reopening follows the existing request",
+        "status": "passed"
+      },
+      {
+        "name": "Validation rejects mismatched envelopes, malformed completed results and private workspace links",
+        "status": "passed",
+        "invalidCases": [
+          "request mismatch",
+          "topic mismatch",
+          "corpus mismatch",
+          "unknown state",
+          "completed without result",
+          "noncanonical citation",
+          "private conversation URL",
+          "malformed citation"
+        ]
+      },
+      {
+        "name": "Final output is shown only after a valid completed envelope, with HTML escaped and canonical source labels",
+        "status": "passed"
+      },
+      {
+        "name": "Corpus mismatches stay distinguishable from request conflicts and retry needs explicit eligibility",
+        "status": "passed"
+      },
+      {
+        "name": "Terminal failure and expiry expose no answer and permit only a deliberate new question",
+        "status": "passed"
+      },
+      {
+        "name": "Definitive refusal before creation clears the local handle instead of locking the student out",
+        "status": "passed"
+      },
+      {
+        "name": "Uncertain send plus a not-found status can be explicitly dismissed without cancellation or automatic redispatch",
+        "status": "passed"
+      },
+      {
+        "name": "An uncertain local wait has a deadline and latest none remains recoverable instead of permanently blocked",
+        "status": "passed"
+      },
+      {
+        "name": "A failed latest check never creates a request, and the student can retry recovery safely",
+        "status": "passed"
+      }
+    ]
+  },
+  "gemini_backend_validation": {
+    "status": "passed",
+    "passed": 36,
+    "total": 36,
+    "checks": [
+      {
+        "name": "Gemini uses its own server credentials and returns the existing cited tutor contract",
+        "status": "passed"
+      },
+      {
+        "name": "Origin and learner authentication are verified before any quota or Google request",
+        "status": "passed"
+      },
+      {
+        "name": "Single-account access is the fail-closed default and rejects malformed team configuration",
+        "status": "passed"
+      },
+      {
+        "name": "Only the confirmed configured account can reach Gemini and its user quota",
+        "status": "passed"
+      },
+      {
+        "name": "Other accounts and unconfirmed or malformed emails stop before retrieval and quota",
+        "status": "passed"
+      },
+      {
+        "name": "A configured team UUID is required in addition to the confirmed email",
+        "status": "passed"
+      },
+      {
+        "name": "Client-supplied identity or access-mode fields cannot override server authorization",
+        "status": "passed"
+      },
+      {
+        "name": "Session action returns the authorized Auth identity without content retrieval or a billable call",
+        "status": "passed"
+      },
+      {
+        "name": "Session authorization does not require provider or service credentials",
+        "status": "passed"
+      },
+      {
+        "name": "Session action rejects extra body fields and cannot be used to transmit a claimed identity",
+        "status": "passed"
+      },
+      {
+        "name": "Session action preserves origin, JWT, live Auth, and single-account checks",
+        "status": "passed"
+      },
+      {
+        "name": "Missing or invalid Gemini configuration fails before Auth and cannot alter the fixed URL",
+        "status": "passed"
+      },
+      {
+        "name": "Input bounds, history roles and mode validation remain common to every provider",
+        "status": "passed"
+      },
+      {
+        "name": "Missing, stale and unavailable theory never reaches a provider or consumes a quota",
+        "status": "passed"
+      },
+      {
+        "name": "Retrieval carries learner identity while quota reservation carries only server authorization",
+        "status": "passed"
+      },
+      {
+        "name": "Quota rejection prevents a billable call and keeps database errors private",
+        "status": "passed"
+      },
+      {
+        "name": "Google transport fixes the origin and model and sends a header key without redirects or tools",
+        "status": "passed"
+      },
+      {
+        "name": "Question context reaches Gemini and the key is withheld until a second attempt or an explicit step-by-step",
+        "status": "passed"
+      },
+      {
+        "name": "Oversized or malformed question context is refused before Auth, budget or Gemini",
+        "status": "passed"
+      },
+      {
+        "name": "A leaked key is corrected once and otherwise refused, without false alarms on one-character keys",
+        "status": "passed"
+      },
+      {
+        "name": "Out-of-base questions may point to a related lesson, chosen only from the authored graph",
+        "status": "passed"
+      },
+      {
+        "name": "The Gemini prompt retains the existing topic, seven-chunk and total context limits",
+        "status": "passed"
+      },
+      {
+        "name": "Gemini cannot cite a retrieved seventh passage when the text budget excludes it",
+        "status": "passed"
+      },
+      {
+        "name": "Unknown or absent citations and malformed teaching fields fail shared validation",
+        "status": "passed"
+      },
+      {
+        "name": "Abstention strips unsupported generated content through the common teaching policy",
+        "status": "passed"
+      },
+      {
+        "name": "Safety and recitation blocks produce a local refusal without exposing provider text",
+        "status": "passed"
+      },
+      {
+        "name": "Partial, empty, multiple and unexpected candidate states never become an explanation",
+        "status": "passed"
+      },
+      {
+        "name": "Thought parts and opaque signatures never reach the learner or contaminate JSON parsing",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed JSON, invalid UTF-8, wrong media type and oversized output are rejected",
+        "status": "passed"
+      },
+      {
+        "name": "Unicode-escaped credentials in decoded learner-visible fields never reach the browser",
+        "status": "passed"
+      },
+      {
+        "name": "Declared and streamed byte bounds cancel upstream bodies even without a resolving cancellation",
+        "status": "passed"
+      },
+      {
+        "name": "Provider rate limits are distinct from student quota and provider auth failures never return student 401",
+        "status": "passed"
+      },
+      {
+        "name": "A transient 503 followed by a valid answer reaches the learner",
+        "status": "passed"
+      },
+      {
+        "name": "Thrown transport details and upstream error codes cannot leak into public responses",
+        "status": "passed"
+      },
+      {
+        "name": "Request cancellation interrupts a stalled provider body without waiting for stream cancellation",
+        "status": "passed"
+      },
+      {
+        "name": "A streamed read error is sanitized independently of the initial fetch",
+        "status": "passed"
+      }
+    ],
+    "liveProviderTested": false,
+    "hostedSupabaseTested": false,
+    "execution": "Node Web APIs using the shipped tutor handler, with mocked Auth, database REST and Gemini HTTP. No real key or external provider call.",
+    "files": {
+      "supabase/functions/labs-tutor/handler.mjs": "ca9e600f17c33b021b4c57b4216b82088eae23b5689f6638ad5160fea3f61618",
+      "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+      "supabase/functions/labs-tutor/deployment_config.mjs": "929997fb2de89153f07e6fcb6577e02268abb98f7ae099ff439719cd51d2ad84",
+      "supabase/functions/labs-tutor/gemini.mjs": "e680bca21359f17d420e3ac865f42e15ce3e486bf2854341186b034649755fde",
+      "supabase/functions/_shared/tutor_contract.mjs": "a8757116a5b83bc963304b354a2c6aea4f57a332b36533ac14621579f9be5f1a",
+      "tests/gemini_backend.test.mjs": "b251965e0444902b9f91d7d4143ab17c8bf877eba9dcd35667505d42a082b95d"
+    }
+  },
+  "gemini_ui_validation": {
+    "status": "passed",
+    "date": "2026-12-08",
+    "scope": "Current tutor frontend sources in the delivered shell, using deterministic Node DOM with mocked Auth and synchronous Edge responses. No real browser, live Auth, live provider or paid request.",
+    "htmlSha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+    "tutorSourcesMatchHtml": true,
+    "files": {
+      "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+      "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+      "src/compile_theory.py": "30205b9a785d8d12906fa1b6c0f1e14f8a4e7dbc575a2a3e20b2cb03c292c5b0",
+      "tests/check_gemini_ui.js": "e6d005156baed5d553c964d0f89ab8aae1df206feee31a96ef1d269a5c869222"
+    },
+    "passed": 12,
+    "total": 12,
+    "checks": [
+      {
+        "name": "Provider allowlist admits Gemini, preserves absent Responses and rejects unknown values without network",
+        "status": "passed"
+      },
+      {
+        "name": "Gemini uses the existing authenticated synchronous contract and pedagogical controls",
+        "status": "passed"
+      },
+      {
+        "name": "Answers escape HTML and use only local canonical citations, with no tutor data in study backup",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed answers and citations outside the active topic cannot enter the conversation",
+        "status": "passed",
+        "rejectedCases": [
+          "empty answer",
+          "oversized answer",
+          "wrong steps",
+          "unknown citation",
+          "missing citation",
+          "malformed citation",
+          "invalid context flag",
+          "agent envelope"
+        ]
+      },
+      {
+        "name": "Local quota, provider quota, activation, provider failure and invalid output stay explicit and private",
+        "status": "passed",
+        "serverErrors": [
+          "RATE_LIMIT",
+          "MODEL_RATE_LIMIT",
+          "TUTOR_NOT_CONFIGURED",
+          "MODEL_UNAVAILABLE",
+          "INVALID_MODEL_OUTPUT",
+          "TIMEOUT"
+        ]
+      },
+      {
+        "name": "Corpus mismatch blocks a stale answer and a controlled context request remains usable",
+        "status": "passed"
+      },
+      {
+        "name": "Logout discards drafts and a late answer cannot reach the next account",
+        "status": "passed"
+      },
+      {
+        "name": "A stale 401 cannot revoke the new account and current 401 clears the current session",
+        "status": "passed"
+      },
+      {
+        "name": "Session expiration and navigation suppress stale synchronous answers",
+        "status": "passed"
+      },
+      {
+        "name": "Cancel, transport timeout and network failures release the form without polling or retrying",
+        "status": "passed"
+      },
+      {
+        "name": "BFCache restoration clears the conversation and does not recover synchronous requests",
+        "status": "passed"
+      },
+      {
+        "name": "\"Não entendi\" sends the question as structured context, shows it, and the learner can withdraw it",
+        "status": "passed"
+      }
+    ]
+  },
+  "team_access_ui_validation": {
+    "status": "passed",
+    "date": "2026-12-08",
+    "scope": "Current team magic-link frontend with deterministic DOM and mocked Supabase Auth and Edge responses; no live login, email or provider request.",
+    "htmlSha256": "c96348fc852f817bb5f50cbecbfef1e7648e60be7185ac17fb304359361253b9",
+    "tutorSourcesMatchHtml": true,
+    "files": {
+      "src/tutor_auth_callback.js": "cc177caba484faed08ebcfd6cdad0662e8c49cd54d3cfe7e3fe3c9e7feeedb6e",
+      "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+      "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+      "tests/check_team_access_ui.js": "5d721b7110249d165a9c36db6e1df709f2400b7d7bf280d420dfac98a03aaf71"
+    },
+    "passed": 13,
+    "total": 13,
+    "checks": [
+      {
+        "name": "Auth fragments disappear before application code and refresh tokens are discarded",
+        "status": "passed"
+      },
+      {
+        "name": "Team callback verifies Auth and server authorization before enabling the tutor",
+        "status": "passed"
+      },
+      {
+        "name": "Team login requests a same-origin magic link and never asks for a numeric code",
+        "status": "passed"
+      },
+      {
+        "name": "Invalid, duplicate, expired and error callbacks stay signed out without network",
+        "status": "passed",
+        "rejectedCases": 7
+      },
+      {
+        "name": "Invalid or anonymous Auth identities never reach the team authorization endpoint",
+        "status": "passed"
+      },
+      {
+        "name": "A real Auth identity rejected by the team gate cannot invoke Gemini",
+        "status": "passed"
+      },
+      {
+        "name": "Malformed team-session responses cannot substitute another identity or access mode",
+        "status": "passed"
+      },
+      {
+        "name": "Logout during callback verification prevents a late request from establishing a session",
+        "status": "passed"
+      },
+      {
+        "name": "Starting a new login suppresses the previous callback result",
+        "status": "passed"
+      },
+      {
+        "name": "Private callback, session and conversation data stay out of backups and reloads",
+        "status": "passed"
+      },
+      {
+        "name": "Server revocation clears the current team session and its visible conversation",
+        "status": "passed"
+      },
+      {
+        "name": "Session expiry and BFCache keep memory-only access private without automatic refresh",
+        "status": "passed"
+      },
+      {
+        "name": "Unknown access settings and non-HTTPS magic-link pages fail closed",
+        "status": "passed"
+      }
+    ]
+  }
+}

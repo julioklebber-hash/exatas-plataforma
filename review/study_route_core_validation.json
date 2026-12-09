@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "environment": "Node.js VM; pure recommendation policy, without browser layout claims",
+  "checkedAtDay": "2026-12-07",
+  "passed": 21,
+  "total": 21,
+  "canonical": {
+    "topics": 321,
+    "questions": 1047,
+    "initialSuggestionIds": [
+      "t_1",
+      "t_122",
+      "t_207",
+      "t_260",
+      "t_2",
+      "t_123",
+      "t_208",
+      "t_261"
+    ],
+    "initialHistoryTopics": 0,
+    "subjectsCovered": 4
+  },
+  "decisions": [
+    "Only explicit preferences select a subject or goal. Config defaults and optional flags do not select a route.",
+    "A view computes suggestions without saving preferences, status, hours, answers or a chosen plan.",
+    "Due question reviews, unresolved mistakes and real study activity determine the reasons displayed.",
+    "A new subject waits behind lower levels without either marked mastery or sufficient current practice; a previously worked advanced subject can still be reviewed.",
+    "One subject per selection round prevents a large single-subject backlog from hiding all other disciplines.",
+    "At least three recent known answers can update reinforcement priority while preserving the first-answer totals.",
+    "At least three distinct current results at the configured target, with valid future reviews and no pending errors, release further exploration without changing mastery, hours or status. One repeatedly answered question does not qualify.",
+    "A catalog marked mastered produces explicitly optional maintenance; those statuses alone do not count as activity history."
+  ],
+  "checks": [
+    {
+      "name": "A fresh canonical catalog yields balanced suggestions without treating seeded statuses as study history",
+      "passed": true
+    },
+    {
+      "name": "Configuration defaults and computed optional flags never act as a student-selected goal",
+      "passed": true
+    },
+    {
+      "name": "Only explicit valid subject and goal preferences constrain the catalog",
+      "passed": true
+    },
+    {
+      "name": "A known overdue question is explained and linked before a new subject in the same discipline",
+      "passed": true
+    },
+    {
+      "name": "Due today, current errors and unfinished real study are distinct recommendation reasons",
+      "passed": true
+    },
+    {
+      "name": "A single-subject backlog does not hide the other available disciplines",
+      "passed": true
+    },
+    {
+      "name": "Unstarted advanced topics wait behind unfinished foundational levels",
+      "passed": true
+    },
+    {
+      "name": "A due review of an already worked advanced topic remains accessible while new advanced starts wait",
+      "passed": true
+    },
+    {
+      "name": "Completing the lower recorded levels makes the next level eligible without changing its status",
+      "passed": true
+    },
+    {
+      "name": "Recent successful corrections can remove reinforcement priority without rewriting initial accuracy",
+      "passed": true
+    },
+    {
+      "name": "Completing the available questions moves suggestions beyond the first studying topics without marking mastery",
+      "passed": true
+    },
+    {
+      "name": "Repeated success on only one distinct question does not release the next recommendation",
+      "passed": true
+    },
+    {
+      "name": "Sufficient practice across a lower level opens exploration of the next level, and overdue work regains priority",
+      "passed": true
+    },
+    {
+      "name": "Undated or future-dated successful records cannot silently open a higher level",
+      "passed": true
+    },
+    {
+      "name": "Low manual accuracy needs sufficient evidence, while an explicit unresolved error remains actionable",
+      "passed": true
+    },
+    {
+      "name": "Resolved errors and favorites or notes without attempts do not manufacture review or performance history",
+      "passed": true
+    },
+    {
+      "name": "Recorded topic review dates are supported without depending on computed topic fields",
+      "passed": true
+    },
+    {
+      "name": "Invalid dates never create calendar urgency or silently fall back to the execution clock",
+      "passed": true
+    },
+    {
+      "name": "A fully mastered catalog is labeled maintenance and never marked incomplete to create a plan",
+      "passed": true
+    },
+    {
+      "name": "Malformed, duplicate and out-of-curriculum records are bounded and empty input is handled",
+      "passed": true
+    },
+    {
+      "name": "Repeated computation and output edits cannot mutate a frozen learner state or canonical content",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

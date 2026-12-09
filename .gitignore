@@ -1,0 +1,24 @@
+# Dependências (reinstale com: npm ci)
+node_modules/
+desktop/node_modules/
+
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Livros: texto extraído é particular (direitos autorais); fica só no PC
+books/work/
+
+# Backups do banco (podem ter dados de usuários)
+supabase/backups/
+
+# Saídas de build pesadas
+desktop/dist/
+__pycache__/
+*.pyc
+
+# Configuração local do app Claude
+.claude/settings.local.json

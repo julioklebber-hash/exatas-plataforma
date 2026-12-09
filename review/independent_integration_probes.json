@@ -1,0 +1,76 @@
+{
+  "file": "Exatas_Labs_Questoes_Rascunho.html",
+  "sha256": "fa014512cfdde781d79f18834210d38b446821725d8e083c70bf42ef28492f7e",
+  "probes": [
+    {
+      "name": "New authored question → expanded Lab → repeat check",
+      "status": "passed",
+      "topicCredits": 1,
+      "questionAttempts": 2,
+      "duplicateRepeatIgnored": true
+    },
+    {
+      "name": "Resume after answering same exercise elsewhere",
+      "status": "resolved-verified",
+      "reloadAlsoPreservesSessionAnswer": true,
+      "id": "lab_t_1_visual_0",
+      "sessionFirstCorrect": false,
+      "latestGlobalCorrect": true,
+      "resumedFeedback": "wrong",
+      "resumedCheckedAnswer": "2",
+      "originalSessionAnswer": 2,
+      "topicCredits": 1
+    },
+    {
+      "name": "Invalid empty backup is rejected without replacing progress",
+      "status": "resolved-verified",
+      "beforeTopics": 321,
+      "afterTopics": 321,
+      "beforeQuestionAttempts": 1,
+      "afterQuestionRecord": {
+        "attempts": 1,
+        "correctAttempts": 1,
+        "firstCorrect": true,
+        "lastCorrect": true,
+        "lastAnswer": 3,
+        "lastAt": "2026-12-07T06:24:58.760Z",
+        "lastDay": "2026-12-07",
+        "nextReview": "2026-12-08",
+        "intervalDays": 1,
+        "streak": 1,
+        "favorite": false,
+        "flagged": false,
+        "notes": "Anotação anterior ao arquivo inválido",
+        "credited": true,
+        "solutionSeen": false,
+        "lastOrigin": "questoes",
+        "lastEvent": "avulsa_autor_t_132_conceito_1_1796624698760",
+        "history": [
+          {
+            "at": "2026-12-07T06:24:58.760Z",
+            "correct": true,
+            "assisted": false,
+            "origin": "questoes"
+          }
+        ]
+      },
+      "notesAfterReload": "Anotação anterior ao arquivo inválido",
+      "consoleErrors": []
+    },
+    {
+      "name": "Context through validateQuestion and editorial import",
+      "status": "passed",
+      "validationErrors": [],
+      "contextPreserved": true,
+      "importAccepted": true,
+      "centralRendererUsesContext": true
+    },
+    {
+      "name": "Normal question backup round trip",
+      "status": "passed",
+      "activeTrainingPreserved": true,
+      "customQuestionPreserved": true,
+      "notesAndFirstResultPreserved": true
+    }
+  ]
+}

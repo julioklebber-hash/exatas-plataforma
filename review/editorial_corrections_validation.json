@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "environment": "Node.js VM with the original platform DOM harness, compiled content, editorial overlay and actual Labs expansion/reader; no browser layout assertion.",
+  "checks": 9,
+  "results": [
+    {
+      "name": "490_control_combinations_keep_every_numerical_output",
+      "passed": true
+    },
+    {
+      "name": "cyclic_angle_range_preserved",
+      "passed": true
+    },
+    {
+      "name": "question_ids_answers_and_entire_bank_preserved",
+      "passed": true
+    },
+    {
+      "name": "controls_storage_and_other_models_unchanged",
+      "passed": true
+    },
+    {
+      "name": "editorial_source_does_not_mutate_question_sources",
+      "passed": true
+    },
+    {
+      "name": "overlay_is_idempotent",
+      "passed": true
+    },
+    {
+      "name": "expanded_lesson_and_feedback_use_corrected_text",
+      "passed": true
+    },
+    {
+      "name": "actual_legacy_reader_renders_revised_surfaces",
+      "passed": true
+    },
+    {
+      "name": "archived_source_content_and_question_file_preserved",
+      "passed": true
+    }
+  ],
+  "numericalCombinations": 490,
+  "branchCounts": {
+    "positive": 406,
+    "zero": 28,
+    "negative": 56
+  },
+  "cyclicAngleCases": 25,
+  "canonicalQuestionsPreserved": 3,
+  "entireQuestionBankPreserved": true,
+  "noStoredProgressMutatedByOverlay": true,
+  "sourceSha256": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380",
+  "correctionSha256": "ef1c936329e8b62bddeece5077c78dab3bd2112acbc915b28d7a83d58b7f4ccf",
+  "archivedFiles": {
+    "src/platform_observatorio_original.html": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380",
+    "src/content_math.json": "775cfdb3205c64357053c45a2c70f8909d37e87c3435387d349edd8bc99b016e",
+    "Banco_Questoes_Exatas.json": "843525c77848f55e687271c0a048575b51866264cc7a964d02113ef139237e4c"
+  }
+}

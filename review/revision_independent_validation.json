@@ -1,0 +1,187 @@
+{
+  "file": "Exatas_Labs_Questoes_Integradas.html",
+  "sha256": "bb06f7e3592d5b4982a128198497a9a9a3f1aa21ce3fdc29ecbe18bc2517f1cf",
+  "environment": "Actual generated scripts in Node.js VM with deterministic DOM; inline HTML handlers executed from their shipped attributes. No browser, screenshot or layout assertions.",
+  "status": "passed",
+  "passed": 10,
+  "total": 10,
+  "probes": [
+    {
+      "name": "New state is neutral and opening the route neither enrols nor writes progress",
+      "status": "passed",
+      "initialSuggestions": 8,
+      "firstFourSubjects": 4,
+      "allTopicsUnstarted": true,
+      "routeOpenSavedNothing": true,
+      "consoleErrors": []
+    },
+    {
+      "name": "Route filters affect only recommendations, persist, clear, and support real navigation",
+      "status": "passed",
+      "persistedFilters": true,
+      "labQuestionAndTrailLinks": true,
+      "topicProgressUnchanged": true,
+      "consoleErrors": []
+    },
+    {
+      "name": "A wrong answer changes the recommendation and opens that actual question without extra credit",
+      "status": "passed",
+      "firstRecommendation": "t_260",
+      "attemptsAfterCorrection": 2,
+      "topicCredit": 1,
+      "hours": 0,
+      "consoleErrors": []
+    },
+    {
+      "name": "Due review uses dated activity and points to the due exercise",
+      "status": "passed",
+      "dueQuestion": "autor_t_122_conceito",
+      "openedWithoutAttempt": true,
+      "consoleErrors": []
+    },
+    {
+      "name": "Simulations have no date or score form, honestly state availability, and preserve legacy records",
+      "status": "passed",
+      "legacyRecordsPreserved": 2,
+      "legacyPreferencePreserved": true,
+      "noDateInput": true,
+      "noExternalScoreForm": true,
+      "escapedLegacyName": true,
+      "consoleErrors": []
+    },
+    {
+      "name": "All four practice shortcuts in Simulations reach the correct internal bank",
+      "status": "passed",
+      "counts": {
+        "Matemática": 383,
+        "Física": 299,
+        "Química": 179,
+        "Biologia": 186
+      },
+      "allPracticeCount": 1047,
+      "consoleErrors": []
+    },
+    {
+      "name": "The dashboard recognizes an answered question while time remains zero",
+      "status": "passed",
+      "realQuestionShown": true,
+      "streak": 1,
+      "hoursRemainZero": true,
+      "noUniversalRatio": true,
+      "consoleErrors": []
+    },
+    {
+      "name": "An active training and its notes survive the new route and Simulations navigation",
+      "status": "passed",
+      "trainingPreserved": true,
+      "notesPreserved": true,
+      "attempts": 1,
+      "consoleErrors": []
+    },
+    {
+      "name": "Sufficient distinct correct practice advances the actual route without marking mastery or study time",
+      "status": "passed",
+      "initialRecommendations": [
+        "t_1",
+        "t_122",
+        "t_207",
+        "t_260",
+        "t_2",
+        "t_123",
+        "t_208",
+        "t_261"
+      ],
+      "afterTwoDistinctQuestions": [
+        "t_1",
+        "t_122",
+        "t_207",
+        "t_260",
+        "t_2",
+        "t_123",
+        "t_208",
+        "t_261"
+      ],
+      "afterThreeDistinctCorrectQuestions": [
+        "t_3",
+        "t_124",
+        "t_209",
+        "t_262",
+        "t_4",
+        "t_125",
+        "t_210",
+        "t_263"
+      ],
+      "configuredAccuracyTarget": 0.8,
+      "correctDistinctQuestions": 24,
+      "attemptsIncludingOneRetry": 25,
+      "practicedTopics": [
+        {
+          "id": "t_1",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_2",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_122",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_123",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_207",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_208",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_260",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        },
+        {
+          "id": "t_261",
+          "status": "Estudando",
+          "questions": 3,
+          "correct": 3,
+          "hours": 0
+        }
+      ],
+      "dominatedTopics": 0,
+      "routeOpenSavedNothing": true,
+      "persistedAfterReload": true,
+      "consoleErrors": []
+    },
+    {
+      "name": "Revised styles and focus declarations are incorporated, without claiming a pixel audit",
+      "status": "passed",
+      "styleBlockPresent": true,
+      "sourceOnly": true
+    }
+  ]
+}

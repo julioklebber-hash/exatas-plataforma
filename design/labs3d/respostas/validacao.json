@@ -1,0 +1,180 @@
+{
+ "quando": "2026-12-09T02:05:56.055Z",
+ "lotes": {
+  "01": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_122": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 52
+    },
+    "t_123": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 68
+    },
+    "t_124": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 43
+    }
+   },
+   "apoio": {
+    "t_122": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_123": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_124": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "02": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_125": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 39
+    },
+    "t_126": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 37
+    },
+    "t_127": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 28
+    },
+    "t_128": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 17
+    },
+    "t_129": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 30
+    },
+    "t_130": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 18
+    }
+   },
+   "apoio": {
+    "t_125": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_126": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_127": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_128": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_129": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_130": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "03": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_131": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 83
+    }
+   },
+   "apoio": {
+    "t_131": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "04": {
+   "aprovado": false,
+   "erros": 1,
+   "cenas": {
+    "t_132": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 35
+    },
+    "t_133": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 34
+    },
+    "t_134": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 45
+    },
+    "t_135": {
+     "erros": [],
+     "avisos": [
+      "o controle \"ratio\" não muda nada na cena"
+     ],
+     "estados": 15,
+     "objetosMax": 27
+    },
+    "t_136": {
+     "erros": [],
+     "avisos": [],
+     "estados": 10,
+     "objetosMax": 32
+    },
+    "t_137": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 20
+    }
+   },
+   "apoio": {},
+   "gerais": [
+    "falta o arquivo .json"
+   ]
+  }
+ }
+}

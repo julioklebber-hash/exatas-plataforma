@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "Biologia:pista:0",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_302",
+    "questionId": "autor_t_302_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma taxa ilustrativa de filtração é 120 mL/min e a reabsorção de água é 99%. Usando 1440 minutos por dia, qual volume é eliminado em 24 horas neste modelo?\nAlternativas: A) 0,012 L. · B) 1,728 L. · C) 172,8 L. · D) 171,072 L.",
+    "key": "B) 1,728 L."
+  },
+  {
+    "id": "Biologia:pista:1",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_272",
+    "questionId": "lab_t_272_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma frequência de recombinação de 50% prova que os genes estão em cromossomos diferentes?\nAlternativas: A) Não; genes distantes no mesmo cromossomo também podem dar 50%. · B) Sim, sempre. · C) Significa ausência de crossing-over.",
+    "key": "A) Não; genes distantes no mesmo cromossomo também podem dar 50%."
+  },
+  {
+    "id": "Biologia:pista:2",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_321",
+    "questionId": "lab_t_321_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: No modelo competitivo, aumentar α mantendo o restante constante aumenta…\nDados: N₁ e N₂ são os tamanhos das duas populações. Na convenção adotada, a primeira equação de competição é dN₁/dt=rN₁[1−(N₁+αN₂)/K₁], em que K₁ é a capacidade de suporte da espécie 1 e r>0. Considere as duas espécies present…\nAlternativas: A) O efeito negativo de espécie 1 sobre espécie 2. · B) A capacidade K₁ automaticamente. · C) O efeito negativo de espécie 2 sobre espécie 1.",
+    "key": "C) O efeito negativo de espécie 2 sobre espécie 1."
+  },
+  {
+    "id": "Biologia:pista:3",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_318",
+    "questionId": "autor_t_318_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma comparação produz distância de Jukes–Cantor em substituições por sítio. Sem calibração temporal ou outras sequências, qual conclusão não é sustentada?\nAlternativas: A) Interpretar o resultado como uma distância corrigida sob hipóteses de substituição. · B) Reconhecer que mudanças múltiplas podem ficar ocultas em uma comparação de posições. · C) Verificar se a divergência está no domínio da expressão usada. · D) Determinar automaticamente o tempo em anos e a direção da ancestralidade entre as duas espécies.",
+    "key": "D) Determinar automaticamente o tempo em anos e a direção da ancestralidade entre as duas espécies."
+  },
+  {
+    "id": "Biologia:pista:4",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_280",
+    "questionId": "lab_t_280_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Qual frase descreve corretamente a relação entre humanos e chimpanzés atuais?\nAlternativas: A) Compartilham ancestrais, com linhagens que divergiram. · B) Humanos descendem dos chimpanzés que vivem hoje. · C) São degraus de uma escala universal de superioridade.",
+    "key": "A) Compartilham ancestrais, com linhagens que divergiram."
+  },
+  {
+    "id": "Biologia:pista:5",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_307",
+    "questionId": "autor_t_307_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Em um modelo conceitual de vasectomia, são interrompidos os ductos que transportam espermatozoides, mantendo os testículos. Qual conclusão é adequada?\nAlternativas: A) Todo hormônio só chega ao sangue passando pelos ductos interrompidos. · B) O bloqueio cria novos cromossomos sexuais em todas as células. · C) O bloqueio do transporte não implica, por si só, retirada dos testículos ou interrupção de toda sua produção … · D) Os testículos foram obrigatoriamente removidos.",
+    "key": "C) O bloqueio do transporte não implica, por si só, retirada dos testículos ou interrupção de toda sua produção hormonal."
+  },
+  {
+    "id": "Biologia:pista:6",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_261",
+    "questionId": "autor_t_261_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma proteína perde sua organização espacial, embora a sequência principal ainda esteja presente. Qual possibilidade é coerente com a relação entre estrutura e função?\nAlternativas: A) Ela se torna automaticamente um ácido nucleico. · B) Seus aminoácidos se transformam necessariamente em íons sódio. · C) Sua função pode ser alterada, pois a forma participa das interações. · D) Ela precisa conservar integralmente qualquer função.",
+    "key": "C) Sua função pode ser alterada, pois a forma participa das interações."
+  },
+  {
+    "id": "Biologia:pista:7",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_310",
+    "questionId": "autor_t_310_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma folha exporta açúcares para um fruto em desenvolvimento situado acima dela. Qual conclusão é adequada sobre o floema?\nAlternativas: A) O açúcar passa a ser obrigatoriamente água pura durante o trajeto. · B) O transporte é compatível com a relação fonte–dreno, mesmo que nesse trajeto o dreno esteja acima. · C) O transporte é impossível, pois floema só conduz para baixo. · D) O fruto precisa produzir todo seu açúcar antes de poder recebê-lo.",
+    "key": "B) O transporte é compatível com a relação fonte–dreno, mesmo que nesse trajeto o dreno esteja acima."
+  },
+  {
+    "id": "Biologia:pista:8",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_263",
+    "questionId": "autor_t_263_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma célula vegetal fotossintetizante contém cloroplastos e mitocôndrias. Qual interpretação é adequada?\nAlternativas: A) Mitocôndrias são exclusivas de organismos animais. · B) Cloroplastos e mitocôndrias têm necessariamente a mesma função. · C) As duas organelas participam de processos energéticos diferentes e podem coexistir. · D) A presença de cloroplastos impede qualquer respiração celular.",
+    "key": "C) As duas organelas participam de processos energéticos diferentes e podem coexistir."
+  },
+  {
+    "id": "Biologia:pista:9",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_308",
+    "questionId": "lab_t_308_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: A gastrulação caracteriza-se principalmente por…\nAlternativas: A) Duplicação de todos os órgãos adultos. · B) Formação do fruto. · C) Reorganização celular e estabelecimento de folhetos germinativos.",
+    "key": "C) Reorganização celular e estabelecimento de folhetos germinativos."
+  },
+  {
+    "id": "Biologia:pista:10",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_291",
+    "questionId": "lab_t_291_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: O grupo didático “protistas” corresponde necessariamente a um único clado?\nAlternativas: A) Não; reúne várias linhagens de eucariontes. · B) Sim, sem exceções. · C) Sim, porque todos são bactérias.",
+    "key": "A) Não; reúne várias linhagens de eucariontes."
+  },
+  {
+    "id": "Biologia:pista:11",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_274",
+    "questionId": "lab_t_274_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma inserção de uma base dentro de região codificadora pode…\nAlternativas: A) Mudar o quadro de leitura a partir da alteração. · B) Ser sempre invisível à tradução. · C) Adicionar exatamente um aminoácido sem afetar os demais.",
+    "key": "A) Mudar o quadro de leitura a partir da alteração."
+  },
+  {
+    "id": "Biologia:pista:12",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_312",
+    "questionId": "autor_t_312_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: No padrão usual apresentado para uma angiosperma após fecundação e desenvolvimento, quais destinos correspondem ao óvulo e ao ovário, respectivamente?\nAlternativas: A) Fruto e semente, nessa ordem. · B) Dois grãos de pólen idênticos. · C) Duas raízes sem participação do embrião. · D) Semente e fruto, com a parede do ovário contribuindo para o pericarpo.",
+    "key": "D) Semente e fruto, com a parede do ovário contribuindo para o pericarpo."
+  },
+  {
+    "id": "Biologia:pista:13",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_314",
+    "questionId": "autor_t_314_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Na via vetorial clássica da doença de Chagas apresentada no explorador, qual evento distingue a entrada do parasito de uma simples injeção pela saliva durante a picada?\nAlternativas: A) Ingestão obrigatória do inseto inteiro em todos os casos. · B) Transformação do inseto em uma bactéria no momento da picada. · C) Passagem obrigatória por uma cercária liberada por caramujo. · D) Contato de material fecal do vetor infectado com uma via de entrada no hospedeiro.",
+    "key": "D) Contato de material fecal do vetor infectado com uma via de entrada no hospedeiro."
+  },
+  {
+    "id": "Biologia:pista:14",
+    "subject": "Biologia",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_268",
+    "questionId": "autor_t_268_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: No cruzamento Aa×aa, com segregação mendeliana, quais genótipos são esperados?\nAlternativas: A) Todos Aa, sem possibilidade recessiva. · B) Metade Aa e metade aa. · C) Todos AA. · D) Um quarto AA, metade Aa e um quarto aa.",
+    "key": "B) Metade Aa e metade aa."
+  },
+  {
+    "id": "Biologia:passo:0",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_271",
+    "questionId": "autor_t_271_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Para um traço recessivo ligado ao X, cruze XᴬXᵃ com XᴬY. Admitindo sexos em proporções iguais, qual a chance de um descendente, entre todos os nascimentos, ser XY e expressar o traço?\nAlternativas: A) 3/4. · B) Zero. · C) 1/4. · D) 1/2.\nMinha resposta: A) 3/4. (incorreta).\nResposta esperada: C) 1/4.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 1/4."
+  },
+  {
+    "id": "Biologia:passo:1",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_281",
+    "questionId": "autor_t_281_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Durante uma semana, pesquisadores contam indivíduos de três espécies de peixes no mesmo lago. Se cada espécie for considerada separadamente, quantas populações de peixes estão sendo acompanhadas nesse recorte?\nAlternativas: A) Uma população por indivíduo contado. · B) Nenhuma população, porque peixes só formam comunidades. · C) Três populações. · D) Uma população, porque todos vivem no mesmo lago.\nMinha resposta: A) Uma população por indivíduo contado. (incorreta).\nResposta esperada: C) Três populações.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) Três populações."
+  },
+  {
+    "id": "Biologia:passo:2",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_306",
+    "questionId": "autor_t_306_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Uma carga de 30 N atua com braço perpendicular de 20 cm. O músculo atua com braço de 4 cm, e outros torques são desprezados. Qual força muscular equilibra a carga?\nAlternativas: A) 1,5 N. · B) 150 N. · C) 6 N. · D) 30 N.\nMinha resposta: A) 1,5 N. (incorreta).\nResposta esperada: B) 150 N.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) 150 N."
+  },
+  {
+    "id": "Biologia:passo:3",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_316",
+    "questionId": "autor_t_316_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Use Km=2 mM, Ki=1 mM, Vmax=10 µmol/min e v=Vmax[S]/((1+[I]/Ki)Km+[S]). Para [I]=1 mM e [S]=4 mM, qual é v?\nAlternativas: A) 10 µmol/min. · B) 6,67 µmol/min, aproximadamente. · C) 2 µmol/min. · D) 5 µmol/min.\nMinha resposta: A) 10 µmol/min. (incorreta).\nResposta esperada: D) 5 µmol/min.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) 5 µmol/min."
+  },
+  {
+    "id": "Biologia:passo:4",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_289",
+    "questionId": "autor_t_289_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Uma partícula viral possui envelope lipídico e material genético. A presença desse envelope permite concluir que ela realiza reprodução independente de células?\nAlternativas: A) Sim; o envelope contém obrigatoriamente um núcleo e mitocôndrias. · B) Não, porque vírus com envelope nunca possuem material genético. · C) Não; envelope não substitui a maquinaria e os recursos celulares necessários à produção de novas partículas. · D) Sim; toda estrutura envolvida por lipídios se divide por conta própria.\nMinha resposta: A) Sim; o envelope contém obrigatoriamente um núcleo e mitocôndrias. (incorreta).\nResposta esperada: C) Não; envelope não substitui a maquinaria e os recursos celulares necessários à produção de novas partículas.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) Não; envelope não substitui a maquinaria e os recursos celulares necessários à produção de novas partículas."
+  },
+  {
+    "id": "Biologia:passo:5",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_305",
+    "questionId": "autor_t_305_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Em uma experiência didática, a segunda exposição ao mesmo antígeno desencadeia resposta adaptativa mais rápida, associada a células de memória. Qual interpretação é adequada?\nAlternativas: A) Qualquer resposta mais rápida prova proteção absoluta contra todas as doenças. · B) Células de memória são anticorpos sem qualquer organização celular. · C) A primeira resposta pode ter deixado células capazes de responder mais prontamente ao mesmo antígeno. · D) O organismo obrigatoriamente perdeu todos os mecanismos inatos após a primeira exposição.\nMinha resposta: A) Qualquer resposta mais rápida prova proteção absoluta contra todas as doenças. (incorreta).\nResposta esperada: C) A primeira resposta pode ter deixado células capazes de responder mais prontamente ao mesmo antígeno.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) A primeira resposta pode ter deixado células capazes de responder mais prontamente ao mesmo antígeno."
+  },
+  {
+    "id": "Biologia:passo:6",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_301",
+    "questionId": "lab_t_301_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Mantendo volume sistólico constante, dobrar a frequência faz o débito no modelo…\nAlternativas: A) Cair à metade. · B) Dobrar. · C) Permanecer constante.\nMinha resposta: A) Cair à metade. (incorreta).\nResposta esperada: B) Dobrar.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Dobrar."
+  },
+  {
+    "id": "Biologia:passo:7",
+    "subject": "Biologia",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_298",
+    "questionId": "lab_t_298_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: É correto excluir ascídias de Cordados porque o adulto não se parece com um peixe?\nAlternativas: A) Sim, apenas peixes são cordados. · B) Não; caracteres larvais e ancestralidade sustentam a classificação. · C) Sim, metamorfose elimina parentesco.\nMinha resposta: A) Sim, apenas peixes são cordados. (incorreta).\nResposta esperada: B) Não; caracteres larvais e ancestralidade sustentam a classificação.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Não; caracteres larvais e ancestralidade sustentam a classificação."
+  },
+  {
+    "id": "Biologia:segunda:0",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_287",
+    "questionId": "lab_t_287_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Duas comunidades têm quatro espécies. Elas necessariamente têm a mesma diversidade de Shannon?\nAlternativas: A) Sim, riqueza determina tudo. · B) Não, abundâncias relativas também importam. · C) Sim, indivíduos não entram no cálculo.\nMinha resposta: A) Sim, riqueza determina tudo. (incorreta).\nResposta esperada: B) Não, abundâncias relativas também importam.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Não, abundâncias relativas também importam."
+  },
+  {
+    "id": "Biologia:segunda:1",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_284",
+    "questionId": "autor_t_284_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma espécie obtém abrigo em outra, e não se detecta efeito sobre o desempenho da hospedeira no estudo realizado. Qual classificação descreve esse recorte?\nAlternativas: A) Predação, porque todo benefício exige matar o outro participante. · B) Comensalismo, com sinais +/0 nas condições observadas. · C) Mutualismo, porque qualquer abrigo beneficia obrigatoriamente as duas espécies. · D) Competição, pois compartilhar espaço sempre prejudica ambos.\nMinha resposta: A) Predação, porque todo benefício exige matar o outro participante. (incorreta).\nResposta esperada: B) Comensalismo, com sinais +/0 nas condições observadas.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Comensalismo, com sinais +/0 nas condições observadas."
+  },
+  {
+    "id": "Biologia:segunda:2",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_276",
+    "questionId": "lab_t_276_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Na seleção natural, uma variante hereditária pode aumentar porque…\nAlternativas: A) Os indivíduos escolhem alterar genes para se adaptar. · B) Todo ambiente cria a mutação necessária. · C) Seus portadores deixam mais descendentes no contexto.\nMinha resposta: A) Os indivíduos escolhem alterar genes para se adaptar. (incorreta).\nResposta esperada: C) Seus portadores deixam mais descendentes no contexto.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) Seus portadores deixam mais descendentes no contexto."
+  },
+  {
+    "id": "Biologia:segunda:3",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_266",
+    "questionId": "lab_t_266_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: A função central da fermentação após a glicólise é…\nAlternativas: A) Regenerar NAD⁺ para permitir continuidade da glicólise. · B) Produzir oxigênio. · C) Duplicar cromossomos.\nMinha resposta: B) Produzir oxigênio. (incorreta).\nResposta esperada: A) Regenerar NAD⁺ para permitir continuidade da glicólise.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Regenerar NAD⁺ para permitir continuidade da glicólise."
+  },
+  {
+    "id": "Biologia:segunda:4",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_279",
+    "questionId": "lab_t_279_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Para dois alelos, a frequência de heterozigotos é máxima quando…\nDados: Considere uma população diploide em equilíbrio de Hardy–Weinberg para um locus com dois alelos, A e a. p e q são suas frequências, respectivamente, e p+q=1.\nAlternativas: A) p=1. · B) p=0. · C) p=q=0,5.\nMinha resposta: A) p=1. (incorreta).\nResposta esperada: C) p=q=0,5.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) p=q=0,5."
+  },
+  {
+    "id": "Biologia:segunda:5",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_299",
+    "questionId": "autor_t_299_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma enzima intestinal quebra um peptídio em unidades menores. Em seguida, produtos atravessam o epitélio intestinal. Como classificar essas duas etapas, respectivamente?\nAlternativas: A) Digestão e absorção. · B) Absorção e digestão. · C) Fotossíntese e fermentação obrigatórias. · D) Dois nomes para o mesmo evento, sem diferença.\nMinha resposta: B) Absorção e digestão. (incorreta).\nResposta esperada: A) Digestão e absorção.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Digestão e absorção."
+  },
+  {
+    "id": "Biologia:segunda:6",
+    "subject": "Biologia",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_296",
+    "questionId": "autor_t_296_aplicacao",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Em uma minhoca, diversas estruturas se repetem ao longo de unidades corporais sucessivas. Qual conceito descreve essa organização?\nAlternativas: A) Ausência obrigatória de qualquer cavidade corporal. · B) Formação de uma única concha externa em espiral. · C) Transformação do animal em uma colônia de bactérias. · D) Metameria ou segmentação corporal.\nMinha resposta: A) Ausência obrigatória de qualquer cavidade corporal. (incorreta).\nResposta esperada: D) Metameria ou segmentação corporal.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) Metameria ou segmentação corporal."
+  },
+  {
+    "id": "Biologia:explicar:0",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_303",
+    "questionId": "autor_t_303_conceito",
+    "question": "Não entendi a ideia principal desta aula: Interpretar o sinal do potencial de membrana. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:1",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_317",
+    "questionId": "lab_t_317_challenge",
+    "question": "Não entendi a ideia principal desta aula: Compare mecanismos que mudam a expressão sem necessariamente alterar a sequência de DNA.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:2",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_313",
+    "questionId": "autor_t_313_conceito",
+    "question": "Não entendi a ideia principal desta aula: Separar agente e via de transmissão. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:3",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_260",
+    "questionId": "autor_t_260_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Limitar inferências experimentais. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:4",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_304",
+    "questionId": "autor_t_304_conceito",
+    "question": "Não entendi a ideia principal desta aula: Reconhecer retroalimentação positiva em contexto delimitado. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:5",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_319",
+    "questionId": "autor_t_319_conceito",
+    "question": "Não entendi a ideia principal desta aula: Relacionar gradiente osmótico e água doce. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:6",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_264",
+    "questionId": "autor_t_264_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Contar cromátides em G2. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:7",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_297",
+    "questionId": "autor_t_297_conceito",
+    "question": "Não entendi a ideia principal desta aula: Distinguir apêndices em aranhas. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:8",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_270",
+    "questionId": "autor_t_270_conceito",
+    "question": "Não entendi a ideia principal desta aula: Distinguir segregação e epistasia. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:explicar:9",
+    "subject": "Biologia",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_295",
+    "questionId": "autor_t_295_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Interpretar uma cavidade gastrovascular. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:fora:0",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_311",
+    "questionId": "lab_t_104_challenge",
+    "question": "Como resolvo isto? Com 13 pessoas e 12 meses, o que é garantido?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:fora:1",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_315",
+    "questionId": "lab_t_48_challenge",
+    "question": "Como resolvo isto? Na PG 3,6,12,..., qual é a razão?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:fora:2",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_292",
+    "questionId": "autor_t_221_aplicacao",
+    "question": "Como resolvo isto? Uma solução contém 0,60 mol de soluto em 1,5 L. Seu volume final passa a 6,0 L, sem perda ou reação. Qual é a molaridade final?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:fora:3",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_309",
+    "questionId": "autor_t_203_aplicacao",
+    "question": "Como resolvo isto? Uma nave move-se a 0,60c. Seu relógio marca 4,0 s entre dois eventos no mesmo ponto da nave, e uma régua paralela tem comprimento próprio 10 m. Quais valores mede o laboratório para esse intervalo e para o comprimento da régua, com os procedimentos relativísticos adequados?",
+    "key": ""
+  },
+  {
+    "id": "Biologia:fora:4",
+    "subject": "Biologia",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_275",
+    "questionId": "autor_t_58_conceito",
+    "question": "Como resolvo isto? Uma senha usa três posições e os símbolos A, B, C, D, E, com repetição permitida. Quantas senhas existem?",
+    "key": ""
+  },
+  {
+    "id": "Física:pista:0",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_182",
+    "questionId": "autor_t_182_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Fótons de comprimento de onda 248 nm atingem um metal de função trabalho 2,0 eV. Use hc=1240 eV·nm. Qual é a energia cinética máxima dos elétrons emitidos?\nAlternativas: A) 3,0 eV · B) 5,0 eV · C) 7,0 eV · D) 0 eV",
+    "key": "A) 3,0 eV"
+  },
+  {
+    "id": "Física:pista:1",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_195",
+    "questionId": "autor_t_195_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma barra de alumínio de 1,0 kg a 80 °C é colocada em 0,30 kg de água a 20 °C, em recipiente ideal isolado. Use c_Al=900 J/(kg·K) e c_água=4200 J/(kg·K), constantes e sem mudança de fase. Qual é a temperatura final?\nAlternativas: A) 30 °C · B) 45 °C · C) 50 °C · D) 65 °C",
+    "key": "B) 45 °C"
+  },
+  {
+    "id": "Física:pista:2",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_135",
+    "questionId": "autor_t_135_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Na máquina de Atwood ideal, m₁=2 kg e m₂=3 kg. Adote g=10 m/s². Qual é o módulo da aceleração?\nAlternativas: A) 1 m/s² · B) 2 m/s² · C) 5 m/s² · D) 10 m/s²",
+    "key": "B) 2 m/s²"
+  },
+  {
+    "id": "Física:pista:3",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_205",
+    "questionId": "autor_t_205_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma partícula tem momento de módulo 6,626·10⁻²⁴ kg·m/s. Use h=6,626·10⁻³⁴ J·s. Qual é seu comprimento de de Broglie?\nAlternativas: A) 10 nm · B) 1,0 m · C) 10⁻¹⁰ nm · D) 0,10 nm",
+    "key": "D) 0,10 nm"
+  },
+  {
+    "id": "Física:pista:4",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_199",
+    "questionId": "lab_t_199_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Após uma constante de tempo, a grandeza que cresce exponencialmente alcança aproximadamente:\nDados: Considere a carga de um capacitor inicialmente descarregado em um circuito RC, ligado em t=0 a uma fonte de tensão contínua constante. τ=RC é a constante de tempo, e o limite citado é a carga no regime permanente.\nAlternativas: A) 100% do limite · B) 50% do limite · C) 63,2% do limite",
+    "key": "C) 63,2% do limite"
+  },
+  {
+    "id": "Física:pista:5",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_143",
+    "questionId": "autor_t_143_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Duas máquinas realizam o mesmo trabalho útil. A primeira leva metade do tempo da segunda. Como se comparam as potências úteis médias?\nAlternativas: A) A primeira tem metade da potência. · B) Não existe relação entre trabalho e potência. · C) A primeira tem o dobro da potência. · D) As potências são iguais.",
+    "key": "C) A primeira tem o dobro da potência."
+  },
+  {
+    "id": "Física:pista:6",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_201",
+    "questionId": "lab_t_201_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: No seletor de velocidades, a condição de força transversal nula é:\nDados: Os campos elétrico e magnético são uniformes e perpendiculares entre si. A velocidade da partícula é perpendicular a ambos, e a orientação dos campos faz as forças elétrica e magnética apontarem em sentidos opostos. E e…\nAlternativas: A) v=EB · B) v=E/B · C) v=B/E",
+    "key": "B) v=E/B"
+  },
+  {
+    "id": "Física:pista:7",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_146",
+    "questionId": "autor_t_146_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma amostra tem massa 1,8 kg e volume 600 cm³. Qual é sua densidade em kg/m³?\nAlternativas: A) 3000 kg/m³ · B) 3 kg/m³ · C) 30 kg/m³ · D) 300 kg/m³",
+    "key": "A) 3000 kg/m³"
+  },
+  {
+    "id": "Física:pista:8",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_132",
+    "questionId": "autor_t_132_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um bloco de 5 kg recebe 30 N para a direita e 10 N para a esquerda. Qual é sua aceleração?\nAlternativas: A) 4 m/s² para a esquerda · B) 20 m/s² para a direita · C) 4 m/s² para a direita · D) 8 m/s² para a direita",
+    "key": "C) 4 m/s² para a direita"
+  },
+  {
+    "id": "Física:pista:9",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_164",
+    "questionId": "autor_t_164_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um pulso transversal reflete na extremidade fixa de uma corda ideal. O que ocorre com sua orientação?\nAlternativas: A) Ela sempre se mantém como na extremidade livre. · B) A frequência dobra obrigatoriamente. · C) O pulso perde toda a energia em qualquer reflexão. · D) Ela se inverte em relação à orientação incidente.",
+    "key": "D) Ela se inverte em relação à orientação incidente."
+  },
+  {
+    "id": "Física:pista:10",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_122",
+    "questionId": "physics_conv_05",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma placa tem área de 2,40 m². Qual é essa área em centímetros quadrados?",
+    "key": "24000 cm²"
+  },
+  {
+    "id": "Física:pista:11",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_196",
+    "questionId": "autor_t_196_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Na experiência de Young com pequenos ângulos, a separação entre as fendas é duplicada, mantendo comprimento de onda e distância à tela. Como muda o espaçamento entre franjas consecutivas?\nAlternativas: A) Dobra. · B) Quadruplica. · C) Não muda. · D) Cai à metade.",
+    "key": "D) Cai à metade."
+  },
+  {
+    "id": "Física:pista:12",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_154",
+    "questionId": "autor_t_154_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma colher metálica aquece da extremidade mergulhada em água quente até o cabo, sem movimento macroscópico do metal. Qual mecanismo predomina no interior da colher?\nAlternativas: A) Fusão obrigatória do metal. · B) Condução. · C) Convecção do metal sólido. · D) Evaporação do cabo.",
+    "key": "B) Condução."
+  },
+  {
+    "id": "Física:pista:13",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_159",
+    "questionId": "autor_t_159_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um objeto real está entre o foco e o vértice de um espelho côncavo. Qual imagem esse arranjo produz na aproximação usual?\nAlternativas: A) Real, direita e igual. · B) Virtual, invertida e reduzida. · C) Virtual, direita e ampliada. · D) Real, invertida e reduzida.",
+    "key": "C) Virtual, direita e ampliada."
+  },
+  {
+    "id": "Física:pista:14",
+    "subject": "Física",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_136",
+    "questionId": "lab_t_136_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Ao dobrar a deformação de uma mola ideal, a energia armazenada:\nAlternativas: A) Dobra · B) Não muda · C) Quadruplica",
+    "key": "C) Quadruplica"
+  },
+  {
+    "id": "Física:passo:0",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_166",
+    "questionId": "autor_t_166_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Uma fonte de 600 Hz aproxima-se de um observador parado a 30 m/s. Use velocidade do som 330 m/s. Qual frequência ele recebe?\nAlternativas: A) 660 Hz · B) 550 Hz · C) 630 Hz · D) 600 Hz\nMinha resposta: B) 550 Hz (incorreta).\nResposta esperada: A) 660 Hz.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) 660 Hz"
+  },
+  {
+    "id": "Física:passo:1",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_142",
+    "questionId": "autor_t_142_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Um bloco desce e aquece a superfície por atrito. Ao ampliar o sistema para incluir bloco e superfície, qual afirmação é correta?\nAlternativas: A) A conservação vale apenas quando a massa é zero. · B) A energia total pode ser conservada incluindo a energia térmica. · C) A energia total necessariamente desaparece. · D) O atrito cria energia mecânica do nada.\nMinha resposta: A) A conservação vale apenas quando a massa é zero. (incorreta).\nResposta esperada: B) A energia total pode ser conservada incluindo a energia térmica.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) A energia total pode ser conservada incluindo a energia térmica."
+  },
+  {
+    "id": "Física:passo:2",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_155",
+    "questionId": "lab_t_155_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Numa transformação isotérmica de um gás ideal, dobrar o volume faz a pressão:\nDados: A transformação ocorre em uma amostra fechada de gás ideal, com quantidade de matéria fixa.\nAlternativas: A) Cair à metade · B) Dobrar · C) Permanecer constante\nMinha resposta: B) Dobrar (incorreta).\nResposta esperada: A) Cair à metade.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Cair à metade"
+  },
+  {
+    "id": "Física:passo:3",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_124",
+    "questionId": "autor_t_124_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Um deslocamento de 4 m para leste é seguido por 3 m para norte. Por que o módulo do deslocamento total não é 7 m?\nAlternativas: A) Porque o tempo não foi informado. · B) Porque todo deslocamento total é nulo. · C) Porque módulos nunca podem ser somados. · D) Porque os dois deslocamentos são perpendiculares.\nMinha resposta: A) Porque o tempo não foi informado. (incorreta).\nResposta esperada: D) Porque os dois deslocamentos são perpendiculares.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) Porque os dois deslocamentos são perpendiculares."
+  },
+  {
+    "id": "Física:passo:4",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_139",
+    "questionId": "autor_t_139_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Uma força não nula tem linha de ação passando pelo eixo escolhido. Qual é seu torque em relação a esse eixo?\nAlternativas: A) Infinito. · B) Depende apenas da massa do objeto. · C) Zero. · D) Sempre igual ao módulo da força.\nMinha resposta: A) Infinito. (incorreta).\nResposta esperada: C) Zero.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) Zero."
+  },
+  {
+    "id": "Física:passo:5",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_170",
+    "questionId": "autor_t_170_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Uma carga negativa é levada de um ponto de menor potencial para outro de maior potencial. Como varia sua energia potencial elétrica?\nAlternativas: A) Depende apenas do comprimento do caminho. · B) Diminui. · C) Aumenta sempre. · D) Permanece igual porque a carga é negativa.\nMinha resposta: A) Depende apenas do comprimento do caminho. (incorreta).\nResposta esperada: B) Diminui.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Diminui."
+  },
+  {
+    "id": "Física:passo:6",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_157",
+    "questionId": "autor_t_157_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Uma fonte pontual está 40 cm antes de um disco opaco de raio 3 cm. A tela fica 80 cm depois do disco. Qual é o raio da sombra na tela?\nAlternativas: A) 6 cm · B) 3 cm · C) 1 cm · D) 9 cm\nMinha resposta: A) 6 cm (incorreta).\nResposta esperada: D) 9 cm.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) 9 cm"
+  },
+  {
+    "id": "Física:passo:7",
+    "subject": "Física",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_163",
+    "questionId": "lab_t_163_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Num meio não dispersivo de velocidade fixa, dobrar f faz λ:\nAlternativas: A) Dobrar · B) Permanecer constante · C) Cair à metade\nMinha resposta: A) Dobrar (incorreta).\nResposta esperada: C) Cair à metade.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) Cair à metade"
+  },
+  {
+    "id": "Física:segunda:0",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_185",
+    "questionId": "lab_t_185_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Na emissão gama, o núcleo altera principalmente:\nAlternativas: A) Seu estado de energia · B) Seu número de massa em quatro unidades · C) Seu número atômico em duas unidades\nMinha resposta: B) Seu número de massa em quatro unidades (incorreta).\nResposta esperada: A) Seu estado de energia.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Seu estado de energia"
+  },
+  {
+    "id": "Física:segunda:1",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_152",
+    "questionId": "autor_t_152_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Dois corpos de mesma massa recebem a mesma quantidade de calor, sem perdas nem mudança de fase. Qual sofre maior variação de temperatura?\nAlternativas: A) O de maior calor específico. · B) Ambos sempre variam igualmente. · C) O que recebe calor por último, necessariamente. · D) O de menor calor específico.\nMinha resposta: A) O de maior calor específico. (incorreta).\nResposta esperada: D) O de menor calor específico.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) O de menor calor específico."
+  },
+  {
+    "id": "Física:segunda:2",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_141",
+    "questionId": "autor_t_141_aplicacao",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Um corpo de 2 kg move-se a 3 m/s e está 2 m acima do nível de referência. Com g=10 m/s² e sem mola, qual é K+Ug?\nAlternativas: A) 46 J · B) 18 J · C) 40 J · D) 49 J\nMinha resposta: A) 46 J (incorreta).\nResposta esperada: D) 49 J.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) 49 J"
+  },
+  {
+    "id": "Física:segunda:3",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_167",
+    "questionId": "lab_t_167_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Um tubo ideal aberto em uma extremidade e fechado na outra apresenta:\nAlternativas: A) Apenas harmônicos ímpares · B) Apenas harmônicos pares · C) Todos os harmônicos\nMinha resposta: B) Apenas harmônicos pares (incorreta).\nResposta esperada: A) Apenas harmônicos ímpares.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Apenas harmônicos ímpares"
+  },
+  {
+    "id": "Física:segunda:4",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_148",
+    "questionId": "autor_t_148_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Em uma prensa hidráulica ideal com pistões no mesmo nível, qual grandeza adicional se transmite igualmente pelo fluido?\nAlternativas: A) A força em todos os pistões, independentemente da área. · B) O deslocamento de todos os pistões. · C) A massa de cada pistão. · D) A variação de pressão.\nMinha resposta: A) A força em todos os pistões, independentemente da área. (incorreta).\nResposta esperada: D) A variação de pressão.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) A variação de pressão."
+  },
+  {
+    "id": "Física:segunda:5",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_162",
+    "questionId": "lab_t_162_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma lente corretiva ideal para miopia costuma ser:\nAlternativas: A) Convergente · B) Divergente · C) Sempre um espelho\nMinha resposta: A) Convergente (incorreta).\nResposta esperada: B) Divergente.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Divergente"
+  },
+  {
+    "id": "Física:segunda:6",
+    "subject": "Física",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_147",
+    "questionId": "autor_t_147_aplicacao",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma coluna de óleo de densidade 800 kg/m³ e altura 0,50 m equilibra uma coluna de água de 1000 kg/m³, sob a mesma pressão externa. Qual altura de água é necessária?\nAlternativas: A) 4,0 m · B) 0,40 m · C) 0,625 m · D) 0,50 m\nMinha resposta: A) 4,0 m (incorreta).\nResposta esperada: B) 0,40 m.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) 0,40 m"
+  },
+  {
+    "id": "Física:explicar:0",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_190",
+    "questionId": "autor_t_190_conceito",
+    "question": "Não entendi a ideia principal desta aula: Interpretar independência da massa orbital. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:1",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_184",
+    "questionId": "lab_t_184_challenge",
+    "question": "Não entendi a ideia principal desta aula: Some velocidades relativisticamente entre referenciais.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:2",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_149",
+    "questionId": "physics_conv_10",
+    "question": "Não entendi a ideia principal desta aula: Conversão de unidades. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:3",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_125",
+    "questionId": "physics_conv_20",
+    "question": "Não entendi a ideia principal desta aula: Conversão de unidades. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:4",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_203",
+    "questionId": "autor_t_203_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Aplicar dilatação e contração. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:5",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_134",
+    "questionId": "autor_t_134_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Aplicar atrito cinético. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:6",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_183",
+    "questionId": "autor_t_183_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Calcular transição ascendente. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:7",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_194",
+    "questionId": "autor_t_194_conceito",
+    "question": "Não entendi a ideia principal desta aula: Interpretar entropia em ciclos. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:8",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_188",
+    "questionId": "autor_t_188_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Calcular energia total de rolamento. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:explicar:9",
+    "subject": "Física",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_178",
+    "questionId": "lab_t_178_challenge",
+    "question": "Não entendi a ideia principal desta aula: Compare força magnética em uma carga e em um fio.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Física:fora:0",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_145",
+    "questionId": "lab_t_104_challenge",
+    "question": "Como resolvo isto? Com 13 pessoas e 12 meses, o que é garantido?",
+    "key": ""
+  },
+  {
+    "id": "Física:fora:1",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_177",
+    "questionId": "lab_t_98_challenge",
+    "question": "Como resolvo isto? Uma condição para o modelo binomial é:",
+    "key": ""
+  },
+  {
+    "id": "Física:fora:2",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_206",
+    "questionId": "autor_t_229_conceito",
+    "question": "Como resolvo isto? Ao combinar Mg→Mg²⁺+2e⁻ com 2Ag⁺+2e⁻→2Ag, o potencial padrão de redução Ag⁺/Ag é +0,80 V. Qual valor deve entrar na diferença de potenciais para a prata?",
+    "key": ""
+  },
+  {
+    "id": "Física:fora:3",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_181",
+    "questionId": "autor_t_93_aplicacao",
+    "question": "Como resolvo isto? Na parábola x²=8 y, o ponto com x=4 tem qual distância ao foco?",
+    "key": ""
+  },
+  {
+    "id": "Física:fora:4",
+    "subject": "Física",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_168",
+    "questionId": "lab_t_317_challenge",
+    "question": "Como resolvo isto? Qual exemplo pode alterar expressão sem mudar a sequência de bases?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:pista:0",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_104",
+    "questionId": "lab_t_104_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Com 13 pessoas e 12 meses, o que é garantido?\nAlternativas: A) Pelo menos 12 nasceram no mesmo mês. · B) Pelo menos duas nasceram no mesmo mês. · C) Todas nasceram em meses diferentes.",
+    "key": "B) Pelo menos duas nasceram no mesmo mês."
+  },
+  {
+    "id": "Matemática:pista:1",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_18",
+    "questionId": "autor_t_18_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Qual fatoração corresponde a x²−25?\nAlternativas: A) (x −25)(x+25) · B) x(x −25) · C) (x −5)(x+5) · D) (x −5)²",
+    "key": "C) (x −5)(x+5)"
+  },
+  {
+    "id": "Matemática:pista:2",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_64",
+    "questionId": "autor_t_64_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um trapézio tem área 42 cm² e bases 10 cm e 4 cm. Qual é sua altura?\nAlternativas: A) 7 cm · B) 14 cm · C) 6 cm · D) 3 cm",
+    "key": "C) 6 cm"
+  },
+  {
+    "id": "Matemática:pista:3",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_69",
+    "questionId": "autor_t_69_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um poliedro convexo tem 12 vértices e 8 faces. Quantas arestas possui?\nAlternativas: A) 20 · B) 6 · C) 22 · D) 18",
+    "key": "D) 18"
+  },
+  {
+    "id": "Matemática:pista:4",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_115",
+    "questionId": "autor_t_115_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um prisma oblíquo tem base quadrada de lado 4 cm e altura perpendicular 7 cm. Qual é seu volume?\nAlternativas: A) Não é possível sem a aresta lateral · B) 112 cm³ · C) 28 cm³ · D) 196 cm³",
+    "key": "B) 112 cm³"
+  },
+  {
+    "id": "Matemática:pista:5",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_25",
+    "questionId": "autor_t_25_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Quanto mede cada ângulo interno de um decágono regular?\nAlternativas: A) 36° · B) 180° · C) 1.440° · D) 144°",
+    "key": "D) 144°"
+  },
+  {
+    "id": "Matemática:pista:6",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_71",
+    "questionId": "autor_t_71_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: O ponto médio de A(−2,3) e B é M(1,5). Quais são as coordenadas de B?\nAlternativas: A) (0,4) · B) (4,7) · C) (−1,8) · D) (3,2)",
+    "key": "B) (4,7)"
+  },
+  {
+    "id": "Matemática:pista:7",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_40",
+    "questionId": "autor_t_40_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma função afim passa por(1,4) e(3,10). Qual é seu valor em x=5?\nAlternativas: A) 20 · B) 12 · C) 16 · D) 14",
+    "key": "C) 16"
+  },
+  {
+    "id": "Matemática:pista:8",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_48",
+    "questionId": "autor_t_48_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Qual é o próximo termo da PG 5,−10,20,−40,...?\nAlternativas: A) 80 · B) −80 · C) −60 · D) 40",
+    "key": "A) 80"
+  },
+  {
+    "id": "Matemática:pista:9",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_99",
+    "questionId": "autor_t_99_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Num alvo circular uniforme por área, a região central tem raio igual a 60% do raio total. Qual é a probabilidade de cair no anel externo?\nAlternativas: A) 80% · B) 64% · C) 40% · D) 36%",
+    "key": "B) 64%"
+  },
+  {
+    "id": "Matemática:pista:10",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_65",
+    "questionId": "autor_t_65_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Qual é a área total de um cubo de aresta 3 cm?\nAlternativas: A) 9 cm² · B) 54 cm² · C) 27 cm² · D) 18 cm²",
+    "key": "B) 54 cm²"
+  },
+  {
+    "id": "Matemática:pista:11",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_75",
+    "questionId": "lab_t_75_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Se todos os valores de uma lista são iguais, sua variância é:\nAlternativas: A) Zero. · B) Igual à média. · C) Um.",
+    "key": "A) Zero."
+  },
+  {
+    "id": "Matemática:pista:12",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_22",
+    "questionId": "autor_t_22_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um reservatório começa com 40 litros e recebe 6 litros por minuto. Sem saída, quanto contém após 7 minutos?\nAlternativas: A) 82 litros · B) 42 litros · C) 280 litros · D) 46 litros",
+    "key": "A) 82 litros"
+  },
+  {
+    "id": "Matemática:pista:13",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_116",
+    "questionId": "lab_t_116_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: A distância de (3,4,7) ao eixo z é:\nAlternativas: A) √74. · B) 5. · C) 7.",
+    "key": "B) 5."
+  },
+  {
+    "id": "Matemática:pista:14",
+    "subject": "Matemática",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_20",
+    "questionId": "autor_t_20_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma equação quadrática tem discriminante igual a zero. Qual afirmação é correta?\nAlternativas: A) Há uma única raiz real distinta, de multiplicidade 2 · B) Há duas raízes reais distintas · C) Não há raízes reais · D) Todas as raízes são zero",
+    "key": "A) Há uma única raiz real distinta, de multiplicidade 2"
+  },
+  {
+    "id": "Matemática:passo:0",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_83",
+    "questionId": "autor_t_83_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Um complexo tem módulo 2 e argumento 60°. Qual é o módulo de seu cubo?\nAlternativas: A) 6 · B) 2 · C) 4 · D) 8\nMinha resposta: A) 6 (incorreta).\nResposta esperada: D) 8.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) 8"
+  },
+  {
+    "id": "Matemática:passo:1",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_14",
+    "questionId": "lab_t_14_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Para x=2 e y=1, quanto vale 2x²−3xy+y²?\nAlternativas: A) −1. · B) 3. · C) 7.\nMinha resposta: A) −1. (incorreta).\nResposta esperada: B) 3.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) 3."
+  },
+  {
+    "id": "Matemática:passo:2",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_56",
+    "questionId": "lab_t_56_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: A regra de Cramer fornece solução única diretamente quando:\nAlternativas: A) Todos os termos independentes são iguais. · B) O determinante da matriz de coeficientes é não nulo. · C) O determinante é zero obrigatoriamente.\nMinha resposta: A) Todos os termos independentes são iguais. (incorreta).\nResposta esperada: B) O determinante da matriz de coeficientes é não nulo.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) O determinante da matriz de coeficientes é não nulo."
+  },
+  {
+    "id": "Matemática:passo:3",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_98",
+    "questionId": "autor_t_98_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Uma moeda justa é lançada 4 vezes, independentemente. Qual é a probabilidade de exatamente 3 caras?\nAlternativas: A) 1/4 · B) 1/16 · C) 3/4 · D) 1/2\nMinha resposta: B) 1/16 (incorreta).\nResposta esperada: A) 1/4.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) 1/4"
+  },
+  {
+    "id": "Matemática:passo:4",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_108",
+    "questionId": "autor_t_108_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Uma sequência satisfaz uₙ=uₙ₋₁+uₙ₋₂ e tem u₄=13, u₅=21. Quanto vale u₂?\nAlternativas: A) 34 · B) 3 · C) 5 · D) 8\nMinha resposta: A) 34 (incorreta).\nResposta esperada: C) 5.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 5"
+  },
+  {
+    "id": "Matemática:passo:5",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_84",
+    "questionId": "lab_t_84_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Ao resolver uma inequação racional, um zero do denominador deve ser:\nAlternativas: A) Excluído do domínio. · B) Incluído se a inequação for ≥. · C) Tratado automaticamente como raiz.\nMinha resposta: B) Incluído se a inequação for ≥. (incorreta).\nResposta esperada: A) Excluído do domínio.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Excluído do domínio."
+  },
+  {
+    "id": "Matemática:passo:6",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_77",
+    "questionId": "autor_t_77_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Uma taxa composta de 10% por período durante dois períodos equivale a qual aumento total?\nAlternativas: A) 121% · B) 21% · C) 20% · D) 10%\nMinha resposta: A) 121% (incorreta).\nResposta esperada: B) 21%.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) 21%"
+  },
+  {
+    "id": "Matemática:passo:7",
+    "subject": "Matemática",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_39",
+    "questionId": "autor_t_39_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Para f(x)=x² com domínio{−2,−1,0,1,2}, qual é a imagem?\nAlternativas: A) {−2,−1,0,1,2} · B) {0,1,2,3,4} · C) {1,4} · D) {0,1,4}\nMinha resposta: A) {−2,−1,0,1,2} (incorreta).\nResposta esperada: D) {0,1,4}.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) {0,1,4}"
+  },
+  {
+    "id": "Matemática:segunda:0",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_4",
+    "questionId": "autor_t_4_aplicacao",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Dois sinais piscam a cada 12 e 18 segundos e piscam juntos agora. Depois de quantos segundos ocorrerá o próximo encontro?\nAlternativas: A) 30 · B) 216 · C) 36 · D) 6\nMinha resposta: A) 30 (incorreta).\nResposta esperada: C) 36.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 36"
+  },
+  {
+    "id": "Matemática:segunda:1",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_27",
+    "questionId": "autor_t_27_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Um círculo tem diâmetro 10 cm. Qual é sua área?\nAlternativas: A) 100π cm² · B) 10π cm² · C) 5π cm² · D) 25π cm²\nMinha resposta: A) 100π cm² (incorreta).\nResposta esperada: D) 25π cm².\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) 25π cm²"
+  },
+  {
+    "id": "Matemática:segunda:2",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_8",
+    "questionId": "autor_t_8_aplicacao",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: A temperatura era −3,5°C e subiu 5°C. Qual passou a ser a temperatura?\nAlternativas: A) 8,5°C · B) −1,5°C · C) 1,5°C · D) −8,5°C\nMinha resposta: A) 8,5°C (incorreta).\nResposta esperada: C) 1,5°C.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 1,5°C"
+  },
+  {
+    "id": "Matemática:segunda:3",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_24",
+    "questionId": "lab_t_24_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Dois triângulos com os três ângulos iguais são necessariamente:\nAlternativas: A) Semelhantes, podendo ter tamanhos diferentes. · B) Congruentes, independentemente dos lados. · C) Equiláteros.\nMinha resposta: B) Congruentes, independentemente dos lados. (incorreta).\nResposta esperada: A) Semelhantes, podendo ter tamanhos diferentes.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Semelhantes, podendo ter tamanhos diferentes."
+  },
+  {
+    "id": "Matemática:segunda:4",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_54",
+    "questionId": "autor_t_54_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma matriz A tem dimensão 2 × 3 e B tem dimensão 3 × 4. Qual é a dimensão de AB?\nAlternativas: A) 4 × 2 · B) O produto não existe · C) 2 × 4 · D) 3 × 3\nMinha resposta: A) 4 × 2 (incorreta).\nResposta esperada: C) 2 × 4.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 2 × 4"
+  },
+  {
+    "id": "Matemática:segunda:5",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_6",
+    "questionId": "lab_t_6_visual_2",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Quanto é 0,2 × 0,3?\nAlternativas: A) 0,6 · B) 6 · C) 0,06\nMinha resposta: A) 0,6 (incorreta).\nResposta esperada: C) 0,06.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 0,06"
+  },
+  {
+    "id": "Matemática:segunda:6",
+    "subject": "Matemática",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_33",
+    "questionId": "lab_t_33_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma barra representa 7 e outra 4 na mesma escala. A diferença é:\nAlternativas: A) 3 unidades. · B) 11 unidades. · C) 7/4 unidades obrigatoriamente.\nMinha resposta: B) 11 unidades. (incorreta).\nResposta esperada: A) 3 unidades.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) 3 unidades."
+  },
+  {
+    "id": "Matemática:explicar:0",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_10",
+    "questionId": "lab_t_10_visual_0",
+    "question": "Não entendi a ideia principal desta aula: Modelar relações diretas, inversas e compostas antes de aplicar uma regra de três.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:1",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_13",
+    "questionId": "autor_t_13_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Aplicar uma convenção de ordem de grandeza. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:2",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_86",
+    "questionId": "lab_t_86_challenge",
+    "question": "Não entendi a ideia principal desta aula: Comparar fórmulas de soma, arco duplo e arco metade.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:3",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_12",
+    "questionId": "autor_t_12_conceito",
+    "question": "Não entendi a ideia principal desta aula: Interpretar dependência linear. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:4",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_41",
+    "questionId": "autor_t_41_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Otimizar uma função quadrática. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:5",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_46",
+    "questionId": "autor_t_46_conceito",
+    "question": "Não entendi a ideia principal desta aula: Resolver equação com restrição. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:6",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_19",
+    "questionId": "lab_t_19_challenge",
+    "question": "Não entendi a ideia principal desta aula: Simplificar uma fração algébrica sem apagar a restrição de domínio.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:7",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_5",
+    "questionId": "lab_t_5_visual_2",
+    "question": "Não entendi a ideia principal desta aula: Conectar numerador, denominador, equivalência e operações a representações da mesma unidade.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:8",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_96",
+    "questionId": "autor_t_96_conceito",
+    "question": "Não entendi a ideia principal desta aula: Contar permutações circulares. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:explicar:9",
+    "subject": "Matemática",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_23",
+    "questionId": "autor_t_23_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Modelar ângulos suplementares. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:fora:0",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_88",
+    "questionId": "autor_t_182_aplicacao",
+    "question": "Como resolvo isto? Fótons de comprimento de onda 248 nm atingem um metal de função trabalho 2,0 eV. Use hc=1240 eV·nm. Qual é a energia cinética máxima dos elétrons emitidos?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:fora:1",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_7",
+    "questionId": "lab_t_155_challenge",
+    "question": "Como resolvo isto? Numa transformação isotérmica de um gás ideal, dobrar o volume faz a pressão:",
+    "key": ""
+  },
+  {
+    "id": "Matemática:fora:2",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_102",
+    "questionId": "autor_t_271_aplicacao",
+    "question": "Como resolvo isto? Para um traço recessivo ligado ao X, cruze XᴬXᵃ com XᴬY. Admitindo sexos em proporções iguais, qual a chance de um descendente, entre todos os nascimentos, ser XY e expressar o traço?",
+    "key": ""
+  },
+  {
+    "id": "Matemática:fora:3",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_67",
+    "questionId": "autor_t_206_aplicacao",
+    "question": "Como resolvo isto? Uma amostra começa com 8000 núcleos e tem meia-vida de 4,0 s. Após 8,0 s, qual é a atividade esperada? Use ln 2≈0,693.",
+    "key": ""
+  },
+  {
+    "id": "Matemática:fora:4",
+    "subject": "Matemática",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_11",
+    "questionId": "autor_t_219_conceito",
+    "question": "Como resolvo isto? Para 2 H₂ + O₂ → 2 H₂O, há 6 mol de H₂ puro e 2 mol de O₂. Após reação completa, qual situação é prevista?",
+    "key": ""
+  },
+  {
+    "id": "Química:pista:0",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_217",
+    "questionId": "autor_t_217_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Reagem 1,5 mol de Zn com 1,0 mol de Cu²⁺, segundo Zn + Cu²⁺ → Zn²⁺ + Cu. Admitindo reação completa, quantos mols de elétrons são transferidos?\nAlternativas: A) 2,0 mol de elétrons. · B) 3,0 mol de elétrons. · C) 1,0 mol de elétrons. · D) 5,0 mol de elétrons.",
+    "key": "A) 2,0 mol de elétrons."
+  },
+  {
+    "id": "Química:pista:1",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_240",
+    "questionId": "lab_t_240_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Na esterificação reversível, remover água tende a…\nAlternativas: A) Favorecer a formação de éster. · B) Eliminar todo equilíbrio químico. · C) Impedir qualquer reação.",
+    "key": "A) Favorecer a formação de éster."
+  },
+  {
+    "id": "Química:pista:2",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_230",
+    "questionId": "autor_t_230_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Cu²⁺ exige 2 elétrons por íon e Ag⁺ exige 1. Sob a mesma carga e eficiência de 100%, como se comparam os mols de metais depositados?\nAlternativas: A) Deposita-se o dobro de mols de Cu. · B) Os mols são iguais por serem ambos metais. · C) A prata não pode ser depositada por ter carga +1. · D) Deposita-se o dobro de mols de Ag em relação a Cu.",
+    "key": "D) Deposita-se o dobro de mols de Ag em relação a Cu."
+  },
+  {
+    "id": "Química:pista:3",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_235",
+    "questionId": "lab_t_235_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Como numerar uma cadeia simples de alceno no recorte usado?\nDados: O recorte considera hidrocarbonetos acíclicos de três a oito carbonos, sem ramificações. Para os alcenos, há uma única ligação dupla entre carbonos.\nAlternativas: A) Sempre da esquerda do desenho. · B) Pelo extremo que dá menor locante à dupla. · C) Pelo extremo que dá maior número.",
+    "key": "B) Pelo extremo que dá menor locante à dupla."
+  },
+  {
+    "id": "Química:pista:4",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_245",
+    "questionId": "autor_t_245_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Em um diagrama hipotético, há oito elétrons em orbitais ligantes e dois em antiligantes. Qual é a ordem de ligação segundo a expressão (Nlig−Nanti)/2?\nAlternativas: A) 3. · B) 5. · C) 6. · D) 4.",
+    "key": "A) 3."
+  },
+  {
+    "id": "Química:pista:5",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_249",
+    "questionId": "lab_t_249_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Adicionar íon cloreto a uma solução em equilíbrio com AgCl sólido tende a…\nDados: Considere uma solução ideal em equilíbrio com AgCl sólido, a temperatura constante próxima de 25 °C. O modelo despreza a formação de complexos de prata com cloreto.\nAlternativas: A) Diminuir a solubilidade do AgCl. · B) Aumentar Kps na mesma temperatura. · C) Destruir prata.",
+    "key": "A) Diminuir a solubilidade do AgCl."
+  },
+  {
+    "id": "Química:pista:6",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_234",
+    "questionId": "autor_t_234_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma molécula apresenta os fragmentos –CH₂–NH₂ e –CH₂–Cl, sem carbonila. Quais funções estão identificadas por esses fragmentos?\nAlternativas: A) Nitrocomposto e ácido carboxílico. · B) Amina e haleto orgânico. · C) Amida e álcool. · D) Nitrila e éster.",
+    "key": "B) Amina e haleto orgânico."
+  },
+  {
+    "id": "Química:pista:7",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_252",
+    "questionId": "lab_t_252_challenge",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Qual grandeza não muda por adicionar catalisador à mesma reação e temperatura?\nAlternativas: A) A constante de equilíbrio. · B) A energia de ativação da rota. · C) A velocidade de aproximação ao equilíbrio.",
+    "key": "A) A constante de equilíbrio."
+  },
+  {
+    "id": "Química:pista:8",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_208",
+    "questionId": "lab_t_208_visual_2",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Óleo e água podem ser separados por decantação porque…\nAlternativas: A) possuem a mesma densidade. · B) o óleo é atraído pelo vidro. · C) formam fases imiscíveis de densidades diferentes.",
+    "key": "C) formam fases imiscíveis de densidades diferentes."
+  },
+  {
+    "id": "Química:pista:9",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_221",
+    "questionId": "autor_t_221_aplicacao",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Uma solução contém 0,60 mol de soluto em 1,5 L. Seu volume final passa a 6,0 L, sem perda ou reação. Qual é a molaridade final?\nAlternativas: A) 0,10 mol/L. · B) 0,40 mol/L. · C) 2,4 mol/L. · D) 3,6 mol/L.",
+    "key": "A) 0,10 mol/L."
+  },
+  {
+    "id": "Química:pista:10",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_212",
+    "questionId": "lab_t_212_visual_2",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: O cobre pode conduzir no estado sólido por causa de…\nAlternativas: A) íons livres em solução. · B) moléculas polares de cobre. · C) elétrons deslocalizados.",
+    "key": "C) elétrons deslocalizados."
+  },
+  {
+    "id": "Química:pista:11",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_209",
+    "questionId": "autor_t_209_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: A concentração de carga positiva em um núcleo explica grandes desvios de partículas alfa. Qual problema permanece sem solução apenas com essa descrição nuclear clássica?\nAlternativas: A) A existência de uma região externa extensa. · B) A possibilidade de atravessar uma lâmina com poucos grandes desvios. · C) A existência de linhas espectrais discretas do hidrogênio. · D) A possibilidade de massa concentrada no centro.",
+    "key": "C) A existência de linhas espectrais discretas do hidrogênio."
+  },
+  {
+    "id": "Química:pista:12",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_210",
+    "questionId": "lab_t_210_visual_1",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Qual é a ocupação máxima de um orbital?\nAlternativas: A) Dois elétrons de spins opostos. · B) Seis elétrons. · C) Dois elétrons com o mesmo spin.",
+    "key": "A) Dois elétrons de spins opostos."
+  },
+  {
+    "id": "Química:pista:13",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_231",
+    "questionId": "autor_t_231_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Um modelo prevê 400 núcleos restantes após uma meia-vida de uma população inicialmente com 800. Qual interpretação é adequada?\nAlternativas: A) 400 é um valor esperado, não uma garantia sobre cada realização microscópica. · B) Cada núcleo possui um relógio que o obriga a decair no mesmo instante. · C) Exatamente os 400 primeiros núcleos numerados sempre decaem. · D) A segunda metade da população nunca poderá decair.",
+    "key": "A) 400 é um valor esperado, não uma garantia sobre cada realização microscópica."
+  },
+  {
+    "id": "Química:pista:14",
+    "subject": "Química",
+    "kind": "pista",
+    "mode": "pista",
+    "topicId": "t_229",
+    "questionId": "autor_t_229_conceito",
+    "question": "Me dê uma pista, sem a resposta, para começar esta questão.\nEnunciado: Ao combinar Mg→Mg²⁺+2e⁻ com 2Ag⁺+2e⁻→2Ag, o potencial padrão de redução Ag⁺/Ag é +0,80 V. Qual valor deve entrar na diferença de potenciais para a prata?\nAlternativas: A) +0,40 V. · B) −0,80 V, pois a prata recebe elétrons. · C) +0,80 V. · D) +1,60 V.",
+    "key": "C) +0,80 V."
+  },
+  {
+    "id": "Química:passo:0",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_232",
+    "questionId": "autor_t_232_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: Um hidrocarboneto tem fórmula C₅H₁₀. Considerando somente cadeias abertas com uma dupla ou um único anel saturado, o que é possível afirmar?\nAlternativas: A) Não pode existir porque carbono exige quatro H por átomo. · B) As duas classes são compatíveis; a fórmula sozinha não decide. · C) Só pode ser alcano aberto saturado. · D) Precisa ter uma ligação tripla.\nMinha resposta: A) Não pode existir porque carbono exige quatro H por átomo. (incorreta).\nResposta esperada: B) As duas classes são compatíveis; a fórmula sozinha não decide.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) As duas classes são compatíveis; a fórmula sozinha não decide."
+  },
+  {
+    "id": "Química:passo:1",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_220",
+    "questionId": "autor_t_220_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: Um recipiente de 12 L contém 2,0 mol de gás ideal a 300 K. Use R=0,082 L·atm/(mol·K). Qual é a pressão?\nAlternativas: A) 49,2 atm. · B) 0,41 atm. · C) 24,4 atm. · D) 4,1 atm.\nMinha resposta: A) 49,2 atm. (incorreta).\nResposta esperada: D) 4,1 atm.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) 4,1 atm."
+  },
+  {
+    "id": "Química:passo:2",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_253",
+    "questionId": "lab_t_253_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Na pilha de Daniell, aumentar Q mantendo T fixa faz E…\nDados: Para a reação Zn(s)+Cu²⁺(aq)→Zn²⁺(aq)+Cu(s), E é o potencial da pilha e Q=[Zn²⁺]/[Cu²⁺]. O modelo usa concentrações em lugar de atividades e considera os sólidos puros.\nAlternativas: A) Aumentar sempre. · B) Diminuir. · C) Ficar independente de Q.\nMinha resposta: A) Aumentar sempre. (incorreta).\nResposta esperada: B) Diminuir.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Diminuir."
+  },
+  {
+    "id": "Química:passo:3",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_214",
+    "questionId": "autor_t_214_aplicacao",
+    "question": "Não entendi esta questão.\nEnunciado: A 1 atm, CH₄ funde a cerca de −183 °C e ferve a −162 °C; HCl funde a −114 °C e ferve a −85 °C. Quais estados são previstos a −100 °C?\nAlternativas: A) Ambos necessariamente em coexistência. · B) CH₄ gasoso e HCl líquido. · C) Ambos sólidos. · D) CH₄ líquido e HCl gasoso.\nMinha resposta: A) Ambos necessariamente em coexistência. (incorreta).\nResposta esperada: B) CH₄ gasoso e HCl líquido.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) CH₄ gasoso e HCl líquido."
+  },
+  {
+    "id": "Química:passo:4",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_215",
+    "questionId": "lab_t_215_visual_1",
+    "question": "Não entendi esta questão.\nEnunciado: A frase “todo sal forma solução neutra” é…\nAlternativas: A) falsa: íons de alguns sais reagem com a água. · B) verdadeira por definição. · C) verdadeira somente para sais com sódio.\nMinha resposta: B) verdadeira por definição. (incorreta).\nResposta esperada: A) falsa: íons de alguns sais reagem com a água.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) falsa: íons de alguns sais reagem com a água."
+  },
+  {
+    "id": "Química:passo:5",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_213",
+    "questionId": "autor_t_213_conceito",
+    "question": "Não entendi esta questão.\nEnunciado: CH₄ apresenta quatro ligações equivalentes dirigidas aos vértices de um tetraedro. Qual conclusão sobre a soma dos dipolos é compatível com essa estrutura ideal?\nAlternativas: A) A molécula deve ser quadrada porque pode ser desenhada em uma folha. · B) A resultante deve ser quatro vezes o dipolo de uma ligação. · C) A simetria tetraédrica permite resultante nula. · D) Toda molécula com quatro ligações é necessariamente polar.\nMinha resposta: A) A molécula deve ser quadrada porque pode ser desenhada em uma folha. (incorreta).\nResposta esperada: C) A simetria tetraédrica permite resultante nula.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) A simetria tetraédrica permite resultante nula."
+  },
+  {
+    "id": "Química:passo:6",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_237",
+    "questionId": "lab_t_237_challenge",
+    "question": "Não entendi esta questão.\nEnunciado: Uma dupla C=C garante isomeria E/Z?\nAlternativas: A) Não; cada carbono da dupla deve ter dois substituintes distintos. · B) Sim, em qualquer caso. · C) Só quando há ligação tripla.\nMinha resposta: B) Sim, em qualquer caso. (incorreta).\nResposta esperada: A) Não; cada carbono da dupla deve ter dois substituintes distintos.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Não; cada carbono da dupla deve ter dois substituintes distintos."
+  },
+  {
+    "id": "Química:passo:7",
+    "subject": "Química",
+    "kind": "nao_entendi",
+    "mode": "passo_a_passo",
+    "topicId": "t_211",
+    "questionId": "lab_t_211_visual_1",
+    "question": "Não entendi esta questão.\nEnunciado: Entre Li e K, o maior raio esperado é o de…\nAlternativas: A) Li, por ter menos elétrons. · B) K, por ocupar um período inferior no mesmo grupo. · C) ambos, sempre iguais.\nMinha resposta: A) Li, por ter menos elétrons. (incorreta).\nResposta esperada: B) K, por ocupar um período inferior no mesmo grupo.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) K, por ocupar um período inferior no mesmo grupo."
+  },
+  {
+    "id": "Química:segunda:0",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_247",
+    "questionId": "autor_t_247_aplicacao",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma célula cúbica ideal contém um cátion no centro e oito ânions nos vértices. Cada ânion de vértice é compartilhado por oito células. Qual proporção efetiva de cátion para ânion resulta por célula?\nAlternativas: A) 8:1. · B) 1:0. · C) 1:1. · D) 1:8.\nMinha resposta: A) 8:1. (incorreta).\nResposta esperada: C) 1:1.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 1:1."
+  },
+  {
+    "id": "Química:segunda:1",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_207",
+    "questionId": "lab_t_207_visual_1",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Com o mesmo q, dobrar a massa faz o calor total…\nDados: q é o calor fornecido por unidade de massa de água, medido em kJ/kg. O calor total corresponde à energia fornecida à amostra inteira.\nAlternativas: A) dobrar. · B) cair à metade. · C) ficar igual.\nMinha resposta: B) cair à metade. (incorreta).\nResposta esperada: A) dobrar.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) dobrar."
+  },
+  {
+    "id": "Química:segunda:2",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_222",
+    "questionId": "autor_t_222_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Considere glicose com i=1 a 0,20 mol/kg e NaCl completamente dissociado, i=2, a 0,10 mol/kg. No mesmo solvente ideal, como se comparam os abaixamentos de congelamento?\nAlternativas: A) O da glicose é o dobro por ter maior molalidade. · B) O do NaCl é o dobro apenas por ser iônico. · C) O da glicose é zero porque ela não conduz corrente. · D) São iguais.\nMinha resposta: A) O da glicose é o dobro por ter maior molalidade. (incorreta).\nResposta esperada: D) São iguais.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "D) São iguais."
+  },
+  {
+    "id": "Química:segunda:3",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_248",
+    "questionId": "lab_t_248_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Três ligantes bidentados ligados ao metal dão qual coordenação?\nAlternativas: A) 3 · B) 9 · C) 6\nMinha resposta: A) 3 (incorreta).\nResposta esperada: C) 6.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) 6"
+  },
+  {
+    "id": "Química:segunda:4",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_259",
+    "questionId": "lab_t_259_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Uma banda C=O isolada identifica de forma única uma molécula orgânica?\nAlternativas: A) Sim, qualquer carbonila define acetona. · B) Não; é necessário combinar outras evidências. · C) Sim, não há outros compostos carbonílicos.\nMinha resposta: A) Sim, qualquer carbonila define acetona. (incorreta).\nResposta esperada: B) Não; é necessário combinar outras evidências.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "B) Não; é necessário combinar outras evidências."
+  },
+  {
+    "id": "Química:segunda:5",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_219",
+    "questionId": "autor_t_219_conceito",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Para 2 H₂ + O₂ → 2 H₂O, há 6 mol de H₂ puro e 2 mol de O₂. Após reação completa, qual situação é prevista?\nAlternativas: A) Formam-se 4 mol de água e sobram 2 mol de H₂. · B) Formam-se 6 mol de água e sobra O₂. · C) Todo H₂ e todo O₂ são consumidos sem sobra. · D) Formam-se 8 mol de água pela soma dos reagentes.\nMinha resposta: B) Formam-se 6 mol de água e sobra O₂. (incorreta).\nResposta esperada: A) Formam-se 4 mol de água e sobram 2 mol de H₂.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "A) Formam-se 4 mol de água e sobram 2 mol de H₂."
+  },
+  {
+    "id": "Química:segunda:6",
+    "subject": "Química",
+    "kind": "segunda_tentativa",
+    "mode": "passo_a_passo",
+    "topicId": "t_236",
+    "questionId": "lab_t_236_challenge",
+    "question": "Errei de novo.\nNão entendi esta questão.\nEnunciado: Qual condição é necessária para isomeria constitucional?\nAlternativas: A) Massas sempre diferentes. · B) Mesma conectividade e desenho girado. · C) Mesma fórmula molecular e conectividade diferente.\nMinha resposta: A) Massas sempre diferentes. (incorreta).\nResposta esperada: C) Mesma fórmula molecular e conectividade diferente.\nExplique o raciocínio em etapas, com base na teoria deste assunto, e mostre onde meu caminho falhou.",
+    "key": "C) Mesma fórmula molecular e conectividade diferente."
+  },
+  {
+    "id": "Química:explicar:0",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_227",
+    "questionId": "autor_t_227_conceito",
+    "question": "Não entendi a ideia principal desta aula: Interpretar a faixa de um indicador. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:1",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_225",
+    "questionId": "autor_t_225_conceito",
+    "question": "Não entendi a ideia principal desta aula: Interpretar a constante cinética. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:2",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_244",
+    "questionId": "autor_t_244_conceito",
+    "question": "Não entendi a ideia principal desta aula: Relacionar híbridos e orbitais remanescentes. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:3",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_254",
+    "questionId": "autor_t_254_conceito",
+    "question": "Não entendi a ideia principal desta aula: Separar relações eletroquímicas. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:4",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_246",
+    "questionId": "autor_t_246_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Localizar temperatura de transição. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:5",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_228",
+    "questionId": "autor_t_228_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Atualizar a composição antes do pH. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:6",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_226",
+    "questionId": "lab_t_226_challenge",
+    "question": "Não entendi a ideia principal desta aula: Perturbe um equilíbrio A ⇌ B e calcule a direção de evolução.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:7",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_255",
+    "questionId": "lab_t_255_challenge",
+    "question": "Não entendi a ideia principal desta aula: Compare mecanismo, lei de velocidade e estereoquímica de substituições e eliminações.. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:8",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_223",
+    "questionId": "autor_t_223_conceito",
+    "question": "Não entendi a ideia principal desta aula: Calcular mistura sem reação. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:explicar:9",
+    "subject": "Química",
+    "kind": "conceito",
+    "mode": "explicar",
+    "topicId": "t_241",
+    "questionId": "autor_t_241_aplicacao",
+    "question": "Não entendi a ideia principal desta aula: Calcular massa de uma cadeia. Pode explicar com um exemplo?",
+    "key": ""
+  },
+  {
+    "id": "Química:fora:0",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_224",
+    "questionId": "lab_t_104_challenge",
+    "question": "Como resolvo isto? Com 13 pessoas e 12 meses, o que é garantido?",
+    "key": ""
+  },
+  {
+    "id": "Química:fora:1",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_233",
+    "questionId": "autor_t_22_aplicacao",
+    "question": "Como resolvo isto? Um reservatório começa com 40 litros e recebe 6 litros por minuto. Sem saída, quanto contém após 7 minutos?",
+    "key": ""
+  },
+  {
+    "id": "Química:fora:2",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_218",
+    "questionId": "lab_t_274_challenge",
+    "question": "Como resolvo isto? Uma inserção de uma base dentro de região codificadora pode…",
+    "key": ""
+  },
+  {
+    "id": "Química:fora:3",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_243",
+    "questionId": "lab_t_7_visual_2",
+    "question": "Como resolvo isto? Qual raiz existe nos números reais?",
+    "key": ""
+  },
+  {
+    "id": "Química:fora:4",
+    "subject": "Química",
+    "kind": "fora_do_assunto",
+    "mode": "explicar",
+    "topicId": "t_258",
+    "questionId": "lab_t_276_challenge",
+    "question": "Como resolvo isto? Na seleção natural, uma variante hereditária pode aumentar porque…",
+    "key": ""
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "Banco_Questoes_Exatas.json": "843525c77848f55e687271c0a048575b51866264cc7a964d02113ef139237e4c",
+    "Biblioteca_Teorica_321.json": "56116570d3caf7838337dc0a80f063dc97627e7fd48c8360a959b80a78425dbb",
+    "Base_Conhecimento_Tutor.json": "3e9c3ae5072c3124f93316687a397b6e6cb757a9e87a2ec6439f5cf178d8e583",
+    "src/topics.json": "b83aa76438cde83ff34da306435fe82d08713dea52af4fac4e7743ab65bdf879",
+    "supabase/seed.sql": "585267d59afcc3d8aab10b888193b2e52e9fcbe9e3169928f434bcaa38320f81",
+    "Exatas_Labs_Questoes_Integradas.html": "ab43f43d7f2f5a0b40f14b91a7d1429c3b7e74f8f6524f822aac9564d016bc2a"
+  }
+}

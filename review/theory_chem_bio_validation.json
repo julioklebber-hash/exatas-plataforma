@@ -1,0 +1,598 @@
+{
+  "status": "passed",
+  "topics": 115,
+  "subjects": {
+    "Química": 53,
+    "Biologia": 62
+  },
+  "newSectionWords": 25562,
+  "minimumSectionWordsPerTopic": 210,
+  "newBiologyBookCoverage": {
+    "Direta": 12,
+    "Parcial": 37,
+    "Ausente": 13
+  },
+  "contentSha256": "317576aa9056b30992e137a2283f0dbdceac2f2d3c0cd79aeb07db95f1ddb24b",
+  "checks": [
+    {
+      "topicId": "t_207",
+      "sectionWords": 215,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_208",
+      "sectionWords": 211,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_209",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_210",
+      "sectionWords": 214,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_211",
+      "sectionWords": 212,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_212",
+      "sectionWords": 221,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_213",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_214",
+      "sectionWords": 212,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_215",
+      "sectionWords": 221,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_216",
+      "sectionWords": 212,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_217",
+      "sectionWords": 214,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_218",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_219",
+      "sectionWords": 226,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_220",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_221",
+      "sectionWords": 220,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_222",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_223",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_224",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_225",
+      "sectionWords": 232,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_226",
+      "sectionWords": 226,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_227",
+      "sectionWords": 211,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_228",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_229",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_230",
+      "sectionWords": 215,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_231",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_232",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_233",
+      "sectionWords": 211,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_234",
+      "sectionWords": 214,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_235",
+      "sectionWords": 214,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_236",
+      "sectionWords": 222,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_237",
+      "sectionWords": 217,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_238",
+      "sectionWords": 215,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_239",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_240",
+      "sectionWords": 220,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_241",
+      "sectionWords": 218,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_242",
+      "sectionWords": 218,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_243",
+      "sectionWords": 226,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_244",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_245",
+      "sectionWords": 222,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_246",
+      "sectionWords": 217,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_247",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_248",
+      "sectionWords": 222,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_249",
+      "sectionWords": 218,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_250",
+      "sectionWords": 212,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_251",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_252",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_253",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_254",
+      "sectionWords": 231,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_255",
+      "sectionWords": 221,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_256",
+      "sectionWords": 224,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_257",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_258",
+      "sectionWords": 228,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_259",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Não aplicável"
+    },
+    {
+      "topicId": "t_260",
+      "sectionWords": 234,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_261",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_262",
+      "sectionWords": 228,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_263",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_264",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_265",
+      "sectionWords": 228,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_266",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_267",
+      "sectionWords": 229,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_268",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_269",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_270",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_271",
+      "sectionWords": 222,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_272",
+      "sectionWords": 224,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_273",
+      "sectionWords": 249,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_274",
+      "sectionWords": 231,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_275",
+      "sectionWords": 228,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_276",
+      "sectionWords": 221,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_277",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_278",
+      "sectionWords": 211,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_279",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_280",
+      "sectionWords": 217,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_281",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_282",
+      "sectionWords": 230,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_283",
+      "sectionWords": 217,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_284",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_285",
+      "sectionWords": 219,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_286",
+      "sectionWords": 222,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_287",
+      "sectionWords": 216,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_288",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_289",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_290",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_291",
+      "sectionWords": 226,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_292",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_293",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_294",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_295",
+      "sectionWords": 226,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_296",
+      "sectionWords": 217,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_297",
+      "sectionWords": 220,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_298",
+      "sectionWords": 210,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_299",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_300",
+      "sectionWords": 224,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_301",
+      "sectionWords": 232,
+      "sourceCoverageNewBiologyBook": "Direta"
+    },
+    {
+      "topicId": "t_302",
+      "sectionWords": 213,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_303",
+      "sectionWords": 221,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_304",
+      "sectionWords": 224,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_305",
+      "sectionWords": 231,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_306",
+      "sectionWords": 225,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_307",
+      "sectionWords": 223,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_308",
+      "sectionWords": 226,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_309",
+      "sectionWords": 218,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_310",
+      "sectionWords": 215,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_311",
+      "sectionWords": 229,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_312",
+      "sectionWords": 224,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_313",
+      "sectionWords": 228,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_314",
+      "sectionWords": 230,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_315",
+      "sectionWords": 235,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_316",
+      "sectionWords": 227,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_317",
+      "sectionWords": 228,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_318",
+      "sectionWords": 222,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    },
+    {
+      "topicId": "t_319",
+      "sectionWords": 221,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_320",
+      "sectionWords": 240,
+      "sourceCoverageNewBiologyBook": "Parcial"
+    },
+    {
+      "topicId": "t_321",
+      "sectionWords": 240,
+      "sourceCoverageNewBiologyBook": "Ausente"
+    }
+  ],
+  "limitations": [
+    "Validação estrutural e revisão editorial dirigida não equivalem a revisão integral independente de todas as aulas.",
+    "Exemplos reaproveitam enunciados e passos autorais já validados, sem criar questões ou créditos adicionais.",
+    "O volume de Biologia é parcial para o catálogo; lacunas e referências herdadas são explícitas."
+  ]
+}

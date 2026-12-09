@@ -1,0 +1,45 @@
+{
+  "name": "exatas-labs-desktop",
+  "productName": "Exatas + Labs",
+  "version": "1.0.0",
+  "description": "Exatas + Labs para Windows",
+  "author": "Exatas + Labs",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "prepare-web": "node prepare.mjs",
+    "icon": "electron make-icon.cjs",
+    "start": "node prepare.mjs && electron .",
+    "dist": "node prepare.mjs && electron make-icon.cjs && electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "app.exataslabs.desktop",
+    "productName": "Exatas + Labs",
+    "files": [
+      "main.js",
+      "web/**"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Exatas + Labs"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

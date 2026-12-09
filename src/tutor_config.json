@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "supabaseUrl": "https://ttgldhjpivfpbqwyugkp.supabase.co",
+  "publishableKey": "sb_publishable_kEu2KPcHpVmLDmkSSseEYQ_nkjCwRXj",
+  "functionName": "labs-tutor",
+  "provider": "gemini",
+  "accessMode": "single_account",
+  "authMode": "magic_link"
+}

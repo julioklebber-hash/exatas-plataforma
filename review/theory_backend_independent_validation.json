@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "scope": "Local independent regression of three review findings; no remote services called",
+  "checks": [
+    {
+      "check": "abstention_replaces_unverified_checkQuestion",
+      "status": "passed"
+    },
+    {
+      "check": "old_signout_401_preserves_new_account_session",
+      "status": "passed"
+    },
+    {
+      "check": "invalid_otp_identified_with_actionable_message",
+      "status": "passed"
+    }
+  ],
+  "files": {
+    "src/tutor_client.js": "44df4cad7e72d56ad2ec5b16181ac9c9b9d74d7505837e50cc515131aeca77e0",
+    "src/tutor_ui.js": "d7299b46e9922c08b69b3a495699d7341f9106b41f4cba2ef39299f6591ae870",
+    "supabase/functions/labs-tutor/handler.mjs": "ca9e600f17c33b021b4c57b4216b82088eae23b5689f6638ad5160fea3f61618",
+    "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae"
+  }
+}

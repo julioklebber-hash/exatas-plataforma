@@ -1,0 +1,25 @@
+{
+  "source": "https://www.enemwiki.com.br/",
+  "studyScreen": "https://www.enemwiki.com.br/questoes",
+  "inspection": "Cloud browser, visible homepage after dismissing its promotion and public question-bank page; computed styles read from those rendered elements.",
+  "referenceTokens": {
+    "body": "#f5f7fb",
+    "text": "#131820",
+    "border": "#dde3eb",
+    "field": "#edf1f6",
+    "questionAction": "#6d28d9",
+    "cardRadius": "24px",
+    "fieldRadius": "12px",
+    "navigationRadius": "9999px",
+    "pageHeadingPx": 48
+  },
+  "retain": "Rounded horizontal navigation, clear headings, pale blue/lilac backgrounds, rounded cards, larger reading typography, theme support.",
+  "exclude": "Advertising overlays, enrollment banners, urgency messages, sales copy, account gates and the reference site branding.",
+  "implementation": "Retain Exatas + Labs identity, 321 topics, 1047 questions, all eleven sections and existing user progress.",
+  "sourceApplicationSha256": "6cf05d2fc82fdcd3c73d8edb39ff4be0812e94a2b78d0578532c1851bb4bea21",
+  "limitations": [
+    "Local application rendering remains prohibited by the prior browser security denial. Public reference inspection does not validate the generated application visually.",
+    "Canva skills/tools were checked. Importing inspiration is not an allowed use of its import tool, and no Canva document was supplied for editing. The requested interactive HTML is implemented directly in the workspace.",
+    "No configured SDLC runtime or coordinator exists; no full managed SDLC run is claimed."
+  ]
+}

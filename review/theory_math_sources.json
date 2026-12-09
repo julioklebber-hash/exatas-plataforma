@@ -1,0 +1,1114 @@
+{
+  "book": {
+    "title": "Tópicos de Álgebra Elementar — Bruno Pedra, Ivan Monteiro e Alex Ricardo, 1ª edição, 2021",
+    "pdfPages": 400,
+    "edition": "1ª edição, 2021, conforme PDF 2",
+    "sha256": "8953fab9916946d94d5b65b98d13efe42cd3b839132165d92f61340fcce79df7",
+    "freshReadPages": [
+      1,
+      2,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      37,
+      38,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      73,
+      74,
+      89,
+      90,
+      91,
+      106,
+      107,
+      108,
+      126,
+      127,
+      142,
+      143,
+      144,
+      164,
+      165,
+      166,
+      176,
+      177,
+      178,
+      179,
+      180,
+      197,
+      198,
+      199,
+      200,
+      201,
+      216,
+      217,
+      218,
+      219,
+      220,
+      231,
+      232,
+      233,
+      253,
+      254,
+      272,
+      273,
+      274,
+      309,
+      310,
+      320,
+      321,
+      336,
+      337,
+      348,
+      349
+    ],
+    "visualPages": [
+      164,
+      197,
+      253
+    ],
+    "readingScope": "Leitura dirigida de sumário, aberturas de capítulos, demonstrações e exemplos selecionados; não leitura integral. Texto extraído e imagens ficam apenas como intermediários, fora da distribuição."
+  },
+  "inheritedBooks": [
+    "Matemática Básica — Victor Lins, conforme revisão anterior",
+    "TQM Ensino Fundamental — Roberto Ávila, conforme revisão anterior",
+    "Apostila de Matemática — POLIEDRO MED 2025, conforme review/analise_matematica_livros.md",
+    "Apostila de Matemática 2 — POLIEDRO MED 2025, conforme review/analise_matematica_livros.md"
+  ],
+  "coverageCounts": {
+    "Ausente": 94,
+    "Parcial": 13,
+    "Direta": 14
+  },
+  "topicCoverage": [
+    {
+      "topicId": "t_1",
+      "topic": "Sistema de numeração decimal: ordens e classes",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_2",
+      "topic": "Operações com números naturais",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_3",
+      "topic": "Múltiplos e divisores; critérios de divisibilidade",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_4",
+      "topic": "Números primos e fatoração; MMC e MDC",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_5",
+      "topic": "Frações: conceito, equivalência e operações",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_6",
+      "topic": "Números decimais e operações",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_7",
+      "topic": "Potenciação e radiciação",
+      "coverage": "Parcial",
+      "pages": [
+        37,
+        38,
+        108,
+        348,
+        349
+      ],
+      "note": "Raiz principal, módulo, racionalização e radicais duplos; não constitui o curso completo de potenciação."
+    },
+    {
+      "topicId": "t_8",
+      "topic": "Números inteiros e racionais",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_9",
+      "topic": "Razão e proporção",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_10",
+      "topic": "Regra de três simples e composta",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_11",
+      "topic": "Porcentagem; aumentos e descontos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_12",
+      "topic": "Juros simples",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_13",
+      "topic": "Notação científica e ordem de grandeza",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_14",
+      "topic": "Expressões algébricas e valor numérico",
+      "coverage": "Direta",
+      "pages": [
+        48,
+        49,
+        50,
+        51,
+        126,
+        127
+      ],
+      "note": "Expressões polinomiais, valor numérico, identidade e operações algébricas."
+    },
+    {
+      "topicId": "t_15",
+      "topic": "Equações do 1º grau",
+      "coverage": "Direta",
+      "pages": [
+        126,
+        127
+      ],
+      "note": "Equivalência, resolução e casos de coeficiente nulo nas equações lineares."
+    },
+    {
+      "topicId": "t_16",
+      "topic": "Inequações do 1º grau",
+      "coverage": "Direta",
+      "pages": [
+        197,
+        198,
+        216,
+        217,
+        218
+      ],
+      "note": "Ordem dos reais, inversão da desigualdade por fator negativo e inequações lineares."
+    },
+    {
+      "topicId": "t_17",
+      "topic": "Sistemas de equações 2x2",
+      "coverage": "Direta",
+      "pages": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "note": "Sistemas, operações equivalentes, escalonamento e classificação dos casos."
+    },
+    {
+      "topicId": "t_18",
+      "topic": "Produtos notáveis e fatoração",
+      "coverage": "Direta",
+      "pages": [
+        73,
+        74,
+        89,
+        90,
+        91
+      ],
+      "note": "Produtos notáveis, fator comum, agrupamento, quadrados e cubos."
+    },
+    {
+      "topicId": "t_19",
+      "topic": "Frações algébricas",
+      "coverage": "Direta",
+      "pages": [
+        106,
+        107,
+        108
+      ],
+      "note": "Frações algébricas, operações e racionalização; a aula explicita as restrições de domínio."
+    },
+    {
+      "topicId": "t_20",
+      "topic": "Equação do 2º grau (Bhaskara, soma e produto)",
+      "coverage": "Direta",
+      "pages": [
+        231,
+        232,
+        233,
+        253,
+        254
+      ],
+      "note": "Raízes, soma e produto e completamento de quadrado."
+    },
+    {
+      "topicId": "t_21",
+      "topic": "Plano cartesiano e pares ordenados",
+      "coverage": "Parcial",
+      "pages": [
+        142,
+        143,
+        144,
+        272,
+        273,
+        274
+      ],
+      "note": "Representações cartesianas das funções afim e quadrática; não é uma exposição completa de coordenadas."
+    },
+    {
+      "topicId": "t_22",
+      "topic": "Noções de função (variação e proporcionalidade)",
+      "coverage": "Parcial",
+      "pages": [
+        142,
+        143,
+        144
+      ],
+      "note": "Variação afim e leitura da inclinação; outras leis de proporcionalidade mantêm fontes anteriores."
+    },
+    {
+      "topicId": "t_23",
+      "topic": "Ângulos e retas paralelas cortadas por transversal",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_24",
+      "topic": "Triângulos: classificação, congruência e soma dos ângulos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_25",
+      "topic": "Quadriláteros e polígonos: propriedades",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_26",
+      "topic": "Perímetro e área de figuras planas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_27",
+      "topic": "Circunferência e círculo: comprimento e área",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_28",
+      "topic": "Teorema de Tales e semelhança de triângulos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_29",
+      "topic": "Teorema de Pitágoras",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_30",
+      "topic": "Relações métricas no triângulo retângulo",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_31",
+      "topic": "Razões trigonométricas no triângulo retângulo",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_32",
+      "topic": "Volume de prismas e cilindros; unidades de medida",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_33",
+      "topic": "Leitura de tabelas e gráficos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_34",
+      "topic": "Média, moda e mediana",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_35",
+      "topic": "Princípio multiplicativo (contagem básica)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_36",
+      "topic": "Probabilidade básica",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_37",
+      "topic": "Teoria dos conjuntos e operações",
+      "coverage": "Direta",
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "note": "Pertinência, inclusão, operações, partes e contagem com sobreposição."
+    },
+    {
+      "topicId": "t_38",
+      "topic": "Conjuntos numéricos e intervalos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_39",
+      "topic": "Conceito de função: domínio, imagem, contradomínio",
+      "coverage": "Parcial",
+      "pages": [
+        142,
+        272
+      ],
+      "note": "Funções afim e quadrática; classificação geral por domínio, imagem e bijetividade não foi localizada nesses trechos."
+    },
+    {
+      "topicId": "t_40",
+      "topic": "Função afim",
+      "coverage": "Direta",
+      "pages": [
+        142,
+        143,
+        144
+      ],
+      "note": "Lei afim, gráfico e interpretação da inclinação. A aula separa o caso constante do primeiro grau."
+    },
+    {
+      "topicId": "t_41",
+      "topic": "Função quadrática",
+      "coverage": "Direta",
+      "pages": [
+        253,
+        254,
+        272,
+        273,
+        274
+      ],
+      "note": "Forma canônica, extremo, concavidade e gráficos quadráticos."
+    },
+    {
+      "topicId": "t_42",
+      "topic": "Função modular",
+      "coverage": "Direta",
+      "pages": [
+        37,
+        38
+      ],
+      "note": "Definição por casos, distância e equações/inequações modulares elementares."
+    },
+    {
+      "topicId": "t_43",
+      "topic": "Função composta e inversa",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_44",
+      "topic": "Função exponencial",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_45",
+      "topic": "Logaritmos: definição e propriedades",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_46",
+      "topic": "Função logarítmica; equações e inequações",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_47",
+      "topic": "Progressão aritmética (PA)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_48",
+      "topic": "Progressão geométrica (PG)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_49",
+      "topic": "Soma de PA e PG; PG infinita",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_50",
+      "topic": "Arcos, radianos e ciclo trigonométrico",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_51",
+      "topic": "Seno, cosseno e tangente: funções e gráficos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_52",
+      "topic": "Relações fundamentais e transformações básicas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_53",
+      "topic": "Lei dos senos e lei dos cossenos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_54",
+      "topic": "Matrizes e operações",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_55",
+      "topic": "Determinantes (Sarrus, Laplace)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_56",
+      "topic": "Sistemas lineares: escalonamento e Cramer",
+      "coverage": "Parcial",
+      "pages": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "note": "Escalonamento e equivalência de sistemas; regra de Cramer apoiada na revisão anterior, não nesses trechos."
+    },
+    {
+      "topicId": "t_57",
+      "topic": "Discussão de sistemas lineares",
+      "coverage": "Parcial",
+      "pages": [
+        127,
+        179,
+        180
+      ],
+      "note": "Casos de solução única, impossibilidade e indeterminação; discussão geral com posto e parâmetros é ampliação autoral."
+    },
+    {
+      "topicId": "t_58",
+      "topic": "Princípio fundamental da contagem",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_59",
+      "topic": "Permutações, arranjos e combinações",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_60",
+      "topic": "Permutação com repetição",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_61",
+      "topic": "Probabilidade: espaço amostral e eventos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_62",
+      "topic": "Probabilidade condicional e eventos independentes",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_63",
+      "topic": "Binômio de Newton",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_64",
+      "topic": "Áreas de figuras planas (revisão aprofundada)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_65",
+      "topic": "Prismas e paralelepípedos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_66",
+      "topic": "Pirâmides e troncos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_67",
+      "topic": "Cilindros e cones",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_68",
+      "topic": "Esfera e sólidos de revolução",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_69",
+      "topic": "Poliedros e relação de Euler",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_70",
+      "topic": "Inscrição e circunscrição de sólidos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_71",
+      "topic": "Ponto: distância e ponto médio",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_72",
+      "topic": "Reta: equações e posições relativas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_73",
+      "topic": "Distância ponto-reta; área de triângulo por coordenadas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_74",
+      "topic": "Circunferência: equação e posições relativas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_75",
+      "topic": "Medidas de dispersão: variância e desvio padrão",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_76",
+      "topic": "Leitura crítica de gráficos e tabelas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_77",
+      "topic": "Juros compostos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_78",
+      "topic": "Descontos, parcelamentos e financiamentos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_79",
+      "topic": "Polinômios: operações e Briot-Ruffini",
+      "coverage": "Direta",
+      "pages": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "note": "Grau, operações, divisão e dispositivo de Briot-Ruffini."
+    },
+    {
+      "topicId": "t_80",
+      "topic": "Teorema do resto e raízes",
+      "coverage": "Parcial",
+      "pages": [
+        49,
+        52,
+        55,
+        56,
+        57
+      ],
+      "note": "Raiz e resto de divisão por fator linear; multiplicidades e contagem complexa são complementos autorais."
+    },
+    {
+      "topicId": "t_81",
+      "topic": "Equações polinomiais e relações de Girard",
+      "coverage": "Parcial",
+      "pages": [
+        232,
+        233
+      ],
+      "note": "Relações entre soma/produto e coeficientes no segundo grau; generalização para grau n mantém base anterior."
+    },
+    {
+      "topicId": "t_82",
+      "topic": "Números complexos: forma algébrica",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_83",
+      "topic": "Números complexos: forma polar e De Moivre",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_84",
+      "topic": "Inequações produto e quociente",
+      "coverage": "Parcial",
+      "pages": [
+        217,
+        218,
+        219
+      ],
+      "note": "Sinal de fatores lineares e inequação produto; domínio e quocientes são complementos apoiados na revisão anterior."
+    },
+    {
+      "topicId": "t_85",
+      "topic": "Equações e inequações modulares, exponenciais e logarítmicas",
+      "coverage": "Parcial",
+      "pages": [
+        37,
+        38,
+        321,
+        337
+      ],
+      "note": "Módulo e restrições em transformações de equações/inequações irracionais; exponenciais e logaritmos mantêm fontes anteriores."
+    },
+    {
+      "topicId": "t_86",
+      "topic": "Fórmulas de adição, arco duplo e arco metade",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_87",
+      "topic": "Transformação em soma e produto",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_88",
+      "topic": "Equações e inequações trigonométricas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_89",
+      "topic": "Funções trigonométricas inversas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_90",
+      "topic": "Aplicações em triângulos e geometria",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_91",
+      "topic": "Cônicas: elipse",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_92",
+      "topic": "Cônicas: hipérbole",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_93",
+      "topic": "Cônicas: parábola",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_94",
+      "topic": "Lugares geométricos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_95",
+      "topic": "Translação e rotação de eixos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_96",
+      "topic": "Permutação circular e combinação completa",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_97",
+      "topic": "Princípio da inclusão-exclusão",
+      "coverage": "Direta",
+      "pages": [
+        15,
+        16,
+        18,
+        19
+      ],
+      "note": "Inclusão-exclusão para dois e três conjuntos e complementos."
+    },
+    {
+      "topicId": "t_98",
+      "topic": "Probabilidade com distribuição binomial",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_99",
+      "topic": "Probabilidade geométrica",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_100",
+      "topic": "Divisibilidade, algoritmo de Euclides e MDC",
+      "coverage": "Parcial",
+      "pages": [
+        164,
+        165,
+        166
+      ],
+      "note": "MDC e existência de soluções inteiras; Euclides é mencionado, sem leitura de uma exposição completa do algoritmo nesses trechos."
+    },
+    {
+      "topicId": "t_101",
+      "topic": "Congruências e aritmética modular",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_102",
+      "topic": "Equações diofantinas",
+      "coverage": "Direta",
+      "pages": [
+        164,
+        165,
+        166
+      ],
+      "note": "Condição MDC(a,b)∣c e família parametrizada de soluções inteiras; atualiza a lacuna do levantamento anterior."
+    },
+    {
+      "topicId": "t_103",
+      "topic": "Teorema de Fermat e função de Euler",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_104",
+      "topic": "Princípio da casa dos pombos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_105",
+      "topic": "Indução matemática",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_106",
+      "topic": "Desigualdades: médias (AM-GM) e Cauchy-Schwarz",
+      "coverage": "Parcial",
+      "pages": [
+        197,
+        198,
+        199,
+        200,
+        201
+      ],
+      "note": "Propriedades de desigualdades e AM-GM; Cauchy-Schwarz não foi localizado no trecho consultado."
+    },
+    {
+      "topicId": "t_107",
+      "topic": "Equações funcionais",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_108",
+      "topic": "Recorrências lineares",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_109",
+      "topic": "Somatórios e produtórios; séries telescópicas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_110",
+      "topic": "Polinômios: raízes racionais e complexas, interpolação",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_111",
+      "topic": "Potência de ponto e eixo radical",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_112",
+      "topic": "Teoremas de Ceva, Menelau e Stewart",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_113",
+      "topic": "Pontos notáveis do triângulo e circunferências associadas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_114",
+      "topic": "Quadriláteros inscritíveis e circunscritíveis",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_115",
+      "topic": "Princípio de Cavalieri e seções de sólidos",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_116",
+      "topic": "Geometria analítica no espaço: retas, planos e distâncias",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_117",
+      "topic": "Quádricas e transformações geométricas",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_118",
+      "topic": "Matrizes inversas, posto e discussão avançada de sistemas",
+      "coverage": "Parcial",
+      "pages": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "note": "Operações de linha e classificação; matriz inversa e posto não são apresentados como cobertura direta deste livro."
+    },
+    {
+      "topicId": "t_119",
+      "topic": "Autovalores e determinantes de ordem superior (noções)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_120",
+      "topic": "Limites e continuidade (noções)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    },
+    {
+      "topicId": "t_121",
+      "topic": "Derivadas e integrais (noções, opcional)",
+      "coverage": "Ausente",
+      "pages": [],
+      "note": "Não foi localizado suporte específico no novo livro durante a leitura dirigida. Mantidas as fontes anteriores e suas limitações; não se atribui a esta obra a teoria desse assunto."
+    }
+  ],
+  "theoryRecords": 121,
+  "sectionCount": 363,
+  "sectionWords": 23731,
+  "minimumWordsPerTopic": 180,
+  "maximumWordsPerTopic": 220,
+  "minimumWordsPerSection": 51,
+  "contentSha256": "9f8c6dd3df796f9f3e63c89b25378cbfc76f65f1b877ae48cf69b3c9fc2a39d6",
+  "existingQuestionsModified": false,
+  "examples": "121 exemplos autorais reaproveitados do conteúdo já validado, sem gerar novas questões ou créditos.",
+  "editorialCorrections": [
+    {
+      "topicId": "t_114",
+      "change": "Explicitar que Pitot e sua recíproca caracterizam quadriláteros tangenciais no caso convexo não degenerado.",
+      "scope": "Somente texto da nova teoria: introdução, objetivo, seção, fórmula e erro comum. Enunciados, passos e gabaritos anteriores preservados.",
+      "verification": "Resumo público de A. F. Beardon, Mathematical Gazette 105(562), 2021, DOI 10.1017/mag.2021.7; artigo integral não consultado.",
+      "url": "https://www.cambridge.org/core/journals/mathematical-gazette/article/abs/pitots-theorem-dynamic-geometry-and-conics/3E40A70B857EEEAAC5A6FDBAB4BF419B"
+    },
+    {
+      "topicId": "t_102",
+      "change": "Conclusão do exemplo explicita x=2+5t e y=−1−3t, já deduzidos nos passos preservados.",
+      "scope": "Somente conclusão do exemplo teórico; não altera a questão canônica."
+    }
+  ]
+}

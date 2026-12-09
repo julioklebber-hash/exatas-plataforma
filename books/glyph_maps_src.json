@@ -1,0 +1,59 @@
+{
+  "_comment": "Symbol-font encodings verified by eye on books/work/glyphs/<id>/font_sheet.png (glyph drawn from the embedded font beside a crop of the page where it occurs; books/glyph_font_sheet.py). 'families' maps a font's codes to their true characters; 'books' says which family each font of a book uses. build_glyph_maps.py expands this into glyph_maps.json, the per-book table extract.py reads. An empty string drops a drawing piece (radical bars). Codes not listed stay as they are and are counted in the report (unmapped_glyph_map_chars).",
+  "families": {
+    "MathSymbol_JSD": {
+      " ": " ", " ": " ", "\t": " ", " ": " ", " ": " ", " ": " ",
+      "°": "°", "5": "=", "1": "+", "2": "−", "?": "·", "~": "⇒", "<": "<", ">": ">",
+      "R": "ℝ", "Q": "ℚ", "Z": "ℤ", "N": "ℕ", "C": "ℂ",
+      "ℝ": "ℝ", "ℚ": "ℚ", "ℤ": "ℤ", "ℕ": "ℕ", "ℂ": "ℂ", "√": "√",
+      "a": "α", "b": "β", "g": "γ", "d": "δ", "v": "ε", "h": "η", "u": "θ", "l": "λ", "m": "μ",
+      "p": "π", "r": "ρ", "s": "σ", "t": "τ", "f": "ϕ", "j": "φ", "w": "ω",
+      "D": "Δ", "P": "Π", "V": "Ω",
+      "é": "∈", "ê": "∉", "ñ": "→", "ò": "↑", "ó": "←", "ô": "↓", "Í": "↗", "ç": "↖", "Ç": "↘",
+      "=": "≠", ":": ":", "o": "∘", ",": "≤", ".": "≥", "L": "ℓ", "n": "△", "8": "′",
+      "ä": "≡", "|": "|", "6": "±", "á": "∼", "ÿ": "∞", "3": "×", "(": "(", ")": ")", "»": "…",
+      "à": "≅", "[": "[", "]": "]", "{": "{", "}": "}", "ú": "⊂", "^": "⇔", "ì": "∩", "í": "∪", "+": "+",
+      "æ": "⋮", "‘": "⟨", "’": "⟩", "0": "∅", "ˆ": "⋱", "_": "∴", "\\": "∀", "Y": "⊗", "Ÿ": "∝",
+      "E": "—", "Ë": "≡"
+    },
+    "MatheMath": {
+      " ": " ", "5": "=", "": "=", "]": "⇒", "3": "·", "S": "Δ", "": "−", "2": "−",
+      "1": "+", "": "+", "h": "ω", "J": "θ", "a": "α", "s": "π", "O": "|", "w": "°",
+      "j": "μ", "e": "′", ".": ">", "": ">", ",": "<", "": "<", "A": "φ", "7": "≃",
+      "D": "γ", "#": "×", "P": "→", "p": "→", "c": "ℓ", "%": "≠", "!": "±", "d": "β", "g": "η",
+      "<": "≤", ">": "≥", "4": ":"
+    },
+    "MathematicalPi-One": {
+      " ": " ", "5": "=", "": "=", "D": "Δ", "2": "−", "": "−", "a": "α", "1": "+", "": "+"
+    },
+    "MathematicalPi-Four": {" ": " ", "?": "·"},
+    "MathTechnicalP05": {" ": " ", "d": "√", "@": "(", "#": ")", "l": "", "X": ""}
+  },
+  "books": {
+    "apostila_mat_1": {
+      "MathSymbol_JSD-Regular": "MathSymbol_JSD", "MathSymbol_JSD-Bold": "MathSymbol_JSD",
+      "MathSymbol_TrueType_JSD-": "MathSymbol_JSD"
+    },
+    "apostila_mat_2": {
+      "MathSymbol_JSD-Regular": "MathSymbol_JSD", "MathSymbol_JSD-Bold": "MathSymbol_JSD",
+      "MathSymbol_TrueType_JSD-": "MathSymbol_JSD"
+    },
+    "apostila_fis_1": {
+      "MathSymbol_JSD-Regular": "MathSymbol_JSD", "MathSymbol_JSD-Bold": "MathSymbol_JSD",
+      "MathSymbol_TrueType_JSD-": "MathSymbol_JSD", "MathSymbol_Truetype_JSD-": "MathSymbol_JSD"
+    },
+    "apostila_fis_2": {
+      "MathSymbol_JSD-Regular": "MathSymbol_JSD", "MathSymbol_JSD-Bold": "MathSymbol_JSD",
+      "MathSymbol_TrueType_JSD-": "MathSymbol_JSD"
+    },
+    "apostila_qui": {
+      "MathSymbol_JSD-Regular": "MathSymbol_JSD", "MathSymbol_JSD-Bold": "MathSymbol_JSD",
+      "MathSymbol_TrueType_JSD-": "MathSymbol_JSD", "MathSymbol_Truetype_JSD-": "MathSymbol_JSD"
+    },
+    "fundamentos_fisica_1": {
+      "MatheMath1": "MatheMath", "MatheMath1B-Bold": "MatheMath",
+      "MathematicalPi-One": "MathematicalPi-One", "MathematicalPi-Four": "MathematicalPi-Four",
+      "MathTechnicalP05": "MathTechnicalP05"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "pending",
+  "projectId": "ttgldhjpivfpbqwyugkp",
+  "functionVersion": 8,
+  "authenticatedGenerationTested": false,
+  "hostedAuthTested": false,
+  "reason": "Private Site authentication succeeded with the owner account; the Tutor IA panel displays access reserved to the team. Awaiting first legitimate Supabase confirmation by email link and an authenticated tutor response.",
+  "files": {
+    "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+    "supabase/functions/labs-tutor/handler.mjs": "8886e7c64355d5e0c7f965a7b94b360578bdf24ec36000476aba39d4c0b9177f",
+    "supabase/functions/labs-tutor/deployment_config.mjs": "4814eafbe7541f6dbbbcfbb7130fa6b19e96e5741bdbbdd9221705bdcee6f03d",
+    "supabase/functions/labs-tutor/gemini.mjs": "7197c9813a53b01daf70d34f29b42a90064e5514ebb783bf33b1d5308aac8d9a",
+    "supabase/functions/labs-tutor/workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+    "supabase/functions/_shared/tutor_contract.mjs": "c6c2fb66f07c12fc0eff8dedd1bfc93bee69f8a28ffa70a748a4afa0c04d7233"
+  },
+  "siteAuthenticationTested": true,
+  "siteAudienceObserved": "Private",
+  "tutorReservedBadgeObserved": true,
+  "htmlSha256": "3102cc4604e93cdddcd858ef8478c6b537550f46f158f112c2153f2c379e3697"
+}

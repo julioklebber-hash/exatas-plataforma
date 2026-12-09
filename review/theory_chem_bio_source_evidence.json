@@ -1,0 +1,701 @@
+{
+  "book": "Poliedro — Biologia, Livro 2, Coleção PV, 2021 (Elias Avancini de Brito)",
+  "edition": 2021,
+  "author": "Elias Avancini de Brito",
+  "isbn": "978-65-5613-102-3",
+  "pdfPageCount": 400,
+  "method": "Sumário, metadados, leitura de recortes textuais e inspeção visual seletiva; não leitura integral.",
+  "textPagesConsulted": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    44,
+    46,
+    47,
+    48,
+    49,
+    50,
+    76,
+    90,
+    91,
+    92,
+    94,
+    108,
+    117,
+    119,
+    123,
+    128,
+    158,
+    160,
+    176,
+    177,
+    196,
+    197,
+    198,
+    199,
+    214,
+    215,
+    222,
+    223,
+    224,
+    234,
+    235,
+    244,
+    245,
+    247,
+    248,
+    249,
+    250,
+    269,
+    286,
+    326,
+    327,
+    329,
+    331,
+    348,
+    349,
+    350,
+    360,
+    361,
+    362,
+    365
+  ],
+  "visualPagesConsulted": [
+    48,
+    108,
+    215,
+    348
+  ],
+  "pagination": "Páginas físicas do PDF contadas a partir de 1; nas páginas renderizadas, os números impressos coincidiram. Não se generalizou paginação a outras obras.",
+  "coverageCounts": {
+    "Direta": 12,
+    "Parcial": 37,
+    "Ausente": 13
+  },
+  "topics": [
+    {
+      "topicId": "t_260",
+      "coverage": "Parcial",
+      "pdfPages": [
+        76
+      ],
+      "note": "Origem e hipóteses; os níveis de organização foram desenvolvidos autoralmente a partir da base anterior."
+    },
+    {
+      "topicId": "t_261",
+      "coverage": "Parcial",
+      "pdfPages": [
+        7,
+        8,
+        9,
+        10,
+        20
+      ],
+      "note": "Proteínas e ácidos nucleicos; não é uma cobertura integral de todos os componentes celulares."
+    },
+    {
+      "topicId": "t_262",
+      "coverage": "Parcial",
+      "pdfPages": [
+        108
+      ],
+      "note": "Estrutura de envoltórios e membrana; transporte, tonicidade e gradientes foram ampliados a partir da base conceitual anterior."
+    },
+    {
+      "topicId": "t_263",
+      "coverage": "Direta",
+      "pdfPages": [
+        90,
+        91,
+        92,
+        94
+      ],
+      "note": "Compartimentos, endomembranas, citoesqueleto e endossimbiose; síntese própria com limites das representações."
+    },
+    {
+      "topicId": "t_264",
+      "coverage": "Parcial",
+      "pdfPages": [
+        20,
+        22,
+        94
+      ],
+      "note": "Material genético, replicação e participação de microtúbulos; ciclo e pontos de controle não são tratados integralmente nesse recorte."
+    },
+    {
+      "topicId": "t_265",
+      "coverage": "Parcial",
+      "pdfPages": [
+        214,
+        215
+      ],
+      "note": "Comparação entre divisões e ciclos reprodutivos; as etapas celulares foram desenvolvidas com a base autoral anterior."
+    },
+    {
+      "topicId": "t_266",
+      "coverage": "Direta",
+      "pdfPages": [
+        44,
+        46,
+        47,
+        48
+      ],
+      "note": "Bioenergética e metabolismo; as referências históricas a mesossomos e uma contagem contraditória de CO₂ não foram reproduzidas."
+    },
+    {
+      "topicId": "t_267",
+      "coverage": "Direta",
+      "pdfPages": [
+        48,
+        49,
+        50
+      ],
+      "note": "Fotossíntese, fixação de carbono, quimiossíntese e fatores limitantes; explicação autoral distingue grupos e hipóteses."
+    },
+    {
+      "topicId": "t_268",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "O sumário deste volume não contém o tratamento de genética mendeliana necessário à aula; preservada a base autoral anterior."
+    },
+    {
+      "topicId": "t_269",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Heredogramas e probabilidades condicionais não foram encontrados no escopo dos capítulos selecionados; não se atribuem páginas do volume ao tema."
+    },
+    {
+      "topicId": "t_270",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Interações gênicas e genética quantitativa não são cobertas diretamente pelo recorte do volume; conteúdo autoral de continuidade."
+    },
+    {
+      "topicId": "t_271",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "ABO, Rh e herança ligada ao sexo não possuem cobertura direta identificada neste volume."
+    },
+    {
+      "topicId": "t_272",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Linkage e mapeamento genético não possuem capítulo pertinente no sumário deste volume."
+    },
+    {
+      "topicId": "t_273",
+      "coverage": "Direta",
+      "pdfPages": [
+        20,
+        21,
+        22,
+        24,
+        25,
+        26
+      ],
+      "note": "Ácidos nucleicos, replicação, código e tradução. A apresentação de RNAt de término no PDF26 foi rejeitada na síntese autoral."
+    },
+    {
+      "topicId": "t_274",
+      "coverage": "Parcial",
+      "pdfPages": [
+        9,
+        24
+      ],
+      "note": "Relação entre sequência, proteína e alteração de bases; não cobre toda classificação de mutações e doenças genéticas."
+    },
+    {
+      "topicId": "t_275",
+      "coverage": "Parcial",
+      "pdfPages": [
+        24,
+        160
+      ],
+      "note": "Exemplo conceitual de expressão heteróloga; clonagem e CRISPR não têm cobertura suficiente no volume e usam a base autoral anterior."
+    },
+    {
+      "topicId": "t_276",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "O capítulo sobre origem da vida não substitui um tratamento histórico de Lamarck e Darwin; não se atribuiu cobertura indevida."
+    },
+    {
+      "topicId": "t_277",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Teoria sintética e mecanismos populacionais não são desenvolvidos no recorte deste volume."
+    },
+    {
+      "topicId": "t_278",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Não foi identificado tratamento direto de especiação e barreiras reprodutivas nos capítulos do volume."
+    },
+    {
+      "topicId": "t_279",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Hardy–Weinberg e cálculo de frequências não constam do recorte temático deste volume."
+    },
+    {
+      "topicId": "t_280",
+      "coverage": "Parcial",
+      "pdfPages": [
+        90
+      ],
+      "note": "Endossimbiose fornece um exemplo de evidência evolutiva; evolução humana e conjunto de evidências usam a base anterior."
+    },
+    {
+      "topicId": "t_281",
+      "coverage": "Parcial",
+      "pdfPages": [
+        123,
+        128
+      ],
+      "note": "Comunidade aquática e recuperação de ecossistemas oferecem contexto; definições e escalas foram sistematizadas autoralmente."
+    },
+    {
+      "topicId": "t_282",
+      "coverage": "Parcial",
+      "pdfPages": [
+        123
+      ],
+      "note": "Produtores, consumidores e decompositores em comunidade aquática; pirâmides quantitativas não são cobertas integralmente."
+    },
+    {
+      "topicId": "t_283",
+      "coverage": "Parcial",
+      "pdfPages": [
+        48,
+        160
+      ],
+      "note": "Metabolismos ligados a transformações do nitrogênio; não há cobertura integral dos ciclos de carbono e fósforo no recorte."
+    },
+    {
+      "topicId": "t_284",
+      "coverage": "Parcial",
+      "pdfPages": [
+        119,
+        198
+      ],
+      "note": "Competição em invasões, micorrizas e liquens; outras relações e dependência de contexto são ampliação autoral."
+    },
+    {
+      "topicId": "t_285",
+      "coverage": "Parcial",
+      "pdfPages": [
+        128
+      ],
+      "note": "Recuperação de ecossistemas; sucessão e conjunto de biomas brasileiros não são cobertos integralmente."
+    },
+    {
+      "topicId": "t_286",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Menções qualitativas a crescimento não constituem cobertura dos modelos exponencial e logístico; base autoral anterior mantida."
+    },
+    {
+      "topicId": "t_287",
+      "coverage": "Direta",
+      "pdfPages": [
+        117,
+        119,
+        123,
+        128
+      ],
+      "note": "Desmatamento, fragmentação, espécies introduzidas, eutrofização e recuperação. Índices quantitativos de diversidade vêm da base anterior."
+    },
+    {
+      "topicId": "t_288",
+      "coverage": "Parcial",
+      "pdfPages": [
+        196,
+        214,
+        286
+      ],
+      "note": "Comparações de grupos e observação sobre agrupamentos não naturais; cladogramas e critérios de leitura foram ampliados autoralmente."
+    },
+    {
+      "topicId": "t_289",
+      "coverage": "Direta",
+      "pdfPages": [
+        176,
+        177
+      ],
+      "note": "Estrutura, dependência celular e ciclos de bacteriófagos; não são reproduzidas listas clínicas ou afirmações universais do volume."
+    },
+    {
+      "topicId": "t_290",
+      "coverage": "Direta",
+      "pdfPages": [
+        158,
+        160
+      ],
+      "note": "Procariontes e funções ecológicas. A redação foi corrigida quanto a mesossomos e evita confundir arqueias com bactérias."
+    },
+    {
+      "topicId": "t_291",
+      "coverage": "Parcial",
+      "pdfPages": [
+        196,
+        199
+      ],
+      "note": "Diversidade de protistas e algas; o próprio volume remete protozoários a outro livro, não fornecendo tratamento completo."
+    },
+    {
+      "topicId": "t_292",
+      "coverage": "Direta",
+      "pdfPages": [
+        196,
+        197,
+        198
+      ],
+      "note": "Organização, nutrição e papéis ecológicos dos fungos; redação própria com distinções entre grupos."
+    },
+    {
+      "topicId": "t_293",
+      "coverage": "Direta",
+      "pdfPages": [
+        198,
+        199,
+        214,
+        215,
+        222,
+        223,
+        224
+      ],
+      "note": "Algas, ciclos, briófitas e plantas vasculares sem sementes; generalizações absolutas do texto foram evitadas."
+    },
+    {
+      "topicId": "t_294",
+      "coverage": "Parcial",
+      "pdfPages": [
+        214,
+        215,
+        234,
+        235
+      ],
+      "note": "Gimnospermas e ciclo geral vegetal são diretos; angiospermas e dupla fecundação não recebem cobertura completa nesse volume."
+    },
+    {
+      "topicId": "t_295",
+      "coverage": "Parcial",
+      "pdfPages": [
+        244,
+        247
+      ],
+      "note": "Fisiologia de cnidários e comparação animal; poríferos e todos os caracteres dos platelmintos não são cobertos integralmente."
+    },
+    {
+      "topicId": "t_296",
+      "coverage": "Parcial",
+      "pdfPages": [
+        248,
+        249,
+        250
+      ],
+      "note": "Comparação de nematódeos e anelídeos; a aula amplia a organização de moluscos a partir da base anterior."
+    },
+    {
+      "topicId": "t_297",
+      "coverage": "Parcial",
+      "pdfPages": [
+        244,
+        245
+      ],
+      "note": "Visão comparada de sistemas e exoesqueleto; classificação, ecdise e metamorfose não são integralmente tratadas nos recortes."
+    },
+    {
+      "topicId": "t_298",
+      "coverage": "Parcial",
+      "pdfPages": [
+        286,
+        362
+      ],
+      "note": "Características de cordados e circulação comparada; equinodermos e filogenia completa usam a base autoral anterior."
+    },
+    {
+      "topicId": "t_299",
+      "coverage": "Direta",
+      "pdfPages": [
+        326,
+        327,
+        329,
+        331
+      ],
+      "note": "Órgãos, digestão, absorção e vitaminas; simplificações de mecanismos de absorção não foram copiadas literalmente."
+    },
+    {
+      "topicId": "t_300",
+      "coverage": "Direta",
+      "pdfPages": [
+        348,
+        349,
+        350
+      ],
+      "note": "Vias, alvéolos, ventilação e controle; a relação quantitativa de espaço morto já pertencia à base autoral."
+    },
+    {
+      "topicId": "t_301",
+      "coverage": "Direta",
+      "pdfPages": [
+        360,
+        361,
+        362
+      ],
+      "note": "Componentes, vasos e circulação comparada; o débito e suas hipóteses foram sistematizados na aula autoral."
+    },
+    {
+      "topicId": "t_302",
+      "coverage": "Parcial",
+      "pdfPages": [
+        244,
+        248,
+        250
+      ],
+      "note": "Excreção e comparação entre grupos; néfron humano, ADH e aldosterona não têm desenvolvimento integral no recorte."
+    },
+    {
+      "topicId": "t_303",
+      "coverage": "Parcial",
+      "pdfPages": [
+        245
+      ],
+      "note": "Controle nervoso e organização geral; circuitos, glia e integração foram ampliados com base no conteúdo anterior."
+    },
+    {
+      "topicId": "t_304",
+      "coverage": "Parcial",
+      "pdfPages": [
+        245
+      ],
+      "note": "Introdução ao controle endócrino; eixos, receptores e feedback não são cobertos integralmente."
+    },
+    {
+      "topicId": "t_305",
+      "coverage": "Parcial",
+      "pdfPages": [
+        9,
+        348,
+        360
+      ],
+      "note": "Proteínas de defesa, tecidos linfoides e células sanguíneas; vacinas, soros e resposta adaptativa não recebem cobertura completa."
+    },
+    {
+      "topicId": "t_306",
+      "coverage": "Parcial",
+      "pdfPages": [
+        244,
+        245
+      ],
+      "note": "Suporte, músculos e coordenação geral; contração e sistemas sensoriais são ampliação autoral."
+    },
+    {
+      "topicId": "t_307",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Não há cobertura direta suficiente de reprodução humana e contracepção nos capítulos deste volume."
+    },
+    {
+      "topicId": "t_308",
+      "coverage": "Parcial",
+      "pdfPages": [
+        214,
+        215,
+        286
+      ],
+      "note": "Ciclos reprodutivos e organização de embriões cordados; anexos embrionários e desenvolvimento humano não são integrais no recorte."
+    },
+    {
+      "topicId": "t_309",
+      "coverage": "Parcial",
+      "pdfPages": [
+        329,
+        349,
+        360
+      ],
+      "note": "Exemplos de epitélio intestinal, respiratório e sangue; não substituem um capítulo completo de histologia."
+    },
+    {
+      "topicId": "t_310",
+      "coverage": "Parcial",
+      "pdfPages": [
+        108,
+        222
+      ],
+      "note": "Parede celular e organização de órgãos vegetais; meristemas e histologia completa são ampliação autoral."
+    },
+    {
+      "topicId": "t_311",
+      "coverage": "Parcial",
+      "pdfPages": [
+        222
+      ],
+      "note": "Contexto de condução em plantas vasculares; coesão–tensão, fonte–dreno e hormônios não têm tratamento completo no recorte."
+    },
+    {
+      "topicId": "t_312",
+      "coverage": "Parcial",
+      "pdfPages": [
+        214,
+        215,
+        235
+      ],
+      "note": "Ciclo vegetal e heterosporia; flor, fruto e dupla fecundação das angiospermas não são integralmente cobertos."
+    },
+    {
+      "topicId": "t_313",
+      "coverage": "Parcial",
+      "pdfPages": [
+        160,
+        176,
+        177
+      ],
+      "note": "Agentes e exemplos de transmissão; não é revisão clínica nem atualização epidemiológica ou de prevenção."
+    },
+    {
+      "topicId": "t_314",
+      "coverage": "Parcial",
+      "pdfPages": [
+        269
+      ],
+      "note": "Teníase, cisticercose e esquistossomose; protozooses e todo o conjunto de verminoses não foram reconsultados integralmente."
+    },
+    {
+      "topicId": "t_315",
+      "coverage": "Parcial",
+      "pdfPages": [
+        123,
+        128
+      ],
+      "note": "Esgoto, impactos e recuperação; indicadores de saúde pública e sistemas de saneamento foram ampliados autoralmente."
+    },
+    {
+      "topicId": "t_316",
+      "coverage": "Parcial",
+      "pdfPages": [
+        10,
+        11
+      ],
+      "note": "Catálise, pH, temperatura e saturação; Michaelis–Menten e inibição competitiva quantitativa não estão integralmente desenvolvidos."
+    },
+    {
+      "topicId": "t_317",
+      "coverage": "Parcial",
+      "pdfPages": [
+        9,
+        24
+      ],
+      "note": "Relação DNA–RNA–proteína; regulação avançada e epigenética não têm cobertura suficiente no volume."
+    },
+    {
+      "topicId": "t_318",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Tamanho efetivo, desequilíbrio de ligação e filogenia molecular avançada não são cobertos pelo volume."
+    },
+    {
+      "topicId": "t_319",
+      "coverage": "Parcial",
+      "pdfPages": [
+        244,
+        245,
+        247,
+        248,
+        249,
+        250,
+        362
+      ],
+      "note": "Fisiologia comparada e estratégias de transporte e excreção; termorregulação e compromissos foram ampliados autoralmente."
+    },
+    {
+      "topicId": "t_320",
+      "coverage": "Parcial",
+      "pdfPages": [
+        245
+      ],
+      "note": "Neurônios e sinais em visão geral; canais, potenciais e integração sináptica não são desenvolvidos no recorte."
+    },
+    {
+      "topicId": "t_321",
+      "coverage": "Ausente",
+      "pdfPages": [],
+      "note": "Menções a competição ambiental não constituem cobertura dos modelos quantitativos de nicho e competição; base anterior preservada."
+    }
+  ],
+  "inheritedChemistrySources": "review/chemistry_biology_source_map.json e src/content_chem_bio.json; sem alegação de nova releitura integral dos dois PDFs de Química.",
+  "editorialFindings": [
+    {
+      "pdfPages": [
+        26
+      ],
+      "finding": "O recorte atribui terminação da tradução a um RNAt correspondente ao códon de parada. A aula corrige o mecanismo com fatores de liberação, verificado em pesquisa original."
+    },
+    {
+      "pdfPages": [
+        47,
+        158
+      ],
+      "finding": "Mesossomos são apresentados como estruturas respiratórias naturais. Essa formulação foi rejeitada; pesquisa original sobre artefatos de preparação foi consultada."
+    },
+    {
+      "pdfPages": [
+        46
+      ],
+      "finding": "Um trecho lista dois CO₂ para dois ciclos, mas logo depois informa quatro CO₂ dos ciclos e seis no total. Não foi reutilizada a contagem contraditória."
+    },
+    {
+      "pdfPages": [
+        48
+      ],
+      "finding": "A produção metanogênica é atribuída em trecho a bactérias. A aula distingue arqueias metanogênicas e não generaliza produção incidental de metano."
+    },
+    {
+      "pdfPages": [
+        108
+      ],
+      "finding": "A ausência de colesterol fora de células animais é tratada de forma absoluta no recorte. A aula não reproduz essa generalização."
+    },
+    {
+      "pdfPages": [
+        222
+      ],
+      "finding": "A sobrevivência de briófitas em condições secas aparece como impossibilidade absoluta. A aula reconhece diversidade e tolerância à dessecação em alguns grupos."
+    }
+  ],
+  "externalVerification": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6796029/",
+      "ref": "turn106742376search1",
+      "scope": "Resumo de pesquisa original sobre mesossomos e método de preparação."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35759872/",
+      "ref": "turn106742376search0",
+      "scope": "Resumo de revisão acadêmica sobre vias metanogênicas em arqueias."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26245381/",
+      "ref": "turn274515469search0",
+      "scope": "Resumo de pesquisa estrutural original sobre fatores de liberação e códons de parada."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28005066/",
+      "ref": "turn274515469search13",
+      "scope": "Registro de pesquisa original sobre biossíntese de colesterol em plantas; sustenta não repetir a ausência absoluta no reino vegetal."
+    }
+  ]
+}

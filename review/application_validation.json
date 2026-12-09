@@ -1,0 +1,30 @@
+{
+  "test_environment": "Node.js VM and deterministic DOM. Actual generated scripts and event handlers; no browser layout claims.",
+  "draft": false,
+  "questions": 1047,
+  "passed": 21,
+  "checks": [
+    "The original 321-topic curriculum and all eleven areas remain available",
+    "Question submission is required and arrow keys select a named radio option",
+    "First wrong answer increments the topic once and creates a linked error record",
+    "Retry preserves first accuracy and updates the same error and Labs answer",
+    "Rascunho, favorite and flag survive leaving and reopening a question",
+    "The same canonical question answered in its Lab produces no extra topic credit",
+    "A legacy Lab and the central bank also share one first-answer credit",
+    "Search, subject and status filters work on the shared bank",
+    "A training retry changes learning history but preserves the session first response",
+    "An unfinished training resumes after navigating to the catalog",
+    "A completed training records its session result and clears the active session",
+    "Resuming a training restores its own answer even after a later individual revision",
+    "A valid editorial batch is previewed before it is added and duplicates are skipped",
+    "Invalid batch import rejects every item without mutating the question bank",
+    "All numeric workshop answers accept decimal commas and reject incomplete expressions",
+    "Legacy scenario context appears before answering in both the bank and its Lab",
+    "The actual backup export flushes pending Lab edits and includes the common question state",
+    "Import restores questions, custom bank, history and original curriculum together",
+    "Incomplete, duplicated or incompatible backup catalogs cannot replace valid progress",
+    "A backup that fails while rendering is rolled back before it can replace stored progress",
+    "Reloading the generated HTML preserves the complete saved question state"
+  ],
+  "console_errors": []
+}

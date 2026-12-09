@@ -1,0 +1,23 @@
+{
+  "status": "baseline",
+  "date": "2026-12-07",
+  "files": {
+    "Exatas_Labs_Questoes_Integradas.html": "635f12eb623d80ce19681e18511bdbd9d93227e5499a9d49d90050d7c1d1765f",
+    "Banco_Questoes_Exatas.json": "843525c77848f55e687271c0a048575b51866264cc7a964d02113ef139237e4c",
+    "Biblioteca_Teorica_321.json": "56116570d3caf7838337dc0a80f063dc97627e7fd48c8360a959b80a78425dbb",
+    "Base_Conhecimento_Tutor.json": "3e9c3ae5072c3124f93316687a397b6e6cb757a9e87a2ec6439f5cf178d8e583",
+    "src/topics.json": "b83aa76438cde83ff34da306435fe82d08713dea52af4fac4e7743ab65bdf879",
+    "supabase/seed.sql": "585267d59afcc3d8aab10b888193b2e52e9fcbe9e3169928f434bcaa38320f81"
+  },
+  "libraryVersions": {
+    "Exatas_Labs_Questoes_Integradas.html": {
+      "id": "libfile_cb049303f5508191ba5cc2a53e4e519a",
+      "version": 4
+    },
+    "Exatas_Labs_Questoes_Pacote_Equipe.zip": {
+      "id": "libfile_bb9f016252d4819186ee7fec080d8f26",
+      "version": 4
+    }
+  },
+  "siteCheckoutPresent": false
+}

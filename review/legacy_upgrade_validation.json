@@ -1,0 +1,14 @@
+{
+  "environment": "Node.js VM with deterministic DOM, upgrading state produced by the unmodified source HTML",
+  "draft": false,
+  "migrated_questions": [
+    "lab_t_1_visual_0",
+    "lab_t_1_visual_1",
+    "lab_t_132_challenge",
+    "lab_t_260_challenge"
+  ],
+  "preserved_first_results": true,
+  "preserved_topic_totals": true,
+  "preserved_manual_hours_and_notes": true,
+  "console_errors": []
+}

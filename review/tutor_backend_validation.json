@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "passed": 19,
+  "total": 19,
+  "liveProviderTested": false,
+  "hostedSupabaseTested": false,
+  "environment": "Node Web APIs with mocked Auth, database REST and Responses API; local execution of the shipped handler",
+  "files": {
+    "supabase/functions/labs-tutor/handler.mjs": "6ca1bddabf7d002aec7d4b51209a7e2d9040b3b055101489d5547115de673927",
+    "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+    "supabase/functions/labs-tutor/deployment_config.mjs": "929997fb2de89153f07e6fcb6577e02268abb98f7ae099ff439719cd51d2ad84",
+    "supabase/functions/labs-tutor/workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+    "supabase/functions/labs-tutor/gemini.mjs": "e680bca21359f17d420e3ac865f42e15ce3e486bf2854341186b034649755fde",
+    "supabase/functions/_shared/tutor_contract.mjs": "275dd558311308ecfec150fb5037b32a3f8ee352399d95f8e8f40aa667759831",
+    "tests/tutor_backend.test.mjs": "f27ccba259d43a42015d316d8703b6962a1a96b7cae5f9a53aa766ada2acc76c"
+  }
+}

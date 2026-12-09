@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "environment": "Node.js VM; pure read-only activity summaries tested with the actual question core and incorporated bank.",
+  "passed": 14,
+  "checks": [
+    "Empty or invalid inputs produce no activity and never read an implicit current day",
+    "Notes, favorites, a view and a pending session are not attempts",
+    "A question is real activity with zero hours, deduplicated against its first-credit log",
+    "Retries do not inflate distinct questions; a later review counts on its own day",
+    "Actual time and different questions are grouped by topic and day without inventing time",
+    "The saved local day of the latest answer wins over a UTC midnight boundary",
+    "Legacy records without an actual timestamp do not fabricate a current-day streak",
+    "Legacy Lab first-credit IDs and migrated question records identify the same question",
+    "Team questions use their canonical subject, and unknown records do not become activity",
+    "Dated manual history is preserved, and repeated identified log entries are counted once",
+    "Invalid, negative, unknown-topic and future entries cannot create activity",
+    "Consecutive activity can end yesterday; gaps and calendar boundaries are respected",
+    "Recent activity is limited to four topic/day groups and follows known event times",
+    "Summarizing does not mutate any question, log, curriculum record or input order"
+  ],
+  "errors": [],
+  "limits": [
+    "Question history retains the latest 20 attempts per question; older review days without a retained event or study log are not reconstructed.",
+    "Dates in studyLog and latest lastDay are authoritative. Earlier question-history timestamps use the browser local day, as in the question core.",
+    "No browser layout assertions."
+  ]
+}

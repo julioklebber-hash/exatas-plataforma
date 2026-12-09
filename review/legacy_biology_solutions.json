@@ -1,0 +1,622 @@
+[
+  {
+    "topicId": "t_260",
+    "legacySolution": {
+      "steps": [
+        "Identifique o resultado observado: formação de aminoácidos a partir de materiais em condições abióticas específicas.",
+        "Separe esse resultado químico de processos não demonstrados, como organização celular, metabolismo integrado e reprodução."
+      ],
+      "explanation": "A produção de moléculas orgânicas sustenta a possibilidade dessa etapa nas condições do experimento. Ela não demonstra diretamente a origem completa de um organismo vivo nem identifica todas as condições históricas da origem da vida."
+    }
+  },
+  {
+    "topicId": "t_261",
+    "legacySolution": {
+      "steps": [
+        "Uma molécula anfipática apresenta uma região que interage favoravelmente com água e outra predominantemente apolar.",
+        "Nos fosfolipídios, cabeças polares ficam voltadas para os meios aquosos e caudas apolares se organizam no interior da bicamada."
+      ],
+      "explanation": "Fosfolipídios constituem a base estrutural anfipática da bicamada. Proteínas e outros componentes participam das membranas, mas não substituem a organização descrita entre cabeças e caudas."
+    }
+  },
+  {
+    "topicId": "t_262",
+    "legacySolution": {
+      "steps": [
+        "O enunciado mantém as pressões iguais e considera que o soluto não atravessa a membrana, enquanto a água pode atravessar.",
+        "A maior concentração efetiva desse soluto reduz o potencial químico da água do respectivo lado, favorecendo fluxo líquido para ele."
+      ],
+      "explanation": "Nessas condições, a água tende a ir para o lado de maior concentração efetiva de soluto. A resposta depende das hipóteses de permeabilidade e pressão; ela não é uma regra independente de todos os outros componentes do potencial hídrico."
+    }
+  },
+  {
+    "topicId": "t_263",
+    "legacySolution": {
+      "steps": [
+        "Uma proteína de secreção entra na via do retículo endoplasmático rugoso durante sua síntese e processamento inicial.",
+        "Ela segue para o Golgi, é encaminhada em vesículas e pode ser liberada quando a vesícula se funde à membrana plasmática."
+      ],
+      "explanation": "A sequência típica do recorte é RER → Golgi → vesícula → exterior. A ordem acompanha processamento e transporte pelo sistema de endomembranas, sem confundir organelas de produção de energia com esta rota secretora."
+    }
+  },
+  {
+    "topicId": "t_264",
+    "legacySolution": {
+      "steps": [
+        "Na fase S, o DNA de cada cromossomo é replicado, produzindo duas cromátides irmãs associadas.",
+        "Antes da separação das cromátides, mantém-se a contagem de cromossomos pelo critério de centrômeros adotado, embora a quantidade de DNA tenha aumentado."
+      ],
+      "explanation": "Após S e antes da separação, o número de cromossomos permanece e o DNA duplica. Quando as cromátides se separam, a interpretação da contagem muda; por isso a fase e a unidade contada precisam estar explícitas."
+    }
+  },
+  {
+    "topicId": "t_265",
+    "legacySolution": {
+      "steps": [
+        "Antes da meiose I, os cromossomos homólogos estão organizados em pares, cada um com cromátides irmãs após replicação.",
+        "Na primeira divisão, os homólogos vão para polos diferentes, reduzindo de dois conjuntos para um em cada célula resultante."
+      ],
+      "explanation": "A divisão reducional é caracterizada pela separação de homólogos na meiose I. A separação das cromátides irmãs pertence à segunda divisão no padrão usual; ela não é o evento responsável pela redução inicial dos conjuntos."
+    }
+  },
+  {
+    "topicId": "t_266",
+    "legacySolution": {
+      "steps": [
+        "A glicólise utiliza NAD⁺ como aceitador de elétrons e produz NADH durante a oxidação do substrato.",
+        "A fermentação permite reoxidar NADH e regenerar NAD⁺, mantendo disponível esse cofator para novas etapas da glicólise."
+      ],
+      "explanation": "A função central pedida é regenerar NAD⁺ para que a glicólise continue. O ATP líquido associado ao recorte fermentativo é produzido na glicólise; não se deve atribuir à regeneração uma cadeia respiratória que o modelo não inclui."
+    }
+  },
+  {
+    "topicId": "t_267",
+    "legacySolution": {
+      "steps": [
+        "Na etapa fotoquímica da fotossíntese oxigênica, a água é oxidada e fornece elétrons ao processo.",
+        "Essa oxidação libera O₂; o CO₂ participa de outra função, como fonte de carbono para a formação de matéria orgânica."
+      ],
+      "explanation": "O oxigênio molecular liberado se origina da água oxidada. Separar a origem dos átomos de oxigênio liberados da origem do carbono fixado evita trocar funções de água e dióxido de carbono."
+    }
+  },
+  {
+    "topicId": "t_268",
+    "legacySolution": {
+      "steps": [
+        "Cada indivíduo Aa produz gametas A e a com probabilidade 1/2 no modelo mendeliano.",
+        "O genótipo aa exige um gameta a de cada genitor: P(aa)=(1/2)×(1/2)=1/4."
+      ],
+      "explanation": "A probabilidade é 25%. A dominância completa determina como os genótipos aparecem no fenótipo, mas não altera essa probabilidade de combinação dos gametas nas hipóteses dadas."
+    }
+  },
+  {
+    "topicId": "t_269",
+    "legacySolution": {
+      "steps": [
+        "No cruzamento Aa×Aa, as probabilidades são AA=1/4, Aa=1/2 e aa=1/4. O filho não afetado exclui aa no recorte recessivo.",
+        "Condicione ao conjunto não afetado: P(portador|não afetado)=(1/2)/(3/4)=2/3."
+      ],
+      "explanation": "A resposta é 2/3. A informação de que o filho não é afetado muda o conjunto de referência; usar 1/2 manteria a probabilidade de portador entre todos os filhos, sem incorporar a condição informada."
+    }
+  },
+  {
+    "topicId": "t_270",
+    "legacySolution": {
+      "steps": [
+        "Na proporção 9:3:4, o genótipo aa mascara a distinção fenotípica entre B_ e bb.",
+        "As classes aaB_ e aabb têm frequências 3/16 e 1/16 no cruzamento dihíbrido usual; juntas correspondem a 4/16."
+      ],
+      "explanation": "A classe 4 reúne aaB_ e aabb. Ela é uma soma de classes genotípicas que produzem o mesmo fenótipo pela epistasia recessiva, sem deixar de existir a segregação dos alelos de B."
+    }
+  },
+  {
+    "topicId": "t_271",
+    "legacySolution": {
+      "steps": [
+        "No cruzamento Iᴬi×Iᴮi, cada genitor pode fornecer i com probabilidade 1/2.",
+        "O grupo O corresponde a ii, combinação que ocorre com probabilidade (1/2)×(1/2)=1/4."
+      ],
+      "explanation": "Sim, pode nascer um indivíduo do grupo O, com probabilidade de 25% no modelo. A presença de alelos Iᴬ e Iᴮ nos pais não impede que ambos transmitam o alelo i."
+    }
+  },
+  {
+    "topicId": "t_272",
+    "legacySolution": {
+      "steps": [
+        "Uma frequência observada de recombinação próxima de 50% indica ausência de associação detectável pelo critério usado.",
+        "Genes distantes no mesmo cromossomo podem apresentar múltiplas trocas que fazem a frequência observada aproximar-se desse limite."
+      ],
+      "explanation": "O resultado não prova que os genes estejam em cromossomos diferentes. A independência observada pode ocorrer tanto entre cromossomos distintos quanto entre regiões suficientemente distantes no mesmo cromossomo."
+    }
+  },
+  {
+    "topicId": "t_273",
+    "legacySolution": {
+      "steps": [
+        "A fita codificadora corresponde à sequência do RNA produzido, quando ambos são comparados no mesmo sentido, no recorte sem processamento adicional.",
+        "O RNA utiliza uracila, enquanto o DNA utiliza timina; assim, U ocupa no mRNA as posições correspondentes a T na fita codificadora."
+      ],
+      "explanation": "A diferença esperada é U no lugar de T. A fita molde é complementar ao RNA e não deve ser confundida com a codificadora; essa distinção de fitas e orientação é necessária para comparar sequências."
+    }
+  },
+  {
+    "topicId": "t_274",
+    "legacySolution": {
+      "steps": [
+        "A região codificadora é lida em grupos sucessivos de três bases a partir do quadro estabelecido.",
+        "Inserir uma base, quantidade que não é múltipla de três, pode reagrupar as bases seguintes em novos códons."
+      ],
+      "explanation": "A inserção pode deslocar o quadro de leitura a partir da alteração. Isso pode modificar aminoácidos e posição de parada, mas a consequência concreta depende da sequência e da posição da mutação."
+    }
+  },
+  {
+    "topicId": "t_275",
+    "legacySolution": {
+      "steps": [
+        "A técnica pedida deve copiar uma região de DNA, sem exigir desenvolvimento de um organismo inteiro.",
+        "Na PCR, primers delimitam a região e ciclos com uma polimerase promovem sua amplificação."
+      ],
+      "explanation": "A resposta é PCR. O produto acompanhado são cópias de um fragmento genético; transferência nuclear e clonagem de organismo operam em outra unidade biológica."
+    }
+  },
+  {
+    "topicId": "t_276",
+    "legacySolution": {
+      "steps": [
+        "Uma variante hereditária pode produzir diferenças de sobrevivência e reprodução em determinado ambiente.",
+        "Se seus portadores contribuem relativamente mais descendentes às próximas gerações, essa variante pode aumentar de frequência."
+      ],
+      "explanation": "A seleção favorece variantes por reprodução diferencial no contexto. Não é necessário que indivíduos escolham alterar genes nem que o ambiente produza deliberadamente a mutação de que precisariam."
+    }
+  },
+  {
+    "topicId": "t_277",
+    "legacySolution": {
+      "steps": [
+        "Substitua s=0 nas aptidões do modelo: wAA=1, wAa=1−s/2=1 e waa=1−s=1.",
+        "Sem diferenças de aptidão e sem outros mecanismos, p′=(p²+pq)/(p²+2pq+q²)=p(p+q)/1=p."
+      ],
+      "explanation": "A frequência p permanece constante. O resultado é específico do modelo sem mutação, migração ou deriva; aptidões iguais removem a seleção diferencial entre os genótipos considerados."
+    }
+  },
+  {
+    "topicId": "t_278",
+    "legacySolution": {
+      "steps": [
+        "As populações se reproduzem em épocas diferentes, o que reduz a oportunidade de encontro dos gametas.",
+        "Como o impedimento ocorre antes de formar um zigoto e depende da época reprodutiva, ele é classificado como temporal e pré-zigótico."
+      ],
+      "explanation": "A resposta é isolamento pré-zigótico temporal. Esterilidade híbrida seria um impedimento posterior à formação e ao desenvolvimento do híbrido, não o caso descrito."
+    }
+  },
+  {
+    "topicId": "t_279",
+    "legacySolution": {
+      "steps": [
+        "Para dois alelos, a frequência de heterozigotos em Hardy–Weinberg é H=2p(1−p).",
+        "Reescrevendo, H=1/2−2(p−1/2)²; o termo quadrático é mínimo em p=1/2, onde H é máximo."
+      ],
+      "explanation": "O máximo ocorre em p=q=0,5, com H=0,5. Nos extremos p=0 ou p=1, há apenas um alelo e a frequência de heterozigotos é zero."
+    }
+  },
+  {
+    "topicId": "t_280",
+    "legacySolution": {
+      "steps": [
+        "Humanos e chimpanzés atuais ocupam linhagens que existem no presente; nenhum deles é uma etapa obrigatória de transformação do outro.",
+        "A relação evolutiva envolve populações ancestrais compartilhadas e posterior divergência de linhagens."
+      ],
+      "explanation": "Eles compartilham ancestrais, com linhagens que divergiram. O modelo adequado é ramificado, sem inferir que humanos descendem dos chimpanzés que vivem atualmente ou que espécies atuais formam uma escala de superioridade."
+    }
+  },
+  {
+    "topicId": "t_281",
+    "legacySolution": {
+      "steps": [
+        "O enunciado inclui seres vivos e também água e nutrientes, que fazem parte do componente abiótico do ambiente.",
+        "Uma comunidade reúne populações vivas; ao incluir suas interações com o meio abiótico, o recorte é de ecossistema."
+      ],
+      "explanation": "A resposta é ecossistema. Uma população corresponde a indivíduos de uma espécie em determinado recorte, e não reúne sozinha toda essa composição de seres vivos e ambiente físico."
+    }
+  },
+  {
+    "topicId": "t_282",
+    "legacySolution": {
+      "steps": [
+        "Consumidores secundários recebem energia após duas transferências a partir dos produtores: produtores → primários → secundários.",
+        "Aplique 10%=0,1 em cada etapa: 10000×0,1=1000 kJ e 1000×0,1=100 kJ."
+      ],
+      "explanation": "Chegam 100 kJ aos consumidores secundários nas hipóteses dadas. Contar apenas uma transferência produz 1000 kJ; a eficiência precisa ser reaplicada à energia que chegou ao nível anterior."
+    }
+  },
+  {
+    "topicId": "t_283",
+    "legacySolution": {
+      "steps": [
+        "O reagente inicial da transformação apresentada é N₂, nitrogênio molecular ainda não incorporado a formas reduzidas biologicamente utilizáveis.",
+        "A redução de N₂ realizada por microrganismos fixadores corresponde à fixação biológica de nitrogênio."
+      ],
+      "explanation": "A resposta é fixação de nitrogênio. Nitrificação parte de nitrogênio já fixado, como amônio, e envolve oxidação; não é a mesma etapa do ciclo."
+    }
+  },
+  {
+    "topicId": "t_284",
+    "legacySolution": {
+      "steps": [
+        "Na competição, avalie o desempenho de cada participante em comparação com uma condição equivalente sem o competidor.",
+        "Quando o compartilhamento de recurso limitante reduz o desempenho de ambos, atribui-se sinal negativo a cada um."
+      ],
+      "explanation": "O par convencional é −/−. Isso não exige que ambos morram ou tenham exatamente o mesmo prejuízo; os sinais resumem efeitos relativos sobre cada participante."
+    }
+  },
+  {
+    "topicId": "t_285",
+    "legacySolution": {
+      "steps": [
+        "A área sofreu perturbação, mas manteve solo e banco de sementes, que são legados do sistema anterior.",
+        "A recolonização e regeneração a partir dessas condições correspondem ao recorte de sucessão secundária."
+      ],
+      "explanation": "A resposta é sucessão secundária. Na sucessão primária do recorte clássico, o ponto de partida apresenta pouco ou nenhum solo desenvolvido; a preservação de legados diferencia o caso."
+    }
+  },
+  {
+    "topicId": "t_286",
+    "legacySolution": {
+      "steps": [
+        "A taxa logística é dN/dt=rN(1−N/K). Substitua N por K no fator de limitação.",
+        "Obtém-se 1−K/K=0; portanto dN/dt=rK×0=0."
+      ],
+      "explanation": "A taxa líquida prevista é zero no ponto N=K. Isso não significa que nascimentos e mortes individuais precisem cessar; o resultado descreve o balanço líquido no modelo."
+    }
+  },
+  {
+    "topicId": "t_287",
+    "legacySolution": {
+      "steps": [
+        "O índice de Shannon utiliza H′=−Σpi ln pi, em que pi é a proporção de cada espécie.",
+        "Ter quatro espécies determina a riqueza, mas não determina suas proporções; distribuições uniformes e dominadas por uma espécie podem gerar H′ distintos."
+      ],
+      "explanation": "Não necessariamente. A diversidade de Shannon depende das abundâncias relativas além da riqueza. O resultado descreve um aspecto da comunidade e não diagnostica sozinho a causa de diferenças ambientais."
+    }
+  },
+  {
+    "topicId": "t_288",
+    "legacySolution": {
+      "steps": [
+        "Um clado é delimitado por um ancestral e pelo conjunto das linhagens descendentes desse ancestral.",
+        "Excluir arbitrariamente alguns descendentes rompe o requisito de incluir toda a descendência do grupo monofilético."
+      ],
+      "explanation": "A resposta é um ancestral e todos os seus descendentes. Semelhança externa isolada não define o clado, e selecionar apenas parte dos descendentes pode produzir um agrupamento parafilético."
+    }
+  },
+  {
+    "topicId": "t_289",
+    "legacySolution": {
+      "steps": [
+        "O material genético do retrovírus no recorte é RNA, mas seu ciclo inclui uma etapa em DNA.",
+        "A transcriptase reversa utiliza RNA como molde para produzir DNA, permitindo essa passagem característica."
+      ],
+      "explanation": "A diferença pedida é a formação de DNA a partir de RNA. O processo não representa divisão binária independente de hospedeiro nem ausência de material genético."
+    }
+  },
+  {
+    "topicId": "t_290",
+    "legacySolution": {
+      "steps": [
+        "A ausência de núcleo delimitado por membrana é uma semelhança de organização encontrada em bactérias e arqueias.",
+        "Essa semelhança não apaga diferenças evolutivas e moleculares que distinguem as duas linhagens."
+      ],
+      "explanation": "Bactérias e arqueias são linhagens diferentes com organização procariótica. Não se pode concluir que toda arqueia seja bactéria nem que todo procarionte seja patogênico."
+    }
+  },
+  {
+    "topicId": "t_291",
+    "legacySolution": {
+      "steps": [
+        "O nome didático protistas reúne diversos eucariontes que não foram tradicionalmente colocados em outros grandes grupos escolares.",
+        "A reunião por aparência microscópica ou por exclusão não garante um ancestral exclusivo com todos os descendentes incluídos."
+      ],
+      "explanation": "Não corresponde necessariamente a um único clado. O conjunto reúne várias linhagens eucarióticas; não deve ser confundido com bactérias nem definido como monofilético apenas por semelhança geral."
+    }
+  },
+  {
+    "topicId": "t_292",
+    "legacySolution": {
+      "steps": [
+        "Muitos fungos secretam enzimas que degradam moléculas do substrato fora das células.",
+        "Os produtos menores resultantes podem ser absorvidos através das estruturas celulares do fungo."
+      ],
+      "explanation": "A nutrição típica destacada ocorre por absorção após digestão extracelular. Ela difere de ingerir alimento por uma boca e não envolve fotossíntese como regra geral de fungos."
+    }
+  },
+  {
+    "topicId": "t_293",
+    "legacySolution": {
+      "steps": [
+        "No musgo do recorte clássico, a fase gametofítica é dominante e o esporófito permanece associado e dependente dela.",
+        "Na samambaia, a fase esporofítica é a planta conspícua e dominante, com organização vascular."
+      ],
+      "explanation": "O contraste correto é musgos com gametófito dominante e samambaias com esporófito dominante. Ambas apresentam alternância de gerações; dominância não significa ausência da outra fase."
+    }
+  },
+  {
+    "topicId": "t_294",
+    "legacySolution": {
+      "steps": [
+        "Entre os exemplos, gimnospermas e angiospermas compartilham sementes e pólen.",
+        "Angiospermas apresentam óvulos encerrados em ovário, cuja parede contribui para o fruto após desenvolvimento."
+      ],
+      "explanation": "A estrutura exclusiva entre as alternativas é o fruto derivado do ovário. Semente e pólen não distinguem exclusivamente angiospermas porque também ocorrem nas gimnospermas comparadas."
+    }
+  },
+  {
+    "topicId": "t_295",
+    "legacySolution": {
+      "steps": [
+        "Compare os exemplos de platelmintos: planárias possuem cavidade digestiva, enquanto tênias pertencem aos cestódeos.",
+        "Tênias não possuem tubo digestório e obtêm nutrientes por absorção, mostrando que o padrão não é igual em todos os representantes."
+      ],
+      "explanation": "A generalização falha porque cestódeos como tênias não possuem tubo digestório. A presença de exemplos com organização diferente exige cuidado ao atribuir uma característica a todo o filo."
+    }
+  },
+  {
+    "topicId": "t_296",
+    "legacySolution": {
+      "steps": [
+        "Caracol e polvo são moluscos, mas pertencem a linhagens com organizações circulatórias diferentes.",
+        "Cefalópodes como o polvo possuem circulação fechada, ao contrário do padrão aberto de muitos outros moluscos."
+      ],
+      "explanation": "A resposta é polvo. O exemplo mostra por que circulação aberta não pode ser afirmada como característica universal de todos os moluscos."
+    }
+  },
+  {
+    "topicId": "t_297",
+    "legacySolution": {
+      "steps": [
+        "Seis pernas correspondem a três pares, padrão de insetos adultos típicos.",
+        "A combinação com um par de antenas reforça essa identificação e difere das aranhas, que possuem quatro pares de pernas e não têm antenas."
+      ],
+      "explanation": "O adulto descrito é compatível com inseto. O diagnóstico usa a combinação de caracteres e respeita a fase de desenvolvimento, pois larvas podem diferir do adulto típico."
+    }
+  },
+  {
+    "topicId": "t_298",
+    "legacySolution": {
+      "steps": [
+        "A aparência da ascídia adulta não apresenta de forma evidente todos os caracteres de seu desenvolvimento.",
+        "Características cordadas na fase larval e a ancestralidade são relevantes para a classificação, mesmo após mudanças associadas à metamorfose."
+      ],
+      "explanation": "Não é correto excluí-la de Cordados apenas pela aparência adulta. O diagnóstico considera desenvolvimento e parentesco, e Cordados não se limita a peixes ou a organismos com aspecto semelhante."
+    }
+  },
+  {
+    "topicId": "t_299",
+    "legacySolution": {
+      "steps": [
+        "Emulsificar lipídios significa dispersá-los em gotículas, ampliando a interface acessível à ação de enzimas.",
+        "A bile participa dessa dispersão, enquanto a hidrólise das ligações dos triacilgliceróis é realizada por enzimas como lipases."
+      ],
+      "explanation": "A bile atua como agente de emulsificação que facilita a ação sobre lipídios. Ela não é uma protease nem a enzima responsável por hidrolisar os triacilgliceróis."
+    }
+  },
+  {
+    "topicId": "t_300",
+    "legacySolution": {
+      "steps": [
+        "Subtraia o volume de espaço morto do volume corrente: VT−VD=0,5−0,15=0,35 L por ciclo.",
+        "Multiplique pela frequência: VA=12 ciclos/min×0,35 L/ciclo=4,2 L/min."
+      ],
+      "explanation": "A ventilação alveolar é 4,2 L/min. O produto 12×0,5=6 L/min fornece ventilação minuto total; 1,8 L/min corresponde à parcela associada ao espaço morto."
+    }
+  },
+  {
+    "topicId": "t_301",
+    "legacySolution": {
+      "steps": [
+        "No recorte, o débito cardíaco é DC=FC×VS, com conversão de unidade quando necessária.",
+        "Se VS permanece fixo e FC vira 2FC, então DC′=(2FC)VS=2DC."
+      ],
+      "explanation": "O débito dobra no modelo. A conclusão depende de manter o volume sistólico constante, pois em um organismo real ele pode variar junto com a frequência."
+    }
+  },
+  {
+    "topicId": "t_302",
+    "legacySolution": {
+      "steps": [
+        "A filtração transfere água para o filtrado renal, mas o fluxo não termina nessa etapa.",
+        "Grande parte da água filtrada é reabsorvida e retorna ao meio interno, restando uma parcela menor para eliminação."
+      ],
+      "explanation": "O volume urinário é muito menor porque grande parte da água é reabsorvida. A água não é destruída e o volume final não equivale ao total inicialmente filtrado."
+    }
+  },
+  {
+    "topicId": "t_303",
+    "legacySolution": {
+      "steps": [
+        "Diferencie um estímulo graduado da resposta de potencial de ação desencadeada quando o limiar é alcançado.",
+        "No recorte de tudo ou nada, estímulos supralimiares produzem eventos com a mesma amplitude característica, em vez de ampliá-la indefinidamente."
+      ],
+      "explanation": "Não necessariamente: a amplitude de cada potencial de ação não cresce proporcionalmente ao estímulo no modelo. Intensidade pode ser representada por frequência de disparos e recrutamento, aspectos diferentes da amplitude de cada evento."
+    }
+  },
+  {
+    "topicId": "t_304",
+    "legacySolution": {
+      "steps": [
+        "Em retroalimentação negativa, a resposta final atua em sentido que contrabalança o aumento do sinal inicial.",
+        "Quando o produto final está elevado, ele geralmente reduz sinais anteriores que promovem sua produção no eixo descrito."
+      ],
+      "explanation": "A alternativa correta é reduzir os sinais promotores quando elevado. O mecanismo ajuda a regular o sistema, sem implicar valores constantes em todo instante nem estimulação indefinida da própria produção."
+    }
+  },
+  {
+    "topicId": "t_305",
+    "legacySolution": {
+      "steps": [
+        "Na imunização ativa, o organismo responde ao estímulo e produz sua própria resposta adaptativa, podendo estabelecer memória.",
+        "Na imunização passiva, anticorpos prontos são recebidos, sem depender de produzi-los inicialmente no receptor."
+      ],
+      "explanation": "A vacina induz resposta ativa, enquanto o soro fornece anticorpos prontos no recorte. Isso não significa que ambas induzam memória pelo mesmo mecanismo ou que um soro seja necessariamente um vírus vivo."
+    }
+  },
+  {
+    "topicId": "t_306",
+    "legacySolution": {
+      "steps": [
+        "No equilíbrio de torques ideal, Fm dm=Fc dc, então Fm=Fc dc/dm.",
+        "Mantendo carga e braço da carga, o numerador permanece fixo; aumentar dm reduz a força Fm necessária."
+      ],
+      "explanation": "Sim, um braço muscular maior permite produzir o mesmo torque com menor força nessa geometria. A conclusão se refere ao modelo estático ideal, não a uma avaliação completa de um movimento real."
+    }
+  },
+  {
+    "topicId": "t_307",
+    "legacySolution": {
+      "steps": [
+        "Prevenção de gestação trata do processo reprodutivo; proteção contra IST trata de vias de transmissão de agentes infecciosos.",
+        "Uma barreira física e uma modulação hormonal atuam por mecanismos diferentes, portanto seus efeitos sobre esses dois desfechos não são automaticamente iguais."
+      ],
+      "explanation": "Não. Prevenir gestação não significa proteger automaticamente contra IST. O explorador distingue mecanismos e desfechos, sem estimar proteção absoluta ou indicar um método para uma situação individual."
+    }
+  },
+  {
+    "topicId": "t_308",
+    "legacySolution": {
+      "steps": [
+        "Na gastrulação, células se deslocam e se reorganizam, mudando suas relações espaciais.",
+        "Esses movimentos estabelecem os folhetos germinativos que participam do desenvolvimento posterior dos tecidos."
+      ],
+      "explanation": "A característica central é reorganização celular e estabelecimento de folhetos germinativos. Ela não equivale a duplicar todos os órgãos adultos nem à simples contagem das divisões iniciais da clivagem."
+    }
+  },
+  {
+    "topicId": "t_309",
+    "legacySolution": {
+      "steps": [
+        "O enunciado descreve células próximas entre si e pouca matriz extracelular.",
+        "Essa organização forma superfícies contínuas adequadas a revestimento, barreira e transporte seletivo, funções típicas de epitélios."
+      ],
+      "explanation": "A resposta é tecido epitelial. Conjuntivos apresentam organização e matriz diferentes; sangue e tecido ósseo não correspondem ao padrão de células justapostas de um revestimento."
+    }
+  },
+  {
+    "topicId": "t_310",
+    "legacySolution": {
+      "steps": [
+        "Identifique o material transportado: água e minerais das raízes, no recorte principal apresentado.",
+        "Esse transporte corresponde ao xilema; o floema é associado principalmente ao movimento de substâncias orgânicas segundo relações fonte–dreno."
+      ],
+      "explanation": "A resposta é xilema. Epiderme participa do revestimento e de interfaces de troca, mas não substitui o sistema condutor xilemático descrito."
+    }
+  },
+  {
+    "topicId": "t_311",
+    "legacySolution": {
+      "steps": [
+        "Compare os potenciais com seus sinais: um potencial menos negativo é maior que outro mais negativo.",
+        "No recorte, a água tende a deslocar-se do maior potencial para o menor, enquanto resistências e condutância modulam o fluxo."
+      ],
+      "explanation": "A direção é do potencial maior para o menor. Ela não é simplesmente sempre para cima e não deve ser invertida por comparar apenas os módulos dos valores negativos."
+    }
+  },
+  {
+    "topicId": "t_312",
+    "legacySolution": {
+      "steps": [
+        "Na dupla fecundação típica, um gameta masculino n une-se à oosfera n, formando zigoto 2n.",
+        "O outro gameta n participa da união com a célula central contendo dois núcleos polares n, produzindo a condição 3n do endosperma típico."
+      ],
+      "explanation": "O produto triploide usual é o endosperma. O embrião deriva do zigoto diploide; o enunciado usa o padrão típico, reconhecendo diversidade de ciclos entre angiospermas."
+    }
+  },
+  {
+    "topicId": "t_313",
+    "legacySolution": {
+      "steps": [
+        "Antibióticos têm alvos bacterianos específicos, como componentes e processos da célula bacteriana, dependendo do fármaco.",
+        "Vírus dependem de células hospedeiras e não compartilham automaticamente esses alvos como parte de sua replicação."
+      ],
+      "explanation": "Antibióticos não têm a replicação viral como alvo direto no princípio comparado. Isso não determina decisões clínicas, coinfecções ou tratamentos; a questão distingue agentes e alvos biológicos."
+    }
+  },
+  {
+    "topicId": "t_314",
+    "legacySolution": {
+      "steps": [
+        "No ciclo de Schistosoma mansoni, o molusco participa como hospedeiro intermediário e libera cercárias no ambiente aquático.",
+        "A cercária é a forma capaz de atravessar a pele no contato com a água do ciclo; o caramujo inteiro e o ovo ingerido não são essa forma penetrante."
+      ],
+      "explanation": "A resposta é a cercária liberada na água. Identificar forma infectante, via de entrada e hospedeiro evita confundir o vetor do ciclo com a fase que entra no ser humano."
+    }
+  },
+  {
+    "topicId": "t_315",
+    "legacySolution": {
+      "steps": [
+        "Depois da primeira redução de 50%, resta a fração 0,5 do total inicial.",
+        "A segunda redução atua sobre o restante: 0,5×0,5=0,25 do total inicial."
+      ],
+      "explanation": "Restam 25%. As reduções são sucessivas e têm bases diferentes; somar 50%+50% para concluir eliminação total ignora que a segunda atua apenas sobre a metade remanescente."
+    }
+  },
+  {
+    "topicId": "t_316",
+    "legacySolution": {
+      "steps": [
+        "Na inibição competitiva ideal, a expressão usa o fator α=1+[I]/Ki multiplicando Km no denominador.",
+        "Com inibidor positivo, α>1 e Km aparente=αKm aumenta; Vmax permanece o limite do modelo em substrato suficientemente alto."
+      ],
+      "explanation": "O parâmetro que aumenta é Km aparente. A resposta depende da hipótese de competição ideal; não se afirma aumento obrigatório de Vmax nem de uma constante universal."
+    }
+  },
+  {
+    "topicId": "t_317",
+    "legacySolution": {
+      "steps": [
+        "Acetilação é uma modificação química de histonas, proteínas associadas à organização da cromatina.",
+        "Alterar esse estado pode modificar acesso e regulação da expressão sem substituir, inserir ou retirar bases na sequência de DNA."
+      ],
+      "explanation": "Modificar a acetilação de histonas é o exemplo pedido. Deletar um exon ou trocar A por T altera a sequência; efeito regulatório e mutação não são sinônimos."
+    }
+  },
+  {
+    "topicId": "t_318",
+    "legacySolution": {
+      "steps": [
+        "No modelo, a heterozigosidade é H=2p(1−p)(1−F), enquanto a frequência alélica p é mantida no ajuste de F.",
+        "Aumentar F reduz o fator 1−F e modifica a distribuição genotípica, sem exigir que a proporção total de cópias do alelo A mude."
+      ],
+      "explanation": "Sim. A endogamia pode reduzir heterozigosidade ao alterar a associação dos alelos nos indivíduos, sem necessariamente mudar a frequência alélica. Genótipos e alelos são níveis de contagem distintos."
+    }
+  },
+  {
+    "topicId": "t_319",
+    "legacySolution": {
+      "steps": [
+        "Uma estratégia de conservação de água pode envolver transporte ativo de solutos ou produção de compostos cuja síntese utiliza energia.",
+        "O benefício hídrico pode, portanto, coexistir com custo energético ou limitações em outras funções."
+      ],
+      "explanation": "Sim, adaptações envolvem compromissos. Uma característica vantajosa em determinado contexto não precisa melhorar simultaneamente todas as funções nem ser isenta de custo."
+    }
+  },
+  {
+    "topicId": "t_320",
+    "legacySolution": {
+      "steps": [
+        "A propagação do potencial de ação ao longo do axônio e a liberação de neurotransmissor no terminal são etapas diferentes.",
+        "Um bloqueio restrito à liberação terminal pode impedir a transmissão química sem eliminar o evento elétrico que percorreu o axônio."
+      ],
+      "explanation": "Não necessariamente. O modelo separa condução axonal de liberação sináptica, permitindo observar o bloqueio de uma etapa sem concluir que todas as anteriores também foram bloqueadas."
+    }
+  },
+  {
+    "topicId": "t_321",
+    "legacySolution": {
+      "steps": [
+        "A equação da espécie 1 contém o termo N₁+αN₂, em que α multiplica a contribuição da espécie 2 para a pressão competitiva sobre a primeira.",
+        "Mantendo o estado e os demais parâmetros, aumentar α aumenta essa contribuição e reduz o fator de crescimento da espécie 1 quando N₂ está presente."
+      ],
+      "explanation": "Aumenta o efeito negativo da espécie 2 sobre a espécie 1. O efeito inverso é representado por β; α não aumenta automaticamente K₁. A leitura do coeficiente é local à equação, e trajetórias completas dependem de toda a dinâmica."
+    }
+  }
+]

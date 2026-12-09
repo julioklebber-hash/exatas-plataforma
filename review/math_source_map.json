@@ -1,0 +1,5084 @@
+{
+  "scope": "121 tópicos canônicos de Matemática; confronto com os dois novos PDFs e modelos existentes",
+  "pageConvention": "Página física do PDF, iniciada em1; numeração impressa pode diferir ou reiniciar nos anexos.",
+  "readingMethod": "Inventário estrutural por extração de texto e cabeçalhos; leitura de trechos selecionados; inspeção visual das páginas registradas. Não foi realizada leitura integral dos863páginas nem resolução completa de listas.",
+  "books": {
+    "M1": {
+      "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+      "file": "/workspace/scratch/84aa5cfb6f65/upload/Apostila de Matemática - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page_count": 456,
+      "exercise_appendix": [
+        352,
+        438
+      ],
+      "answer_appendix": [
+        439,
+        456
+      ],
+      "chapters": [
+        {
+          "front": 1,
+          "chapter": 1,
+          "title": "Teoria elementar dos conjuntos",
+          "pdf_start": 1,
+          "pdf_end": 17,
+          "review_start": 10,
+          "proposed_start": 10,
+          "complementary_start": 14
+        },
+        {
+          "front": 1,
+          "chapter": 2,
+          "title": "Relações e funções",
+          "pdf_start": 18,
+          "pdf_end": 38,
+          "review_start": 26,
+          "proposed_start": 27,
+          "complementary_start": 31
+        },
+        {
+          "front": 1,
+          "chapter": 3,
+          "title": "Função do 1º grau",
+          "pdf_start": 39,
+          "pdf_end": 52,
+          "review_start": 43,
+          "proposed_start": 44,
+          "complementary_start": 48
+        },
+        {
+          "front": 1,
+          "chapter": 4,
+          "title": "Função inversa e função composta",
+          "pdf_start": 53,
+          "pdf_end": 63,
+          "review_start": 57,
+          "proposed_start": 57,
+          "complementary_start": 61
+        },
+        {
+          "front": 1,
+          "chapter": 5,
+          "title": "Função do 2º grau",
+          "pdf_start": 64,
+          "pdf_end": 80,
+          "review_start": 72,
+          "proposed_start": 73,
+          "complementary_start": 77
+        },
+        {
+          "front": 1,
+          "chapter": 6,
+          "title": "Função exponencial",
+          "pdf_start": 81,
+          "pdf_end": 95,
+          "review_start": 87,
+          "proposed_start": 87,
+          "complementary_start": 91
+        },
+        {
+          "front": 2,
+          "chapter": 1,
+          "title": "Conjuntos numéricos",
+          "pdf_start": 96,
+          "pdf_end": 146,
+          "review_start": 127,
+          "proposed_start": 129,
+          "complementary_start": 139
+        },
+        {
+          "front": 2,
+          "chapter": 2,
+          "title": "Sentenças matemáticas e modelagens algébricas",
+          "pdf_start": 147,
+          "pdf_end": 175,
+          "review_start": 160,
+          "proposed_start": 161,
+          "complementary_start": 170
+        },
+        {
+          "front": 2,
+          "chapter": 3,
+          "title": "Razões e proporções",
+          "pdf_start": 176,
+          "pdf_end": 211,
+          "review_start": 194,
+          "proposed_start": 196,
+          "complementary_start": 202
+        },
+        {
+          "front": 3,
+          "chapter": 1,
+          "title": "Ferramentas básicas de Geometria",
+          "pdf_start": 212,
+          "pdf_end": 235,
+          "review_start": 225,
+          "proposed_start": 226,
+          "complementary_start": 231
+        },
+        {
+          "front": 3,
+          "chapter": 2,
+          "title": "Princípios de Geometria Plana",
+          "pdf_start": 236,
+          "pdf_end": 275,
+          "review_start": 259,
+          "proposed_start": 261,
+          "complementary_start": 269
+        },
+        {
+          "front": 3,
+          "chapter": 3,
+          "title": "Teoria das proporções geométricas",
+          "pdf_start": 276,
+          "pdf_end": 309,
+          "review_start": 292,
+          "proposed_start": 293,
+          "complementary_start": 301
+        },
+        {
+          "front": 3,
+          "chapter": 4,
+          "title": "Teoremas dos senos e dos cossenos",
+          "pdf_start": 310,
+          "pdf_end": 329,
+          "review_start": 321,
+          "proposed_start": 323,
+          "complementary_start": 326
+        },
+        {
+          "front": 3,
+          "chapter": 5,
+          "title": "Centros de triângulos e polígonos",
+          "pdf_start": 330,
+          "pdf_end": 351,
+          "review_start": 343,
+          "proposed_start": 344,
+          "complementary_start": 348
+        }
+      ],
+      "consulted_text_excerpt_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        19,
+        20,
+        22,
+        25,
+        40,
+        42,
+        54,
+        55,
+        65,
+        66,
+        67,
+        69,
+        70,
+        71,
+        82,
+        83,
+        86,
+        100,
+        101,
+        102,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        124,
+        125,
+        126,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        178,
+        180,
+        184,
+        186,
+        189,
+        190,
+        192,
+        215,
+        220,
+        222,
+        244,
+        245,
+        246,
+        247,
+        249,
+        250,
+        251,
+        253,
+        255,
+        279,
+        281,
+        284,
+        288,
+        289,
+        291,
+        311,
+        314,
+        316,
+        319,
+        320,
+        331,
+        332,
+        334,
+        335,
+        338,
+        340,
+        342,
+        352,
+        439
+      ],
+      "visually_inspected_pages": [
+        1,
+        125,
+        288
+      ],
+      "reading_scope": "Inspeção estrutural dos capítulos e leitura dirigida de trechos nas páginas listadas; não foi feita leitura integral nem resolução de todos os exercícios."
+    },
+    "M2": {
+      "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+      "file": "/workspace/scratch/84aa5cfb6f65/upload/Apostila de Matemática 2 - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page_count": 407,
+      "exercise_appendix": [
+        344,
+        391
+      ],
+      "answer_appendix": [
+        392,
+        407
+      ],
+      "chapters": [
+        {
+          "front": 1,
+          "chapter": 7,
+          "title": "Função logarítmica",
+          "pdf_start": 1,
+          "pdf_end": 27,
+          "review_start": 11,
+          "proposed_start": 11,
+          "complementary_start": 19
+        },
+        {
+          "front": 1,
+          "chapter": 8,
+          "title": "Função modular",
+          "pdf_start": 28,
+          "pdf_end": 42,
+          "review_start": 35,
+          "proposed_start": 35,
+          "complementary_start": 39
+        },
+        {
+          "front": 1,
+          "chapter": 9,
+          "title": "Trigonometria",
+          "pdf_start": 43,
+          "pdf_end": 71,
+          "review_start": 55,
+          "proposed_start": 56,
+          "complementary_start": 64
+        },
+        {
+          "front": 2,
+          "chapter": 4,
+          "title": "Análise de grandezas proporcionais",
+          "pdf_start": 72,
+          "pdf_end": 96,
+          "review_start": 88,
+          "proposed_start": 89,
+          "complementary_start": 92
+        },
+        {
+          "front": 2,
+          "chapter": 5,
+          "title": "Sequências numéricas",
+          "pdf_start": 97,
+          "pdf_end": 131,
+          "review_start": 111,
+          "proposed_start": 111,
+          "complementary_start": 122
+        },
+        {
+          "front": 2,
+          "chapter": 6,
+          "title": "Introdução à Álgebra Linear",
+          "pdf_start": 132,
+          "pdf_end": 232,
+          "review_start": 203,
+          "proposed_start": 204,
+          "complementary_start": 218
+        },
+        {
+          "front": 3,
+          "chapter": 6,
+          "title": "Área de figuras planas",
+          "pdf_start": 233,
+          "pdf_end": 276,
+          "review_start": 256,
+          "proposed_start": 258,
+          "complementary_start": 268
+        },
+        {
+          "front": 3,
+          "chapter": 7,
+          "title": "O plano cartesiano",
+          "pdf_start": 277,
+          "pdf_end": 294,
+          "review_start": 286,
+          "proposed_start": 287,
+          "complementary_start": 291
+        },
+        {
+          "front": 3,
+          "chapter": 8,
+          "title": "O estudo da reta",
+          "pdf_start": 295,
+          "pdf_end": 322,
+          "review_start": 309,
+          "proposed_start": 309,
+          "complementary_start": 316
+        },
+        {
+          "front": 3,
+          "chapter": 9,
+          "title": "Equações da circunferência",
+          "pdf_start": 323,
+          "pdf_end": 343,
+          "review_start": 333,
+          "proposed_start": 334,
+          "complementary_start": 339
+        }
+      ],
+      "consulted_text_excerpt_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        29,
+        30,
+        32,
+        34,
+        44,
+        45,
+        48,
+        50,
+        51,
+        52,
+        54,
+        73,
+        74,
+        75,
+        80,
+        98,
+        99,
+        102,
+        103,
+        106,
+        109,
+        110,
+        134,
+        140,
+        144,
+        150,
+        155,
+        160,
+        166,
+        168,
+        169,
+        173,
+        175,
+        178,
+        181,
+        193,
+        195,
+        197,
+        200,
+        234,
+        236,
+        237,
+        238,
+        239,
+        240,
+        242,
+        243,
+        244,
+        246,
+        247,
+        250,
+        252,
+        254,
+        278,
+        279,
+        280,
+        282,
+        283,
+        296,
+        298,
+        300,
+        301,
+        302,
+        307,
+        324,
+        331,
+        344,
+        392
+      ],
+      "visually_inspected_pages": [
+        1,
+        106,
+        195,
+        236
+      ],
+      "reading_scope": "Inspeção estrutural dos capítulos e leitura dirigida de trechos nas páginas listadas; não foi feita leitura integral nem resolução de todos os exercícios."
+    }
+  },
+  "coverageCounts": {
+    "Direta": 65,
+    "Parcial": 30,
+    "Base existente": 26
+  },
+  "topics": [
+    {
+      "topicId": "t_1",
+      "title": "Sistema de numeração decimal: ordens e classes",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            125,
+            126
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Decomposição por potências de dez, posição dos algarismos e escrita decimal; a bancada de ábaco é construção autoral.",
+      "currentModel": {
+        "objective": "Relacionar cada algarismo à quantidade que ele representa no sistema decimal.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Número representado"
+          },
+          {
+            "key": "order",
+            "label": "Ordem em destaque"
+          }
+        ],
+        "assumptions": "Números naturais de 0 a 999.999, representados em seis colunas. Zeros à esquerda são apenas espaços de representação. Os botões respeitam os limites do número.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_2",
+      "title": "Operações com números naturais",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            100,
+            101
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Operações naturais, propriedades e divisão euclidiana; coleções manipuláveis concretizam as operações.",
+      "currentModel": {
+        "objective": "Dar significado à adição, subtração, multiplicação e divisão por meio de coleções e agrupamentos.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Primeira quantidade"
+          },
+          {
+            "key": "b",
+            "label": "Segunda quantidade"
+          },
+          {
+            "key": "op",
+            "label": "Operação"
+          }
+        ],
+        "assumptions": "Naturais com primeiro operando de 0 a 24 e segundo de 1 a 12. Divisão euclidiana, com quociente e resto; subtrações negativas são explicitamente identificadas como fora dos naturais.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_3",
+      "title": "Múltiplos e divisores; critérios de divisibilidade",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            102,
+            104,
+            111
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Múltiplos, divisores, critérios de divisibilidade e divisão inteira; explicitar divisor não nulo.",
+      "currentModel": {
+        "objective": "Relacionar múltiplos, divisores e critérios de divisibilidade ao resto de uma divisão.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Quantidade de unidades"
+          },
+          {
+            "key": "d",
+            "label": "Tamanho de cada grupo"
+          }
+        ],
+        "assumptions": "Quantidades de 1 a 120 e divisores de 2 a 12. Os critérios são aplicados a inteiros positivos na base dez. O zero, embora múltiplo de todo inteiro, não é uma quantidade selecionável aqui.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_4",
+      "title": "Números primos e fatoração; MMC e MDC",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            105,
+            110,
+            122,
+            124
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Fatoração em primos, unicidade, máximo divisor comum e mínimo múltiplo comum.",
+      "currentModel": {
+        "objective": "Construir fatorações primas e usar suas partes comuns para compreender MDC e MMC.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Primeiro número"
+          },
+          {
+            "key": "b",
+            "label": "Segundo número"
+          },
+          {
+            "key": "focus",
+            "label": "O que investigar"
+          }
+        ],
+        "assumptions": "Dois inteiros de 2 a 60. As fichas mostram multiplicidades de fatores primos. O centro vazio representa produto 1. O MMC é positivo.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_5",
+      "title": "Frações: conceito, equivalência e operações",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            112,
+            113,
+            115,
+            116
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Fração, equivalência e operações; a área particionada deve conservar a unidade de referência.",
+      "currentModel": {
+        "objective": "Conectar numerador, denominador, equivalência e operações a representações da mesma unidade.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Numerador de A"
+          },
+          {
+            "key": "d",
+            "label": "Denominador de A"
+          },
+          {
+            "key": "m",
+            "label": "Numerador de B"
+          },
+          {
+            "key": "e",
+            "label": "Denominador de B"
+          },
+          {
+            "key": "op",
+            "label": "Investigar"
+          }
+        ],
+        "assumptions": "Numeradores de 0 a 8 e denominadores de 1 a 8. Frações exatas por aritmética inteira; valores decimais arredondados apenas na apresentação. O desenho mostra os operandos, não uma área geométrica para toda operação.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_6",
+      "title": "Números decimais e operações",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            114,
+            115,
+            126
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Escrita decimal, equivalência com frações e ordens decimais; o modelo tem precisão finita.",
+      "currentModel": {
+        "objective": "Relacionar a escrita decimal à divisão do inteiro em cem partes e calcular operações preservando o valor posicional.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Número A"
+          },
+          {
+            "key": "b",
+            "label": "Número B"
+          },
+          {
+            "key": "op",
+            "label": "Operação"
+          }
+        ],
+        "assumptions": "Operandos com no máximo duas casas; A entre 0 e 2,50 e B entre 0,01 e 2,00. Operações exatas representadas por frações inteiras; decimais podem ser arredondados na exibição.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_7",
+      "title": "Potenciação e radiciação",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            106,
+            107,
+            117,
+            119,
+            120
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Potências, raízes, radicais e racionalização; distinguir domínio real e raiz principal.",
+      "currentModel": {
+        "objective": "Distinguir base, expoente e raiz principal, incluindo sinais e condições de existência nos reais.",
+        "controls": [
+          {
+            "key": "mode",
+            "label": "Operação"
+          },
+          {
+            "key": "base",
+            "label": "Base"
+          },
+          {
+            "key": "exp",
+            "label": "Expoente natural"
+          },
+          {
+            "key": "rad",
+            "label": "Radicando"
+          },
+          {
+            "key": "index",
+            "label": "Índice da raiz"
+          }
+        ],
+        "assumptions": "Potências de bases inteiras −6…6 com expoentes naturais 0…4; raízes quadradas e cúbicas de inteiros −81…81. Trabalho no conjunto dos reais. 0⁰ é tratado como não definido neste recorte.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_8",
+      "title": "Números inteiros e racionais",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            108,
+            109,
+            112,
+            116
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Inteiros, opostos, módulo, regras de sinais e racionais na reta.",
+      "currentModel": {
+        "objective": "Interpretar números positivos e negativos, frações, opostos e operações numa reta com escala comum.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Numerador de A"
+          },
+          {
+            "key": "d",
+            "label": "Denominador de A"
+          },
+          {
+            "key": "b",
+            "label": "Numerador de B"
+          },
+          {
+            "key": "e",
+            "label": "Denominador de B"
+          },
+          {
+            "key": "op",
+            "label": "Operação"
+          }
+        ],
+        "assumptions": "Racionais com numeradores inteiros −12…12 e denominadores 1…4. Operações em frações exatas; divisão por zero explicitamente indefinida. A escala das três retas se ajusta conjuntamente.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_9",
+      "title": "Razão e proporção",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            178,
+            184
+          ],
+          "chapters": [
+            "Frente 2, capítulo 3: Razões e proporções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Razão e proporção entre grandezas; distinguir comparação multiplicativa e diferença.",
+      "currentModel": {
+        "objective": "Distinguir razão entre partes, fração do total e proporção ao escalar uma mistura.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Medidas de concentrado"
+          },
+          {
+            "key": "b",
+            "label": "Medidas de água"
+          },
+          {
+            "key": "k",
+            "label": "Fator de ampliação"
+          }
+        ],
+        "assumptions": "Medidas iguais de volume, sem alteração de volume na mistura; razão de composição didática. As barras são normalizadas e identificadas como percentuais. Ampliação inteira de 1 a 5.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_10",
+      "title": "Regra de três simples e composta",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            73,
+            74,
+            75,
+            80
+          ],
+          "chapters": [
+            "Frente 2, capítulo 4: Análise de grandezas proporcionais"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Grandezas direta e inversamente proporcionais, constantes e regra de três; condições de produtividade fixa.",
+      "currentModel": {
+        "objective": "Modelar relações diretas, inversas e compostas antes de aplicar uma regra de três.",
+        "controls": [
+          {
+            "key": "mode",
+            "label": "Problema"
+          },
+          {
+            "key": "m",
+            "label": "Máquinas trabalhando"
+          },
+          {
+            "key": "h",
+            "label": "Horas de trabalho por dia"
+          },
+          {
+            "key": "q",
+            "label": "Tamanho do pedido"
+          }
+        ],
+        "assumptions": "Modelo ideal de máquinas idênticas com taxa constante de 5 peças/h, trabalho paralelo e sem perdas, preparação ou gargalos. Dias significam jornadas de h horas. Modos simples mantêm fixos tempo ou pedido conforme declarado.",
+        "enhanced": true
+      }
+    },
+    {
+      "topicId": "t_11",
+      "title": "Porcentagem; aumentos e descontos",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            115,
+            186,
+            192
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos",
+            "Frente 2, capítulo 3: Razões e proporções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Porcentagem, base de comparação e fator de correção.",
+      "currentModel": {
+        "objective": "Aplicar aumentos e descontos sucessivos sobre bases diferentes.",
+        "controls": [
+          {
+            "key": "price",
+            "label": "Preço inicial"
+          },
+          {
+            "key": "up",
+            "label": "Aumento"
+          },
+          {
+            "key": "down",
+            "label": "Desconto"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_12",
+      "title": "Juros simples",
+      "module": "Números e operações",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            189,
+            190
+          ],
+          "chapters": [
+            "Frente 2, capítulo 3: Razões e proporções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Capital, juros simples, taxa e tempo; juros compostos aparecem para comparação.",
+      "currentModel": {
+        "objective": "Medir juros que crescem linearmente com o tempo.",
+        "controls": [
+          {
+            "key": "capital",
+            "label": "Capital"
+          },
+          {
+            "key": "rate",
+            "label": "Taxa mensal"
+          },
+          {
+            "key": "time",
+            "label": "Prazo"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_13",
+      "title": "Notação científica e ordem de grandeza",
+      "module": "Números e operações",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            121
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            4
+          ],
+          "chapters": [
+            "Frente 1, capítulo 7: Função logarítmica"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Notação científica e uso de logaritmo decimal para ordens; não foi localizado desenvolvimento do critério específico de potência mais próxima com limiar √10 usado no modelo.",
+      "currentModel": {
+        "objective": "Normalizar a notação científica e investigar ordem de grandeza.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Mantissa positiva"
+          },
+          {
+            "key": "n",
+            "label": "Expoente"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_14",
+      "title": "Expressões algébricas e valor numérico",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            148,
+            149,
+            152
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Sentenças, expressões, substituição numérica e identidades; operações devem respeitar precedência.",
+      "currentModel": {
+        "objective": "Substituir valores em uma expressão e comparar termos.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Valor de x"
+          },
+          {
+            "key": "y",
+            "label": "Valor de y"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_15",
+      "title": "Equações do 1º grau",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            155,
+            158
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Equações lineares, transformações equivalentes e condições de validade.",
+      "currentModel": {
+        "objective": "Mover os coeficientes de ax+b=0 e localizar sua solução.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente a"
+          },
+          {
+            "key": "b",
+            "label": "Termo b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_16",
+      "title": "Inequações do 1º grau",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            70,
+            158
+          ],
+          "chapters": [
+            "Frente 1, capítulo 5: Função do 2º grau",
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Inequações do primeiro grau e preservação ou reversão da ordem nas operações.",
+      "currentModel": {
+        "objective": "Observar a inversão do sinal da desigualdade ao dividir por negativo.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente a"
+          },
+          {
+            "key": "b",
+            "label": "Termo b"
+          },
+          {
+            "key": "x",
+            "label": "Valor a testar"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_17",
+      "title": "Sistemas de equações 2x2",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            140,
+            195
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Sistemas 2×2 por substituição, eliminação e interpretação de infinitas soluções.",
+      "currentModel": {
+        "objective": "Resolver um sistema 2×2 por soma e diferença.",
+        "controls": [
+          {
+            "key": "sum",
+            "label": "Soma S"
+          },
+          {
+            "key": "diff",
+            "label": "Diferença D"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_18",
+      "title": "Produtos notáveis e fatoração",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            150,
+            153,
+            154
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Produtos notáveis e fatoração por agrupamento, quadrados e cubos.",
+      "currentModel": {
+        "objective": "Comparar a área de um quadrado com sua decomposição algébrica.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Comprimento a"
+          },
+          {
+            "key": "b",
+            "label": "Comprimento b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_19",
+      "title": "Frações algébricas",
+      "module": "Álgebra do fundamental",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            153,
+            158
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            22
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Fatoração e restrições do domínio apoiam simplificação; não foi localizada seção sistemática de operações com frações algébricas nos trechos consultados.",
+      "currentModel": {
+        "objective": "Simplificar uma fração algébrica sem apagar a restrição de domínio.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Parâmetro a"
+          },
+          {
+            "key": "x",
+            "label": "Valor x"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_20",
+      "title": "Equação do 2º grau (Bhaskara, soma e produto)",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            65,
+            66,
+            156,
+            157
+          ],
+          "chapters": [
+            "Frente 1, capítulo 5: Função do 2º grau",
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Equações quadráticas, discriminante, fatoração e casos degenerados.",
+      "currentModel": {
+        "objective": "Relacionar discriminante, raízes, soma e produto de uma quadrática.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente a"
+          },
+          {
+            "key": "b",
+            "label": "Coeficiente b"
+          },
+          {
+            "key": "c",
+            "label": "Coeficiente c"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_21",
+      "title": "Plano cartesiano e pares ordenados",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            19
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            278,
+            279
+          ],
+          "chapters": [
+            "Frente 3, capítulo 7: O plano cartesiano"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Par ordenado, coordenadas e quadrantes do plano cartesiano.",
+      "currentModel": {
+        "objective": "Mover um ponto no plano e identificar quadrantes e distâncias.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Abscissa x"
+          },
+          {
+            "key": "y",
+            "label": "Ordenada y"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_22",
+      "title": "Noções de função (variação e proporcionalidade)",
+      "module": "Álgebra do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            20,
+            22,
+            25,
+            40
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções",
+            "Frente 1, capítulo 3: Função do 1º grau"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Função como correspondência, leitura gráfica e taxa de variação no caso afim.",
+      "currentModel": {
+        "objective": "Distinguir variação proporcional de uma relação com parcela fixa.",
+        "controls": [
+          {
+            "key": "k",
+            "label": "Taxa por unidade"
+          },
+          {
+            "key": "b",
+            "label": "Parcela fixa"
+          },
+          {
+            "key": "x",
+            "label": "Entrada"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_23",
+      "title": "Ângulos e retas paralelas cortadas por transversal",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            249,
+            250
+          ],
+          "chapters": [
+            "Frente 3, capítulo 2: Princípios de Geometria Plana"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Ângulos em paralelas e transversais, soma dos ângulos do triângulo.",
+      "currentModel": {
+        "objective": "Ajustar uma transversal e comparar ângulos formados por paralelas.",
+        "controls": [
+          {
+            "key": "angle",
+            "label": "Ângulo agudo de referência"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_24",
+      "title": "Triângulos: classificação, congruência e soma dos ângulos",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            244,
+            250,
+            311
+          ],
+          "chapters": [
+            "Frente 3, capítulo 2: Princípios de Geometria Plana",
+            "Frente 3, capítulo 4: Teoremas dos senos e dos cossenos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Congruência, soma de ângulos, classificação e desigualdade triangular.",
+      "currentModel": {
+        "objective": "Construir triângulos pelos ângulos e identificar casos de congruência.",
+        "controls": [
+          {
+            "key": "alpha",
+            "label": "Ângulo α"
+          },
+          {
+            "key": "beta",
+            "label": "Ângulo β"
+          },
+          {
+            "key": "base",
+            "label": "Lado entre α e β"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_25",
+      "title": "Quadriláteros e polígonos: propriedades",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            255,
+            338
+          ],
+          "chapters": [
+            "Frente 3, capítulo 2: Princípios de Geometria Plana",
+            "Frente 3, capítulo 5: Centros de triângulos e polígonos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Polígonos e decomposição em triângulos; propriedades de polígonos regulares.",
+      "currentModel": {
+        "objective": "Variar o número de lados e estudar polígonos regulares.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Número de lados"
+          },
+          {
+            "key": "r",
+            "label": "Raio da circunferência circunscrita"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_26",
+      "title": "Perímetro e área de figuras planas",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            234,
+            239,
+            242,
+            244
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Unidades de área, retângulo, triângulo e trapézio; separar contorno e superfície.",
+      "currentModel": {
+        "objective": "Comparar perímetro e área de retângulos.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Base"
+          },
+          {
+            "key": "h",
+            "label": "Altura"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_27",
+      "title": "Circunferência e círculo: comprimento e área",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            253
+          ],
+          "chapters": [
+            "Frente 3, capítulo 2: Princípios de Geometria Plana"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            252,
+            254
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Circunferência, círculo, comprimento, área e setor circular.",
+      "currentModel": {
+        "objective": "Comparar comprimento e área de círculo e setor circular.",
+        "controls": [
+          {
+            "key": "r",
+            "label": "Raio"
+          },
+          {
+            "key": "theta",
+            "label": "Ângulo do setor"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_28",
+      "title": "Teorema de Tales e semelhança de triângulos",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            279,
+            281,
+            284
+          ],
+          "chapters": [
+            "Frente 3, capítulo 3: Teoria das proporções geométricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Teorema de Tales, semelhança e escalas lineares e de área.",
+      "currentModel": {
+        "objective": "Aplicar uma razão de semelhança aos lados, perímetros e áreas.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Base do triângulo original"
+          },
+          {
+            "key": "h",
+            "label": "Altura original"
+          },
+          {
+            "key": "k",
+            "label": "Razão de semelhança"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_29",
+      "title": "Teorema de Pitágoras",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            215,
+            291
+          ],
+          "chapters": [
+            "Frente 3, capítulo 1: Ferramentas básicas de Geometria",
+            "Frente 3, capítulo 3: Teoria das proporções geométricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Pitágoras e relações entre áreas dos quadrados em triângulo retângulo.",
+      "currentModel": {
+        "objective": "Relacionar os catetos, a hipotenusa e as áreas dos quadrados.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Cateto a"
+          },
+          {
+            "key": "b",
+            "label": "Cateto b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_30",
+      "title": "Relações métricas no triângulo retângulo",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            291
+          ],
+          "chapters": [
+            "Frente 3, capítulo 3: Teoria das proporções geométricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            242
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Relações métricas obtidas por semelhança e equivalência de áreas.",
+      "currentModel": {
+        "objective": "Decompor a hipotenusa em projeções e calcular altura e catetos.",
+        "controls": [
+          {
+            "key": "m",
+            "label": "Projeção m"
+          },
+          {
+            "key": "n",
+            "label": "Projeção n"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_31",
+      "title": "Razões trigonométricas no triângulo retângulo",
+      "module": "Geometria do fundamental",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            220,
+            222
+          ],
+          "chapters": [
+            "Frente 3, capítulo 1: Ferramentas básicas de Geometria"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Razões trigonométricas e ângulos notáveis no triângulo retângulo.",
+      "currentModel": {
+        "objective": "Modificar ângulo e hipotenusa para observar seno, cosseno e tangente.",
+        "controls": [
+          {
+            "key": "h",
+            "label": "Hipotenusa"
+          },
+          {
+            "key": "theta",
+            "label": "Ângulo agudo"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_32",
+      "title": "Volume de prismas e cilindros; unidades de medida",
+      "module": "Geometria do fundamental",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            284
+          ],
+          "chapters": [
+            "Frente 3, capítulo 3: Teoria das proporções geométricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "A escala de volumes por k³ aparece como consequência de semelhança; não há capítulo consultado de volume de prismas e cilindros nestes dois volumes.",
+      "currentModel": {
+        "objective": "Comparar volumes de prisma e cilindro e converter unidades.",
+        "controls": [
+          {
+            "key": "shape",
+            "label": "Base"
+          },
+          {
+            "key": "a",
+            "label": "Lado ou raio da base"
+          },
+          {
+            "key": "h",
+            "label": "Altura"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_33",
+      "title": "Leitura de tabelas e gráficos",
+      "module": "Dados, contagem e probabilidade básicas",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            25,
+            180
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções",
+            "Frente 2, capítulo 3: Razões e proporções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Leitura de eixos, gráficos e relações entre grandezas; apresentações estatísticas são adaptação autoral.",
+      "currentModel": {
+        "objective": "Transformar uma tabela de frequências em gráfico de barras.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Livros lidos na semana 1"
+          },
+          {
+            "key": "b",
+            "label": "Livros lidos na semana 2"
+          },
+          {
+            "key": "c",
+            "label": "Livros lidos na semana 3"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_34",
+      "title": "Média, moda e mediana",
+      "module": "Dados, contagem e probabilidade básicas",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            238,
+            240
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Médias aritmética, quadrática e geométrica; não foi localizada seção sobre mediana e moda em tabelas de dados.",
+      "currentModel": {
+        "objective": "Investigar como um valor extremo altera média, mediana e moda.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Primeiro valor"
+          },
+          {
+            "key": "b",
+            "label": "Segundo valor"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_35",
+      "title": "Princípio multiplicativo (contagem básica)",
+      "module": "Dados, contagem e probabilidade básicas",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            19
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Produto cartesiano oferece representação de escolhas ordenadas; tratamento geral do princípio multiplicativo não foi localizado.",
+      "currentModel": {
+        "objective": "Construir combinações de duas escolhas independentes.",
+        "controls": [
+          {
+            "key": "shirts",
+            "label": "Modelos de camiseta"
+          },
+          {
+            "key": "pants",
+            "label": "Modelos de calça"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_36",
+      "title": "Probabilidade básica",
+      "module": "Dados, contagem e probabilidade básicas",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Não foi localizado capítulo de probabilidade; menções em exercícios não estabelecem cobertura de espaço amostral equiprovável.",
+      "currentModel": {
+        "objective": "Relacionar casos favoráveis, total e probabilidade.",
+        "controls": [
+          {
+            "key": "red",
+            "label": "Bolas vermelhas"
+          },
+          {
+            "key": "blue",
+            "label": "Bolas azuis"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_37",
+      "title": "Teoria dos conjuntos e operações",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "chapters": [
+            "Frente 1, capítulo 1: Teoria elementar dos conjuntos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Representação, inclusão, união, interseção e contagem de conjuntos.",
+      "currentModel": {
+        "objective": "Construir união, interseção, diferença e complementar de conjuntos finitos.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Último elemento de A"
+          },
+          {
+            "key": "b",
+            "label": "Primeiro elemento de B"
+          },
+          {
+            "key": "op",
+            "label": "Operação"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_38",
+      "title": "Conjuntos numéricos e intervalos",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            9,
+            108,
+            112,
+            118
+          ],
+          "chapters": [
+            "Frente 1, capítulo 1: Teoria elementar dos conjuntos",
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Conjuntos numéricos e intervalos reais; pertinência não se confunde com inclusão.",
+      "currentModel": {
+        "objective": "Testar pertencimento a intervalos abertos e fechados e aos conjuntos numéricos.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Número de teste"
+          },
+          {
+            "key": "a",
+            "label": "Extremo esquerdo"
+          },
+          {
+            "key": "b",
+            "label": "Extremo direito"
+          },
+          {
+            "key": "ends",
+            "label": "Extremos"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_39",
+      "title": "Conceito de função: domínio, imagem, contradomínio",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            20,
+            22,
+            25
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Domínio, contradomínio, imagem, restrições e leitura gráfica.",
+      "currentModel": {
+        "objective": "Mapear um domínio finito e distinguir imagem e contradomínio.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Raio inteiro do domínio"
+          },
+          {
+            "key": "extra",
+            "label": "Valores extras no contradomínio"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_40",
+      "title": "Função afim",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            40,
+            42
+          ],
+          "chapters": [
+            "Frente 1, capítulo 3: Função do 1º grau"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Coeficientes da função afim, raiz, sinal e proporcionalidade.",
+      "currentModel": {
+        "objective": "Controlar inclinação e intercepto de uma reta.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente angular a"
+          },
+          {
+            "key": "b",
+            "label": "Intercepto b"
+          },
+          {
+            "key": "x",
+            "label": "Entrada x"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_41",
+      "title": "Função quadrática",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            65,
+            66,
+            67,
+            69
+          ],
+          "chapters": [
+            "Frente 1, capítulo 5: Função do 2º grau"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Parábola, raízes, vértice e extremos da função quadrática.",
+      "currentModel": {
+        "objective": "Deslocar o vértice e alterar a concavidade de uma parábola.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente a"
+          },
+          {
+            "key": "h",
+            "label": "Abscissa do vértice"
+          },
+          {
+            "key": "k",
+            "label": "Ordenada do vértice"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_42",
+      "title": "Função modular",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            29,
+            30,
+            32,
+            34
+          ],
+          "chapters": [
+            "Frente 1, capítulo 8: Função modular"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Módulo, função modular, equações e inequações.",
+      "currentModel": {
+        "objective": "Relacionar função modular, distância e deslocamentos do gráfico.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Escala vertical a"
+          },
+          {
+            "key": "h",
+            "label": "Centro h"
+          },
+          {
+            "key": "k",
+            "label": "Deslocamento vertical k"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_43",
+      "title": "Função composta e inversa",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            54,
+            55
+          ],
+          "chapters": [
+            "Frente 1, capítulo 4: Função inversa e função composta"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Inversão de função bijetiva, composição e compatibilidade de domínios.",
+      "currentModel": {
+        "objective": "Comparar ordens de composição e verificar uma inversa afim.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente não nulo"
+          },
+          {
+            "key": "b",
+            "label": "Termo b"
+          },
+          {
+            "key": "x",
+            "label": "Entrada x"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_44",
+      "title": "Função exponencial",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            82,
+            83,
+            86
+          ],
+          "chapters": [
+            "Frente 1, capítulo 6: Função exponencial"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Função exponencial, base positiva diferente de um, crescimento e inequações.",
+      "currentModel": {
+        "objective": "Comparar crescimento e decaimento exponenciais.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Base b"
+          },
+          {
+            "key": "x",
+            "label": "Expoente"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_45",
+      "title": "Logaritmos: definição e propriedades",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            2,
+            3,
+            4
+          ],
+          "chapters": [
+            "Frente 1, capítulo 7: Função logarítmica"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Definição de logaritmo, propriedades e mudança de base.",
+      "currentModel": {
+        "objective": "Explorar logaritmos como expoentes e verificar a propriedade do produto.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Base b"
+          },
+          {
+            "key": "x",
+            "label": "Argumento x"
+          },
+          {
+            "key": "y",
+            "label": "Argumento y"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_46",
+      "title": "Função logarítmica; equações e inequações",
+      "module": "Conjuntos e funções",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            6,
+            9
+          ],
+          "chapters": [
+            "Frente 1, capítulo 7: Função logarítmica"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Função logarítmica, inversão da exponencial, domínio e desigualdades.",
+      "currentModel": {
+        "objective": "Resolver uma inequação logarítmica e observar a influência da base.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Base b"
+          },
+          {
+            "key": "c",
+            "label": "Limite c"
+          },
+          {
+            "key": "x",
+            "label": "Valor de teste"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_47",
+      "title": "Progressão aritmética (PA)",
+      "module": "Sequências",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            99,
+            102
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Progressão aritmética, termo geral e soma dos termos.",
+      "currentModel": {
+        "objective": "Comparar termos de uma progressão com diferença constante.",
+        "controls": [
+          {
+            "key": "first",
+            "label": "Primeiro termo"
+          },
+          {
+            "key": "r",
+            "label": "Razão"
+          },
+          {
+            "key": "n",
+            "label": "Índice n"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_48",
+      "title": "Progressão geométrica (PG)",
+      "module": "Sequências",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            103,
+            106
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Progressão geométrica, termo e somas finitas; razão unitária exige caso próprio.",
+      "currentModel": {
+        "objective": "Comparar termos com fator multiplicativo constante.",
+        "controls": [
+          {
+            "key": "first",
+            "label": "Primeiro termo"
+          },
+          {
+            "key": "q",
+            "label": "Razão q"
+          },
+          {
+            "key": "n",
+            "label": "Índice n"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_49",
+      "title": "Soma de PA e PG; PG infinita",
+      "module": "Sequências",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            102,
+            106
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Somas de PA e PG, finitas e limite da soma de PG convergente.",
+      "currentModel": {
+        "objective": "Comparar somas finitas de PA e PG e a convergência da PG infinita.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Primeiro termo"
+          },
+          {
+            "key": "r",
+            "label": "Razão r ou q"
+          },
+          {
+            "key": "n",
+            "label": "Número de termos"
+          },
+          {
+            "key": "type",
+            "label": "Sequência"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_50",
+      "title": "Arcos, radianos e ciclo trigonométrico",
+      "module": "Trigonometria",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            44,
+            45,
+            48
+          ],
+          "chapters": [
+            "Frente 1, capítulo 9: Trigonometria"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Radianos, ciclo trigonométrico, seno e cosseno como coordenadas.",
+      "currentModel": {
+        "objective": "Converter graus em radianos e acompanhar um ponto no ciclo.",
+        "controls": [
+          {
+            "key": "theta",
+            "label": "Ângulo orientado"
+          },
+          {
+            "key": "r",
+            "label": "Raio"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_51",
+      "title": "Seno, cosseno e tangente: funções e gráficos",
+      "module": "Trigonometria",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            48,
+            51,
+            52
+          ],
+          "chapters": [
+            "Frente 1, capítulo 9: Trigonometria"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Ciclo e razões sustentam os valores; não foi localizada exposição completa de gráficos com amplitude, frequência e fase.",
+      "currentModel": {
+        "objective": "Modificar amplitude, frequência e fase de funções trigonométricas.",
+        "controls": [
+          {
+            "key": "A",
+            "label": "Escala vertical A"
+          },
+          {
+            "key": "k",
+            "label": "Fator angular k"
+          },
+          {
+            "key": "phase",
+            "label": "Fase φ"
+          },
+          {
+            "key": "fn",
+            "label": "Função"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_52",
+      "title": "Relações fundamentais e transformações básicas",
+      "module": "Trigonometria",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            51,
+            54
+          ],
+          "chapters": [
+            "Frente 1, capítulo 9: Trigonometria"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Identidade fundamental e razões recíprocas com restrições de denominador.",
+      "currentModel": {
+        "objective": "Verificar identidades fundamentais e transformações de ângulos.",
+        "controls": [
+          {
+            "key": "theta",
+            "label": "Ângulo θ"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_53",
+      "title": "Lei dos senos e lei dos cossenos",
+      "module": "Trigonometria",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            314,
+            316
+          ],
+          "chapters": [
+            "Frente 3, capítulo 4: Teoremas dos senos e dos cossenos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Leis dos senos e dos cossenos em triângulos quaisquer.",
+      "currentModel": {
+        "objective": "Resolver um triângulo oblíquo pelas leis dos senos e cossenos.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Lado a"
+          },
+          {
+            "key": "b",
+            "label": "Lado b"
+          },
+          {
+            "key": "C",
+            "label": "Ângulo entre a e b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_54",
+      "title": "Matrizes e operações",
+      "module": "Matrizes, determinantes e sistemas",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            144,
+            150,
+            155
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Matrizes, dimensões, adição e multiplicação por produto linha-coluna.",
+      "currentModel": {
+        "objective": "Operar matrizes e observar que AB pode diferir de BA.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Entrada a"
+          },
+          {
+            "key": "b",
+            "label": "Entrada b"
+          },
+          {
+            "key": "op",
+            "label": "Operação"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_55",
+      "title": "Determinantes (Sarrus, Laplace)",
+      "module": "Matrizes, determinantes e sistemas",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            166,
+            169,
+            173,
+            178
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Determinantes, definição, Sarrus restrito a 3×3 e expansão por cofatores.",
+      "currentModel": {
+        "objective": "Comparar determinantes 2×2 e 3×3 por expansão.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Entrada a"
+          },
+          {
+            "key": "d",
+            "label": "Entrada d"
+          },
+          {
+            "key": "size",
+            "label": "Ordem"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_56",
+      "title": "Sistemas lineares: escalonamento e Cramer",
+      "module": "Matrizes, determinantes e sistemas",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            193,
+            197,
+            200
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Eliminação, Cramer quando determinante não nulo e verificação do sistema.",
+      "currentModel": {
+        "objective": "Comparar escalonamento e Cramer num sistema de solução única.",
+        "controls": [
+          {
+            "key": "s",
+            "label": "Termo s"
+          },
+          {
+            "key": "t",
+            "label": "Termo t"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_57",
+      "title": "Discussão de sistemas lineares",
+      "module": "Matrizes, determinantes e sistemas",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            195,
+            200
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Discussão por parâmetro e classificação SPD, SPI, SI; determinante zero sozinho não decide.",
+      "currentModel": {
+        "objective": "Alterar um sistema até obter solução única, infinitas ou nenhuma.",
+        "controls": [
+          {
+            "key": "k",
+            "label": "Parâmetro k"
+          },
+          {
+            "key": "b",
+            "label": "Termo independente b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_58",
+      "title": "Princípio fundamental da contagem",
+      "module": "Análise combinatória e probabilidade",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            19
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            168
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Pares ordenados e permutações na definição do determinante; não foi localizado capítulo geral de contagem.",
+      "currentModel": {
+        "objective": "Construir senhas por etapas e distinguir repetição permitida ou proibida.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Símbolos disponíveis"
+          },
+          {
+            "key": "k",
+            "label": "Posições"
+          },
+          {
+            "key": "repeat",
+            "label": "Repetição"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_59",
+      "title": "Permutações, arranjos e combinações",
+      "module": "Análise combinatória e probabilidade",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            106
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            168
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Fatorial e permutações de índices apoiam pré-requisitos; arranjos e combinações gerais não foram localizados.",
+      "currentModel": {
+        "objective": "Comparar seleções ordenadas e não ordenadas.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Objetos distintos n"
+          },
+          {
+            "key": "k",
+            "label": "Quantidade escolhida k"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_60",
+      "title": "Permutação com repetição",
+      "module": "Análise combinatória e probabilidade",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Permutações com repetições não foram localizadas como conteúdo didático nestes volumes.",
+      "currentModel": {
+        "objective": "Contar sequências com objetos indistinguíveis por tipo.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Quantidade de A"
+          },
+          {
+            "key": "b",
+            "label": "Quantidade de B"
+          },
+          {
+            "key": "c",
+            "label": "Quantidade de C"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_61",
+      "title": "Probabilidade: espaço amostral e eventos",
+      "module": "Análise combinatória e probabilidade",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Espaços amostrais e operações probabilísticas não foram localizados como capítulo.",
+      "currentModel": {
+        "objective": "Enumerar resultados de dois dados e construir um evento.",
+        "controls": [
+          {
+            "key": "s",
+            "label": "Faces de cada dado"
+          },
+          {
+            "key": "target",
+            "label": "Soma desejada"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_62",
+      "title": "Probabilidade condicional e eventos independentes",
+      "module": "Análise combinatória e probabilidade",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Probabilidade condicional, independência e Bayes não foram localizados como conteúdo sistemático.",
+      "currentModel": {
+        "objective": "Comparar retiradas com e sem reposição e probabilidade condicional.",
+        "controls": [
+          {
+            "key": "r",
+            "label": "Bolas vermelhas"
+          },
+          {
+            "key": "b",
+            "label": "Bolas azuis"
+          },
+          {
+            "key": "replace",
+            "label": "Procedimento"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_63",
+      "title": "Binômio de Newton",
+      "module": "Análise combinatória e probabilidade",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            150,
+            151
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Produtos notáveis, triângulo de Pascal e coeficientes de (a+b)^n são introduzidos; não foi localizado desenvolvimento sistemático do termo geral binomial.",
+      "currentModel": {
+        "objective": "Expandir um binômio e interpretar seus coeficientes.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Valor de a"
+          },
+          {
+            "key": "b",
+            "label": "Valor de b"
+          },
+          {
+            "key": "n",
+            "label": "Expoente inteiro n"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_64",
+      "title": "Áreas de figuras planas (revisão aprofundada)",
+      "module": "Geometria plana e espacial",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            234,
+            239,
+            242,
+            244,
+            246,
+            247,
+            250,
+            252,
+            254
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Áreas planas por decomposição, equivalência, seno, Heron e setor circular.",
+      "currentModel": {
+        "objective": "Comparar áreas por decomposição em triângulos e retângulos.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Base B; também diagonal D"
+          },
+          {
+            "key": "b",
+            "label": "Base b; também diagonal d"
+          },
+          {
+            "key": "h",
+            "label": "Altura de trapézio e triângulo"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_65",
+      "title": "Prismas e paralelepípedos",
+      "module": "Geometria plana e espacial",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Geometria espacial e área total/volume de prismas não foram localizados como capítulo.",
+      "currentModel": {
+        "objective": "Comparar volume, superfície e diagonal de um paralelepípedo.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Comprimento"
+          },
+          {
+            "key": "b",
+            "label": "Largura"
+          },
+          {
+            "key": "c",
+            "label": "Altura"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_66",
+      "title": "Pirâmides e troncos",
+      "module": "Geometria plana e espacial",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Pirâmides e troncos não foram localizados como capítulo de geometria espacial.",
+      "currentModel": {
+        "objective": "Cortar uma pirâmide e comparar seu volume ao do tronco.",
+        "controls": [
+          {
+            "key": "side",
+            "label": "Lado da base maior"
+          },
+          {
+            "key": "ratio",
+            "label": "Razão linear base menor/maior"
+          },
+          {
+            "key": "h",
+            "label": "Altura do sólido"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_67",
+      "title": "Cilindros e cones",
+      "module": "Geometria plana e espacial",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Cilindros e cones não foram localizados como capítulo; exemplos de outras seções não dão cobertura sistemática.",
+      "currentModel": {
+        "objective": "Comparar cilindro e cone com a mesma base e altura.",
+        "controls": [
+          {
+            "key": "r",
+            "label": "Raio"
+          },
+          {
+            "key": "h",
+            "label": "Altura"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_68",
+      "title": "Esfera e sólidos de revolução",
+      "module": "Geometria plana e espacial",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Área e volume de esfera não foram localizados como conteúdo sistemático.",
+      "currentModel": {
+        "objective": "Observar uma esfera como rotação e comparar seções circulares.",
+        "controls": [
+          {
+            "key": "R",
+            "label": "Raio da esfera"
+          },
+          {
+            "key": "fraction",
+            "label": "Posição z/R"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_69",
+      "title": "Poliedros e relação de Euler",
+      "module": "Geometria plana e espacial",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Poliedros e relação de Euler V−A+F não foram localizados; outras menções a Euler tratam de assuntos distintos.",
+      "currentModel": {
+        "objective": "Contar vértices, arestas e faces de prismas e pirâmides convexos.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Lados da base"
+          },
+          {
+            "key": "shape",
+            "label": "Sólido"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_70",
+      "title": "Inscrição e circunscrição de sólidos",
+      "module": "Geometria plana e espacial",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Sólidos inscritos e circunscritos não foram localizados como conteúdo sistemático.",
+      "currentModel": {
+        "objective": "Comparar esferas inscrita e circunscrita a um cubo.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Aresta do cubo"
+          },
+          {
+            "key": "mode",
+            "label": "Esfera"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_71",
+      "title": "Ponto: distância e ponto médio",
+      "module": "Geometria analítica",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            278,
+            280,
+            282
+          ],
+          "chapters": [
+            "Frente 3, capítulo 7: O plano cartesiano"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Coordenadas, ponto médio e distância entre pontos no plano.",
+      "currentModel": {
+        "objective": "Mover dois pontos e observar distância e ponto médio.",
+        "controls": [
+          {
+            "key": "x1",
+            "label": "x₁"
+          },
+          {
+            "key": "y1",
+            "label": "y₁"
+          },
+          {
+            "key": "x2",
+            "label": "x₂"
+          },
+          {
+            "key": "y2",
+            "label": "y₂"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_72",
+      "title": "Reta: equações e posições relativas",
+      "module": "Geometria analítica",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            296,
+            298,
+            301,
+            302
+          ],
+          "chapters": [
+            "Frente 3, capítulo 8: O estudo da reta"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Coeficiente angular, equações e posições relativas de retas.",
+      "currentModel": {
+        "objective": "Comparar duas retas por coeficientes e interseção.",
+        "controls": [
+          {
+            "key": "a1",
+            "label": "Inclinação a₁"
+          },
+          {
+            "key": "b1",
+            "label": "Intercepto b₁"
+          },
+          {
+            "key": "a2",
+            "label": "Inclinação a₂"
+          },
+          {
+            "key": "b2",
+            "label": "Intercepto b₂"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_73",
+      "title": "Distância ponto-reta; área de triângulo por coordenadas",
+      "module": "Geometria analítica",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            283,
+            307
+          ],
+          "chapters": [
+            "Frente 3, capítulo 7: O plano cartesiano",
+            "Frente 3, capítulo 8: O estudo da reta"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Área de triângulo por coordenadas e distância perpendicular entre ponto e reta.",
+      "currentModel": {
+        "objective": "Comparar distância perpendicular à reta e área por coordenadas.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "x do ponto P"
+          },
+          {
+            "key": "y",
+            "label": "y do ponto P"
+          },
+          {
+            "key": "c",
+            "label": "Intercepto c da reta"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_74",
+      "title": "Circunferência: equação e posições relativas",
+      "module": "Geometria analítica",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            324,
+            331
+          ],
+          "chapters": [
+            "Frente 3, capítulo 9: Equações da circunferência"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Equação, centro, raio e posições relativas de circunferências.",
+      "currentModel": {
+        "objective": "Alterar dois raios e a distância entre centros para classificar circunferências.",
+        "controls": [
+          {
+            "key": "r1",
+            "label": "Raio 1"
+          },
+          {
+            "key": "r2",
+            "label": "Raio 2"
+          },
+          {
+            "key": "d",
+            "label": "Distância entre centros"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_75",
+      "title": "Medidas de dispersão: variância e desvio padrão",
+      "module": "Estatística e matemática financeira",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            238
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Média quadrática é relacionada a variância e desvio padrão, mas a página não desenvolve cálculo de variância populacional/amostral.",
+      "currentModel": {
+        "objective": "Comparar variância populacional, amostral e desvio padrão.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Extremo a"
+          },
+          {
+            "key": "b",
+            "label": "Extremo b"
+          },
+          {
+            "key": "type",
+            "label": "Divisor"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_76",
+      "title": "Leitura crítica de gráficos e tabelas",
+      "module": "Estatística e matemática financeira",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            25
+          ],
+          "chapters": [
+            "Frente 1, capítulo 2: Relações e funções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Leitura gráfica é base; truncamento de eixo e análise crítica de gráficos estatísticos não foram localizados como seção.",
+      "currentModel": {
+        "objective": "Comparar a variação real de dados com a impressão de um eixo truncado.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Valor do grupo A"
+          },
+          {
+            "key": "b",
+            "label": "Valor do grupo B"
+          },
+          {
+            "key": "base",
+            "label": "Origem do eixo vertical"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_77",
+      "title": "Juros compostos",
+      "module": "Estatística e matemática financeira",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            190,
+            192
+          ],
+          "chapters": [
+            "Frente 2, capítulo 3: Razões e proporções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Juros compostos, fatores sucessivos e comparação de capitais.",
+      "currentModel": {
+        "objective": "Comparar juros compostos e simples no mesmo capital e prazo.",
+        "controls": [
+          {
+            "key": "C",
+            "label": "Capital"
+          },
+          {
+            "key": "i",
+            "label": "Taxa mensal"
+          },
+          {
+            "key": "n",
+            "label": "Prazo"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_78",
+      "title": "Descontos, parcelamentos e financiamentos",
+      "module": "Estatística e matemática financeira",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            189,
+            190,
+            192
+          ],
+          "chapters": [
+            "Frente 2, capítulo 3: Razões e proporções"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Juros e descontos por fatores; sistema de amortização Price e financiamento parcelado não foram localizados.",
+      "currentModel": {
+        "objective": "Comparar preço à vista e financiamento com prestações constantes.",
+        "controls": [
+          {
+            "key": "P",
+            "label": "Preço de tabela"
+          },
+          {
+            "key": "d",
+            "label": "Desconto à vista"
+          },
+          {
+            "key": "i",
+            "label": "Taxa mensal do financiamento"
+          },
+          {
+            "key": "n",
+            "label": "Número de prestações"
+          }
+        ],
+        "assumptions": "Modelo didático do sistema Price sem tarifas, tributos, entrada ou inadimplência; não representa proposta financeira.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_79",
+      "title": "Polinômios: operações e Briot-Ruffini",
+      "module": "Álgebra avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            153,
+            154
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Fatoração de polinômios como pré-requisito; algoritmo de Briot–Ruffini não foi localizado.",
+      "currentModel": {
+        "objective": "Executar divisão de um polinômio cúbico por x−r.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente a"
+          },
+          {
+            "key": "b",
+            "label": "Coeficiente b"
+          },
+          {
+            "key": "c",
+            "label": "Constante c"
+          },
+          {
+            "key": "r",
+            "label": "Raiz do divisor r"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_80",
+      "title": "Teorema do resto e raízes",
+      "module": "Álgebra avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Teoremas do resto e de D'Alembert não foram localizados em tratamento específico.",
+      "currentModel": {
+        "objective": "Verificar o teorema do resto e a condição para uma raiz.",
+        "controls": [
+          {
+            "key": "k",
+            "label": "Termo k"
+          },
+          {
+            "key": "r",
+            "label": "Valor r"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_81",
+      "title": "Equações polinomiais e relações de Girard",
+      "module": "Álgebra avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            157
+          ],
+          "chapters": [
+            "Frente 2, capítulo 2: Sentenças matemáticas e modelagens algébricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Relações de Girard para o segundo grau; generalização cúbica usada no modelo não foi localizada.",
+      "currentModel": {
+        "objective": "Construir um polinômio pelas raízes e verificar relações de Girard.",
+        "controls": [
+          {
+            "key": "r1",
+            "label": "Raiz 1"
+          },
+          {
+            "key": "r2",
+            "label": "Raiz 2"
+          },
+          {
+            "key": "r3",
+            "label": "Raiz 3"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_82",
+      "title": "Números complexos: forma algébrica",
+      "module": "Álgebra avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Não foi localizado capítulo de números complexos em forma algébrica; menções ao conjunto complexo são insuficientes.",
+      "currentModel": {
+        "objective": "Operar números complexos no plano e calcular módulo e conjugado.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Parte real de z"
+          },
+          {
+            "key": "b",
+            "label": "Parte imaginária de z"
+          },
+          {
+            "key": "c",
+            "label": "Parte real de w=c+i"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_83",
+      "title": "Números complexos: forma polar e De Moivre",
+      "module": "Álgebra avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Forma polar, argumentos e fórmulas de De Moivre não foram localizados.",
+      "currentModel": {
+        "objective": "Aplicar De Moivre para elevar um complexo a potência inteira.",
+        "controls": [
+          {
+            "key": "r",
+            "label": "Módulo r"
+          },
+          {
+            "key": "theta",
+            "label": "Argumento θ"
+          },
+          {
+            "key": "n",
+            "label": "Expoente inteiro"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_84",
+      "title": "Inequações produto e quociente",
+      "module": "Álgebra avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            70,
+            71
+          ],
+          "chapters": [
+            "Frente 1, capítulo 5: Função do 2º grau"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Quadro de sinais, inequações produto e quociente, exclusão dos zeros do denominador.",
+      "currentModel": {
+        "objective": "Montar o estudo de sinais de produto e quociente.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Raiz do numerador a"
+          },
+          {
+            "key": "b",
+            "label": "Raiz do segundo fator b"
+          },
+          {
+            "key": "x",
+            "label": "Valor a testar"
+          },
+          {
+            "key": "mode",
+            "label": "Expressão"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_85",
+      "title": "Equações e inequações modulares, exponenciais e logarítmicas",
+      "module": "Álgebra avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            86
+          ],
+          "chapters": [
+            "Frente 1, capítulo 6: Função exponencial"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            9,
+            34
+          ],
+          "chapters": [
+            "Frente 1, capítulo 7: Função logarítmica",
+            "Frente 1, capítulo 8: Função modular"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Inequações exponenciais, logarítmicas e modulares com domínio e monotonicidade.",
+      "currentModel": {
+        "objective": "Comparar soluções de inequações modulares, exponenciais e logarítmicas.",
+        "controls": [
+          {
+            "key": "k",
+            "label": "Limite positivo k"
+          },
+          {
+            "key": "x",
+            "label": "Valor x"
+          },
+          {
+            "key": "mode",
+            "label": "Família"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_86",
+      "title": "Fórmulas de adição, arco duplo e arco metade",
+      "module": "Trigonometria avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Fórmulas gerais de adição, arco duplo e arco metade não foram localizadas nas seções consultadas.",
+      "currentModel": {
+        "objective": "Comparar fórmulas de soma, arco duplo e arco metade.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Ângulo a"
+          },
+          {
+            "key": "b",
+            "label": "Ângulo b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_87",
+      "title": "Transformação em soma e produto",
+      "module": "Trigonometria avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Transformações trigonométricas de soma em produto não foram localizadas em tratamento específico.",
+      "currentModel": {
+        "objective": "Transformar soma de senos em produto e produto em soma.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Ângulo a"
+          },
+          {
+            "key": "b",
+            "label": "Ângulo b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_88",
+      "title": "Equações e inequações trigonométricas",
+      "module": "Trigonometria avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            50
+          ],
+          "chapters": [
+            "Frente 1, capítulo 9: Trigonometria"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Equações imediatas no ciclo e famílias periódicas; inequações trigonométricas gerais não foram localizadas.",
+      "currentModel": {
+        "objective": "Localizar as soluções de sen x=c em uma volta e testar sen x≥c.",
+        "controls": [
+          {
+            "key": "c",
+            "label": "Valor c"
+          },
+          {
+            "key": "x",
+            "label": "Ângulo a testar"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_89",
+      "title": "Funções trigonométricas inversas",
+      "module": "Trigonometria avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Funções trigonométricas inversas não foram localizadas como conteúdo sistemático; ocorrência em exercício não cobre ramos principais.",
+      "currentModel": {
+        "objective": "Distinguir uma função trigonométrica inversa de sua recíproca.",
+        "controls": [
+          {
+            "key": "u",
+            "label": "Argumento u"
+          },
+          {
+            "key": "theta",
+            "label": "Ângulo θ"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_90",
+      "title": "Aplicações em triângulos e geometria",
+      "module": "Trigonometria avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            220,
+            222,
+            314,
+            316
+          ],
+          "chapters": [
+            "Frente 3, capítulo 1: Ferramentas básicas de Geometria",
+            "Frente 3, capítulo 4: Teoremas dos senos e dos cossenos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Alturas por razões trigonométricas e triangulação por leis dos senos/cossenos.",
+      "currentModel": {
+        "objective": "Estimar a altura de um objeto por triangulação com ângulo de elevação.",
+        "controls": [
+          {
+            "key": "d",
+            "label": "Distância horizontal"
+          },
+          {
+            "key": "theta",
+            "label": "Elevação"
+          },
+          {
+            "key": "eye",
+            "label": "Altura dos olhos"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_91",
+      "title": "Cônicas: elipse",
+      "module": "Geometria analítica avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Elipse, focos e excentricidade não foram localizados como capítulo de cônicas.",
+      "currentModel": {
+        "objective": "Mover um ponto na elipse e verificar a soma das distâncias aos focos.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Semieixo menor b"
+          },
+          {
+            "key": "extra",
+            "label": "Diferença a−b"
+          },
+          {
+            "key": "theta",
+            "label": "Parâmetro do ponto"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_92",
+      "title": "Cônicas: hipérbole",
+      "module": "Geometria analítica avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            75
+          ],
+          "chapters": [
+            "Frente 2, capítulo 4: Análise de grandezas proporcionais"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Gráfico da proporcionalidade inversa como pré-requisito; hipérbole como lugar geométrico focal não foi localizada.",
+      "currentModel": {
+        "objective": "Acompanhar um ponto na hipérbole e verificar a diferença de distâncias.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Semieixo a"
+          },
+          {
+            "key": "b",
+            "label": "Parâmetro b"
+          },
+          {
+            "key": "t",
+            "label": "Parâmetro do ponto"
+          },
+          {
+            "key": "side",
+            "label": "Ramo"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_93",
+      "title": "Cônicas: parábola",
+      "module": "Geometria analítica avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            66,
+            67
+          ],
+          "chapters": [
+            "Frente 1, capítulo 5: Função do 2º grau"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Parábola como gráfico quadrático; definição foco-diretriz e parâmetro focal não foram localizados.",
+      "currentModel": {
+        "objective": "Mover o foco de uma parábola e comparar distâncias à diretriz.",
+        "controls": [
+          {
+            "key": "p",
+            "label": "Parâmetro p"
+          },
+          {
+            "key": "x",
+            "label": "Abscissa do ponto"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_94",
+      "title": "Lugares geométricos",
+      "module": "Geometria analítica avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            244
+          ],
+          "chapters": [
+            "Frente 3, capítulo 2: Princípios de Geometria Plana"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            283,
+            324
+          ],
+          "chapters": [
+            "Frente 3, capítulo 7: O plano cartesiano",
+            "Frente 3, capítulo 9: Equações da circunferência"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Mediatriz e circunferência como conjuntos de pontos equidistantes, dentro do recorte do modelo.",
+      "currentModel": {
+        "objective": "Investigar mediatriz, circunferência e equidistância a dois pontos.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Meia distância AB"
+          },
+          {
+            "key": "x",
+            "label": "Abscissa do ponto P"
+          },
+          {
+            "key": "y",
+            "label": "Ordenada do ponto P"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_95",
+      "title": "Translação e rotação de eixos",
+      "module": "Geometria analítica avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            245,
+            246
+          ],
+          "chapters": [
+            "Frente 3, capítulo 2: Princípios de Geometria Plana"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            279
+          ],
+          "chapters": [
+            "Frente 3, capítulo 7: O plano cartesiano"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Translação, rotação e reflexão de figuras; transformação geral de coordenadas por rotação dos eixos não foi localizada.",
+      "currentModel": {
+        "objective": "Transformar coordenadas ao transladar e girar os eixos.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Coordenada x do ponto"
+          },
+          {
+            "key": "y",
+            "label": "Coordenada y do ponto"
+          },
+          {
+            "key": "h",
+            "label": "Translação horizontal da origem"
+          },
+          {
+            "key": "theta",
+            "label": "Rotação dos eixos"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_96",
+      "title": "Permutação circular e combinação completa",
+      "module": "Combinatória e probabilidade avançadas",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Permutação circular e combinação completa não foram localizadas.",
+      "currentModel": {
+        "objective": "Comparar permutações em círculo e combinações com repetição.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Pessoas ou categorias n"
+          },
+          {
+            "key": "k",
+            "label": "Objetos indistinguíveis k"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_97",
+      "title": "Princípio da inclusão-exclusão",
+      "module": "Combinatória e probabilidade avançadas",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            6,
+            7
+          ],
+          "chapters": [
+            "Frente 1, capítulo 1: Teoria elementar dos conjuntos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Inclusão e exclusão para dois e três conjuntos com sobreposições.",
+      "currentModel": {
+        "objective": "Contar uma união evitando duplicar a interseção.",
+        "controls": [
+          {
+            "key": "onlyA",
+            "label": "Somente A"
+          },
+          {
+            "key": "both",
+            "label": "A e B"
+          },
+          {
+            "key": "onlyB",
+            "label": "Somente B"
+          },
+          {
+            "key": "neither",
+            "label": "Fora de A e B"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_98",
+      "title": "Probabilidade com distribuição binomial",
+      "module": "Combinatória e probabilidade avançadas",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Distribuição binomial de probabilidade não foi localizada.",
+      "currentModel": {
+        "objective": "Observar a distribuição do número de sucessos em ensaios de Bernoulli.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Ensaios independentes"
+          },
+          {
+            "key": "p",
+            "label": "Probabilidade por ensaio"
+          },
+          {
+            "key": "k",
+            "label": "Sucessos desejados"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_99",
+      "title": "Probabilidade geométrica",
+      "module": "Combinatória e probabilidade avançadas",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            252,
+            254
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Áreas de regiões fornecem pré-requisito; modelo uniforme e probabilidade geométrica não foram localizados como conteúdo específico.",
+      "currentModel": {
+        "objective": "Calcular probabilidade como razão de áreas num alvo uniforme.",
+        "controls": [
+          {
+            "key": "R",
+            "label": "Raio do alvo"
+          },
+          {
+            "key": "fraction",
+            "label": "Fração do raio central r₀/R"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_100",
+      "title": "Divisibilidade, algoritmo de Euclides e MDC",
+      "module": "Teoria dos números",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            101,
+            110,
+            124
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Divisão euclidiana e MDC por fatoração; procedimento iterativo do algoritmo de Euclides não foi verificado nos trechos consultados.",
+      "currentModel": {
+        "objective": "Executar o algoritmo de Euclides passo a passo.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Inteiro a"
+          },
+          {
+            "key": "b",
+            "label": "Inteiro b"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_101",
+      "title": "Congruências e aritmética modular",
+      "module": "Teoria dos números",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            111
+          ],
+          "chapters": [
+            "Frente 2, capítulo 1: Conjuntos numéricos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Classes de restos aparecem como ideais e laterais; aritmética modular operacional não foi localizada como seção específica.",
+      "currentModel": {
+        "objective": "Operar resíduos e comparar congruências.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Inteiro a"
+          },
+          {
+            "key": "b",
+            "label": "Inteiro b"
+          },
+          {
+            "key": "m",
+            "label": "Módulo m"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_102",
+      "title": "Equações diofantinas",
+      "module": "Teoria dos números",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Equações diofantinas lineares e soluções inteiras parametrizadas não foram localizadas.",
+      "currentModel": {
+        "objective": "Decidir se uma equação diofantina linear possui soluções inteiras.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Coeficiente a"
+          },
+          {
+            "key": "b",
+            "label": "Coeficiente b"
+          },
+          {
+            "key": "c",
+            "label": "Termo c"
+          },
+          {
+            "key": "t",
+            "label": "Parâmetro inteiro t"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_103",
+      "title": "Teorema de Fermat e função de Euler",
+      "module": "Teoria dos números",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Pequeno teorema de Fermat e teorema de Euler da aritmética não foram localizados.",
+      "currentModel": {
+        "objective": "Calcular a função de Euler e testar seu teorema modular.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Base inteira a"
+          },
+          {
+            "key": "m",
+            "label": "Módulo m"
+          }
+        ],
+        "assumptions": "Testes finitos ilustram os teoremas, mas não constituem demonstração geral; módulo inteiro m≥2.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_104",
+      "title": "Princípio da casa dos pombos",
+      "module": "Teoria dos números",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Princípio das gavetas não foi localizado.",
+      "currentModel": {
+        "objective": "Distribuir objetos em caixas e medir a ocupação mínima garantida.",
+        "controls": [
+          {
+            "key": "N",
+            "label": "Objetos"
+          },
+          {
+            "key": "k",
+            "label": "Caixas"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_105",
+      "title": "Indução matemática",
+      "module": "Álgebra de competição",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            99
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Regularidade indutiva é mencionada na PA; demonstração por indução matemática com base e passo formal não foi localizada.",
+      "currentModel": {
+        "objective": "Examinar caso base e passo indutivo em uma soma.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Índice n"
+          },
+          {
+            "key": "proof",
+            "label": "Etapa da demonstração"
+          }
+        ],
+        "assumptions": "O painel combina exemplos finitos com a descrição explícita do passo indutivo algébrico.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_106",
+      "title": "Desigualdades: médias (AM-GM) e Cauchy-Schwarz",
+      "module": "Álgebra de competição",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            238,
+            240
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Médias e prova AM–GM para dois positivos estão presentes; Cauchy–Schwarz não foi localizado. O teorema de Cauchy em p.181 é sobre cofatores, outro resultado.",
+      "currentModel": {
+        "objective": "Comparar médias e testar Cauchy–Schwarz em vetores de duas componentes.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "a positivo"
+          },
+          {
+            "key": "b",
+            "label": "b positivo"
+          },
+          {
+            "key": "c",
+            "label": "Componente c"
+          },
+          {
+            "key": "d",
+            "label": "Componente d"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_107",
+      "title": "Equações funcionais",
+      "module": "Álgebra de competição",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            134
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            40
+          ],
+          "chapters": [
+            "Frente 1, capítulo 3: Função do 1º grau"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Linearidade e combinações dão pré-requisitos; equações funcionais e hipóteses de regularidade não foram localizadas como capítulo.",
+      "currentModel": {
+        "objective": "Testar candidatos à equação funcional aditiva.",
+        "controls": [
+          {
+            "key": "k",
+            "label": "Coeficiente k"
+          },
+          {
+            "key": "x",
+            "label": "Entrada x"
+          },
+          {
+            "key": "y",
+            "label": "Entrada y"
+          },
+          {
+            "key": "candidate",
+            "label": "Candidato"
+          }
+        ],
+        "assumptions": "Amostras finitas não provam uma equação funcional. A classificação linear requer regularidade adicional, como continuidade.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_108",
+      "title": "Recorrências lineares",
+      "module": "Álgebra de competição",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            98,
+            110
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Sequências por recorrência e sequência de Fibonacci; o modelo fica no caso de ordem dois.",
+      "currentModel": {
+        "objective": "Gerar uma recorrência de segunda ordem e variar suas condições iniciais.",
+        "controls": [
+          {
+            "key": "A",
+            "label": "Termo u₀"
+          },
+          {
+            "key": "B",
+            "label": "Termo u₁"
+          },
+          {
+            "key": "n",
+            "label": "Índice n"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_109",
+      "title": "Somatórios e produtórios; séries telescópicas",
+      "module": "Álgebra de competição",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            106,
+            109,
+            110
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Somas/produtos de PG e sequência aritmético-geométrica; telescopagem racional do modelo não foi localizada como seção.",
+      "currentModel": {
+        "objective": "Observar cancelamentos em uma soma e um produto telescópicos.",
+        "controls": [
+          {
+            "key": "n",
+            "label": "Número de termos"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_110",
+      "title": "Polinômios: raízes racionais e complexas, interpolação",
+      "module": "Álgebra de competição",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Teoremas de raízes racionais/complexas e interpolação de polinômios não foram localizados.",
+      "currentModel": {
+        "objective": "Construir um polinômio com raízes racionais e complexas e interpolar três pontos.",
+        "controls": [
+          {
+            "key": "r",
+            "label": "Raiz racional r"
+          },
+          {
+            "key": "b",
+            "label": "Módulo imaginário b"
+          },
+          {
+            "key": "y0",
+            "label": "Ordenada central de Q"
+          },
+          {
+            "key": "yp",
+            "label": "Ordenada direita de Q"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_111",
+      "title": "Potência de ponto e eixo radical",
+      "module": "Geometria avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            288,
+            289
+          ],
+          "chapters": [
+            "Frente 3, capítulo 3: Teoria das proporções geométricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        },
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            331
+          ],
+          "chapters": [
+            "Frente 3, capítulo 9: Equações da circunferência"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Potência de ponto e eixo radical. O primeiro volume usa produto de comprimentos não orientados e módulo; o modelo usa potência assinada d²−r². Explicitar a convenção.",
+      "currentModel": {
+        "objective": "Comparar potências em duas circunferências e localizar o eixo radical.",
+        "controls": [
+          {
+            "key": "r1",
+            "label": "Raio 1"
+          },
+          {
+            "key": "r2",
+            "label": "Raio 2"
+          },
+          {
+            "key": "d",
+            "label": "Distância dos centros"
+          },
+          {
+            "key": "x",
+            "label": "Abscissa do ponto P=(x,1)"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_112",
+      "title": "Teoremas de Ceva, Menelau e Stewart",
+      "module": "Geometria avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            319,
+            320
+          ],
+          "chapters": [
+            "Frente 3, capítulo 4: Teoremas dos senos e dos cossenos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Ceva e Menelaus estão presentes; Stewart não foi localizado. Menelaus do livro usa comprimentos positivos e produto1; segmentos orientados podem dar −1.",
+      "currentModel": {
+        "objective": "Comparar condições de Ceva e Menelau e calcular uma ceviana por Stewart.",
+        "controls": [
+          {
+            "key": "u",
+            "label": "Primeira razão dirigida"
+          },
+          {
+            "key": "v",
+            "label": "Segunda razão dirigida"
+          },
+          {
+            "key": "fraction",
+            "label": "Fração BD/BC"
+          }
+        ],
+        "assumptions": "Três aplicações relacionadas, mas distintas: razões dirigidas cíclicas para Ceva/Menelau e ceviana interna de triângulo isósceles para Stewart.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_113",
+      "title": "Pontos notáveis do triângulo e circunferências associadas",
+      "module": "Geometria avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            331,
+            332,
+            334,
+            335
+          ],
+          "chapters": [
+            "Frente 3, capítulo 5: Centros de triângulos e polígonos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Baricentro, incentro, circuncentro e ortocentro e construções associadas.",
+      "currentModel": {
+        "objective": "Mover um vértice e localizar centros notáveis do triângulo.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Abscissa de C"
+          },
+          {
+            "key": "h",
+            "label": "Altura de C"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_114",
+      "title": "Quadriláteros inscritíveis e circunscritíveis",
+      "module": "Geometria avançada",
+      "coverage": "Direta",
+      "sources": [
+        {
+          "bookId": "M1",
+          "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            340,
+            342
+          ],
+          "chapters": [
+            "Frente 3, capítulo 5: Centros de triângulos e polígonos"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Quadriláteros cíclicos e tangenciais, ângulos e condição necessária de Pitot.",
+      "currentModel": {
+        "objective": "Explorar ângulos de quadriláteros cíclicos e a condição de Pitot.",
+        "controls": [
+          {
+            "key": "A",
+            "label": "Ângulo A de quadrilátero cíclico"
+          },
+          {
+            "key": "a",
+            "label": "Lado a de candidato tangencial"
+          },
+          {
+            "key": "c",
+            "label": "Lado c de candidato tangencial"
+          },
+          {
+            "key": "b",
+            "label": "Lado b de candidato tangencial"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_115",
+      "title": "Princípio de Cavalieri e seções de sólidos",
+      "module": "Geometria avançada",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            236
+          ],
+          "chapters": [
+            "Frente 3, capítulo 6: Área de figuras planas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Cavalieri é desenvolvido para áreas planas, não como demonstração de volumes; a extensão tridimensional do modelo é conteúdo autoral adicional.",
+      "currentModel": {
+        "objective": "Comparar seções horizontais de prismas reto e oblíquo.",
+        "controls": [
+          {
+            "key": "b",
+            "label": "Lado da base quadrada"
+          },
+          {
+            "key": "h",
+            "label": "Altura vertical"
+          },
+          {
+            "key": "shift",
+            "label": "Deslocamento horizontal no topo"
+          },
+          {
+            "key": "fraction",
+            "label": "Nível z/h"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_116",
+      "title": "Geometria analítica no espaço: retas, planos e distâncias",
+      "module": "Geometria avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Geometria analítica espacial com planos, distâncias e produto escalar tridimensional não foi localizada como capítulo; breve menção a vetores não basta.",
+      "currentModel": {
+        "objective": "Medir distância de um ponto a um plano e a uma reta no espaço.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Coordenada x"
+          },
+          {
+            "key": "y",
+            "label": "Coordenada y"
+          },
+          {
+            "key": "z",
+            "label": "Coordenada z"
+          },
+          {
+            "key": "d",
+            "label": "Termo d do plano"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_117",
+      "title": "Quádricas e transformações geométricas",
+      "module": "Geometria avançada",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Quádricas não foram localizadas.",
+      "currentModel": {
+        "objective": "Investigar seções de um elipsoide e o efeito de escalas lineares.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Semieixo a"
+          },
+          {
+            "key": "b",
+            "label": "Semieixo b"
+          },
+          {
+            "key": "c",
+            "label": "Semieixo c"
+          },
+          {
+            "key": "fraction",
+            "label": "Altura relativa z/c"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_118",
+      "title": "Matrizes inversas, posto e discussão avançada de sistemas",
+      "module": "Álgebra linear e cálculo introdutório",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            160,
+            193,
+            195,
+            200
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Matriz inversa, eliminação e classificação dos sistemas; posto não foi localizado como conceito desenvolvido.",
+      "currentModel": {
+        "objective": "Relacionar matriz inversa, posto e consistência de um sistema.",
+        "controls": [
+          {
+            "key": "k",
+            "label": "Parâmetro k"
+          },
+          {
+            "key": "b1",
+            "label": "Primeiro termo independente"
+          },
+          {
+            "key": "b2",
+            "label": "Segundo termo independente"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_119",
+      "title": "Autovalores e determinantes de ordem superior (noções)",
+      "module": "Álgebra linear e cálculo introdutório",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            169,
+            178,
+            181
+          ],
+          "chapters": [
+            "Frente 2, capítulo 6: Introdução à Álgebra Linear"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Determinantes de ordem superior e cofatores; autovalores não foram localizados.",
+      "currentModel": {
+        "objective": "Explorar autovalores de uma matriz triangular e seu determinante.",
+        "controls": [
+          {
+            "key": "a",
+            "label": "Diagonal a"
+          },
+          {
+            "key": "b",
+            "label": "Diagonal b"
+          },
+          {
+            "key": "c",
+            "label": "Diagonal c"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_120",
+      "title": "Limites e continuidade (noções)",
+      "module": "Álgebra linear e cálculo introdutório",
+      "coverage": "Parcial",
+      "sources": [
+        {
+          "bookId": "M2",
+          "title": "Apostila de Matemática 2 — Pré-Vestibular POLIEDRO MED 2025",
+          "pdfPages": [
+            106
+          ],
+          "chapters": [
+            "Frente 2, capítulo 5: Sequências numéricas"
+          ],
+          "reading": "trechos dirigidos; páginas físicas do PDF"
+        }
+      ],
+      "supportAndLimits": "Limite de somas geométricas convergentes oferece primeira aproximação; limites de funções e continuidade não foram localizados como capítulo.",
+      "currentModel": {
+        "objective": "Aproximar um ponto pelos dois lados e testar continuidade.",
+        "controls": [
+          {
+            "key": "digits",
+            "label": "Precisão h=10^−n"
+          },
+          {
+            "key": "k",
+            "label": "Valor atribuído f(1)"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    },
+    {
+      "topicId": "t_121",
+      "title": "Derivadas e integrais (noções, opcional)",
+      "module": "Álgebra linear e cálculo introdutório",
+      "coverage": "Base existente",
+      "sources": [],
+      "supportAndLimits": "Derivadas e integrais não foram localizadas como conteúdo desenvolvido. Menção histórica de Cavalieri a cálculo integral não é cobertura de cálculo.",
+      "currentModel": {
+        "objective": "Comparar derivada como inclinação e integral como área acumulada.",
+        "controls": [
+          {
+            "key": "x",
+            "label": "Ponto da tangente"
+          },
+          {
+            "key": "h",
+            "label": "Passo positivo da secante"
+          },
+          {
+            "key": "b",
+            "label": "Limite superior da integral"
+          },
+          {
+            "key": "n",
+            "label": "Retângulos à direita"
+          }
+        ],
+        "assumptions": "Valores controlados para investigação didática. As aproximações decimais da tela não substituem cálculos exatos nem demonstrações.",
+        "enhanced": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "status": "passed",
+  "topics": 43,
+  "preservedLegacyStems": true,
+  "preservedLegacyAnswerIndices": true,
+  "answersReviewed": 43,
+  "numericChecks": 15,
+  "answerErrorsFound": [],
+  "scopeClarifications": [
+    {
+      "topicId": "t_232",
+      "note": "Fórmula CₙH₂ₙ explicitamente limitada a hidrocarboneto acíclico com uma única dupla e sem outras insaturações."
+    },
+    {
+      "topicId": "t_249",
+      "note": "Efeito do íon comum tratado sem complexação relevante; Kps não muda à mesma temperatura."
+    },
+    {
+      "topicId": "t_250",
+      "note": "pH maior que 7 contextualizado às condições usuais a 25 °C; ponto neutro geral pKw/2."
+    },
+    {
+      "topicId": "t_255",
+      "note": "Inversão geométrica SN2 distinguida de uma troca automática dos descritores R/S."
+    },
+    {
+      "topicId": "t_256",
+      "note": "Contagem 4n condicionada ao recorte cíclico, plano e continuamente conjugado."
+    }
+  ],
+  "checks": [
+    {
+      "topicId": "t_217",
+      "legacyStem": "Na reação Zn + Cu²⁺ → Zn²⁺ + Cu, quem perde elétrons?",
+      "answerIndex": 0,
+      "answerText": "Zn",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 2,
+        "expected": 2,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_218",
+      "legacyStem": "Um mol de moléculas de água contém quantos mols de átomos?",
+      "answerIndex": 2,
+      "answerText": "3",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 3,
+        "expected": 3,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_219",
+      "legacyStem": "Um reagente tem pureza de 50%. Como usar a massa comercial na estequiometria?",
+      "answerIndex": 0,
+      "answerText": "Usar metade como massa efetiva do reagente, se a impureza for inerte.",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 0.5,
+        "expected": 0.5,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_220",
+      "legacyStem": "Mantendo n e T constantes, o que ocorre com p se V dobra?",
+      "answerIndex": 1,
+      "answerText": "Cai à metade.",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 0.5,
+        "expected": 0.5,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_221",
+      "legacyStem": "Na diluição sem perda de soluto, qual grandeza permanece constante?",
+      "answerIndex": 2,
+      "answerText": "A quantidade de soluto.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_222",
+      "legacyStem": "Na mesma molalidade ideal, qual produz maior abaixamento do congelamento?",
+      "answerIndex": 0,
+      "answerText": "CaCl₂ completamente dissociado.",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 3,
+        "expected": 3,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_223",
+      "legacyStem": "25 mL de HCl 0,1 M são titulados com NaOH 0,2 M. Qual volume de equivalência?",
+      "answerIndex": 1,
+      "answerText": "12,5 mL",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 12.500000000000002,
+        "expected": 12.5,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_224",
+      "legacyStem": "Ao inverter uma equação termoquímica, como muda ΔH?",
+      "answerIndex": 2,
+      "answerText": "Troca o sinal, mantendo a magnitude.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_225",
+      "legacyStem": "Em v=k[A], dobrar [A] mantendo T constante faz a velocidade inicial…",
+      "answerIndex": 0,
+      "answerText": "Dobrar.",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 2,
+        "expected": 2,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_226",
+      "legacyStem": "Se Q<K para A⇌B, qual evolução líquida é esperada?",
+      "answerIndex": 1,
+      "answerText": "A para B.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_227",
+      "legacyStem": "A concentração aproximada de H⁺ muda como de pH 3 para pH 5?",
+      "answerIndex": 2,
+      "answerText": "Diminui 100 vezes.",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 0.01,
+        "expected": 0.01,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_228",
+      "legacyStem": "Por que um tampão não resiste a qualquer quantidade de ácido adicionada?",
+      "answerIndex": 0,
+      "answerText": "Porque as espécies que neutralizam o ácido podem ser esgotadas.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_229",
+      "legacyStem": "Na pilha Zn/Cu padrão, os elétrons fluem externamente…",
+      "answerIndex": 1,
+      "answerText": "Do Zn para Cu.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_230",
+      "legacyStem": "Para depositar 1 mol de Cu a partir de Cu²⁺, quantos mols de elétrons são necessários?",
+      "answerIndex": 2,
+      "answerText": "2",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 2,
+        "expected": 2,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_231",
+      "legacyStem": "Após três meias-vidas, qual fração esperada permanece?",
+      "answerIndex": 0,
+      "answerText": "1/8",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 0.125,
+        "expected": 0.125,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_232",
+      "legacyStem": "Um hidrocarboneto acíclico com uma dupla tem fórmula geral…",
+      "answerIndex": 1,
+      "answerText": "CₙH₂ₙ",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_233",
+      "legacyStem": "Qual grupo define uma cetona?",
+      "answerIndex": 2,
+      "answerText": "C=O ligado a dois carbonos",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_234",
+      "legacyStem": "O que distingue amida de amina?",
+      "answerIndex": 0,
+      "answerText": "N da amida está ligado a um carbono carbonílico.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_235",
+      "legacyStem": "Como numerar uma cadeia simples de alceno no recorte usado?",
+      "answerIndex": 1,
+      "answerText": "Pelo extremo que dá menor locante à dupla.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_236",
+      "legacyStem": "Qual condição é necessária para isomeria constitucional?",
+      "answerIndex": 2,
+      "answerText": "Mesma fórmula molecular e conectividade diferente.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_237",
+      "legacyStem": "Uma dupla C=C garante isomeria E/Z?",
+      "answerIndex": 0,
+      "answerText": "Não; cada carbono da dupla deve ter dois substituintes distintos.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_238",
+      "legacyStem": "Por que hexan-1-ol é menos miscível com água que etanol?",
+      "answerIndex": 1,
+      "answerText": "Sua porção apolar é maior.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_239",
+      "legacyStem": "Na hidrogenação do eteno a etano, o que ocorre?",
+      "answerIndex": 2,
+      "answerText": "Consome uma ligação π por adição de H₂.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_240",
+      "legacyStem": "Na esterificação reversível, remover água tende a…",
+      "answerIndex": 0,
+      "answerText": "Favorecer a formação de éster.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_241",
+      "legacyStem": "Dobrar n mantendo a unidade repetitiva faz a massa molar aproximada da cadeia…",
+      "answerIndex": 1,
+      "answerText": "Dobrar.",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 2.0,
+        "expected": 2,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_242",
+      "legacyStem": "Amido e celulose podem diferir funcionalmente porque…",
+      "answerIndex": 2,
+      "answerText": "O tipo de ligação entre glicoses e a organização diferem.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_243",
+      "legacyStem": "Diluir um poluente conservativo em maior volume de água significa necessariamente…",
+      "answerIndex": 0,
+      "answerText": "Concentração menor, sem destruição da massa.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_244",
+      "legacyStem": "Quantas ligações π há numa ligação tripla C≡C?",
+      "answerIndex": 1,
+      "answerText": "Duas",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 2,
+        "expected": 2,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_245",
+      "legacyStem": "Por que O₂ é paramagnético no modelo de orbitais moleculares?",
+      "answerIndex": 2,
+      "answerText": "Possui elétrons desemparelhados em orbitais π*.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_246",
+      "legacyStem": "Uma reação tem ΔG<0. Isso garante que seja rápida?",
+      "answerIndex": 0,
+      "answerText": "Não; a barreira de ativação pode ser alta.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_247",
+      "legacyStem": "NaCl e CsCl têm fórmula 1:1. Isso exige coordenação igual?",
+      "answerIndex": 1,
+      "answerText": "Não; estequiometria e coordenação são conceitos diferentes.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_248",
+      "legacyStem": "Três ligantes bidentados ligados ao metal dão qual coordenação?",
+      "answerIndex": 2,
+      "answerText": "6",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 6,
+        "expected": 6,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_249",
+      "legacyStem": "Adicionar íon cloreto a uma solução em equilíbrio com AgCl sólido tende a…",
+      "answerIndex": 0,
+      "answerText": "Diminuir a solubilidade do AgCl.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_250",
+      "legacyStem": "Na equivalência de ácido fraco com NaOH, o pH costuma ser…",
+      "answerIndex": 1,
+      "answerText": "Maior que 7, pela hidrólise da base conjugada.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_251",
+      "legacyStem": "Se dobrar [A] quadruplica v com T fixa, a ordem em A é…",
+      "answerIndex": 2,
+      "answerText": "2",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 2.0,
+        "expected": 2,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_252",
+      "legacyStem": "Qual grandeza não muda por adicionar catalisador à mesma reação e temperatura?",
+      "answerIndex": 0,
+      "answerText": "A constante de equilíbrio.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_253",
+      "legacyStem": "Na pilha de Daniell, aumentar Q mantendo T fixa faz E…",
+      "answerIndex": 1,
+      "answerText": "Diminuir.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_254",
+      "legacyStem": "Dois eletrodos de cobre com concentrações de Cu²⁺ iguais geram qual tensão ideal entre si?",
+      "answerIndex": 2,
+      "answerText": "Zero",
+      "answerReviewed": true,
+      "numericCheck": {
+        "computed": 0.0,
+        "expected": 0,
+        "passed": true
+      }
+    },
+    {
+      "topicId": "t_255",
+      "legacyStem": "Qual mecanismo tipicamente produz inversão por ataque posterior em uma etapa?",
+      "answerIndex": 0,
+      "answerText": "SN2",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_256",
+      "legacyStem": "Oito elétrons π bastam para chamar todo anel de antiaromático?",
+      "answerIndex": 1,
+      "answerText": "Não; planaridade e conjugação contínua também importam.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_257",
+      "legacyStem": "A rotação em uma ligação simples do butano gera…",
+      "answerIndex": 2,
+      "answerText": "Outra conformação com a mesma conectividade.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_258",
+      "legacyStem": "A redução da propanona produz tipicamente…",
+      "answerIndex": 0,
+      "answerText": "Propan-2-ol.",
+      "answerReviewed": true,
+      "numericCheck": null
+    },
+    {
+      "topicId": "t_259",
+      "legacyStem": "Uma banda C=O isolada identifica de forma única uma molécula orgânica?",
+      "answerIndex": 1,
+      "answerText": "Não; é necessário combinar outras evidências.",
+      "answerReviewed": true,
+      "numericCheck": null
+    }
+  ]
+}

@@ -1,0 +1,922 @@
+[
+  {
+    "topicId": "t_207",
+    "key": "aplicacao",
+    "calculation": "Q=mq",
+    "actual": 75.2,
+    "expected": 75.2,
+    "tolerance": 1e-09,
+    "correctOption": "75,2 kJ; água líquida a 0 °C.",
+    "passed": true
+  },
+  {
+    "topicId": "t_209",
+    "key": "aplicacao",
+    "calculation": "energia de emissão 2→1",
+    "actual": 10.2,
+    "expected": 10.2,
+    "tolerance": 1e-09,
+    "correctOption": "10,2 eV.",
+    "passed": true
+  },
+  {
+    "topicId": "t_210",
+    "key": "aplicacao",
+    "calculation": "elétrons do Mg2+",
+    "actual": 10,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "Ambos têm 10 elétrons, mas números de prótons diferentes.",
+    "passed": true
+  },
+  {
+    "topicId": "t_211",
+    "key": "aplicacao",
+    "calculation": "diferença H–F",
+    "actual": 1.7799999999999998,
+    "expected": 1.78,
+    "tolerance": 1e-09,
+    "correctOption": "H e F: 1,78.",
+    "passed": true
+  },
+  {
+    "topicId": "t_212",
+    "key": "aplicacao",
+    "calculation": "saldo de carga MgO",
+    "actual": 0,
+    "expected": 0,
+    "tolerance": 1e-09,
+    "correctOption": "Mg²⁺ e O²⁻, na proporção 1:1.",
+    "passed": true
+  },
+  {
+    "topicId": "t_213",
+    "key": "aplicacao",
+    "calculation": "resultante AB2 120 graus",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "1 unidade relativa.",
+    "passed": true
+  },
+  {
+    "topicId": "t_215",
+    "key": "aplicacao",
+    "calculation": "mols OH− da fração dissolvida",
+    "actual": 0.04,
+    "expected": 0.04,
+    "tolerance": 1e-09,
+    "correctOption": "0,040 mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_216",
+    "key": "conceito",
+    "calculation": "oxigênios nos produtos",
+    "actual": 10,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "Oxigênio: 8 átomos à esquerda e 10 à direita.",
+    "passed": true
+  },
+  {
+    "topicId": "t_216",
+    "key": "aplicacao",
+    "calculation": "Fe para Fe2O3",
+    "actual": 3.0,
+    "expected": 3,
+    "tolerance": 1e-09,
+    "correctOption": "3 mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_217",
+    "key": "aplicacao",
+    "calculation": "elétrons com limitante",
+    "actual": 2,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "2,0 mol de elétrons.",
+    "passed": true
+  },
+  {
+    "topicId": "t_218",
+    "key": "conceito",
+    "calculation": "razão de moléculas em massas iguais",
+    "actual": 10.0,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "A água, com dez vezes mais moléculas.",
+    "passed": true
+  },
+  {
+    "topicId": "t_218",
+    "key": "aplicacao",
+    "calculation": "átomos O em CO2",
+    "actual": 3e+23,
+    "expected": 3e+23,
+    "tolerance": 1e-09,
+    "correctOption": "3,0×10²³.",
+    "passed": true
+  },
+  {
+    "topicId": "t_219",
+    "key": "conceito",
+    "calculation": "água pelo limitante",
+    "actual": 4,
+    "expected": 4,
+    "tolerance": 1e-09,
+    "correctOption": "Formam-se 4 mol de água e sobram 2 mol de H₂.",
+    "passed": true
+  },
+  {
+    "topicId": "t_219",
+    "key": "aplicacao",
+    "calculation": "água com pureza e rendimento",
+    "actual": 1.6,
+    "expected": 1.6,
+    "tolerance": 1e-09,
+    "correctOption": "1,6 mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_220",
+    "key": "conceito",
+    "calculation": "razão de pressões",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "Igual à inicial.",
+    "passed": true
+  },
+  {
+    "topicId": "t_220",
+    "key": "aplicacao",
+    "calculation": "pressão ideal",
+    "actual": 4.1000000000000005,
+    "expected": 4.1,
+    "tolerance": 1e-09,
+    "correctOption": "4,1 atm.",
+    "passed": true
+  },
+  {
+    "topicId": "t_221",
+    "key": "conceito",
+    "calculation": "molaridade A",
+    "actual": 0.4,
+    "expected": 0.4,
+    "tolerance": 1e-09,
+    "correctOption": "A é mais concentrada, mas B contém mais mols.",
+    "passed": true
+  },
+  {
+    "topicId": "t_221",
+    "key": "aplicacao",
+    "calculation": "molaridade após diluição",
+    "actual": 0.09999999999999999,
+    "expected": 0.1,
+    "tolerance": 1e-09,
+    "correctOption": "0,10 mol/L.",
+    "passed": true
+  },
+  {
+    "topicId": "t_222",
+    "key": "conceito",
+    "calculation": "igualdade de i b",
+    "actual": 0.0,
+    "expected": 0,
+    "tolerance": 1e-09,
+    "correctOption": "São iguais.",
+    "passed": true
+  },
+  {
+    "topicId": "t_222",
+    "key": "aplicacao",
+    "calculation": "crioscopia ideal",
+    "actual": -0.7440000000000001,
+    "expected": -0.744,
+    "tolerance": 1e-09,
+    "correctOption": "−0,744 °C.",
+    "passed": true
+  },
+  {
+    "topicId": "t_223",
+    "key": "conceito",
+    "calculation": "mistura NaCl",
+    "actual": 0.19999999999999998,
+    "expected": 0.2,
+    "tolerance": 1e-09,
+    "correctOption": "0,20 mol/L.",
+    "passed": true
+  },
+  {
+    "topicId": "t_223",
+    "key": "aplicacao",
+    "calculation": "pH após excesso de NaOH",
+    "actual": 12.301029995663981,
+    "expected": 12.30102999566398,
+    "tolerance": 1e-09,
+    "correctOption": "12,30.",
+    "passed": true
+  },
+  {
+    "topicId": "t_224",
+    "key": "aplicacao",
+    "calculation": "Hess dois mols",
+    "actual": -787.0,
+    "expected": -787,
+    "tolerance": 1e-09,
+    "correctOption": "−787,0 kJ.",
+    "passed": true
+  },
+  {
+    "topicId": "t_225",
+    "key": "aplicacao",
+    "calculation": "velocidade catalisada",
+    "actual": 0.2,
+    "expected": 0.2,
+    "tolerance": 1e-09,
+    "correctOption": "0,20 mol/(L·s).",
+    "passed": true
+  },
+  {
+    "topicId": "t_226",
+    "key": "aplicacao",
+    "calculation": "A no equilíbrio",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "[A]=1,0 e [B]=4,0 mol/L.",
+    "passed": true
+  },
+  {
+    "topicId": "t_227",
+    "key": "aplicacao",
+    "calculation": "mols de hidrônio",
+    "actual": 0.0001,
+    "expected": 0.0001,
+    "tolerance": 1e-09,
+    "correctOption": "1,0×10⁻⁴ mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_228",
+    "key": "aplicacao",
+    "calculation": "razão final do tampão",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "4,76.",
+    "passed": true
+  },
+  {
+    "topicId": "t_229",
+    "key": "aplicacao",
+    "calculation": "pilha Cu Ag",
+    "actual": 0.46,
+    "expected": 0.46,
+    "tolerance": 1e-09,
+    "correctOption": "0,46 V, com Ag como cátodo.",
+    "passed": true
+  },
+  {
+    "topicId": "t_230",
+    "key": "conceito",
+    "calculation": "razão molar Ag Cu",
+    "actual": 2.0,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "Deposita-se o dobro de mols de Ag em relação a Cu.",
+    "passed": true
+  },
+  {
+    "topicId": "t_230",
+    "key": "aplicacao",
+    "calculation": "massa cobre em g",
+    "actual": 1.1844559585492227,
+    "expected": 1.1844559585492227,
+    "tolerance": 1e-09,
+    "correctOption": "1,18 g.",
+    "passed": true
+  },
+  {
+    "topicId": "t_231",
+    "key": "aplicacao",
+    "calculation": "núcleos iniciais",
+    "actual": 800.0,
+    "expected": 800,
+    "tolerance": 1e-09,
+    "correctOption": "800 núcleos.",
+    "passed": true
+  },
+  {
+    "topicId": "t_232",
+    "key": "aplicacao",
+    "calculation": "hidrogênios de monoalcino",
+    "actual": 10,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "C₆H₁₀.",
+    "passed": true
+  },
+  {
+    "topicId": "t_235",
+    "key": "aplicacao",
+    "calculation": "localizador invertido",
+    "actual": 2,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "Hex-2-eno.",
+    "passed": true
+  },
+  {
+    "topicId": "t_236",
+    "key": "aplicacao",
+    "calculation": "H no metilpropano",
+    "actual": 10,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "Ambos são C₄H₁₀, com cadeias linear e ramificada.",
+    "passed": true
+  },
+  {
+    "topicId": "t_241",
+    "key": "aplicacao",
+    "calculation": "massa molar polímero",
+    "actual": 5600,
+    "expected": 5600,
+    "tolerance": 1e-09,
+    "correctOption": "5.600 g/mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_243",
+    "key": "conceito",
+    "calculation": "carga de poluente",
+    "actual": 100,
+    "expected": 100,
+    "tolerance": 1e-09,
+    "correctOption": "100 mg/s.",
+    "passed": true
+  },
+  {
+    "topicId": "t_243",
+    "key": "aplicacao",
+    "calculation": "efluente tratado e misturado",
+    "actual": 1.9999999999999993,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "2 mg/L.",
+    "passed": true
+  },
+  {
+    "topicId": "t_244",
+    "key": "conceito",
+    "calculation": "p remanescente em sp2",
+    "actual": 1,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "Um.",
+    "passed": true
+  },
+  {
+    "topicId": "t_244",
+    "key": "aplicacao",
+    "calculation": "ligações sigma do eteno",
+    "actual": 5,
+    "expected": 5,
+    "tolerance": 1e-09,
+    "correctOption": "Cinco sigma e uma pi.",
+    "passed": true
+  },
+  {
+    "topicId": "t_245",
+    "key": "conceito",
+    "calculation": "variação de ordem de ligação",
+    "actual": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-09,
+    "correctOption": "Aumenta em 0,5.",
+    "passed": true
+  },
+  {
+    "topicId": "t_245",
+    "key": "aplicacao",
+    "calculation": "ordem molecular",
+    "actual": 3.0,
+    "expected": 3,
+    "tolerance": 1e-09,
+    "correctOption": "3.",
+    "passed": true
+  },
+  {
+    "topicId": "t_246",
+    "key": "aplicacao",
+    "calculation": "temperatura de Gibbs zero",
+    "actual": 400.0,
+    "expected": 400,
+    "tolerance": 1e-09,
+    "correctOption": "400 K.",
+    "passed": true
+  },
+  {
+    "topicId": "t_247",
+    "key": "aplicacao",
+    "calculation": "ânions efetivos nos vértices",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "1:1.",
+    "passed": true
+  },
+  {
+    "topicId": "t_248",
+    "key": "conceito",
+    "calculation": "NOX do Fe no complexo",
+    "actual": 2,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "+2.",
+    "passed": true
+  },
+  {
+    "topicId": "t_248",
+    "key": "aplicacao",
+    "calculation": "contraíons monovalentes",
+    "actual": 3.0,
+    "expected": 3,
+    "tolerance": 1e-09,
+    "correctOption": "Três Cl⁻.",
+    "passed": true
+  },
+  {
+    "topicId": "t_249",
+    "key": "aplicacao",
+    "calculation": "solubilidade AgCl",
+    "actual": 1.3416407864998738e-05,
+    "expected": 1.341640786499874e-05,
+    "tolerance": 1e-09,
+    "correctOption": "1,34×10⁻⁵ mol/L.",
+    "passed": true
+  },
+  {
+    "topicId": "t_250",
+    "key": "aplicacao",
+    "calculation": "volume equivalente ácido fraco em mL",
+    "actual": 25.000000000000004,
+    "expected": 25,
+    "tolerance": 1e-09,
+    "correctOption": "25 mL para ambas.",
+    "passed": true
+  },
+  {
+    "topicId": "t_251",
+    "key": "aplicacao",
+    "calculation": "razão segunda ordem",
+    "actual": 9.0,
+    "expected": 9,
+    "tolerance": 1e-09,
+    "correctOption": "9.",
+    "passed": true
+  },
+  {
+    "topicId": "t_252",
+    "key": "aplicacao",
+    "calculation": "barreira inversa",
+    "actual": 110,
+    "expected": 110,
+    "tolerance": 1e-09,
+    "correctOption": "110 kJ/mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_253",
+    "key": "aplicacao",
+    "calculation": "Nernst aproximado",
+    "actual": 1.04,
+    "expected": 1.04,
+    "tolerance": 1e-09,
+    "correctOption": "1,04 V.",
+    "passed": true
+  },
+  {
+    "topicId": "t_254",
+    "key": "aplicacao",
+    "calculation": "razão de tensões",
+    "actual": 2.0,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "A razão 100 produz o dobro da tensão da razão 10.",
+    "passed": true
+  },
+  {
+    "topicId": "t_255",
+    "key": "aplicacao",
+    "calculation": "lei bimolecular",
+    "actual": 5.999999999999999,
+    "expected": 6,
+    "tolerance": 1e-09,
+    "correctOption": "6.",
+    "passed": true
+  },
+  {
+    "topicId": "t_256",
+    "key": "conceito",
+    "calculation": "n para dez elétrons pi",
+    "actual": 2.0,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "Aromático, com n=2.",
+    "passed": true
+  },
+  {
+    "topicId": "t_256",
+    "key": "aplicacao",
+    "calculation": "elétrons pi ciclopentadienila",
+    "actual": 6,
+    "expected": 6,
+    "tolerance": 1e-09,
+    "correctOption": "Seis.",
+    "passed": true
+  },
+  {
+    "topicId": "t_257",
+    "key": "aplicacao",
+    "calculation": "interpolação conformacional",
+    "actual": 10.0,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "10 unidades ilustrativas.",
+    "passed": true
+  },
+  {
+    "topicId": "t_262",
+    "key": "conceito",
+    "calculation": "fluxo com barreira fechada",
+    "actual": 0,
+    "expected": 0,
+    "tolerance": 1e-09,
+    "correctOption": "Zero.",
+    "passed": true
+  },
+  {
+    "topicId": "t_262",
+    "key": "aplicacao",
+    "calculation": "fluxo relativo",
+    "actual": 1.7999999999999998,
+    "expected": 1.8,
+    "tolerance": 1e-09,
+    "correctOption": "J=1,8, para entrada.",
+    "passed": true
+  },
+  {
+    "topicId": "t_264",
+    "key": "conceito",
+    "calculation": "cromossomos em anáfase",
+    "actual": 12,
+    "expected": 12,
+    "tolerance": 1e-09,
+    "correctOption": "12.",
+    "passed": true
+  },
+  {
+    "topicId": "t_264",
+    "key": "aplicacao",
+    "calculation": "cromátides em G2",
+    "actual": 16,
+    "expected": 16,
+    "tolerance": 1e-09,
+    "correctOption": "8 cromossomos e 16 cromátides.",
+    "passed": true
+  },
+  {
+    "topicId": "t_265",
+    "key": "aplicacao",
+    "calculation": "cromossomos por produto meiótico",
+    "actual": 4.0,
+    "expected": 4,
+    "tolerance": 1e-09,
+    "correctOption": "Quatro células com 4 cromossomos cada.",
+    "passed": true
+  },
+  {
+    "topicId": "t_266",
+    "key": "aplicacao",
+    "calculation": "ATP respiratório na escala",
+    "actual": 150,
+    "expected": 150,
+    "tolerance": 1e-09,
+    "correctOption": "10 ATP e 150 ATP, respectivamente.",
+    "passed": true
+  },
+  {
+    "topicId": "t_267",
+    "key": "aplicacao",
+    "calculation": "glicose no balanço",
+    "actual": 2.0,
+    "expected": 2,
+    "tolerance": 1e-09,
+    "correctOption": "2 mol.",
+    "passed": true
+  },
+  {
+    "topicId": "t_268",
+    "key": "aplicacao",
+    "calculation": "dois fenótipos dominantes",
+    "actual": 0.375,
+    "expected": 0.375,
+    "tolerance": 1e-09,
+    "correctOption": "3/8.",
+    "passed": true
+  },
+  {
+    "topicId": "t_269",
+    "key": "conceito",
+    "calculation": "probabilidade aa com AA",
+    "actual": 0,
+    "expected": 0,
+    "tolerance": 1e-09,
+    "correctOption": "Zero.",
+    "passed": true
+  },
+  {
+    "topicId": "t_269",
+    "key": "aplicacao",
+    "calculation": "ao menos um aa com pais incertos",
+    "actual": 0.19444444444444442,
+    "expected": 0.19444444444444445,
+    "tolerance": 1e-09,
+    "correctOption": "7/36.",
+    "passed": true
+  },
+  {
+    "topicId": "t_270",
+    "key": "aplicacao",
+    "calculation": "classe aditiva central",
+    "actual": 60.0,
+    "expected": 60,
+    "tolerance": 1e-09,
+    "correctOption": "60.",
+    "passed": true
+  },
+  {
+    "topicId": "t_271",
+    "key": "aplicacao",
+    "calculation": "probabilidade conjunta X ligado",
+    "actual": 0.25,
+    "expected": 0.25,
+    "tolerance": 1e-09,
+    "correctOption": "1/4.",
+    "passed": true
+  },
+  {
+    "topicId": "t_272",
+    "key": "aplicacao",
+    "calculation": "classe AB no testcross",
+    "actual": 400.0,
+    "expected": 400,
+    "tolerance": 1e-09,
+    "correctOption": "400.",
+    "passed": true
+  },
+  {
+    "topicId": "t_273",
+    "key": "aplicacao",
+    "calculation": "aminoácidos antes da parada",
+    "actual": 3,
+    "expected": 3,
+    "tolerance": 1e-09,
+    "correctOption": "Três: Met–Glu–Phe.",
+    "passed": true
+  },
+  {
+    "topicId": "t_274",
+    "key": "aplicacao",
+    "calculation": "aminoácidos após nonsense",
+    "actual": 1,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "Somente Met.",
+    "passed": true
+  },
+  {
+    "topicId": "t_277",
+    "key": "aplicacao",
+    "calculation": "seleção em uma geração",
+    "actual": 0.5625,
+    "expected": 0.5625,
+    "tolerance": 1e-09,
+    "correctOption": "0,5625.",
+    "passed": true
+  },
+  {
+    "topicId": "t_279",
+    "key": "conceito",
+    "calculation": "contagem alélica",
+    "actual": 0.6,
+    "expected": 0.6,
+    "tolerance": 1e-09,
+    "correctOption": "0,60.",
+    "passed": true
+  },
+  {
+    "topicId": "t_279",
+    "key": "aplicacao",
+    "calculation": "heterozigotos esperados",
+    "actual": 420.0,
+    "expected": 420,
+    "tolerance": 1e-09,
+    "correctOption": "420.",
+    "passed": true
+  },
+  {
+    "topicId": "t_282",
+    "key": "aplicacao",
+    "calculation": "energia terciária",
+    "actual": 80.00000000000001,
+    "expected": 80,
+    "tolerance": 1e-09,
+    "correctOption": "80 kJ.",
+    "passed": true
+  },
+  {
+    "topicId": "t_286",
+    "key": "conceito",
+    "calculation": "taxa exponencial para N200",
+    "actual": 60.0,
+    "expected": 60,
+    "tolerance": 1e-09,
+    "correctOption": "A taxa per capita é igual; o aumento instantâneo total da segunda é o dobro.",
+    "passed": true
+  },
+  {
+    "topicId": "t_286",
+    "key": "aplicacao",
+    "calculation": "taxa logística em metadeK",
+    "actual": 75.0,
+    "expected": 75,
+    "tolerance": 1e-09,
+    "correctOption": "75 indivíduos por unidade de tempo.",
+    "passed": true
+  },
+  {
+    "topicId": "t_287",
+    "key": "aplicacao",
+    "calculation": "equitabilidade uniforme",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 1e-09,
+    "correctOption": "1.",
+    "passed": true
+  },
+  {
+    "topicId": "t_300",
+    "key": "aplicacao",
+    "calculation": "ventilação alveolar B",
+    "actual": 4.5,
+    "expected": 4.5,
+    "tolerance": 1e-09,
+    "correctOption": "Ambos têm VE=6 L/min, mas VA vale 3 L/min em A e 4,5 L/min em B.",
+    "passed": true
+  },
+  {
+    "topicId": "t_301",
+    "key": "aplicacao",
+    "calculation": "oferta convectiva",
+    "actual": 1200.0,
+    "expected": 1200,
+    "tolerance": 1e-09,
+    "correctOption": "6 L/min e 1200 mL O₂/min.",
+    "passed": true
+  },
+  {
+    "topicId": "t_302",
+    "key": "conceito",
+    "calculation": "fração final relativa",
+    "actual": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-09,
+    "correctOption": "Cai à metade, pois a fração eliminada passa de 1% para 0,5%.",
+    "passed": true
+  },
+  {
+    "topicId": "t_302",
+    "key": "aplicacao",
+    "calculation": "balanço renal diário",
+    "actual": 1.7280000000000018,
+    "expected": 1.728,
+    "tolerance": 1e-09,
+    "correctOption": "1,728 L.",
+    "passed": true
+  },
+  {
+    "topicId": "t_303",
+    "key": "conceito",
+    "calculation": "variação de potencial",
+    "actual": 10,
+    "expected": 10,
+    "tolerance": 1e-09,
+    "correctOption": "Despolarização de 10 mV, com potencial menos negativo.",
+    "passed": true
+  },
+  {
+    "topicId": "t_303",
+    "key": "aplicacao",
+    "calculation": "integração neuronal",
+    "actual": -58,
+    "expected": -58,
+    "tolerance": 1e-09,
+    "correctOption": "V=−58 mV, ainda 3 mV abaixo do limiar.",
+    "passed": true
+  },
+  {
+    "topicId": "t_306",
+    "key": "aplicacao",
+    "calculation": "força muscular ideal",
+    "actual": 150.0,
+    "expected": 150,
+    "tolerance": 1e-09,
+    "correctOption": "150 N.",
+    "passed": true
+  },
+  {
+    "topicId": "t_308",
+    "key": "conceito",
+    "calculation": "volume médio após duplicação de células",
+    "actual": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-09,
+    "correctOption": "Diminui aproximadamente à metade.",
+    "passed": true
+  },
+  {
+    "topicId": "t_311",
+    "key": "conceito",
+    "calculation": "gradiente hídrico nulo",
+    "actual": 0.0,
+    "expected": 0,
+    "tolerance": 1e-09,
+    "correctOption": "Zero, porque a diferença de potencial é nula.",
+    "passed": true
+  },
+  {
+    "topicId": "t_311",
+    "key": "aplicacao",
+    "calculation": "fluxo relativo ABAalto",
+    "actual": 0.32000000000000006,
+    "expected": 0.32,
+    "tolerance": 1e-09,
+    "correctOption": "0,32, em unidades relativas do modelo.",
+    "passed": true
+  },
+  {
+    "topicId": "t_315",
+    "key": "aplicacao",
+    "calculation": "exposições após barreiras",
+    "actual": 450.0,
+    "expected": 450,
+    "tolerance": 1e-09,
+    "correctOption": "450.",
+    "passed": true
+  },
+  {
+    "topicId": "t_316",
+    "key": "aplicacao",
+    "calculation": "cinética competitiva",
+    "actual": 5.0,
+    "expected": 5,
+    "tolerance": 1e-09,
+    "correctOption": "5 µmol/min.",
+    "passed": true
+  },
+  {
+    "topicId": "t_318",
+    "key": "aplicacao",
+    "calculation": "heterozigosidade após mistura",
+    "actual": 0.364,
+    "expected": 0.364,
+    "tolerance": 1e-09,
+    "correctOption": "p′=0,35 e H=0,364.",
+    "passed": true
+  },
+  {
+    "topicId": "t_321",
+    "key": "aplicacao",
+    "calculation": "taxa inicial competição",
+    "actual": 4.5,
+    "expected": 4.5,
+    "tolerance": 1e-09,
+    "correctOption": "4,5 indivíduos por unidade de tempo.",
+    "passed": true
+  },
+  {
+    "topicId": "t_320",
+    "key": "aplicacao",
+    "calculation": "amplitude relativa ao repouso",
+    "actual": 100,
+    "expected": 100,
+    "tolerance": 1e-09,
+    "correctOption": "+100 mV, equivalentes a +0,100 V.",
+    "passed": true
+  }
+]

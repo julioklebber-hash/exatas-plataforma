@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "date": "2026-12-08",
+  "scope": "Current tutor frontend sources in the delivered shell, using deterministic Node DOM with mocked Auth and synchronous Edge responses. No real browser, live Auth, live provider or paid request.",
+  "htmlSha256": "baa52952235c4b9f104f65afb88abdaf1d70129c1b427a52c4466aa13234b3f0",
+  "tutorSourcesMatchHtml": true,
+  "files": {
+    "src/tutor_client.js": "c931d63d274f3eaa0790357f221a329c814acb1b2be91d92559ee8db1dedddec",
+    "src/tutor_ui.js": "a83d82a75907b47b64b393e17134a5f9f7a98d178ac3fdcbd2405b2b33a21229",
+    "src/compile_theory.py": "30205b9a785d8d12906fa1b6c0f1e14f8a4e7dbc575a2a3e20b2cb03c292c5b0",
+    "tests/check_gemini_ui.js": "806ca0027f0c38b76afb6dc9d75c44d9ba1035f43950754ac8b52ed85ad8baa2"
+  },
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Provider allowlist admits Gemini, preserves absent Responses and rejects unknown values without network",
+      "status": "passed"
+    },
+    {
+      "name": "Gemini uses the existing authenticated synchronous contract and pedagogical controls",
+      "status": "passed"
+    },
+    {
+      "name": "Answers escape HTML and use only local canonical citations, with no tutor data in study backup",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed answers and citations outside the active topic cannot enter the conversation",
+      "status": "passed",
+      "rejectedCases": [
+        "empty answer",
+        "oversized answer",
+        "wrong steps",
+        "unknown citation",
+        "missing citation",
+        "malformed citation",
+        "invalid context flag",
+        "agent envelope"
+      ]
+    },
+    {
+      "name": "Local quota, provider quota, activation, provider failure and invalid output stay explicit and private",
+      "status": "passed",
+      "serverErrors": [
+        "RATE_LIMIT",
+        "MODEL_RATE_LIMIT",
+        "TUTOR_NOT_CONFIGURED",
+        "MODEL_UNAVAILABLE",
+        "INVALID_MODEL_OUTPUT",
+        "TIMEOUT"
+      ]
+    },
+    {
+      "name": "Corpus mismatch blocks a stale answer and a controlled context request remains usable",
+      "status": "passed"
+    },
+    {
+      "name": "Logout discards drafts and a late answer cannot reach the next account",
+      "status": "passed"
+    },
+    {
+      "name": "A stale 401 cannot revoke the new account and current 401 clears the current session",
+      "status": "passed"
+    },
+    {
+      "name": "Session expiration and navigation suppress stale synchronous answers",
+      "status": "passed"
+    },
+    {
+      "name": "Cancel, transport timeout and network failures release the form without polling or retrying",
+      "status": "passed"
+    },
+    {
+      "name": "BFCache restoration clears the conversation and does not recover synchronous requests",
+      "status": "passed"
+    },
+    {
+      "name": "\"Não entendi\" sends the question as structured context, shows it, and the learner can withdraw it",
+      "status": "passed"
+    },
+    {
+      "name": "Personal-book citations show only a label, for the current topic, in the exact server shape",
+      "status": "passed",
+      "rejectedCases": [
+        "other topic",
+        "wrong section",
+        "bad id",
+        "no prefix",
+        "empty heading",
+        "huge heading"
+      ]
+    }
+  ]
+}

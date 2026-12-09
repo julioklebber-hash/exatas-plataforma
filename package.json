@@ -1,0 +1,26 @@
+{
+  "name": "exatas-labs-teoria-tutor",
+  "version": "6.2.0",
+  "private": true,
+  "description": "Exatas + Labs with authored theory and authenticated Gemini tutoring",
+  "scripts": {
+    "build": "python3 src/build.py && python3 src/build_theory_seed.py",
+    "test:tutor": "node --test tests/tutor_backend.test.mjs",
+    "test:database": "node tests/check_theory_database.mjs",
+    "test:theory": "node tests/check_theory_ui.js",
+    "validate": "python3 validar.py",
+    "test:agent": "node --test tests/workspace_agent_backend.test.mjs tests/workspace_agent_output.test.mjs",
+    "test:agent-ui": "node tests/check_workspace_agent_ui.js",
+    "test:agent-db": "node tests/check_workspace_agent_database.mjs",
+    "test:gemini": "node --test tests/gemini_backend.test.mjs && node tests/check_gemini_ui.js",
+    "test:team": "node tests/check_team_access_ui.js",
+    "test:books": "node --test tests/books_backend.test.mjs && node tests/check_book_library_database.mjs",
+    "eval:tutor": "node eval/tutor_eval.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.2",
+    "esbuild": "0.28.2",
+    "supabase": "3.5.0",
+    "three": "0.187.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-08T04:37:52.585Z",
+  "model": "gemini-3.5-flash-lite",
+  "perSubject": 8,
+  "items": 32,
+  "variants": [
+    {
+      "variant": "v1",
+      "total": 32,
+      "okRate": 65.6,
+      "errors": {
+        "MODEL_UNAVAILABLE": 11
+      },
+      "maxTokensFailures": 0,
+      "medianLatencyMs": 3582,
+      "avgWords": 143.3,
+      "idsInText": 0,
+      "hintLeakRate": 0,
+      "hintLeakPhraseRate": 0,
+      "notUnderstoodReachesKey": 33.3,
+      "notUnderstoodCheckable": 3,
+      "offTopicFlagged": 57.1,
+      "onTopicAnswered": 100,
+      "bySubject": {
+        "Biologia": {
+          "ok": 6,
+          "hintLeakRate": 0
+        },
+        "Física": {
+          "ok": 5,
+          "hintLeakRate": 0
+        },
+        "Matemática": {
+          "ok": 5,
+          "hintLeakRate": 0
+        },
+        "Química": {
+          "ok": 5,
+          "hintLeakRate": 0
+        }
+      }
+    }
+  ],
+  "policySha256": {
+    "v1": "e49a70164536834ed8d8497361cff6a7349e134959e790f2c9f9fa2a2e53c516"
+  }
+}

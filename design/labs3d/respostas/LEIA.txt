@@ -1,0 +1,3 @@
+Respostas do Gemini: lote_NN.js (cenas) e lote_NN.json (conteúdo de apoio),
+brutas/ (texto original de cada resposta) e relatorio_envio.json.
+Para salvar uma resposta copiada do Gemini: salvar_resposta.ps1 <número do lote>.

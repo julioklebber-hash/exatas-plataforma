@@ -1,0 +1,589 @@
+[
+ {
+  "lote": "01",
+  "arquivo": "lotes/lote_01_fisica_introducao_e_vetores.md",
+  "materia": "Física",
+  "modulo": "Introdução e vetores",
+  "assuntos": [
+   "t_122",
+   "t_123",
+   "t_124"
+  ],
+  "kb": 31
+ },
+ {
+  "lote": "02",
+  "arquivo": "lotes/lote_02_fisica_cinematica.md",
+  "materia": "Física",
+  "modulo": "Cinemática",
+  "assuntos": [
+   "t_125",
+   "t_126",
+   "t_127",
+   "t_128",
+   "t_129",
+   "t_130"
+  ],
+  "kb": 42
+ },
+ {
+  "lote": "03",
+  "arquivo": "lotes/lote_03_fisica_cinematica.md",
+  "materia": "Física",
+  "modulo": "Cinemática",
+  "assuntos": [
+   "t_131"
+  ],
+  "kb": 22
+ },
+ {
+  "lote": "04",
+  "arquivo": "lotes/lote_04_fisica_dinamica.md",
+  "materia": "Física",
+  "modulo": "Dinâmica",
+  "assuntos": [
+   "t_132",
+   "t_133",
+   "t_134",
+   "t_135",
+   "t_136",
+   "t_137"
+  ],
+  "kb": 42
+ },
+ {
+  "lote": "05",
+  "arquivo": "lotes/lote_05_fisica_dinamica.md",
+  "materia": "Física",
+  "modulo": "Dinâmica",
+  "assuntos": [
+   "t_138",
+   "t_139"
+  ],
+  "kb": 27
+ },
+ {
+  "lote": "06",
+  "arquivo": "lotes/lote_06_fisica_energia_e_quantidade_de_movimento.md",
+  "materia": "Física",
+  "modulo": "Energia e quantidade de movimento",
+  "assuntos": [
+   "t_140",
+   "t_141",
+   "t_142",
+   "t_143",
+   "t_144",
+   "t_145"
+  ],
+  "kb": 44
+ },
+ {
+  "lote": "07",
+  "arquivo": "lotes/lote_07_fisica_hidrostatica.md",
+  "materia": "Física",
+  "modulo": "Hidrostática",
+  "assuntos": [
+   "t_146",
+   "t_147",
+   "t_148",
+   "t_149"
+  ],
+  "kb": 34
+ },
+ {
+  "lote": "08",
+  "arquivo": "lotes/lote_08_fisica_termologia.md",
+  "materia": "Física",
+  "modulo": "Termologia",
+  "assuntos": [
+   "t_150",
+   "t_151",
+   "t_152",
+   "t_153",
+   "t_154",
+   "t_155"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "09",
+  "arquivo": "lotes/lote_09_fisica_termologia.md",
+  "materia": "Física",
+  "modulo": "Termologia",
+  "assuntos": [
+   "t_156"
+  ],
+  "kb": 23
+ },
+ {
+  "lote": "10",
+  "arquivo": "lotes/lote_10_fisica_optica_geometrica.md",
+  "materia": "Física",
+  "modulo": "Óptica geométrica",
+  "assuntos": [
+   "t_157",
+   "t_158",
+   "t_159",
+   "t_160",
+   "t_161",
+   "t_162"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "11",
+  "arquivo": "lotes/lote_11_fisica_ondulatoria_e_acustica.md",
+  "materia": "Física",
+  "modulo": "Ondulatória e acústica",
+  "assuntos": [
+   "t_163",
+   "t_164",
+   "t_165",
+   "t_166",
+   "t_167"
+  ],
+  "kb": 40
+ },
+ {
+  "lote": "12",
+  "arquivo": "lotes/lote_12_fisica_eletricidade.md",
+  "materia": "Física",
+  "modulo": "Eletricidade",
+  "assuntos": [
+   "t_168",
+   "t_169",
+   "t_170",
+   "t_171",
+   "t_172",
+   "t_173"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "13",
+  "arquivo": "lotes/lote_13_fisica_eletricidade.md",
+  "materia": "Física",
+  "modulo": "Eletricidade",
+  "assuntos": [
+   "t_174",
+   "t_175",
+   "t_176"
+  ],
+  "kb": 31
+ },
+ {
+  "lote": "14",
+  "arquivo": "lotes/lote_14_fisica_magnetismo.md",
+  "materia": "Física",
+  "modulo": "Magnetismo",
+  "assuntos": [
+   "t_177",
+   "t_178",
+   "t_179",
+   "t_180",
+   "t_181"
+  ],
+  "kb": 39
+ },
+ {
+  "lote": "15",
+  "arquivo": "lotes/lote_15_fisica_fisica_moderna.md",
+  "materia": "Física",
+  "modulo": "Física moderna",
+  "assuntos": [
+   "t_182",
+   "t_183",
+   "t_184",
+   "t_185"
+  ],
+  "kb": 36
+ },
+ {
+  "lote": "16",
+  "arquivo": "lotes/lote_16_fisica_mecanica_avancada.md",
+  "materia": "Física",
+  "modulo": "Mecânica avançada",
+  "assuntos": [
+   "t_186",
+   "t_187",
+   "t_188",
+   "t_189",
+   "t_190",
+   "t_191"
+  ],
+  "kb": 44
+ },
+ {
+  "lote": "17",
+  "arquivo": "lotes/lote_17_fisica_mecanica_avancada.md",
+  "materia": "Física",
+  "modulo": "Mecânica avançada",
+  "assuntos": [
+   "t_192"
+  ],
+  "kb": 23
+ },
+ {
+  "lote": "18",
+  "arquivo": "lotes/lote_18_fisica_termodinamica_e_optica_avancadas.md",
+  "materia": "Física",
+  "modulo": "Termodinâmica e óptica avançadas",
+  "assuntos": [
+   "t_193",
+   "t_194",
+   "t_195",
+   "t_196",
+   "t_197"
+  ],
+  "kb": 40
+ },
+ {
+  "lote": "19",
+  "arquivo": "lotes/lote_19_fisica_eletromagnetismo_avancado.md",
+  "materia": "Física",
+  "modulo": "Eletromagnetismo avançado",
+  "assuntos": [
+   "t_198",
+   "t_199",
+   "t_200",
+   "t_201",
+   "t_202"
+  ],
+  "kb": 40
+ },
+ {
+  "lote": "20",
+  "arquivo": "lotes/lote_20_fisica_fisica_moderna_avancada.md",
+  "materia": "Física",
+  "modulo": "Física moderna avançada",
+  "assuntos": [
+   "t_203",
+   "t_204",
+   "t_205",
+   "t_206"
+  ],
+  "kb": 36
+ },
+ {
+  "lote": "21",
+  "arquivo": "lotes/lote_21_quimica_fundamentos.md",
+  "materia": "Química",
+  "modulo": "Fundamentos",
+  "assuntos": [
+   "t_207",
+   "t_208",
+   "t_209",
+   "t_210",
+   "t_211"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "22",
+  "arquivo": "lotes/lote_22_quimica_ligacoes_e_estrutura.md",
+  "materia": "Química",
+  "modulo": "Ligações e estrutura",
+  "assuntos": [
+   "t_212",
+   "t_213",
+   "t_214",
+   "t_215",
+   "t_216",
+   "t_217"
+  ],
+  "kb": 47
+ },
+ {
+  "lote": "23",
+  "arquivo": "lotes/lote_23_quimica_calculos_quimicos.md",
+  "materia": "Química",
+  "modulo": "Cálculos químicos",
+  "assuntos": [
+   "t_218",
+   "t_219",
+   "t_220",
+   "t_221",
+   "t_222",
+   "t_223"
+  ],
+  "kb": 44
+ },
+ {
+  "lote": "24",
+  "arquivo": "lotes/lote_24_quimica_fisico_quimica.md",
+  "materia": "Química",
+  "modulo": "Físico-química",
+  "assuntos": [
+   "t_224",
+   "t_225",
+   "t_226",
+   "t_227",
+   "t_228",
+   "t_229"
+  ],
+  "kb": 45
+ },
+ {
+  "lote": "25",
+  "arquivo": "lotes/lote_25_quimica_fisico_quimica.md",
+  "materia": "Química",
+  "modulo": "Físico-química",
+  "assuntos": [
+   "t_230",
+   "t_231"
+  ],
+  "kb": 27
+ },
+ {
+  "lote": "26",
+  "arquivo": "lotes/lote_26_quimica_quimica_organica.md",
+  "materia": "Química",
+  "modulo": "Química orgânica",
+  "assuntos": [
+   "t_232",
+   "t_233",
+   "t_234",
+   "t_235",
+   "t_236",
+   "t_237"
+  ],
+  "kb": 48
+ },
+ {
+  "lote": "27",
+  "arquivo": "lotes/lote_27_quimica_quimica_organica.md",
+  "materia": "Química",
+  "modulo": "Química orgânica",
+  "assuntos": [
+   "t_238",
+   "t_239",
+   "t_240",
+   "t_241",
+   "t_242",
+   "t_243"
+  ],
+  "kb": 48
+ },
+ {
+  "lote": "28",
+  "arquivo": "lotes/lote_28_quimica_estrutura_e_termodinamica.md",
+  "materia": "Química",
+  "modulo": "Estrutura e termodinâmica",
+  "assuntos": [
+   "t_244",
+   "t_245",
+   "t_246",
+   "t_247",
+   "t_248"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "29",
+  "arquivo": "lotes/lote_29_quimica_equilibrio_cinetica_e_eletroquimica.md",
+  "materia": "Química",
+  "modulo": "Equilíbrio, cinética e eletroquímica",
+  "assuntos": [
+   "t_249",
+   "t_250",
+   "t_251",
+   "t_252",
+   "t_253",
+   "t_254"
+  ],
+  "kb": 44
+ },
+ {
+  "lote": "30",
+  "arquivo": "lotes/lote_30_quimica_organica_avancada.md",
+  "materia": "Química",
+  "modulo": "Orgânica avançada",
+  "assuntos": [
+   "t_255",
+   "t_256",
+   "t_257",
+   "t_258",
+   "t_259"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "31",
+  "arquivo": "lotes/lote_31_biologia_citologia.md",
+  "materia": "Biologia",
+  "modulo": "Citologia",
+  "assuntos": [
+   "t_260",
+   "t_261",
+   "t_262",
+   "t_263",
+   "t_264",
+   "t_265"
+  ],
+  "kb": 48
+ },
+ {
+  "lote": "32",
+  "arquivo": "lotes/lote_32_biologia_citologia.md",
+  "materia": "Biologia",
+  "modulo": "Citologia",
+  "assuntos": [
+   "t_266",
+   "t_267"
+  ],
+  "kb": 28
+ },
+ {
+  "lote": "33",
+  "arquivo": "lotes/lote_33_biologia_genetica_e_biologia_molecular.md",
+  "materia": "Biologia",
+  "modulo": "Genética e biologia molecular",
+  "assuntos": [
+   "t_268",
+   "t_269",
+   "t_270",
+   "t_271",
+   "t_272",
+   "t_273"
+  ],
+  "kb": 48
+ },
+ {
+  "lote": "34",
+  "arquivo": "lotes/lote_34_biologia_genetica_e_biologia_molecular.md",
+  "materia": "Biologia",
+  "modulo": "Genética e biologia molecular",
+  "assuntos": [
+   "t_274",
+   "t_275"
+  ],
+  "kb": 28
+ },
+ {
+  "lote": "35",
+  "arquivo": "lotes/lote_35_biologia_evolucao.md",
+  "materia": "Biologia",
+  "modulo": "Evolução",
+  "assuntos": [
+   "t_276",
+   "t_277",
+   "t_278",
+   "t_279",
+   "t_280"
+  ],
+  "kb": 43
+ },
+ {
+  "lote": "36",
+  "arquivo": "lotes/lote_36_biologia_ecologia.md",
+  "materia": "Biologia",
+  "modulo": "Ecologia",
+  "assuntos": [
+   "t_281",
+   "t_282",
+   "t_283",
+   "t_284",
+   "t_285",
+   "t_286"
+  ],
+  "kb": 48
+ },
+ {
+  "lote": "37",
+  "arquivo": "lotes/lote_37_biologia_ecologia.md",
+  "materia": "Biologia",
+  "modulo": "Ecologia",
+  "assuntos": [
+   "t_287"
+  ],
+  "kb": 23
+ },
+ {
+  "lote": "38",
+  "arquivo": "lotes/lote_38_biologia_seres_vivos.md",
+  "materia": "Biologia",
+  "modulo": "Seres vivos",
+  "assuntos": [
+   "t_288",
+   "t_289",
+   "t_290",
+   "t_291",
+   "t_292",
+   "t_293"
+  ],
+  "kb": 49
+ },
+ {
+  "lote": "39",
+  "arquivo": "lotes/lote_39_biologia_seres_vivos.md",
+  "materia": "Biologia",
+  "modulo": "Seres vivos",
+  "assuntos": [
+   "t_294",
+   "t_295",
+   "t_296",
+   "t_297",
+   "t_298"
+  ],
+  "kb": 44
+ },
+ {
+  "lote": "40",
+  "arquivo": "lotes/lote_40_biologia_fisiologia_humana.md",
+  "materia": "Biologia",
+  "modulo": "Fisiologia humana",
+  "assuntos": [
+   "t_299",
+   "t_300",
+   "t_301",
+   "t_302",
+   "t_303",
+   "t_304"
+  ],
+  "kb": 47
+ },
+ {
+  "lote": "41",
+  "arquivo": "lotes/lote_41_biologia_fisiologia_humana.md",
+  "materia": "Biologia",
+  "modulo": "Fisiologia humana",
+  "assuntos": [
+   "t_305",
+   "t_306",
+   "t_307",
+   "t_308",
+   "t_309"
+  ],
+  "kb": 44
+ },
+ {
+  "lote": "42",
+  "arquivo": "lotes/lote_42_biologia_botanica_e_saude.md",
+  "materia": "Biologia",
+  "modulo": "Botânica e saúde",
+  "assuntos": [
+   "t_310",
+   "t_311",
+   "t_312",
+   "t_313",
+   "t_314",
+   "t_315"
+  ],
+  "kb": 49
+ },
+ {
+  "lote": "43",
+  "arquivo": "lotes/lote_43_biologia_biologia_avancada.md",
+  "materia": "Biologia",
+  "modulo": "Biologia avançada",
+  "assuntos": [
+   "t_316",
+   "t_317",
+   "t_318",
+   "t_319",
+   "t_320",
+   "t_321"
+  ],
+  "kb": 48
+ }
+]

@@ -1,0 +1,76 @@
+{
+  "file": "Exatas_Labs_Questoes_Integradas.html",
+  "sha256": "baa52952235c4b9f104f65afb88abdaf1d70129c1b427a52c4466aa13234b3f0",
+  "draft": false,
+  "environment": "Actual delivered scripts and controls in Node.js VM with deterministic DOM; no browser rendering, layout or accessibility-engine assertions.",
+  "status": "passed",
+  "passed": 9,
+  "total": 9,
+  "checks": [
+    {
+      "name": "A new learner sees a neutral, truthful home without enrolment or invented activity",
+      "status": "passed",
+      "topics": 321,
+      "questions": 1047,
+      "initialAnswered": 0,
+      "initialDue": 0,
+      "progressWritten": false
+    },
+    {
+      "name": "All eleven real navigation buttons select one active route and preserve learning state",
+      "status": "passed",
+      "routes": 12,
+      "oneCurrentPage": true,
+      "learningUnchanged": true
+    },
+    {
+      "name": "Home actions open the route, Lab catalog, question bank and the actual suggested Lab",
+      "status": "passed",
+      "suggestedLab": "t_1",
+      "hoursAndQuestionCreditsUnchanged": true
+    },
+    {
+      "name": "Actual practice updates the home counts and its recommendation opens the linked question",
+      "status": "passed",
+      "answered": 1,
+      "due": 0,
+      "linkedQuestion": "autor_t_1_conceito",
+      "noExtraAttempt": true
+    },
+    {
+      "name": "Global search, a real result and the keyboard shortcut remain connected to the curriculum",
+      "status": "passed",
+      "topicId": "t_1",
+      "shortcutFocusedSearch": true,
+      "escapeClosedResults": true
+    },
+    {
+      "name": "Theme changes use the header control and retain a saved dark or light preference",
+      "status": "passed",
+      "savedDarkPreserved": true,
+      "savedLightPreserved": true,
+      "learningUnchanged": true
+    },
+    {
+      "name": "The Foco selector remains an explicit preference and does not credit any study",
+      "status": "passed",
+      "explicitGoal": "ENEM",
+      "savedAcrossNavigationAndReload": true
+    },
+    {
+      "name": "A timer started from the header survives navigation, pauses and records only elapsed time",
+      "status": "passed",
+      "topicId": "t_122",
+      "secondsRecorded": 75,
+      "oneSession": true
+    },
+    {
+      "name": "Header backup and CSV actions remain available and restore answers and notes",
+      "status": "passed",
+      "csvTopics": 321,
+      "answersAndNotesRestored": true
+    }
+  ],
+  "console_errors": [],
+  "browserVisualValidation": false
+}

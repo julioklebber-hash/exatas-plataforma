@@ -1,0 +1,15 @@
+{
+  "projectId": "appgprj_6b168a58744c81918709406fb8c7f1f8",
+  "status": "succeeded",
+  "url": "https://exatas-labs-estudo.workspace-de-5911.chatgpt.site",
+  "audience": "owner_only",
+  "deploymentId": "appgdep_6b1774fec76881918432f37bcfc1d490",
+  "versionId": "appgprj_6b168a58744c81918709406fb8c7f1f8~appgver_59b6755273888191876bca1013c99bdd",
+  "commitSha": "184e6cfa8f2b1431a1f23fb2fd6d707ea5282df8",
+  "applicationSha256": "3102cc4604e93cdddcd858ef8478c6b537550f46f158f112c2153f2c379e3697",
+  "nativeDeploymentConfirmed": true,
+  "browserVisualValidation": false,
+  "release": "6.2.0",
+  "updatedAt": "2026-12-08T03:10:06.059034+00:00",
+  "releaseStage": "private_team_homologation"
+}

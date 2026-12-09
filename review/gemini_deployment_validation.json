@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "projectId": "ttgldhjpivfpbqwyugkp",
+  "function": {
+    "name": "labs-tutor",
+    "version": 8,
+    "status": "ACTIVE",
+    "verify_jwt": true,
+    "deploymentBundleSha256": "4d361d175f06b9c70d27d209311395575ef18f007d3c91eaf97867ace71f4117"
+  },
+  "defaultProvider": "workspace_agent",
+  "targetProvider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "secretsConfigured": true,
+  "studentEndToEndTested": false,
+  "sourceReadbackMatches": true,
+  "files": {
+    "supabase/functions/labs-tutor/index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+    "supabase/functions/labs-tutor/handler.mjs": "8886e7c64355d5e0c7f965a7b94b360578bdf24ec36000476aba39d4c0b9177f",
+    "supabase/functions/labs-tutor/deployment_config.mjs": "4814eafbe7541f6dbbbcfbb7130fa6b19e96e5741bdbbdd9221705bdcee6f03d",
+    "supabase/functions/labs-tutor/gemini.mjs": "7197c9813a53b01daf70d34f29b42a90064e5514ebb783bf33b1d5308aac8d9a",
+    "supabase/functions/labs-tutor/workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+    "supabase/functions/_shared/tutor_contract.mjs": "c6c2fb66f07c12fc0eff8dedd1bfc93bee69f8a28ffa70a748a4afa0c04d7233"
+  },
+  "checks": [
+    {
+      "name": "native_deployment_active",
+      "status": "passed"
+    },
+    {
+      "name": "learner_jwt_required",
+      "status": "passed"
+    },
+    {
+      "name": "six_remote_files_match_tested_source",
+      "status": "passed"
+    },
+    {
+      "name": "previous_default_provider_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "anonymous_https_request_refused",
+      "status": "passed"
+    }
+  ],
+  "unauthenticatedHttpStatus": 401,
+  "providerConfigured": true,
+  "configuredProvider": "gemini",
+  "sourceReadbackAt": "2026-12-08T03:07:33.351028+00:00",
+  "authenticatedGenerationTested": false,
+  "serverConfigurationEvidence": {
+    "method": "authenticated_supabase_dashboard",
+    "secretNames": [
+      "GEMINI_API_KEY",
+      "LABS_TUTOR_PROVIDER"
+    ],
+    "providerValueConfigured": "gemini",
+    "savedTogether": true,
+    "observedUpdatedAtUtc": "2026-12-08T02:48:27Z",
+    "postSaveNamesConfirmed": true,
+    "secretValuesReadBack": false,
+    "credentialIncludedInArtifacts": false
+  },
+  "hostedAccessValidation": {
+    "testedAt": "2026-12-08T02:51:22.653432+00:00",
+    "checks": [
+      {
+        "name": "allowed_origin_preflight",
+        "statusCode": 200,
+        "allowOrigin": "https://exatas-labs-estudo.workspace-de-5911.chatgpt.site",
+        "allowHeaders": "authorization, apikey, content-type",
+        "status": "passed"
+      },
+      {
+        "name": "unauthenticated_request",
+        "statusCode": 401,
+        "allowOrigin": "https://exatas-labs-estudo.workspace-de-5911.chatgpt.site",
+        "allowHeaders": "authorization, apikey, content-type",
+        "status": "passed"
+      }
+    ],
+    "authenticatedGenerationTested": false,
+    "status": "passed",
+    "scope": "Origin preflight and rejection of unauthenticated requests only; not an authenticated Gemini generation."
+  },
+  "accessMode": "single_account",
+  "teamAccountConfigured": true
+}

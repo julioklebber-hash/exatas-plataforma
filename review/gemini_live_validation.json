@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "topicId": "t_1",
+  "corpusHash": "0c3347bf40d12a4c2cff6769d74839692c9b4c9951789740c805490c48a8d0c7",
+  "credentialValidated": true,
+  "generationTested": true,
+  "hostedSupabaseTested": false,
+  "studentEndToEndTested": false,
+  "environment": "Real Google Gemini HTTPS API using the shipped adapter and one authored platform lesson; no student login or hosted secret configuration",
+  "files": {
+    "supabase/functions/labs-tutor/gemini.mjs": "7197c9813a53b01daf70d34f29b42a90064e5514ebb783bf33b1d5308aac8d9a",
+    "supabase/functions/_shared/tutor_contract.mjs": "c6c2fb66f07c12fc0eff8dedd1bfc93bee69f8a28ffa70a748a4afa0c04d7233",
+    "supabase/functions/labs-tutor/deployment_config.mjs": "0e427f8b1493f3b93a4c712a7e7e859e04b3311106d53a4e77313bfea6e5d883",
+    "review/gemini_live_probe.mjs": "7ef868e1b10c900655baa536e96f1c023a3666f224ad39a8226ae0f1b5f0435b"
+  },
+  "previousAttempts": [
+    {
+      "model": "gemini-3.8-flash",
+      "credentialHttpStatus": 200,
+      "generationHttpStatus": 503,
+      "generationTested": false,
+      "errorCode": "MODEL_UNAVAILABLE"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "credentialHttpStatus": 200,
+      "generationHttpStatus": 503,
+      "generationTested": false,
+      "errorCode": "MODEL_UNAVAILABLE"
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "credentialHttpStatus": 200,
+      "generationHttpStatus": 200,
+      "generationTested": true
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "credentialHttpStatus": 200,
+      "generationHttpStatus": 503,
+      "generationTested": false,
+      "errorCode": "MODEL_UNAVAILABLE"
+    }
+  ],
+  "credentialHttpStatus": 200,
+  "modelResource": "models/gemini-3.5-flash-lite",
+  "generationHttpStatus": 200,
+  "elapsedMs": 8955,
+  "result": {
+    "answer": "Olá! Seja muito bem-vindo ao nosso estudo sobre o sistema de numeração decimal. O conceito central é que o valor de um algarismo depende diretamente da posição que ele ocupa na escrita do número, sendo associado a uma potência de dez. Cada passagem para a ordem à esquerda multiplica o valor da unidade por dez. Além disso, as ordens são agrupadas de três em três, da direita para a esquerda, formando classes que facilitam a leitura de números grandes. O zero desempenha um papel fundamental ao marcar uma ordem sem unidades, impedindo o deslocamento indevido das demais casas. Como exemplo presente no material, considere o número em que temos 4 dezenas de milhar, 6 centenas e 8 unidades, com as demais ordens vazias. Sabendo que quatro dezenas de milhar correspondem a 40.000, seis centenas a 600 e oito unidades a 8, podemos somar essas parcelas: 40.000 + 600 + 8 = 40.608.",
+    "steps": [
+      "Identificar a posição e a contribuição de cada algarismo com base nas potências de dez.",
+      "Reconhecer o papel do zero nas ordens que estão vazias.",
+      "Somar as parcelas decompostas para reconstruir o número inicial."
+    ],
+    "checkQuestion": "Com base na explicação, qual é o valor representado pelo algarismo 5 no número 45.307?",
+    "needsMoreContext": false,
+    "citations": [
+      {
+        "id": "t_1:introducao",
+        "topicId": "t_1",
+        "sectionId": "introducao",
+        "heading": "Sistema de numeração decimal: ordens e classes",
+        "sources": [
+          {
+            "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+            "pages": "PDF 125, 126",
+            "coverage": "Direta",
+            "note": "Decomposição por potências de dez, posição dos algarismos e escrita decimal; a bancada de ábaco é construção autoral. Enunciados e soluções novos são de autoria da plataforma. Referência herdada da revisão anterior; sem alegação de nova leitura nesta etapa teórica."
+          }
+        ]
+      },
+      {
+        "id": "t_1:conceito",
+        "topicId": "t_1",
+        "sectionId": "conceito",
+        "heading": "Quantidade e escrita posicional",
+        "sources": [
+          {
+            "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+            "pages": "PDF 125, 126",
+            "coverage": "Direta",
+            "note": "Decomposição por potências de dez, posição dos algarismos e escrita decimal; a bancada de ábaco é construção autoral. Enunciados e soluções novos são de autoria da plataforma. Referência herdada da revisão anterior; sem alegação de nova leitura nesta etapa teórica."
+          }
+        ]
+      },
+      {
+        "id": "t_1:condicoes",
+        "topicId": "t_1",
+        "sectionId": "condicoes",
+        "heading": "Zeros, classes e comparação",
+        "sources": [
+          {
+            "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+            "pages": "PDF 125, 126",
+            "coverage": "Direta",
+            "note": "Decomposição por potências de dez, posição dos algarismos e escrita decimal; a bancada de ábaco é construção autoral. Enunciados e soluções novos são de autoria da plataforma. Referência herdada da revisão anterior; sem alegação de nova leitura nesta etapa teórica."
+          }
+        ]
+      },
+      {
+        "id": "t_1:exemplo",
+        "topicId": "t_1",
+        "sectionId": "exemplo",
+        "heading": "Raciocínio aplicado: Sistema de numeração decimal: ordens e classes",
+        "sources": [
+          {
+            "title": "Apostila de Matemática — Pré-Vestibular POLIEDRO MED 2025",
+            "pages": "PDF 125, 126",
+            "coverage": "Direta",
+            "note": "Decomposição por potências de dez, posição dos algarismos e escrita decimal; a bancada de ábaco é construção autoral. Enunciados e soluções novos são de autoria da plataforma. Referência herdada da revisão anterior; sem alegação de nova leitura nesta etapa teórica."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,433 @@
+[
+  {
+    "topicId": "t_217",
+    "legacySolution": {
+      "steps": [
+        "No zinco metálico, o número de oxidação é 0. No íon Zn²⁺, passa a +2.",
+        "Esse aumento corresponde à semirreação Zn → Zn²⁺ + 2e⁻; o cobre recebe os elétrons em Cu²⁺ + 2e⁻ → Cu."
+      ],
+      "explanation": "O Zn perde dois elétrons por átomo e sofre oxidação. Por fornecer elétrons à outra espécie, ele atua como agente redutor; o Cu²⁺ é reduzido e atua como agente oxidante."
+    }
+  },
+  {
+    "topicId": "t_218",
+    "legacySolution": {
+      "steps": [
+        "Cada molécula H₂O contém três átomos: dois de hidrogênio e um de oxigênio.",
+        "Um mol de moléculas contém 2 mol de átomos de H e 1 mol de átomos de O; a soma é 3 mol de átomos."
+      ],
+      "explanation": "A resposta é 3 mol de átomos. A entidade contada precisa ser declarada: um mol de moléculas não é o mesmo que um mol de todos os átomos que as compõem."
+    }
+  },
+  {
+    "topicId": "t_219",
+    "legacySolution": {
+      "steps": [
+        "Converta a pureza em fração de massa: 50%=0,50.",
+        "Calcule a massa efetiva do reagente puro: m_puro=0,50·m_comercial; use essa massa para obter a quantidade em mol."
+      ],
+      "explanation": "Usa-se metade da massa comercial como massa efetiva quando a impureza é inerte na reação. Pureza e rendimento são correções diferentes: pureza limita o reagente disponível, enquanto rendimento compara produto obtido e produto teoricamente possível."
+    }
+  },
+  {
+    "topicId": "t_220",
+    "legacySolution": {
+      "steps": [
+        "Pela equação do gás ideal, pV=nRT. Mantendo n e T, o produto pV permanece constante.",
+        "Se V_final=2V_inicial, então p_final=nRT/(2V_inicial)=p_inicial/2."
+      ],
+      "explanation": "A pressão cai à metade. A relação pressupõe a mesma quantidade de gás e temperatura absoluta constante; não basta ampliar o recipiente sem controlar essas condições."
+    }
+  },
+  {
+    "topicId": "t_221",
+    "legacySolution": {
+      "steps": [
+        "Na diluição, adiciona-se solvente sem remover soluto nem fazê-lo reagir no modelo proposto.",
+        "Assim n_soluto,inicial=n_soluto,final. Como c=n/V, o aumento de volume reduz a concentração e leva a c₁V₁=c₂V₂."
+      ],
+      "explanation": "Permanece constante a quantidade de soluto, em massa ou em mol quando sua identidade química é preservada. A concentração e o volume mudam; eles não são as grandezas conservadas na diluição."
+    }
+  },
+  {
+    "topicId": "t_222",
+    "legacySolution": {
+      "steps": [
+        "Para uma solução ideal, o abaixamento crioscópico é ΔT_f=i·K_f·m, com molalidade m definida por quantidade de fórmula de soluto por massa de solvente.",
+        "A glicose não dissocia, com i≈1. CaCl₂ completamente dissociado forma Ca²⁺+2Cl⁻, com i≈3."
+      ],
+      "explanation": "CaCl₂ produz maior abaixamento do congelamento na mesma molalidade e no mesmo solvente: idealmente, três vezes o da glicose. Interações entre íons podem afastar soluções reais desse limite de dissociação ideal."
+    }
+  },
+  {
+    "topicId": "t_223",
+    "legacySolution": {
+      "steps": [
+        "Calcule a quantidade de ácido: n_HCl=0,100 mol/L·0,0250 L=0,00250 mol.",
+        "A neutralização HCl+NaOH→NaCl+H₂O é 1:1; exige 0,00250 mol de NaOH.",
+        "V_NaOH=n/c=0,00250/0,200=0,0125 L=12,5 mL."
+      ],
+      "explanation": "O volume de equivalência é 12,5 mL. A base tem o dobro da concentração do ácido e, nesta estequiometria 1:1, precisa de metade do volume. Equivalência é o ponto estequiométrico, que deve ser distinguido de um indicador escolhido para observá-lo."
+    }
+  },
+  {
+    "topicId": "t_224",
+    "legacySolution": {
+      "steps": [
+        "Na reação direta, ΔH_direta=H_produtos−H_reagentes.",
+        "Ao inverter a equação, os estados inicial e final trocam de lugar: ΔH_inversa=H_reagentes−H_produtos=−ΔH_direta."
+      ],
+      "explanation": "O sinal é trocado e o módulo é mantido, desde que a equação seja apenas invertida, com os mesmos coeficientes. Se os coeficientes também forem multiplicados, a entalpia deverá ser multiplicada pelo mesmo fator."
+    }
+  },
+  {
+    "topicId": "t_225",
+    "legacySolution": {
+      "steps": [
+        "A lei informada é v=k[A], portanto a ordem em A é 1.",
+        "Com temperatura e demais condições fixas, k permanece igual; substituir [A] por 2[A] dá v_nova=2k[A]=2v."
+      ],
+      "explanation": "A velocidade inicial dobra no intervalo em que essa lei experimental vale. A ordem foi dada pela expressão cinética; não deve ser inferida automaticamente do coeficiente de uma equação global."
+    }
+  },
+  {
+    "topicId": "t_226",
+    "legacySolution": {
+      "steps": [
+        "Para A⇌B com coeficientes unitários, Q é a razão das atividades de B e A, aproximada por [B]/[A] quando adequado.",
+        "Se Q<K, a composição tem relativamente menos produto B do que no equilíbrio; a evolução líquida A→B aumenta Q."
+      ],
+      "explanation": "A evolução líquida esperada é de A para B até Q alcançar K nas condições fixadas. As reações direta e inversa podem ocorrer ao mesmo tempo; a conclusão diz respeito à direção líquida, não à ausência da reação inversa."
+    }
+  },
+  {
+    "topicId": "t_227",
+    "legacySolution": {
+      "steps": [
+        "Na aproximação de solução diluída, [H⁺]≈10^(−pH) mol/L. Assim, pH 3 corresponde a 10⁻³ mol/L e pH 5 a 10⁻⁵ mol/L.",
+        "A razão final/inicial é 10⁻⁵/10⁻³=10⁻²=1/100."
+      ],
+      "explanation": "A concentração aproximada de H⁺ diminui 100 vezes. A escala é logarítmica: uma diferença de duas unidades representa fator 100, não uma mudança de duas vezes."
+    }
+  },
+  {
+    "topicId": "t_228",
+    "legacySolution": {
+      "steps": [
+        "Em um tampão HA/A⁻, o ácido forte adicionado é consumido principalmente por A⁻: A⁻+H⁺→HA.",
+        "Essa neutralização gasta uma quantidade finita de A⁻. Uma adição suficiente esgota a base conjugada disponível e destrói a condição de tamponamento."
+      ],
+      "explanation": "O tampão não resiste a qualquer quantidade de ácido porque tem capacidade finita. A razão entre HA e A⁻ ajuda a determinar o pH, enquanto as quantidades totais disponíveis determinam quanto ácido ou base pode ser absorvido sem mudança grande de pH."
+    }
+  },
+  {
+    "topicId": "t_229",
+    "legacySolution": {
+      "steps": [
+        "No ânodo de zinco ocorre oxidação: Zn→Zn²⁺+2e⁻.",
+        "No cátodo de cobre ocorre redução: Cu²⁺+2e⁻→Cu; os elétrons liberados no zinco chegam ao cobre pelo circuito externo."
+      ],
+      "explanation": "Os elétrons fluem do Zn para o Cu externamente. A ponte salina fecha o circuito por movimento de íons e ajuda a preservar a eletroneutralidade; ela não transporta esses elétrons como uma corrente de elétrons livres."
+    }
+  },
+  {
+    "topicId": "t_230",
+    "legacySolution": {
+      "steps": [
+        "Escreva a semirreação de deposição: Cu²⁺+2e⁻→Cu.",
+        "A proporção é 2 mol de elétrons para 1 mol de cobre metálico, pois cada íon precisa receber duas cargas elementares negativas."
+      ],
+      "explanation": "São necessários 2 mol de elétrons no balanço estequiométrico. A carga elétrica ideal correspondente é 2F; uma eficiência de corrente inferior a 100% exigiria carga total maior para obter a mesma quantidade de cobre."
+    }
+  },
+  {
+    "topicId": "t_231",
+    "legacySolution": {
+      "steps": [
+        "Cada meia-vida reduz à metade a população remanescente esperada.",
+        "Após três intervalos iguais de meia-vida, N/N₀=(1/2)·(1/2)·(1/2)=1/8."
+      ],
+      "explanation": "Permanece a fração esperada de 1/8, equivalente a 12,5%. A previsão se refere à população ou à probabilidade de sobrevivência, sem fixar o instante de decaimento de cada núcleo individual."
+    }
+  },
+  {
+    "topicId": "t_232",
+    "legacySolution": {
+      "steps": [
+        "Um hidrocarboneto acíclico saturado tem fórmula CₙH₂ₙ₊₂.",
+        "Introduzir uma única ligação dupla C=C, sem anel ou outra insaturação, reduz dois hidrogênios: 2n+2−2=2n."
+      ],
+      "explanation": "A fórmula geral no recorte de alcenos acíclicos com uma única dupla é CₙH₂ₙ. A hipótese de não haver outras insaturações é necessária; uma dupla adicional, uma tripla ou um anel mudaria a contagem de hidrogênios."
+    }
+  },
+  {
+    "topicId": "t_233",
+    "legacySolution": {
+      "steps": [
+        "Identifique uma carbonila: carbono ligado por dupla a oxigênio, C=O.",
+        "Em uma cetona, esse carbono carbonílico está ligado a dois grupos carbônicos, formando o padrão R−C(=O)−R′."
+      ],
+      "explanation": "O grupo que define a cetona é C=O ligado a dois carbonos. Se a carbonila se liga a hidrogênio, o padrão pode ser de aldeído; −COOH caracteriza ácido carboxílico e −OH em carbono saturado caracteriza álcool no recorte usual."
+    }
+  },
+  {
+    "topicId": "t_234",
+    "legacySolution": {
+      "steps": [
+        "Observe diretamente o átomo de nitrogênio e o carbono ao qual ele está ligado.",
+        "Na amida, há o motivo C(=O)−N; na amina, o nitrogênio não está ligado diretamente a um carbono carbonílico como função definidora."
+      ],
+      "explanation": "A ligação do N ao carbono da carbonila distingue a amida da amina. Essa ligação permite deslocalização eletrônica por ressonância e altera propriedades como basicidade; a presença ou ausência de hidrogênio no N, sozinha, não faz essa distinção."
+    }
+  },
+  {
+    "topicId": "t_235",
+    "legacySolution": {
+      "steps": [
+        "Escolha a cadeia principal apropriada que contém a ligação dupla no alceno simples considerado.",
+        "Numere-a pelos dois sentidos e compare o primeiro número da dupla; adote o menor locante."
+      ],
+      "explanation": "Usa-se o extremo que fornece menor locante à dupla. A posição esquerda ou direita no desenho é arbitrária. O recorte é de uma cadeia simples de alceno; moléculas com outros grupos principais exigem as prioridades de nomenclatura pertinentes."
+    }
+  },
+  {
+    "topicId": "t_236",
+    "legacySolution": {
+      "steps": [
+        "Compare as fórmulas moleculares: isômeros constitucionais possuem os mesmos números de átomos de cada elemento.",
+        "Em seguida compare as conexões entre átomos; elas devem ser diferentes, e não apenas representadas em outra orientação."
+      ],
+      "explanation": "A condição é mesma fórmula molecular e conectividade diferente. Girar um desenho ou mudar a conformação sem quebrar e refazer conexões não cria um novo isômero constitucional."
+    }
+  },
+  {
+    "topicId": "t_237",
+    "legacySolution": {
+      "steps": [
+        "Uma dupla restringe a rotação, mas a distinção E/Z também depende dos grupos ligados a cada carbono da dupla.",
+        "Se um desses carbonos tiver dois substituintes iguais, trocar suas posições não cria dois arranjos distinguíveis."
+      ],
+      "explanation": "A dupla não garante isomeria E/Z: cada carbono deve apresentar dois substituintes distintos. Quando a condição é satisfeita, prioridades apropriadas permitem comparar os grupos de maior prioridade em lados opostos ou no mesmo lado."
+    }
+  },
+  {
+    "topicId": "t_238",
+    "legacySolution": {
+      "steps": [
+        "Etanol e hexan-1-ol possuem o grupo OH, capaz de participar de ligações de hidrogênio com a água.",
+        "O hexan-1-ol possui uma cadeia hidrocarbonada maior; sua contribuição apolar cresce em relação à contribuição do grupo OH."
+      ],
+      "explanation": "A maior porção apolar torna o hexan-1-ol menos miscível em água. A presença de OH não garante miscibilidade completa: o balanço entre as interações polares e o tamanho da região apolar também importa."
+    }
+  },
+  {
+    "topicId": "t_239",
+    "legacySolution": {
+      "steps": [
+        "O eteno possui uma ligação dupla C=C, formada por uma ligação σ e uma ligação π.",
+        "Na hidrogenação, H₂ é adicionado: cada carbono recebe um H e a ligação π é consumida, enquanto a ligação σ entre carbonos permanece."
+      ],
+      "explanation": "Forma-se etano por adição de hidrogênio. A transformação reduz o grau de insaturação; não substitui um halogênio por OH nem cria uma ligação tripla. A equação global é C₂H₄+H₂→C₂H₆."
+    }
+  },
+  {
+    "topicId": "t_240",
+    "legacySolution": {
+      "steps": [
+        "Represente a esterificação reversível: ácido carboxílico+álcool⇌éster+água.",
+        "Retirar água reduz a atividade de um produto e tende a tornar o quociente da reação menor que K nas condições dadas."
+      ],
+      "explanation": "A evolução líquida favorece a formação de mais éster e água, procurando restabelecer o equilíbrio. Remover água não elimina a existência do equilíbrio nem garante, por si só, conversão exatamente completa; K continua vinculado à temperatura."
+    }
+  },
+  {
+    "topicId": "t_241",
+    "legacySolution": {
+      "steps": [
+        "No modelo que despreza grupos terminais, a massa molar da cadeia é M≈n·M_unidade.",
+        "Mantendo a unidade repetitiva, trocar n por 2n dá M_nova≈2n·M_unidade=2M."
+      ],
+      "explanation": "A massa molar aproximada dobra. Essa relação compara cadeias de grau de polimerização definido; uma amostra real pode apresentar distribuição de tamanhos e diferentes médias de massa molar."
+    }
+  },
+  {
+    "topicId": "t_242",
+    "legacySolution": {
+      "steps": [
+        "Amido e celulose são construídos a partir de unidades de glicose, mas não apresentam o mesmo padrão de ligação entre essas unidades.",
+        "Ligações e organização espacial distintas produzem conformações, empacotamento e reconhecimento enzimático diferentes."
+      ],
+      "explanation": "A conectividade e a organização diferem, permitindo funções distintas apesar da origem em glicose. O amido usa ligações do tipo α em sua estrutura usual; a celulose apresenta ligações β(1→4), associadas a cadeias e organização diferentes. Não basta comparar apenas os elementos químicos presentes."
+    }
+  },
+  {
+    "topicId": "t_243",
+    "legacySolution": {
+      "steps": [
+        "Para um poluente conservativo, a massa permanece no balanço quando só se adiciona água, sem remoção ou transformação.",
+        "A concentração c=m/V diminui quando V aumenta e m permanece constante."
+      ],
+      "explanation": "Diluição significa concentração menor, sem destruição da massa do poluente. A conclusão não permite afirmar eliminação química nem remoção de toda toxicidade; essas dependem da substância, da exposição e de outros processos que não foram incluídos."
+    }
+  },
+  {
+    "topicId": "t_244",
+    "legacySolution": {
+      "steps": [
+        "Em uma ligação múltipla entre dois carbonos, há uma ligação σ ao longo do eixo internuclear.",
+        "Uma ligação tripla inclui, além dessa σ, duas sobreposições laterais independentes que formam duas ligações π."
+      ],
+      "explanation": "Há duas ligações π na ligação C≡C. As três componentes da tripla não são equivalentes: a σ e as duas π possuem simetrias de sobreposição diferentes."
+    }
+  },
+  {
+    "topicId": "t_245",
+    "legacySolution": {
+      "steps": [
+        "No esquema de orbitais moleculares do O₂, a ocupação eletrônica alcança dois orbitais π* degenerados.",
+        "Pela regra de Hund, os elétrons ocupam esses orbitais separadamente antes do pareamento, deixando dois elétrons desemparelhados."
+      ],
+      "explanation": "O O₂ é paramagnético por possuir elétrons desemparelhados em orbitais π*. A presença de elétrons em pares não explica esse comportamento; o modelo de orbitais moleculares permite relacioná-lo à ocupação e aos spins."
+    }
+  },
+  {
+    "topicId": "t_246",
+    "legacySolution": {
+      "steps": [
+        "Em condições de temperatura e pressão fixas, ΔG<0 indica uma direção termodinamicamente favorável para a composição considerada.",
+        "A velocidade depende do caminho reacional e das barreiras de ativação, que podem ser elevadas mesmo quando ΔG é negativo."
+      ],
+      "explanation": "Não há garantia de reação rápida. Espontaneidade termodinâmica e rapidez cinética respondem a perguntas diferentes; uma reação favorável pode ser muito lenta se o mecanismo exigir superar uma barreira alta."
+    }
+  },
+  {
+    "topicId": "t_247",
+    "legacySolution": {
+      "steps": [
+        "A fórmula 1:1 informa a proporção global entre cátions e ânions no cristal.",
+        "O número de coordenação informa quantos vizinhos de certo tipo rodeiam cada íon; ele depende da estrutura espacial da rede."
+      ],
+      "explanation": "A mesma estequiometria não exige coordenação igual. Nas estruturas usuais, NaCl e CsCl exemplificam arranjos com coordenações distintas; contar a proporção total dos íons não substitui analisar sua vizinhança local."
+    }
+  },
+  {
+    "topicId": "t_248",
+    "legacySolution": {
+      "steps": [
+        "Um ligante bidentado coordenado pelos dois sítios fornece dois átomos doadores ao mesmo centro metálico.",
+        "Três desses ligantes fornecem 3·2=6 átomos doadores ligados ao metal."
+      ],
+      "explanation": "O número de coordenação é 6. Ele conta os átomos doadores ligados diretamente ao centro, e não simplesmente o número de moléculas de ligante."
+    }
+  },
+  {
+    "topicId": "t_249",
+    "legacySolution": {
+      "steps": [
+        "Para AgCl(s)⇌Ag⁺+Cl⁻, Kps=a_Ag⁺·a_Cl⁻, aproximado pelo produto das concentrações no modelo diluído.",
+        "Adicionar Cl⁻ eleva o quociente iônico; a formação de sólido reduz a quantidade de Ag⁺ livre até restabelecer o produto de equilíbrio."
+      ],
+      "explanation": "A solubilidade de AgCl tende a diminuir pelo efeito do íon comum, com Kps constante à mesma temperatura. A conclusão usa o modelo sem complexação relevante; grandes concentrações de ligantes podem exigir um tratamento de equilíbrios adicionais."
+    }
+  },
+  {
+    "topicId": "t_250",
+    "legacySolution": {
+      "steps": [
+        "Na equivalência, a quantidade adicionada de OH⁻ neutralizou estequiometricamente o ácido fraco HA, formando principalmente sua base conjugada A⁻.",
+        "Essa base sofre hidrólise: A⁻+H₂O⇌HA+OH⁻, produzindo caráter básico na solução."
+      ],
+      "explanation": "O pH costuma ser maior que 7 nas condições aquosas usuais a 25 °C, porque a base conjugada gera OH⁻. Equivalência não é sinônimo de neutralidade; o ponto neutro é pKw/2 e varia com a temperatura."
+    }
+  },
+  {
+    "topicId": "t_251",
+    "legacySolution": {
+      "steps": [
+        "Escreva v=k[A]^n e compare duas medidas com temperatura e outras concentrações fixas.",
+        "A razão de velocidades é 4=(2[A]/[A])^n=2^n; portanto n=2."
+      ],
+      "explanation": "A ordem em A é 2 no intervalo em que a lei experimental é válida. Isso não determina automaticamente o mecanismo nem os coeficientes da equação global."
+    }
+  },
+  {
+    "topicId": "t_252",
+    "legacySolution": {
+      "steps": [
+        "Um catalisador oferece uma rota alternativa e modifica barreiras e velocidades, participando do mecanismo e sendo regenerado no balanço global.",
+        "Os estados de reagentes e produtos não mudam; sua diferença de energia livre padrão continua a mesma e K=exp(−ΔG°/RT) permanece igual à mesma temperatura."
+      ],
+      "explanation": "A constante de equilíbrio não muda. O catalisador pode acelerar a aproximação ao equilíbrio nos dois sentidos, mas não desloca a composição de equilíbrio apenas por alterar a velocidade da rota."
+    }
+  },
+  {
+    "topicId": "t_253",
+    "legacySolution": {
+      "steps": [
+        "A equação de Nernst é E=E°−(RT/nF)lnQ, com R, T, n e F positivos.",
+        "Aumentar Q aumenta lnQ; o termo subtraído cresce e o potencial E diminui."
+      ],
+      "explanation": "O potencial da pilha diminui com o aumento de Q a temperatura fixa. Para a reação de Daniell escrita com zinco oxidando e cobre reduzindo, Q envolve a razão de atividades a_Zn²⁺/a_Cu²⁺, com sólidos puros omitidos."
+    }
+  },
+  {
+    "topicId": "t_254",
+    "legacySolution": {
+      "steps": [
+        "Eletrodos de cobre idênticos em soluções ideais com a mesma concentração de Cu²⁺ têm o mesmo potencial de eletrodo, à mesma temperatura.",
+        "Na expressão da célula de concentração, E=(RT/2F)ln(c_alta/c_baixa); com concentrações iguais, a razão é 1 e ln1=0."
+      ],
+      "explanation": "A tensão ideal entre os eletrodos é zero. Diferenças reais de atividade, temperatura ou potencial de junção não fazem parte desse caso ideal; não se deve importar o valor 1,10 V da pilha Zn/Cu."
+    }
+  },
+  {
+    "topicId": "t_255",
+    "legacySolution": {
+      "steps": [
+        "Na SN2, a formação da ligação com o nucleófilo e a saída do grupo abandonador ocorrem de forma concertada em uma etapa.",
+        "O ataque pelo lado oposto ao grupo de saída reorganiza a geometria do centro reagente, produzindo inversão no centro estereogênico quando ele existe."
+      ],
+      "explanation": "O mecanismo é SN2. A inversão geométrica, chamada inversão de Walden, não deve ser confundida automaticamente com uma troca de rótulo R por S, pois a substituição também pode alterar as prioridades usadas na nomenclatura."
+    }
+  },
+  {
+    "topicId": "t_256",
+    "legacySolution": {
+      "steps": [
+        "A contagem de 8 elétrons π satisfaz 4n com n=2, mas a regra de antiaromaticidade exige também um sistema cíclico, plano e continuamente conjugado no recorte de Hückel.",
+        "Se o anel evita planaridade ou perde conjugação contínua, a contagem isolada não basta para classificá-lo como antiaromático."
+      ],
+      "explanation": "A resposta é não: planaridade e conjugação contínua também importam. O ciclooctatetraeno usual adota conformação não plana e é tratado como não aromático, ilustrando a importância de verificar a geometria antes de aplicar apenas a contagem."
+    }
+  },
+  {
+    "topicId": "t_257",
+    "legacySolution": {
+      "steps": [
+        "A rotação em torno de uma ligação simples altera ângulos diedros e posições relativas de grupos.",
+        "No butano, essa rotação não muda quais átomos estão ligados; pode interconverter conformações, como anti, gauche e eclipsadas."
+      ],
+      "explanation": "Produz-se outra conformação com a mesma conectividade e fórmula molecular. As conformações podem ter energias diferentes; uma rotação desse tipo não cria obrigatoriamente um enantiômero ou um isômero constitucional."
+    }
+  },
+  {
+    "topicId": "t_258",
+    "legacySolution": {
+      "steps": [
+        "A propanona tem estrutura CH₃−C(=O)−CH₃, com uma carbonila de cetona.",
+        "Na redução usual da carbonila, o carbono recebe hidrogênio e o oxigênio passa a integrar OH, preservando o esqueleto de três carbonos."
+      ],
+      "explanation": "O produto típico é propan-2-ol, CH₃−CH(OH)−CH₃, um álcool secundário. A transformação não reposiciona a carbonila para produzir propanal nem exige quebrar a cadeia para formar metano."
+    }
+  },
+  {
+    "topicId": "t_259",
+    "legacySolution": {
+      "steps": [
+        "Uma banda de absorção de C=O indica uma evidência de carbonila, presente em várias classes de compostos e em muitas moléculas distintas.",
+        "Compare também fórmula molecular, outras bandas e dados de RMN ou espectrometria de massas para restringir conectividade e ambiente químico."
+      ],
+      "explanation": "Uma banda isolada não identifica de modo único a molécula. A identificação exige combinar evidências consistentes; o sinal não autoriza concluir automaticamente que a substância seja acetona."
+    }
+  }
+]

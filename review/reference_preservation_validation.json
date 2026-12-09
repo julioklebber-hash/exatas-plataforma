@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "baselineSha256": "6e9e32fc37ec2dbca8229db3936a3ac8145dc1c41c11ebfe8078c6fc7af71142",
+  "outputSha256": "3102cc4604e93cdddcd858ef8478c6b537550f46f158f112c2153f2c379e3697",
+  "unchangedFiles": {
+    "src/topics.json": "b83aa76438cde83ff34da306435fe82d08713dea52af4fac4e7743ab65bdf879",
+    "Banco_Questoes_Exatas.json": "843525c77848f55e687271c0a048575b51866264cc7a964d02113ef139237e4c",
+    "src/content_math.json": "775cfdb3205c64357053c45a2c70f8909d37e87c3435387d349edd8bc99b016e",
+    "src/content_physics.json": "3c9d6eb23ee8d905f36238e654f8487bee78ddff44796aed9df1444586d16857",
+    "src/content_chem_bio.json": "ea23b331ee018f03283b61510bc543490a6748fd4edbd2e067e5112275101468",
+    "src/platform_observatorio_original.html": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380"
+  },
+  "originalRegistryScriptUnchanged": true,
+  "scriptBlocks": 5,
+  "intentionalChanges": "Lab navigation, reading workspace, tutor client, early private authentication callback, reader backup and new theory module. Original model registry, canonical topics, previous authored content and question bank remain byte-identical.",
+  "theoryLessons": 321,
+  "questions": 1047
+}

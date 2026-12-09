@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "sourceSha256": "92e048281bc64f9c03f415ee70f389b8f67ccac7474d2f19f7cf840987f0a36f",
+  "applicationSha256": "6cf05d2fc82fdcd3c73d8edb39ff4be0812e94a2b78d0578532c1851bb4bea21",
+  "scope": "CSS for the Foco dropdown and native Lab controls; no browser rendering",
+  "unchangedScriptBlocks": 4,
+  "nonStyleHtmlIdentical": true,
+  "previousArchiveSha256": "ffb27eed5d6f91daf588d7c85013fd1d2bf5f11ed9452a8d7a2924036b05dae4",
+  "unchangedContentFiles": {
+    "Banco_Questoes_Exatas.json": true,
+    "Catalogo_Ampliacoes_Labs.json": true,
+    "src/content_math.json": true,
+    "src/content_physics.json": true,
+    "src/content_chem_bio.json": true,
+    "src/conversion_workshop.json": true
+  },
+  "nativeNumberControlsPreserved": true,
+  "nativeHighContrastAppearancePreserved": true,
+  "browserVisualValidation": false,
+  "limits": [
+    "No screenshot or browser rendering; native popups and spin buttons can be drawn by the operating system."
+  ]
+}

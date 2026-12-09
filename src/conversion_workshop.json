@@ -1,0 +1,482 @@
+[
+  {
+    "id": "physics_conv_01",
+    "topicId": "t_122",
+    "category": "Comprimento",
+    "stem": "Um cabo tem comprimento de 2,75 km. Expresse esse comprimento em metros.",
+    "answer": 2750,
+    "unit": "m",
+    "toleranceAbs": 0.01,
+    "hint": "O prefixo quilo corresponde a mil unidades.",
+    "steps": [
+      "1 km=1000 m.",
+      "2,75·1000=2750 m."
+    ],
+    "explanation": "Mudar a unidade não muda o cabo: o número aumenta porque o metro é menor que o quilômetro.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 3 e 6",
+      "note": "Conversões de comprimento e identificação de prefixos, incluindo Fixação 8–10 e Treinamento 8. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_02",
+    "topicId": "t_122",
+    "category": "Comprimento",
+    "stem": "Uma película tem espessura de 84 μm. Qual é sua espessura em milímetros?",
+    "answer": 0.084,
+    "unit": "mm",
+    "toleranceAbs": 1e-06,
+    "hint": "Compare micro com mili: 1000 micrômetros formam 1 milímetro.",
+    "steps": [
+      "84 μm=84·10⁻⁶ m.",
+      "Divida por 10⁻³ m/mm: 84·10⁻³=0,084 mm."
+    ],
+    "explanation": "A unidade milímetro é mil vezes maior que o micrômetro; por isso o valor numérico é dividido por mil.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 3",
+      "note": "Conversões de micrômetros em Fixação 9–10. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_03",
+    "topicId": "t_122",
+    "category": "Comprimento",
+    "stem": "Dois segmentos consecutivos de uma trilha reta medem 125 cm e 0,80 m. Qual é o comprimento total em metros?",
+    "answer": 2.05,
+    "unit": "m",
+    "toleranceAbs": 0.0001,
+    "hint": "Converta os centímetros antes de somar.",
+    "steps": [
+      "125 cm=1,25 m.",
+      "L_total=1,25+0,80=2,05 m."
+    ],
+    "explanation": "Somar medidas exige uma unidade comum. As duas parcelas representam segmentos consecutivos, sem sobreposição.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 3 e 8",
+      "note": "Composição de medidas de comprimento em unidades distintas, em Fixação 8 e Treinamento 18–19. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_04",
+    "topicId": "t_122",
+    "category": "Comprimento",
+    "stem": "O comprimento de onda de uma luz é 6,20·10⁻⁷ m. Expresse esse valor em nanômetros.",
+    "answer": 620,
+    "unit": "nm",
+    "toleranceAbs": 0.01,
+    "hint": "Um nanômetro corresponde a 10⁻⁹ m.",
+    "steps": [
+      "λ=6,20·10⁻⁷ m.",
+      "λ_em_nm=(6,20·10⁻⁷)/(10⁻⁹)=620 nm."
+    ],
+    "explanation": "Na divisão de potências de dez, os expoentes são subtraídos. O resultado mantém a mesma escala física do comprimento.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 3 e 14",
+      "note": "Notação científica e comparação de prefixos em Fixação 10 e Desafio 4. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_05",
+    "topicId": "t_122",
+    "category": "Área",
+    "stem": "Uma placa tem área de 2,40 m². Qual é essa área em centímetros quadrados?",
+    "answer": 24000,
+    "unit": "cm²",
+    "toleranceAbs": 0.1,
+    "hint": "Ao converter área, eleve ao quadrado o fator de comprimento.",
+    "steps": [
+      "1 m=100 cm, portanto 1 m²=100² cm²=10000 cm².",
+      "2,40·10000=24000 cm²."
+    ],
+    "explanation": "O fator é 10000, não 100: a conversão afeta duas dimensões da área.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2 e 5",
+      "note": "Conversão de áreas e hectares em Fixação 2 e 5 e Treinamento 3. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_06",
+    "topicId": "t_122",
+    "category": "Área",
+    "stem": "Um desenho técnico informa uma superfície de 650000 cm². Expresse a área em metros quadrados.",
+    "answer": 65,
+    "unit": "m²",
+    "toleranceAbs": 0.001,
+    "hint": "Um metro quadrado contém 10000 centímetros quadrados.",
+    "steps": [
+      "1 m²=10⁴ cm².",
+      "650000/10000=65 m²."
+    ],
+    "explanation": "Como a unidade final é maior, o número de unidades diminui. Dividir por apenas 100 trataria indevidamente uma área como comprimento.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2 e 5",
+      "note": "Conversão inversa de áreas, com a mesma estrutura de fatores quadráticos dos itens de hectares. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_07",
+    "topicId": "t_122",
+    "category": "Área",
+    "stem": "Uma área de observação ocupa 0,035 km². Sabendo que 1 hectare equivale a 10000 m², quantos hectares ela ocupa?",
+    "answer": 3.5,
+    "unit": "ha",
+    "toleranceAbs": 0.0001,
+    "hint": "Converta primeiro km² para m² e depois para hectares.",
+    "steps": [
+      "1 km²=1000000 m²; logo 0,035 km²=35000 m².",
+      "35000/10000=3,5 ha."
+    ],
+    "explanation": "Hectare é uma unidade de área. Um quilômetro quadrado equivale a 100 hectares, relação obtida pelos fatores quadráticos de comprimento.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2, 5 e 7",
+      "note": "Hectares, metros quadrados e quilômetros quadrados em Fixação 2 e 5 e Treinamento 3 e 12. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_08",
+    "topicId": "t_122",
+    "category": "Volume e capacidade",
+    "stem": "Um reservatório contém 0,18 m³ de água. Quantos litros estão armazenados?",
+    "answer": 180,
+    "unit": "L",
+    "toleranceAbs": 0.001,
+    "hint": "Use 1 m³=1000 L.",
+    "steps": [
+      "0,18 m³·1000 L/m³=180 L.",
+      "A equivalência também segue de 1 L=1 dm³ e 1 m³=1000 dm³."
+    ],
+    "explanation": "Volume e capacidade descrevem a mesma grandeza em unidades diferentes. A conversão preserva a quantidade de água.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2 e 4",
+      "note": "Relação entre m³, litros e mililitros em Fixação 6 e 11. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_09",
+    "topicId": "t_122",
+    "category": "Volume e capacidade",
+    "stem": "Uma micropipeta transfere 0,075 mL de líquido. Qual é o volume em microlitros?",
+    "answer": 75,
+    "unit": "μL",
+    "toleranceAbs": 0.001,
+    "hint": "O prefixo micro está três potências de dez abaixo de mili.",
+    "steps": [
+      "1 mL=1000 μL.",
+      "0,075·1000=75 μL."
+    ],
+    "explanation": "A mudança de prefixo multiplica por mil, sem elevar novamente esse fator ao cubo: o prefixo já é aplicado à unidade litro, que mede volume.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2, 4 e 11",
+      "note": "Conversões de capacidade em Fixação 6 e 11 e Treinamento 34; aplicação autoral aos prefixos de litro. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_10",
+    "topicId": "t_149",
+    "category": "Volume e capacidade",
+    "stem": "Um corpo totalmente submerso desloca 1200 cm³ de água. Expresse o volume deslocado em litros.",
+    "answer": 1.2,
+    "unit": "L",
+    "toleranceAbs": 0.0001,
+    "hint": "Use 1 cm³=1 mL e 1000 mL=1 L.",
+    "steps": [
+      "1200 cm³=1200 mL.",
+      "1200/1000=1,20 L."
+    ],
+    "explanation": "O volume deslocado é uma medida geométrica; sua conversão não depende da massa ou da densidade do corpo.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 4 e 11",
+      "note": "Conversões entre volume geométrico e capacidade em Fixação 11 e Treinamento 33–34. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_11",
+    "topicId": "t_122",
+    "category": "Volume e capacidade",
+    "stem": "Um tanque tem exatamente 48 L disponíveis. Quantos frascos de 160 mL podem ser preenchidos completamente, sem perdas?",
+    "answer": 300,
+    "unit": "frascos",
+    "toleranceAbs": 0,
+    "hint": "Coloque o volume total e a capacidade de cada frasco na mesma unidade.",
+    "steps": [
+      "48 L=48000 mL.",
+      "48000/160=300 frascos."
+    ],
+    "explanation": "A divisão é exata. O enunciado explicita preenchimento completo e ausência de perdas, evitando arredondamento ou contagem ambígua.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2 e 4",
+      "note": "Dimensionamento de embalagens por volume em Fixação 6 e 11. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_12",
+    "topicId": "t_122",
+    "category": "Massa",
+    "stem": "Uma amostra tem massa de 0,036 kg. Expresse essa massa em gramas.",
+    "answer": 36,
+    "unit": "g",
+    "toleranceAbs": 0.0001,
+    "hint": "Cada quilograma contém 1000 gramas.",
+    "steps": [
+      "1 kg=1000 g.",
+      "0,036·1000=36 g."
+    ],
+    "explanation": "Grama e quilograma medem massa. A conversão não exige multiplicar por g da gravidade, pois não se está calculando peso.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2",
+      "note": "Conversões de massa em Fixação 1 e 3. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_13",
+    "topicId": "t_122",
+    "category": "Massa",
+    "stem": "Um componente tem massa de 750 mg. Qual é a massa em quilogramas?",
+    "answer": 0.00075,
+    "unit": "kg",
+    "toleranceAbs": 1e-08,
+    "hint": "De miligrama a quilograma há um fator de um milhão.",
+    "steps": [
+      "750 mg=0,750 g.",
+      "0,750 g=0,000750 kg."
+    ],
+    "explanation": "A conversão pode ser feita em duas etapas ou pela relação 1 mg=10⁻⁶ kg. O valor pequeno não deve ser arredondado para zero.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2",
+      "note": "Prefixos de massa em Fixação 1 e 3. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_14",
+    "topicId": "t_122",
+    "category": "Massa",
+    "stem": "Uma carga contém 1,25 tonelada de um material e mais 350 kg de outro. Considerando 1 t=1000 kg, qual é a massa total em quilogramas?",
+    "answer": 1600,
+    "unit": "kg",
+    "toleranceAbs": 0.001,
+    "hint": "Converta a tonelada antes de somar.",
+    "steps": [
+      "1,25 t=1250 kg.",
+      "M_total=1250+350=1600 kg."
+    ],
+    "explanation": "As massas são aditivas nas condições usuais do problema e devem estar na mesma unidade. A tonelada mencionada é a tonelada métrica.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 2",
+      "note": "Conversão entre toneladas e quilogramas em Fixação 3. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_15",
+    "topicId": "t_122",
+    "category": "Tempo",
+    "stem": "Um ensaio dura 2 h, 18 min e 45 s. Qual é sua duração total em segundos?",
+    "answer": 8325,
+    "unit": "s",
+    "toleranceAbs": 0.001,
+    "hint": "Converta horas em 3600 s e minutos em 60 s.",
+    "steps": [
+      "2 h=7200 s e 18 min=1080 s.",
+      "Δt=7200+1080+45=8325 s."
+    ],
+    "explanation": "O sistema hora-minuto-segundo usa fatores de 60, não fatores de 100. Somar componentes convertidos evita tratar uma escrita de relógio como número decimal.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 5, 10 e 12",
+      "note": "Soma e diferença de tempos em Treinamento 1, 31–32 e 39. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_16",
+    "topicId": "t_122",
+    "category": "Tempo",
+    "stem": "Um cronômetro registra 1665 s. Expresse o intervalo em minutos decimais, por exemplo 1,5 min para um minuto e meio.",
+    "answer": 27.75,
+    "unit": "min",
+    "toleranceAbs": 0.0001,
+    "hint": "Divida o total de segundos por 60; a resposta pedida é decimal.",
+    "steps": [
+      "1665/60=27,75 min.",
+      "A parte 0,75 min corresponde a 45 s, logo o intervalo também é 27 min 45 s."
+    ],
+    "explanation": "27,75 min não significa 27 min e 75 s. A fração decimal de minuto precisa ser multiplicada por 60 para recuperar os segundos.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 6 e 10",
+      "note": "Distinção entre minutos decimais e segundos em Treinamento 11 e operações de tempo. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_17",
+    "topicId": "t_122",
+    "category": "Tempo",
+    "stem": "Um sensor leva 125 ms para responder. Expresse esse intervalo em segundos.",
+    "answer": 0.125,
+    "unit": "s",
+    "toleranceAbs": 1e-06,
+    "hint": "Mili corresponde a um milésimo.",
+    "steps": [
+      "1 ms=10⁻³ s.",
+      "125·10⁻³=0,125 s."
+    ],
+    "explanation": "Prefixos de segundo seguem potências de dez, enquanto minutos e horas usam fatores de 60. Identificar o tipo de unidade evita misturar os dois sistemas.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 12",
+      "note": "Leitura e comparação de intervalos de cronômetros em Treinamento 39; aplicação autoral de prefixo temporal. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_18",
+    "topicId": "t_125",
+    "category": "Tempo",
+    "stem": "Um equipamento fica em operação por 1,75 h. Quantos minutos isso representa?",
+    "answer": 105,
+    "unit": "min",
+    "toleranceAbs": 0.0001,
+    "hint": "Multiplique a quantidade de horas por 60, inclusive a parte decimal.",
+    "steps": [
+      "1,75·60=105 min.",
+      "Também: 1 h=60 min e 0,75 h=45 min; total 105 min."
+    ],
+    "explanation": "A parte 0,75 h corresponde a três quartos de hora. Não se pode lê-la como 75 minutos.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 5 e 6",
+      "note": "Conversão entre duração decimal e unidades de tempo em Treinamento 1 e 11. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_19",
+    "topicId": "t_125",
+    "category": "Velocidade e vazão",
+    "stem": "Um veículo mantém rapidez de 54 km/h. Expresse essa rapidez em metros por segundo.",
+    "answer": 15,
+    "unit": "m/s",
+    "toleranceAbs": 0.0001,
+    "hint": "Converta o numerador para metros e o denominador para segundos.",
+    "steps": [
+      "54 km/h=(54·1000 m)/(3600 s).",
+      "54/3,6=15 m/s."
+    ],
+    "explanation": "A equivalência entre km/h e m/s reúne dois fatores. Dividir por 3,6 resulta de 1000/3600, e não de uma regra sem unidades.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 4 e 9",
+      "note": "Relações entre distância, tempo e taxas em Fixação 13 e Treinamento 24. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_20",
+    "topicId": "t_125",
+    "category": "Velocidade e vazão",
+    "stem": "Um carrinho de teste tem rapidez de 7,50 m/s. Qual é a rapidez equivalente em quilômetros por hora?",
+    "answer": 27,
+    "unit": "km/h",
+    "toleranceAbs": 0.0001,
+    "hint": "A conversão inversa de m/s para km/h multiplica por 3,6.",
+    "steps": [
+      "7,50 m/s·3600 s/h=27000 m/h.",
+      "27000 m/h÷1000 m/km=27 km/h."
+    ],
+    "explanation": "O valor numérico cresce porque uma hora contém muitos segundos. As unidades de tempo e comprimento precisam ser convertidas juntas.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 4 e 9",
+      "note": "Conversões de taxas e movimento em Fixação 13 e Treinamento 24. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_21",
+    "topicId": "t_192",
+    "category": "Velocidade e vazão",
+    "stem": "Uma tubulação fornece vazão constante de 0,006 m³/s. Qual é a vazão em litros por minuto?",
+    "answer": 360,
+    "unit": "L/min",
+    "toleranceAbs": 0.001,
+    "hint": "Converta o volume para litros e acumule o fluxo durante 60 s.",
+    "steps": [
+      "0,006 m³/s=6 L/s.",
+      "6 L/s·60 s/min=360 L/min."
+    ],
+    "explanation": "Ao passar de por segundo para por minuto, a quantidade entregue no intervalo cresce por 60. Vazão é volume por tempo, diferente de velocidade em comprimento por tempo.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 5 e 9",
+      "note": "Conversão de m³/s para L/min em Treinamento 4 e trabalho com vazão em Treinamento 24. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_22",
+    "topicId": "t_146",
+    "category": "Densidade",
+    "stem": "Um líquido tem densidade de 0,85 g/cm³. Expresse a densidade em kg/m³.",
+    "answer": 850,
+    "unit": "kg/m³",
+    "toleranceAbs": 0.001,
+    "hint": "Converta a massa e o volume; 1 cm³=10⁻⁶ m³.",
+    "steps": [
+      "0,85 g=0,00085 kg e 1 cm³=0,000001 m³.",
+      "ρ=0,00085/0,000001=850 kg/m³."
+    ],
+    "explanation": "Converter somente a massa produziria erro. A unidade de volume possui um fator cúbico; por isso 1 g/cm³ equivale a 1000 kg/m³.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 9",
+      "note": "Relação entre densidade, massa e volume em Treinamento 26. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_23",
+    "topicId": "t_146",
+    "category": "Densidade",
+    "stem": "Uma amostra homogênea tem massa de 2,40 kg e volume de 800 cm³. Qual é sua densidade em g/cm³?",
+    "answer": 3,
+    "unit": "g/cm³",
+    "toleranceAbs": 0.0001,
+    "hint": "Use a massa em gramas para combinar com o volume já fornecido em cm³.",
+    "steps": [
+      "2,40 kg=2400 g.",
+      "ρ=m/V=2400/800=3,0 g/cm³."
+    ],
+    "explanation": "Densidade é massa dividida por volume. A conversão é feita para a unidade solicitada, sem precisar passar pelo SI antes da razão.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 9",
+      "note": "Uso de densidade para relacionar massa e volume em Treinamento 26. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  },
+  {
+    "id": "physics_conv_24",
+    "topicId": "t_146",
+    "category": "Densidade",
+    "stem": "Um fluido tem densidade de 1250 kg/m³. Quantos gramas há em 1 mL desse fluido?",
+    "answer": 1.25,
+    "unit": "g",
+    "toleranceAbs": 0.0001,
+    "hint": "Um mililitro corresponde a 10⁻⁶ m³; use m=ρV.",
+    "steps": [
+      "V=1 mL=10⁻⁶ m³.",
+      "m=1250·10⁻⁶ kg=0,00125 kg=1,25 g."
+    ],
+    "explanation": "O resultado também mostra a densidade equivalente de 1,25 g/mL. O enunciado fornece a densidade; não é necessário assumir que o fluido seja água.",
+    "source": {
+      "title": "Lista de Exercícios — Conversão de Unidades (arquivo enviado, 15 páginas)",
+      "pages": "PDF 9 e 11",
+      "note": "Densidade em Treinamento 26 e equivalências de capacidade em Treinamento 34. Enunciado e valores originais da plataforma; a referência documenta apenas a tipologia conferida."
+    }
+  }
+]

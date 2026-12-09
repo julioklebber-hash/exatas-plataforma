@@ -1,0 +1,17 @@
+{
+  "html_sha256": "6e9e32fc37ec2dbca8229db3936a3ac8145dc1c41c11ebfe8078c6fc7af71142",
+  "script_sha256": [
+    "db4c0a8850ceb98946210b431d2a35eaf4e4f11a2a43d419b56fe0cd0ded5d34",
+    "e93795094cd4ae03b230e0a2f016457901bc96f57f2fb69beaaafb3f29705924",
+    "3aabdb2b1d7f7faab892513dfda1dea8b3201376d21d47b2b7380a88bb36df63",
+    "cfbfc5d2136118891b4bbd20fd1c75e30401b553a6dcd3977237a57aa1c42616"
+  ],
+  "files": {
+    "src/topics.json": "b83aa76438cde83ff34da306435fe82d08713dea52af4fac4e7743ab65bdf879",
+    "Banco_Questoes_Exatas.json": "843525c77848f55e687271c0a048575b51866264cc7a964d02113ef139237e4c",
+    "src/content_math.json": "775cfdb3205c64357053c45a2c70f8909d37e87c3435387d349edd8bc99b016e",
+    "src/content_physics.json": "3c9d6eb23ee8d905f36238e654f8487bee78ddff44796aed9df1444586d16857",
+    "src/content_chem_bio.json": "ea23b331ee018f03283b61510bc543490a6748fd4edbd2e067e5112275101468",
+    "src/platform_observatorio_original.html": "95318c4ee7c918fac5cdc5520af574416353fcde98c336306850de2a22f34380"
+  }
+}

@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: preflight allows only the exact configured origin
+ok 1 - preflight allows only the exact configured origin
+  ---
+  duration_ms: 49.2304
+  type: 'test'
+  ...
+# Subtest: the shipped deployment allows its HTTPS site and rejects lookalike origins
+ok 2 - the shipped deployment allows its HTTPS site and rejects lookalike origins
+  ---
+  duration_ms: 2.512
+  type: 'test'
+  ...
+# Subtest: the desktop app origin is accepted only when listed, and lookalikes are refused
+ok 3 - the desktop app origin is accepted only when listed, and lookalikes are refused
+  ---
+  duration_ms: 1.5927
+  type: 'test'
+  ...
+# Subtest: Responses cannot bypass the default single-account restriction
+ok 4 - Responses cannot bypass the default single-account restriction
+  ---
+  duration_ms: 5.5747
+  type: 'test'
+  ...
+# Subtest: methods and absent JWT are rejected without querying providers
+ok 5 - methods and absent JWT are rejected without querying providers
+  ---
+  duration_ms: 0.9785
+  type: 'test'
+  ...
+# Subtest: configuration fails closed, including missing model and missing origin allowlist
+ok 6 - configuration fails closed, including missing model and missing origin allowlist
+  ---
+  duration_ms: 2.2053
+  type: 'test'
+  ...
+# Subtest: request limits, topic IDs, history roles and corpus hash are validated
+ok 7 - request limits, topic IDs, history roles and corpus hash are validated
+  ---
+  duration_ms: 5.6039
+  type: 'test'
+  ...
+# Subtest: Auth service, not decoded claims, determines the learner identity
+ok 8 - Auth service, not decoded claims, determines the learner identity
+  ---
+  duration_ms: 1.4686
+  type: 'test'
+  ...
+# Subtest: unpublished or absent topics and stale corpus never reach the model
+ok 9 - unpublished or absent topics and stale corpus never reach the model
+  ---
+  duration_ms: 1.5352
+  type: 'test'
+  ...
+# Subtest: empty corpus yields an explicit no-context response without billable request
+ok 10 - empty corpus yields an explicit no-context response without billable request
+  ---
+  duration_ms: 0.9922
+  type: 'test'
+  ...
+# Subtest: retrieval uses user JWT and rate reservation uses only server credentials
+ok 11 - retrieval uses user JWT and rate reservation uses only server credentials
+  ---
+  duration_ms: 3.3086
+  type: 'test'
+  ...
+# Subtest: rate limit prevents provider request and hides internal errors
+ok 12 - rate limit prevents provider request and hides internal errors
+  ---
+  duration_ms: 0.9393
+  type: 'test'
+  ...
+# Subtest: prompt injection remains untrusted data, keys are absent, tools are disabled by omission
+ok 13 - prompt injection remains untrusted data, keys are absent, tools are disabled by omission
+  ---
+  duration_ms: 1.2831
+  type: 'test'
+  ...
+# Subtest: unknown citations or uncited scientific answers are rejected
+ok 14 - unknown citations or uncited scientific answers are rejected
+  ---
+  duration_ms: 2.7351
+  type: 'test'
+  ...
+# Subtest: Responses cannot cite a retrieved seventh passage when the text budget excludes it
+ok 15 - Responses cannot cite a retrieved seventh passage when the text budget excludes it
+  ---
+  duration_ms: 1.8006
+  type: 'test'
+  ...
+# Subtest: needsMoreContext forces an honest abstention, stripping unsupported generated claims
+ok 16 - needsMoreContext forces an honest abstention, stripping unsupported generated claims
+  ---
+  duration_ms: 1.3956
+  type: 'test'
+  ...
+# Subtest: provider refusal, incomplete output and provider failure are handled explicitly
+ok 17 - provider refusal, incomplete output and provider failure are handled explicitly
+  ---
+  duration_ms: 3.3341
+  type: 'test'
+  ...
+# Subtest: other-topic passages never enter the prompt and invalid model shapes do not leak
+ok 18 - other-topic passages never enter the prompt and invalid model shapes do not leak
+  ---
+  duration_ms: 2.4501
+  type: 'test'
+  ...
+# Subtest: default named key dictionaries work without legacy JWT service keys
+ok 19 - default named key dictionaries work without legacy JWT service keys
+  ---
+  duration_ms: 0.7644
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 255.9773

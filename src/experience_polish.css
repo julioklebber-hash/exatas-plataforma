@@ -1,0 +1,238 @@
+/* Observatório: keep navigation surfaces quiet and leave scientific drawings intact. */
+
+/* Native menus and numeric controls must follow the active platform theme. */
+:root { --lx-control-scheme: light; }
+html.dark { --lx-control-scheme: dark; }
+#headerProvaAlvo,
+#timerWidget select,
+#labsRoot select,
+#labsRoot input[type="number"] {
+  color-scheme: var(--lx-control-scheme);
+}
+#headerProvaAlvo option,
+#headerProvaAlvo optgroup,
+#timerWidget select option,
+#timerWidget select optgroup,
+#labsRoot select option,
+#labsRoot select optgroup {
+  background-color: var(--lx-raised);
+  color: var(--lx-text);
+}
+#labsRoot .v-control input[type="number"],
+#labsRoot input.lab-numberbox[type="number"] {
+  background-color: var(--lx-raised);
+  color: var(--lx-text);
+  border-color: var(--lx-line);
+  caret-color: var(--lx-accent);
+}
+#labsRoot input[type="number"]::-webkit-inner-spin-button,
+#labsRoot input[type="number"]::-webkit-outer-spin-button {
+  color-scheme: var(--lx-control-scheme);
+  opacity: 1;
+}
+
+/* Keep the native range input and its events; only theme the track and thumb.
+   Separate engine selectors so an unsupported pseudo-element cannot discard
+   the other engine's rule. System colors remain available in forced-color mode. */
+@media (forced-colors: none) {
+  #labsRoot .v-control input[type="range"],
+  #labsRoot .lab-control input[type="range"] {
+    --lab-slider-accent: var(--lx-accent);
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    color-scheme: var(--lx-control-scheme);
+  }
+  #labsRoot .v-control input[type="range"] { --lab-slider-accent: var(--v-accent); }
+  #labsRoot .lab-control input[type="range"] { --lab-slider-accent: var(--lab-purple); }
+  #labsRoot input[type="range"]::-webkit-slider-runnable-track {
+    height: 6px;
+    border: 1px solid var(--lx-line);
+    border-radius: 999px;
+    background: var(--lx-hover);
+  }
+  #labsRoot input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    margin-top: -7px;
+    border: 2px solid var(--lx-raised);
+    border-radius: 50%;
+    background: var(--lab-slider-accent);
+    box-shadow: 0 0 0 1px var(--lab-slider-accent);
+  }
+  #labsRoot input[type="range"]::-moz-range-track {
+    height: 4px;
+    border: 1px solid var(--lx-line);
+    border-radius: 999px;
+    background: var(--lx-hover);
+  }
+  #labsRoot input[type="range"]::-moz-range-progress {
+    height: 4px;
+    border-radius: 999px;
+    background: var(--lab-slider-accent);
+  }
+  #labsRoot input[type="range"]::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--lx-raised);
+    border-radius: 50%;
+    background: var(--lab-slider-accent);
+    box-shadow: 0 0 0 1px var(--lab-slider-accent);
+  }
+}
+
+/* Catalog guidance remains available without a full-width white panel. */
+#labsRoot .lab-visual-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px 24px;
+  align-items: center;
+  padding: 20px 0 8px;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+#labsRoot .lab-visual-strip > div { min-width: 0; }
+#labsRoot .lab-visual-strip strong {
+  color: var(--lx-text);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.6;
+}
+#labsRoot .lab-visual-strip p {
+  color: var(--lx-muted);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+/* Four individual study steps replace the continuous white tab rail. */
+#labsRoot .v-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 22px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+#labsRoot .v-tab {
+  min-width: 0;
+  min-height: 46px;
+  padding: 11px 12px;
+  border: 1px solid var(--lx-line);
+  border-radius: 8px;
+  background: var(--lx-raised);
+  color: var(--lx-muted);
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+#labsRoot .v-tab:hover:not(:disabled) {
+  background: var(--lx-hover);
+  color: var(--lx-text);
+  border-color: var(--v-accent);
+}
+#labsRoot .v-tab[aria-selected="true"],
+#labsRoot .v-tab[aria-selected="true"]:hover:not(:disabled) {
+  background: var(--v-accent);
+  border-color: var(--v-accent);
+  color: var(--v-surface);
+  box-shadow: none;
+}
+#labsRoot .v-tab:focus-visible {
+  outline: 3px solid var(--v-accent);
+  outline-offset: 3px;
+}
+
+/* The workbench uses the same light/dark paper as the rest of Observatório. */
+#labsRoot .v-lab,
+html.dark #labsRoot .v-lab {
+  --v-paper: var(--lx-raised);
+  --v-tint: color-mix(in srgb, var(--v-accent) 12%, var(--lx-panel));
+}
+#labsRoot,
+#labsRoot .lab-hero > div,
+#labsRoot .lab-sectionhead > div,
+#labsRoot .lab-filters > *,
+#labsRoot .lab-subject > span,
+#labsRoot .v-workbench > *,
+#labsRoot .v-title,
+#labsRoot .v-control-top > label,
+#labsRoot .v-question-title > h3,
+#labsRoot .v-worked-steps article > div {
+  min-width: 0;
+}
+#labsRoot .lab-visual-strip,
+#labsRoot .lab-filters,
+#labsRoot .v-tabs,
+#labsRoot .v-controls-card,
+#labsRoot .v-results,
+#labsRoot .v-table-scroll {
+  max-width: 100%;
+}
+#labsRoot .lab-card-title,
+#labsRoot .lab-subject b,
+#labsRoot .v-control-top label,
+#labsRoot .v-question-title h3,
+#labsRoot .v-worked-steps article p,
+#labsRoot .v-status {
+  overflow-wrap: break-word;
+}
+#labsRoot .lab-field,
+#labsRoot .v-control select,
+#labsRoot textarea {
+  color: var(--lx-text);
+  background-color: var(--lx-raised);
+  border-color: var(--lx-line);
+}
+#labsRoot input::placeholder,
+#labsRoot textarea::placeholder { color: var(--lx-muted); opacity: 1; }
+#labsRoot :where(button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--lx-accent);
+  outline-offset: 3px;
+}
+#labsRoot .lab-field,
+#labsRoot .lab-btn,
+#labsRoot .v-btn,
+#labsRoot .v-control select,
+#labsRoot .v-control input[type="number"] {
+  min-height: 44px;
+}
+#labsRoot .lab-filterline { gap: 8px; }
+#labsRoot .lab-filterline .lab-btn { min-height: 38px; }
+#labsRoot .v-scene,
+#labsRoot .v-table-scroll { overscroll-behavior-x: contain; }
+
+@media (max-width: 700px) {
+  #labsRoot .lab-visual-strip { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  #labsRoot .lab-visual-strip > button { justify-self: start; }
+  #labsRoot .lab-sectionhead { flex-wrap: wrap; }
+  #labsRoot .lab-sectionhead > .lab-btn { max-width: 100%; }
+  #labsRoot .lab-visual-strip strong { font-size: 13px; }
+  #labsRoot .v-top-actions { gap: 8px; }
+  #labsRoot .v-top-actions .v-btn,
+  #labsRoot .v-topline > .v-btn { min-height: 44px; }
+  #labsRoot .lab-field,
+  #labsRoot .v-control input[type="number"],
+  #labsRoot .v-control select,
+  #labsRoot textarea { font-size: 16px !important; }
+}
+@media (max-width: 600px) {
+  #labsRoot .v-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #labsRoot .v-tab { font-size: 12px; min-height: 46px; }
+  #labsRoot .v-tab > span { display: inline; }
+  #labsRoot .lab-summary-counts { gap: 10px 18px; }
+  #labsRoot .lab-filterline .lab-btn { min-height: 44px; }
+  #labsRoot .lab-toolbar > .lab-actions { width: 100%; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #labsRoot .lab-card:hover,
+  #labsRoot .lab-subject:hover { transform: none; }
+}

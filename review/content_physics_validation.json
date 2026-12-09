@@ -1,0 +1,7375 @@
+{
+  "status": "passed",
+  "scope": "Validação editorial e numérica do conteúdo de Física; não substitui testes do controlador ou auditoria pedagógica da equipe.",
+  "topics": 85,
+  "newMultipleChoiceQuestions": 170,
+  "legacySolutions": 75,
+  "numericWorkshopQuestions": 24,
+  "answerIndexDistribution": {
+    "0": 43,
+    "1": 43,
+    "2": 42,
+    "3": 42
+  },
+  "overviewWords": {
+    "min": 78,
+    "max": 101
+  },
+  "pitfallWords": {
+    "min": 25,
+    "max": 40
+  },
+  "independentCalculationChecks": {
+    "newQuestions": 94,
+    "numericWorkshop": 24,
+    "passed": true,
+    "files": [
+      "physics_numeric_audit.json",
+      "conversion_numeric_audit.json"
+    ]
+  },
+  "bookCoverageNewPhysics2": {
+    "Parcial": 25,
+    "Direta": 16,
+    "Ausente": 44
+  },
+  "controlsReview": {
+    "topics": 85,
+    "method": "Leitura individual dos roteiros de investigação e confronto com rótulos, valores, limites, passos e modos no model_manifest.json. Os exemplos propostos usam controles existentes; valores numéricos de questões são independentes da configuração atual do Lab.",
+    "result": "Nenhuma instrução exige controle inexistente. Casos de observação incluem os modos e suas hipóteses."
+  },
+  "editorialReview": {
+    "newStemsAllDistinct": true,
+    "newStemsNotCopiedFromLegacy": true,
+    "conceptualOverlapRevised": [
+      "t_140",
+      "t_144",
+      "t_146",
+      "t_147",
+      "t_150"
+    ],
+    "legacyAnswerChanges": [],
+    "reviewedLegacyAnswers": 75,
+    "comments": [
+      "As soluções legadas mantêm enunciados e gabaritos, acrescentando hipóteses, equações e interpretação específicas.",
+      "Os textos novos foram escritos pela plataforma; as referências documentam fundamentos e tipologias, sem atribuição fictícia a prova ou livro.",
+      "Todas as respostas foram conferidas por leitura das quatro alternativas; os testes numéricos verificam expressões adicionais e não apenas um espelho do índice de gabarito."
+    ]
+  },
+  "sourceErrataAvoided": [
+    {
+      "source": "Apostila de Física 2 POLIEDRO MED 2025",
+      "pdfPage": 319,
+      "detail": "Exercício resolvido 11: o conjunto de três raios corretos corresponde à alternativa C, embora a linha impressa indique D. Novo conteúdo não reproduz esse gabarito."
+    },
+    {
+      "source": "Apostila de Física 2 POLIEDRO MED 2025",
+      "pdfPage": 322,
+      "detail": "Exercício resolvido 14: f=−40 cm e p=30 cm fornecem q=−120/7 cm≈−17,14 cm; o resultado impresso perde um fator 10. Novo cálculo de lente divergente foi resolvido de modo independente."
+    },
+    {
+      "source": "Lista de Exercícios — Conversão de Unidades",
+      "pdfPage": 3,
+      "detail": "Fixação 7: figura traz 48 min e texto 43 min; os itens autorais de tempo usam dados únicos e consistentes."
+    },
+    {
+      "source": "Lista de Exercícios — Conversão de Unidades",
+      "pdfPage": 4,
+      "detail": "Fixação 14: a contagem da posição na fila admite leitura ambígua; a oficina explicita quantidade e ausência de perdas."
+    },
+    {
+      "source": "Lista de Exercícios — Conversão de Unidades",
+      "pdfPage": 6,
+      "detail": "Treinamento 8 usa classificação inadequada de milha como CGS; os itens novos não repetem essa atribuição."
+    }
+  ],
+  "limitations": [
+    "Apostila de Física 2: leitura selecionada de 106 páginas, não leitura integral das 382 páginas.",
+    "Lista de conversões: leitura das 15 páginas e inventário das 60 questões, sem reutilizar seus enunciados.",
+    "Tópicos não cobertos pela nova apostila estão identificados como base existente; não foram atribuídas páginas fictícias.",
+    "Não foram alterados algoritmos ou desenhos dos modelos por estes arquivos editoriais."
+  ],
+  "workshopGroups": {
+    "Comprimento": 4,
+    "Área": 3,
+    "Volume e capacidade": 4,
+    "Massa": 3,
+    "Tempo": 4,
+    "Velocidade e vazão": 3,
+    "Densidade": 3
+  },
+  "files": {
+    "content_physics.json": {
+      "sha256": "3c9d6eb23ee8d905f36238e654f8487bee78ddff44796aed9df1444586d16857",
+      "bytes": 394340
+    },
+    "conversion_workshop.json": {
+      "sha256": "8cdc8e9de47c88a378dc04dca92d4fbfaa7dfbe38d1ae3eaf1ebb4b7f1ee687a",
+      "bytes": 21832
+    }
+  },
+  "checksRun": 1708,
+  "checksPassed": 1708,
+  "errors": [],
+  "checks": [
+    {
+      "check": "85 IDs canônicos únicos, em ordem",
+      "passed": true
+    },
+    {
+      "check": "t_122: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_122: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_122: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_122: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_122: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_122:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_122:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_122:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_122:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_122:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_122:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_122:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_122:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_122:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_122:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_122:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_122:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_122: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_123: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_123: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_123: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_123: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_123: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_123:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_123:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_123:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_123:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_123:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_123:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_123:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_123:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_123:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_123:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_123:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_123:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_123: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_124: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_124: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_124: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_124: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_124: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_124:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_124:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_124:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_124:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_124:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_124:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_124:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_124:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_124:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_124:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_124:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_124:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_124: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_125: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_125: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_125: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_125: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_125: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_125:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_125:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_125:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_125:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_125:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_125:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_125:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_125:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_125:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_125:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_125:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_125:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_125: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_126: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_126: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_126: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_126: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_126: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_126:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_126:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_126:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_126:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_126:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_126:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_126:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_126:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_126:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_126:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_126:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_126:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_126: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_127: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_127: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_127: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_127: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_127: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_127:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_127:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_127:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_127:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_127:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_127:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_127:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_127:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_127:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_127:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_127:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_127:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_127: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_128: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_128: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_128: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_128: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_128: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_128:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_128:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_128:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_128:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_128:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_128:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_128:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_128:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_128:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_128:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_128:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_128:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_128: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_129: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_129: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_129: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_129: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_129: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_129:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_129:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_129:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_129:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_129:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_129:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_129:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_129:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_129:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_129:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_129:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_129:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_129: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_130: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_130: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_130: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_130: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_130: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_130:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_130:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_130:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_130:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_130:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_130:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_130:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_130:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_130:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_130:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_130:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_130:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_130: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_131: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_131: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_131: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_131: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_131: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_131:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_131:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_131:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_131:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_131:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_131:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_131:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_131:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_131:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_131:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_131:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_131:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_131: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_132: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_132: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_132: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_132: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_132: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_132:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_132:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_132:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_132:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_132:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_132:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_132:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_132:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_132:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_132:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_132:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_132:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_132: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_132: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_133: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_133: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_133: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_133: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_133: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_133:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_133:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_133:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_133:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_133:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_133:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_133:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_133:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_133:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_133:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_133:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_133:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_133: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_133: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_134: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_134: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_134: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_134: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_134: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_134:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_134:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_134:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_134:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_134:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_134:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_134:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_134:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_134:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_134:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_134:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_134:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_134: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_134: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_135: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_135: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_135: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_135: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_135: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_135:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_135:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_135:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_135:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_135:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_135:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_135:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_135:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_135:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_135:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_135:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_135:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_135: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_135: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_136: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_136: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_136: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_136: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_136: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_136:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_136:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_136:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_136:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_136:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_136:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_136:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_136:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_136:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_136:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_136:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_136:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_136: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_136: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_137: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_137: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_137: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_137: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_137: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_137:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_137:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_137:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_137:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_137:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_137:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_137:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_137:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_137:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_137:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_137:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_137:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_137: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_137: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_138: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_138: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_138: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_138: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_138: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_138:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_138:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_138:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_138:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_138:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_138:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_138:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_138:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_138:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_138:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_138:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_138:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_138: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_138: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_139: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_139: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_139: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_139: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_139: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_139:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_139:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_139:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_139:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_139:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_139:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_139:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_139:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_139:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_139:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_139:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_139:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_139: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_139: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_140: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_140: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_140: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_140: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_140: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_140:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_140:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_140:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_140:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_140:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_140:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_140:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_140:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_140:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_140:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_140:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_140:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_140: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_140: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_141: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_141: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_141: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_141: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_141: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_141:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_141:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_141:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_141:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_141:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_141:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_141:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_141:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_141:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_141:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_141:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_141:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_141: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_141: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_142: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_142: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_142: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_142: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_142: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_142:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_142:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_142:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_142:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_142:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_142:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_142:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_142:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_142:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_142:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_142:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_142:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_142: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_142: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_143: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_143: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_143: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_143: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_143: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_143:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_143:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_143:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_143:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_143:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_143:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_143:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_143:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_143:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_143:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_143:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_143:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_143: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_143: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_144: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_144: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_144: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_144: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_144: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_144:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_144:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_144:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_144:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_144:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_144:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_144:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_144:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_144:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_144:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_144:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_144:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_144: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_144: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_145: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_145: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_145: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_145: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_145: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_145:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_145:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_145:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_145:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_145:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_145:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_145:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_145:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_145:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_145:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_145:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_145:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_145: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_145: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_146: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_146: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_146: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_146: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_146: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_146:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_146:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_146:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_146:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_146:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_146:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_146:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_146:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_146:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_146:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_146:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_146:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_146: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_146: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_147: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_147: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_147: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_147: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_147: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_147:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_147:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_147:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_147:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_147:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_147:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_147:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_147:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_147:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_147:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_147:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_147:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_147: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_147: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_148: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_148: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_148: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_148: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_148: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_148:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_148:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_148:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_148:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_148:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_148:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_148:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_148:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_148:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_148:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_148:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_148:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_148: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_148: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_149: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_149: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_149: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_149: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_149: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_149:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_149:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_149:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_149:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_149:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_149:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_149:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_149:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_149:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_149:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_149:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_149:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_149: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_149: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_150: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_150: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_150: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_150: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_150: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_150:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_150:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_150:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_150:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_150:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_150:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_150:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_150:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_150:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_150:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_150:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_150:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_150: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_150: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_151: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_151: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_151: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_151: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_151: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_151:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_151:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_151:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_151:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_151:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_151:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_151:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_151:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_151:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_151:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_151:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_151:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_151: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_151: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_152: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_152: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_152: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_152: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_152: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_152:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_152:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_152:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_152:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_152:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_152:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_152:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_152:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_152:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_152:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_152:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_152:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_152: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_152: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_153: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_153: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_153: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_153: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_153: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_153:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_153:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_153:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_153:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_153:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_153:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_153:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_153:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_153:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_153:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_153:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_153:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_153: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_153: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_154: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_154: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_154: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_154: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_154: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_154:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_154:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_154:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_154:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_154:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_154:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_154:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_154:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_154:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_154:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_154:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_154:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_154: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_154: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_155: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_155: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_155: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_155: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_155: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_155:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_155:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_155:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_155:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_155:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_155:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_155:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_155:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_155:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_155:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_155:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_155:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_155: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_155: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_156: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_156: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_156: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_156: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_156: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_156:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_156:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_156:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_156:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_156:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_156:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_156:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_156:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_156:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_156:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_156:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_156:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_156: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_156: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_157: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_157: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_157: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_157: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_157: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_157:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_157:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_157:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_157:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_157:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_157:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_157:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_157:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_157:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_157:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_157:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_157:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_157: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_157: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_158: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_158: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_158: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_158: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_158: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_158:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_158:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_158:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_158:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_158:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_158:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_158:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_158:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_158:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_158:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_158:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_158:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_158: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_158: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_159: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_159: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_159: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_159: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_159: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_159:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_159:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_159:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_159:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_159:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_159:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_159:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_159:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_159:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_159:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_159:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_159:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_159: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_159: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_160: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_160: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_160: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_160: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_160: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_160:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_160:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_160:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_160:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_160:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_160:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_160:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_160:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_160:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_160:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_160:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_160:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_160: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_160: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_161: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_161: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_161: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_161: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_161: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_161:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_161:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_161:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_161:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_161:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_161:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_161:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_161:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_161:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_161:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_161:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_161:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_161: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_161: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_162: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_162: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_162: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_162: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_162: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_162:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_162:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_162:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_162:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_162:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_162:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_162:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_162:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_162:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_162:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_162:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_162:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_162: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_162: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_163: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_163: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_163: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_163: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_163: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_163:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_163:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_163:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_163:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_163:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_163:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_163:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_163:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_163:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_163:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_163:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_163:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_163: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_163: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_164: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_164: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_164: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_164: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_164: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_164:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_164:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_164:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_164:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_164:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_164:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_164:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_164:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_164:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_164:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_164:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_164:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_164: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_164: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_165: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_165: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_165: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_165: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_165: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_165:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_165:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_165:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_165:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_165:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_165:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_165:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_165:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_165:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_165:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_165:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_165:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_165: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_165: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_166: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_166: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_166: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_166: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_166: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_166:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_166:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_166:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_166:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_166:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_166:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_166:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_166:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_166:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_166:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_166:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_166:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_166: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_166: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_167: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_167: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_167: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_167: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_167: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_167:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_167:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_167:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_167:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_167:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_167:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_167:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_167:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_167:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_167:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_167:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_167:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_167: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_167: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_168: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_168: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_168: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_168: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_168: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_168:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_168:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_168:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_168:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_168:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_168:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_168:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_168:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_168:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_168:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_168:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_168:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_168: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_168: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_169: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_169: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_169: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_169: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_169: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_169:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_169:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_169:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_169:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_169:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_169:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_169:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_169:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_169:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_169:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_169:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_169:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_169: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_169: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_170: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_170: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_170: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_170: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_170: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_170:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_170:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_170:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_170:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_170:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_170:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_170:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_170:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_170:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_170:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_170:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_170:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_170: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_170: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_171: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_171: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_171: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_171: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_171: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_171:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_171:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_171:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_171:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_171:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_171:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_171:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_171:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_171:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_171:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_171:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_171:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_171: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_171: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_172: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_172: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_172: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_172: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_172: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_172:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_172:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_172:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_172:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_172:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_172:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_172:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_172:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_172:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_172:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_172:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_172:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_172: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_172: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_173: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_173: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_173: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_173: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_173: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_173:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_173:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_173:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_173:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_173:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_173:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_173:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_173:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_173:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_173:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_173:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_173:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_173: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_173: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_174: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_174: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_174: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_174: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_174: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_174:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_174:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_174:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_174:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_174:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_174:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_174:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_174:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_174:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_174:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_174:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_174:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_174: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_174: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_175: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_175: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_175: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_175: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_175: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_175:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_175:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_175:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_175:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_175:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_175:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_175:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_175:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_175:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_175:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_175:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_175:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_175: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_175: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_176: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_176: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_176: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_176: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_176: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_176:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_176:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_176:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_176:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_176:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_176:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_176:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_176:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_176:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_176:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_176:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_176:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_176: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_176: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_177: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_177: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_177: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_177: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_177: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_177:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_177:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_177:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_177:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_177:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_177:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_177:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_177:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_177:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_177:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_177:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_177:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_177: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_177: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_178: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_178: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_178: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_178: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_178: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_178:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_178:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_178:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_178:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_178:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_178:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_178:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_178:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_178:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_178:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_178:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_178:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_178: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_178: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_179: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_179: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_179: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_179: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_179: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_179:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_179:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_179:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_179:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_179:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_179:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_179:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_179:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_179:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_179:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_179:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_179:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_179: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_179: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_180: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_180: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_180: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_180: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_180: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_180:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_180:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_180:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_180:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_180:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_180:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_180:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_180:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_180:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_180:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_180:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_180:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_180: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_180: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_181: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_181: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_181: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_181: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_181: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_181:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_181:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_181:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_181:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_181:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_181:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_181:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_181:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_181:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_181:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_181:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_181:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_181: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_181: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_182: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_182: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_182: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_182: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_182: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_182:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_182:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_182:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_182:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_182:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_182:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_182:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_182:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_182:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_182:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_182:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_182:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_182: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_182: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_183: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_183: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_183: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_183: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_183: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_183:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_183:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_183:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_183:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_183:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_183:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_183:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_183:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_183:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_183:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_183:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_183:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_183: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_183: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_184: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_184: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_184: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_184: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_184: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_184:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_184:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_184:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_184:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_184:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_184:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_184:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_184:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_184:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_184:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_184:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_184:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_184: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_184: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_185: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_185: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_185: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_185: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_185: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_185:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_185:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_185:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_185:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_185:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_185:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_185:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_185:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_185:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_185:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_185:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_185:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_185: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_185: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_186: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_186: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_186: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_186: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_186: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_186:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_186:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_186:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_186:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_186:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_186:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_186:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_186:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_186:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_186:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_186:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_186:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_186: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_186: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_187: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_187: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_187: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_187: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_187: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_187:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_187:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_187:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_187:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_187:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_187:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_187:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_187:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_187:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_187:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_187:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_187:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_187: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_187: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_188: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_188: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_188: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_188: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_188: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_188:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_188:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_188:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_188:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_188:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_188:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_188:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_188:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_188:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_188:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_188:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_188:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_188: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_188: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_189: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_189: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_189: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_189: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_189: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_189:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_189:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_189:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_189:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_189:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_189:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_189:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_189:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_189:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_189:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_189:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_189:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_189: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_189: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_190: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_190: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_190: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_190: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_190: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_190:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_190:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_190:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_190:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_190:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_190:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_190:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_190:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_190:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_190:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_190:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_190:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_190: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_190: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_191: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_191: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_191: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_191: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_191: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_191:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_191:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_191:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_191:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_191:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_191:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_191:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_191:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_191:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_191:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_191:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_191:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_191: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_191: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_192: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_192: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_192: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_192: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_192: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_192:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_192:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_192:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_192:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_192:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_192:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_192:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_192:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_192:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_192:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_192:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_192:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_192: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_192: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_193: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_193: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_193: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_193: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_193: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_193:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_193:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_193:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_193:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_193:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_193:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_193:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_193:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_193:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_193:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_193:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_193:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_193: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_193: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_194: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_194: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_194: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_194: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_194: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_194:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_194:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_194:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_194:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_194:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_194:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_194:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_194:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_194:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_194:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_194:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_194:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_194: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_194: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_195: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_195: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_195: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_195: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_195: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_195:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_195:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_195:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_195:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_195:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_195:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_195:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_195:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_195:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_195:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_195:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_195:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_195: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_195: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_196: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_196: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_196: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_196: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_196: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_196:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_196:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_196:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_196:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_196:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_196:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_196:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_196:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_196:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_196:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_196:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_196:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_196: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_196: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_197: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_197: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_197: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_197: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_197: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_197:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_197:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_197:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_197:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_197:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_197:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_197:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_197:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_197:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_197:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_197:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_197:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_197: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_197: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_198: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_198: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_198: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_198: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_198: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_198:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_198:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_198:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_198:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_198:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_198:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_198:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_198:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_198:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_198:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_198:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_198:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_198: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_198: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_199: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_199: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_199: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_199: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_199: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_199:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_199:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_199:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_199:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_199:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_199:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_199:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_199:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_199:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_199:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_199:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_199:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_199: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_199: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_200: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_200: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_200: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_200: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_200: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_200:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_200:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_200:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_200:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_200:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_200:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_200:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_200:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_200:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_200:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_200:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_200:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_200: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_200: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_201: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_201: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_201: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_201: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_201: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_201:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_201:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_201:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_201:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_201:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_201:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_201:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_201:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_201:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_201:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_201:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_201:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_201: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_201: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_202: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_202: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_202: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_202: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_202: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_202:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_202:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_202:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_202:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_202:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_202:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_202:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_202:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_202:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_202:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_202:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_202:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_202: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_202: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_203: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_203: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_203: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_203: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_203: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_203:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_203:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_203:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_203:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_203:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_203:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_203:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_203:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_203:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_203:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_203:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_203:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_203: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_203: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_204: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_204: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_204: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_204: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_204: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_204:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_204:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_204:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_204:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_204:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_204:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_204:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_204:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_204:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_204:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_204:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_204:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_204: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_204: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_205: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_205: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_205: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_205: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_205: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_205:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_205:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_205:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_205:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_205:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_205:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_205:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_205:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_205:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_205:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_205:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_205:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_205: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_205: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "t_206: visão conceitual entre 60 e 110 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_206: armadilha entre 25 e 50 palavras",
+      "passed": true
+    },
+    {
+      "check": "t_206: investigação completa",
+      "passed": true
+    },
+    {
+      "check": "t_206: exatamente duas questões",
+      "passed": true
+    },
+    {
+      "check": "t_206: chaves conceito e aplicação",
+      "passed": true
+    },
+    {
+      "check": "t_206:conceito: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_206:conceito: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_206:conceito: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_206:conceito: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_206:conceito: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_206:conceito: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_206:aplicacao: quatro alternativas distintas",
+      "passed": true
+    },
+    {
+      "check": "t_206:aplicacao: índice de resposta válido",
+      "passed": true
+    },
+    {
+      "check": "t_206:aplicacao: feedback em todas alternativas",
+      "passed": true
+    },
+    {
+      "check": "t_206:aplicacao: resolução em pelo menos dois passos",
+      "passed": true
+    },
+    {
+      "check": "t_206:aplicacao: habilidade dica e explicação",
+      "passed": true
+    },
+    {
+      "check": "t_206:aplicacao: enunciado diferente do legado",
+      "passed": true
+    },
+    {
+      "check": "t_206: fontes reais e classificadas",
+      "passed": true
+    },
+    {
+      "check": "t_206: resolução legada específica",
+      "passed": true
+    },
+    {
+      "check": "170 enunciados originais distintos entre si",
+      "passed": true
+    },
+    {
+      "check": "24 itens numéricos na oficina",
+      "passed": true
+    },
+    {
+      "check": "IDs únicos da oficina",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_01: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_01: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_01: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_01: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_02: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_02: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_02: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_02: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_03: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_03: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_03: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_03: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_04: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_04: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_04: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_04: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_05: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_05: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_05: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_05: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_06: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_06: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_06: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_06: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_07: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_07: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_07: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_07: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_08: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_08: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_08: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_08: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_09: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_09: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_09: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_09: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_10: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_10: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_10: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_10: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_11: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_11: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_11: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_11: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_12: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_12: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_12: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_12: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_13: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_13: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_13: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_13: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_14: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_14: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_14: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_14: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_15: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_15: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_15: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_15: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_16: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_16: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_16: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_16: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_17: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_17: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_17: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_17: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_18: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_18: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_18: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_18: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_19: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_19: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_19: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_19: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_20: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_20: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_20: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_20: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_21: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_21: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_21: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_21: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_22: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_22: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_22: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_22: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_23: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_23: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_23: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_23: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_24: tópico canônico de Física",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_24: resposta finita e tolerância explícita",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_24: solução fonte e unidade presentes",
+      "passed": true
+    },
+    {
+      "check": "physics_conv_24: tolerância não inclui zero",
+      "passed": true
+    },
+    {
+      "check": "94 cálculos independentes das questões passaram",
+      "passed": true
+    },
+    {
+      "check": "24 cálculos independentes da oficina passaram",
+      "passed": true
+    },
+    {
+      "check": "75 resoluções legadas de Física",
+      "passed": true
+    }
+  ],
+  "wordCounts": [
+    {
+      "topicId": "t_122",
+      "overview": 79,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_123",
+      "overview": 80,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_124",
+      "overview": 83,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_125",
+      "overview": 81,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_126",
+      "overview": 80,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_127",
+      "overview": 84,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_128",
+      "overview": 80,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_129",
+      "overview": 82,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_130",
+      "overview": 83,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_131",
+      "overview": 88,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_132",
+      "overview": 84,
+      "pitfall": 27
+    },
+    {
+      "topicId": "t_133",
+      "overview": 85,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_134",
+      "overview": 81,
+      "pitfall": 28
+    },
+    {
+      "topicId": "t_135",
+      "overview": 84,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_136",
+      "overview": 83,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_137",
+      "overview": 79,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_138",
+      "overview": 85,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_139",
+      "overview": 84,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_140",
+      "overview": 80,
+      "pitfall": 25
+    },
+    {
+      "topicId": "t_141",
+      "overview": 84,
+      "pitfall": 32
+    },
+    {
+      "topicId": "t_142",
+      "overview": 84,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_143",
+      "overview": 78,
+      "pitfall": 28
+    },
+    {
+      "topicId": "t_144",
+      "overview": 89,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_145",
+      "overview": 79,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_146",
+      "overview": 79,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_147",
+      "overview": 78,
+      "pitfall": 26
+    },
+    {
+      "topicId": "t_148",
+      "overview": 82,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_149",
+      "overview": 83,
+      "pitfall": 32
+    },
+    {
+      "topicId": "t_150",
+      "overview": 79,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_151",
+      "overview": 82,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_152",
+      "overview": 84,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_153",
+      "overview": 82,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_154",
+      "overview": 83,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_155",
+      "overview": 81,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_156",
+      "overview": 85,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_157",
+      "overview": 79,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_158",
+      "overview": 86,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_159",
+      "overview": 83,
+      "pitfall": 35
+    },
+    {
+      "topicId": "t_160",
+      "overview": 86,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_161",
+      "overview": 83,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_162",
+      "overview": 84,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_163",
+      "overview": 86,
+      "pitfall": 32
+    },
+    {
+      "topicId": "t_164",
+      "overview": 82,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_165",
+      "overview": 88,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_166",
+      "overview": 90,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_167",
+      "overview": 79,
+      "pitfall": 27
+    },
+    {
+      "topicId": "t_168",
+      "overview": 82,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_169",
+      "overview": 84,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_170",
+      "overview": 86,
+      "pitfall": 32
+    },
+    {
+      "topicId": "t_171",
+      "overview": 87,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_172",
+      "overview": 82,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_173",
+      "overview": 81,
+      "pitfall": 32
+    },
+    {
+      "topicId": "t_174",
+      "overview": 85,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_175",
+      "overview": 88,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_176",
+      "overview": 90,
+      "pitfall": 29
+    },
+    {
+      "topicId": "t_177",
+      "overview": 84,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_178",
+      "overview": 88,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_179",
+      "overview": 89,
+      "pitfall": 37
+    },
+    {
+      "topicId": "t_180",
+      "overview": 86,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_181",
+      "overview": 92,
+      "pitfall": 35
+    },
+    {
+      "topicId": "t_182",
+      "overview": 91,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_183",
+      "overview": 84,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_184",
+      "overview": 93,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_185",
+      "overview": 88,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_186",
+      "overview": 86,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_187",
+      "overview": 89,
+      "pitfall": 37
+    },
+    {
+      "topicId": "t_188",
+      "overview": 89,
+      "pitfall": 35
+    },
+    {
+      "topicId": "t_189",
+      "overview": 88,
+      "pitfall": 38
+    },
+    {
+      "topicId": "t_190",
+      "overview": 90,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_191",
+      "overview": 89,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_192",
+      "overview": 91,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_193",
+      "overview": 88,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_194",
+      "overview": 91,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_195",
+      "overview": 92,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_196",
+      "overview": 94,
+      "pitfall": 35
+    },
+    {
+      "topicId": "t_197",
+      "overview": 96,
+      "pitfall": 31
+    },
+    {
+      "topicId": "t_198",
+      "overview": 95,
+      "pitfall": 33
+    },
+    {
+      "topicId": "t_199",
+      "overview": 96,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_200",
+      "overview": 89,
+      "pitfall": 30
+    },
+    {
+      "topicId": "t_201",
+      "overview": 91,
+      "pitfall": 32
+    },
+    {
+      "topicId": "t_202",
+      "overview": 89,
+      "pitfall": 34
+    },
+    {
+      "topicId": "t_203",
+      "overview": 92,
+      "pitfall": 36
+    },
+    {
+      "topicId": "t_204",
+      "overview": 101,
+      "pitfall": 40
+    },
+    {
+      "topicId": "t_205",
+      "overview": 89,
+      "pitfall": 38
+    },
+    {
+      "topicId": "t_206",
+      "overview": 94,
+      "pitfall": 35
+    }
+  ]
+}

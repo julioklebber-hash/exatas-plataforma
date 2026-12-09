@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "sha256": "baa52952235c4b9f104f65afb88abdaf1d70129c1b427a52c4466aa13234b3f0",
+  "passed": 9,
+  "checks": [
+    {
+      "name": "Every one of the 321 shipped Labs has substantial theory and a separate tutor panel",
+      "status": "passed",
+      "topics": 321,
+      "sections": 963,
+      "automaticLearningCredit": false
+    },
+    {
+      "name": "Six-tab keyboard navigation, source jumps and experiment state are preserved",
+      "status": "passed"
+    },
+    {
+      "name": "Reading marks and notes persist in backup without hours, question credits or automatic mastery",
+      "status": "passed"
+    },
+    {
+      "name": "Backup import replaces unsaved notes deliberately and filters malformed reader state",
+      "status": "passed"
+    },
+    {
+      "name": "Offline search respects scope, accents and source destinations across all subjects",
+      "status": "passed"
+    },
+    {
+      "name": "Catalog theory entry and links to prerequisites, questions and experiments use canonical topics",
+      "status": "passed"
+    },
+    {
+      "name": "Connected tutor authenticates, sends only the requested context, escapes output and opens verified sources",
+      "status": "passed",
+      "service": "mocked Auth and Edge HTTP responses; no live AI request"
+    },
+    {
+      "name": "Account changes and expired sessions do not expose another account conversation",
+      "status": "passed"
+    },
+    {
+      "name": "Navigation cancels pending tutor output, and unavailable/stale service remains explicit",
+      "status": "passed"
+    }
+  ],
+  "environment": "Node VM deterministic DOM; no rendered browser or live provider validation"
+}

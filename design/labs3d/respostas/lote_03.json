@@ -1,0 +1,128 @@
+[
+ {
+  "id": "t_131",
+  "titulo3d": "Velocidade relativa entre dois referenciais",
+  "oQueObservar": [
+   "No modo Mesmo eixo, a pista da frente mostra os carros A (azul) e B (verde) no referencial do solo (postes fixos), enquanto a pista de trás coloca o observador dentro de B: B fica parado no centro, os postes roxos deslizam a −v_B e A move-se exatamente a v_A/B.",
+   "Acima da pista traseira, o diagrama 1D soma v_A (azul) com −v_B (roxo) para construir a seta laranja de velocidade relativa v_A/B.",
+   "No modo Eixo perpendicular, o cruzamento à esquerda mostra A no eixo x e B no eixo y em relação ao solo, enquanto o painel à direita fixa B na origem e forma o triângulo retângulo de catetos v_A e −v_B.",
+   "Na animação do painel perpendicular, a esfera laranja percorre a hipotenusa resultante, mostrando a trajetória aparente de A vista por quem está em B."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {
+     "vA": 20,
+     "vB": 20,
+     "direction": "parallel"
+    },
+    "observe": "Na pista do solo os dois carros correm lado a lado a 20 m/s; na pista do referencial de B, os postes passam para trás a −20 m/s e o carro A fica completamente parado em relação a B (v_A/B = 0).",
+    "porque": "Dois corpos com o mesmo vetor velocidade em relação ao solo têm diferença vetorial nula, portanto estão em repouso relativo um em relação ao outro."
+   },
+   {
+    "ajuste": {
+     "vA": 20,
+     "vB": -10,
+     "direction": "parallel"
+    },
+    "observe": "Na pista do solo os carros deslocam-se em sentidos opostos; no referencial de B, os postes deslizam para a direita (+10 m/s) e a seta laranja de A cresce para 30 m/s.",
+    "porque": "Subtrair uma velocidade negativa equivale a somar seu módulo: v_A/B = 20 − (−10) = +30 m/s, aumentando a rapidez de aproximação ou afastamento."
+   },
+   {
+    "ajuste": {
+     "vA": 15,
+     "vB": 20,
+     "direction": "perp"
+    },
+    "observe": "No painel da direita forma-se um triângulo retângulo (15, −20) com ângulo reto amarelo e hipotenusa laranja de exatamente 25 m/s apontando para o quarto quadrante.",
+    "porque": "Em eixos perpendiculares, v_A/B = (v_A, −v_B) tem módulo dado por Pitágoras: √(15² + (−20)²) = √625 = 25 m/s."
+   },
+   {
+    "ajuste": {
+     "vA": 0,
+     "vB": 15,
+     "direction": "perp"
+    },
+    "observe": "Mesmo com A parado no cruzamento do solo, no referencial de B o vetor resultante v_A/B aponta para baixo (−15 m/s em y).",
+    "porque": "Quando B sobe no eixo +y a 15 m/s, qualquer objeto parado no solo parece recuar a −15 m/s no sentido −y para o observador em B."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Transformações de Galileu e invariância da aceleração",
+    "texto": "A relação vetorial v⃗_A/B = v⃗_A/solo − v⃗_B/solo decorre diretamente da derivação temporal da transformação galileana de posições r⃗_A/B = r⃗_A/solo − r⃗_B/solo, válida quando todas as velocidades envolvidas são muito menores que a velocidade da luz no vácuo (c ≈ 3 × 10⁸ m/s). Uma consequência central para a Dinâmica é que, se o referencial B move-se com velocidade constante em relação ao solo (referencial inercial), a derivada de v⃗_B/solo é zero e, portanto, a⃗_A/B = a⃗_A/solo. Assim, embora a velocidade e a forma da trajetória mudem ao trocar de observador (por exemplo, uma bola solta dentro de um trem cai na vertical para o passageiro e descreve uma parábola para quem está na estação), a aceleração e as leis de Newton permanecem idênticas."
+   },
+   {
+    "titulo": "Composição de movimentos em rios, ventos e chuvas",
+    "texto": "O mesmo princípio resolve dois problemas clássicos de vestibulares como Fuvest, Unicamp e ITA: a travessia de rios e a inclinação aparente da chuva. No rio, a velocidade do barco em relação às margens é v⃗_barco/solo = v⃗_barco/água + v⃗_correnteza. Para atravessar no menor tempo possível, toda a velocidade própria do barco deve apontar perpendicularmente às margens, aceitando o arrasto lateral da correnteza; para atingir o ponto diretamente em frente, é necessário inclinar a proa contra a correnteza, o que só é fisicamente possível se |v_barco/água| > |v_correnteza|. No caso da chuva caindo verticalmente (v⃗_chuva/solo = (0, −v_c)) vista de um carro horizontal (v⃗_carro = (v_x, 0)), a velocidade relativa v⃗_chuva/carro = (−v_x, −v_c) explica por que as gotas parecem riscar o vidro inclinadas para trás."
+   },
+   {
+    "titulo": "Troca do observador e simetria antissimétrica",
+    "texto": "Na notação de velocidade relativa, inverter a ordem dos índices apenas inverte o sentido do vetor: v⃗_B/A = −v⃗_A/B, preservando o módulo e a direção. Em questões de encontro ou ultrapassagem de veículos extensos (como um trem passando por outro ou por uma ponte), mudar para o referencial de um dos móveis transforma o problema em um único corpo em movimento uniforme percorrendo a soma dos comprimentos com rapidez |v_A/B|, evitando sistemas de duas equações horárias."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Somar ou subtrair os módulos de v_A e v_B diretamente quando os carros andam em eixos perpendiculares.",
+    "correcao": "No modo Eixo perpendicular, o painel direito mostra que v_A e −v_B formam os catetos de um triângulo retângulo; o módulo relativo é √(v_A² + v_B²), e não |v_A − v_B|."
+   },
+   {
+    "erro": "Esquecer de inverter o sinal de v_B ao calcular v_A/B = v_A − v_B.",
+    "correcao": "Observe a seta roxa (−v_B) no diagrama: quando B se move para +y, no referencial de B o componente relativo de A em y é negativo (−v_B)."
+   },
+   {
+    "erro": "Achar que dois carros em sentidos opostos têm velocidade relativa menor por causa dos sinais diferentes.",
+    "correcao": "Teste vA = 20 e vB = −10 no modo Mesmo eixo: subtrair −10 soma os módulos, elevando a velocidade relativa para 30 m/s."
+   }
+  ],
+  "noMundoReal": [
+   "Na aviação comercial, pilotos corrigem o ângulo de proa (deriva) usando a composição vetorial entre a velocidade do avião em relação ao ar e o vetor vento lateral para manter a rota exata sobre o solo.",
+   "Em radares Doppler automotivos (controle de cruzeiro adaptativo e frenagem autônoma), o sensor mede diretamente a velocidade relativa do veículo à frente para calcular o tempo até uma possível colisão."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "No modo Mesmo eixo da cena, o que acontece na pista do referencial de B quando ajustamos vA = 15 m/s e vB = 15 m/s?",
+    "opcoes": [
+     "Os carros A e B andam ambos a 30 m/s para a direita.",
+     "O carro A permanece parado em relação a B, enquanto os postes do solo deslizam para a esquerda a −15 m/s.",
+     "Os postes do solo ficam parados e apenas o carro B se move.",
+     "O carro A se afasta de B a 15 m/s."
+    ],
+    "correta": 1,
+    "explicacao": "Com vA = vB = 15 m/s, temos v_A/B = 0 (A parado para B) e v_solo/B = −vB = −15 m/s (postes recuando)."
+   },
+   {
+    "pergunta": "Um carro A segue para leste (+x) a 12 m/s e um carro B segue para norte (+y) a 16 m/s em relação ao solo. Qual é o vetor velocidade de A em relação a B e seu módulo?",
+    "opcoes": [
+     "(12; 16) m/s e módulo 28 m/s.",
+     "(12; −16) m/s e módulo 20 m/s.",
+     "(−4; 0) m/s e módulo 4 m/s.",
+     "(−12; 16) m/s e módulo 20 m/s."
+    ],
+    "correta": 1,
+    "explicacao": "v⃗_A/B = v⃗_A − v⃗_B = (12; 0) − (0; 16) = (12; −16) m/s, cujo módulo é √(12² + (−16)²) = √400 = 20 m/s."
+   },
+   {
+    "pergunta": "Em uma rodovia reta, o carro A vai a +25 m/s e o carro B vem em sentido contrário a −15 m/s. Qual é a velocidade de A em relação a B?",
+    "opcoes": [
+     "+10 m/s",
+     "−10 m/s",
+     "+40 m/s",
+     "−40 m/s"
+    ],
+    "correta": 2,
+    "explicacao": "Aplicando v_A/B = v_A − v_B = 25 − (−15) = +40 m/s."
+   }
+  ],
+  "escala": "Velocidades de animação, comprimento dos carros e vetores do diagrama estão em escala ilustrativa proporcional para manter clareza visual em toda a faixa de −30 a +30 m/s.",
+  "referencias": [
+   {
+    "obra": "OpenStax University Physics Volume 1",
+    "secao": "4.5"
+   },
+   {
+    "obra": "OpenStax College Physics 2e",
+    "secao": "3.5"
+   }
+  ]
+ }
+]

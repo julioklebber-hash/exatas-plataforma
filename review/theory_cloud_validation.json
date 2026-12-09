@@ -1,0 +1,487 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "projectId": "ttgldhjpivfpbqwyugkp",
+  "projectName": "exatas-labs-tutor",
+  "region": "sa-east-1",
+  "execution": "Hosted Supabase SQL role/grant/RLS checks and native deployment receipts. No hosted email authentication or paid model conversation tested.",
+  "topics": 321,
+  "chunks": 2247,
+  "corpusHash": "0c3347bf40d12a4c2cff6769d74839692c9b4c9951789740c805490c48a8d0c7",
+  "topicsJsonbFingerprint": "a98c43bcb078c1f831c9bc9e45a6dd7afec7c0e56fc55c3c7a60529a36595844",
+  "migration": "20261207101906_labs_theory_tutor.sql",
+  "migrationSha256": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",
+  "seedSha256": "585267d59afcc3d8aab10b888193b2e52e9fcbe9e3169928f434bcaa38320f81",
+  "migrationHistory": [
+    {
+      "version": "20261207101906",
+      "name": "labs_theory_tutor"
+    },
+    {
+      "version": "20261207225420",
+      "name": "labs_workspace_agent"
+    }
+  ],
+  "passed": 11,
+  "checks": [
+    {
+      "name": "complete_corpus",
+      "status": "passed"
+    },
+    {
+      "name": "all_passage_hashes_match",
+      "status": "passed"
+    },
+    {
+      "name": "all_lesson_bodies_match_local_postgresql",
+      "status": "passed"
+    },
+    {
+      "name": "unpublished_material_hidden",
+      "status": "passed"
+    },
+    {
+      "name": "published_material_readable_without_browser_writes",
+      "status": "passed"
+    },
+    {
+      "name": "all_tables_enforce_rls",
+      "status": "passed"
+    },
+    {
+      "name": "bounded_topic_search",
+      "status": "passed"
+    },
+    {
+      "name": "deployed_function_active_and_authenticated",
+      "status": "passed"
+    },
+    {
+      "name": "security_performance_health_checks_complete",
+      "status": "passed"
+    },
+    {
+      "name": "migration_history_matches_local_file",
+      "status": "passed"
+    },
+    {
+      "name": "https_site_deployed",
+      "status": "passed"
+    }
+  ],
+  "unpublishedVisibility": {
+    "reader": "anon",
+    "visible_topics": 0,
+    "visible_chunks": 0
+  },
+  "publishedReaderChecks": [
+    {
+      "reader": "anon",
+      "topics": 321,
+      "chunks": 2247,
+      "can_write_topics": false,
+      "can_write_chunks": false,
+      "can_use_private_schema": false,
+      "can_reserve_quota": false
+    },
+    {
+      "reader": "authenticated",
+      "topics": 321,
+      "chunks": 2247,
+      "can_write_topics": false,
+      "can_write_chunks": false,
+      "can_reserve_quota": false,
+      "bounded_search_rows": 7,
+      "search_stays_in_topic": true
+    }
+  ],
+  "rls": [
+    {
+      "schema": "private",
+      "table": "lab_tutor_usage",
+      "relrowsecurity": true,
+      "relforcerowsecurity": true
+    },
+    {
+      "schema": "public",
+      "table": "lab_theory_chunks",
+      "relrowsecurity": true,
+      "relforcerowsecurity": true
+    },
+    {
+      "schema": "public",
+      "table": "lab_theory_topics",
+      "relrowsecurity": true,
+      "relforcerowsecurity": true
+    }
+  ],
+  "function": {
+    "name": "labs-tutor",
+    "version": 8,
+    "status": "ACTIVE",
+    "verify_jwt": true,
+    "deploymentBundleSha256": "4d361d175f06b9c70d27d209311395575ef18f007d3c91eaf97867ace71f4117",
+    "files": {
+      "index.ts": "c003e663d8f9e4507b4c2fb40faa11c2496155e963688e29decc4f0d7f336897",
+      "handler.mjs": "8886e7c64355d5e0c7f965a7b94b360578bdf24ec36000476aba39d4c0b9177f",
+      "deployment_config.mjs": "4814eafbe7541f6dbbbcfbb7130fa6b19e96e5741bdbbdd9221705bdcee6f03d",
+      "gemini.mjs": "7197c9813a53b01daf70d34f29b42a90064e5514ebb783bf33b1d5308aac8d9a",
+      "workspace_agent.mjs": "3e6adb3c6162864054626b8ed523ed23f24509bb12f0331f51da2d482e58d711",
+      "../_shared/tutor_contract.mjs": "c6c2fb66f07c12fc0eff8dedd1bfc93bee69f8a28ffa70a748a4afa0c04d7233"
+    },
+    "sourceReadbackAt": "2026-12-08T03:07:33.351028+00:00"
+  },
+  "site": {
+    "projectId": "appgprj_6b168a58744c81918709406fb8c7f1f8",
+    "status": "succeeded",
+    "url": "https://exatas-labs-estudo.workspace-de-5911.chatgpt.site",
+    "audience": "owner_only",
+    "deploymentId": "appgdep_6b173a204b0481918a1a28a77f05394b",
+    "versionId": "appgprj_6b168a58744c81918709406fb8c7f1f8~appgver_e98b048b53f881918a85b7274e63b611",
+    "commitSha": "12e3b6706587bea347be956640b1ccfa1a1a66b9",
+    "applicationSha256": "53ea73c9449061fa0f220505fce47705e555e349829167e4ec0f6d51b8f0730f",
+    "nativeDeploymentConfirmed": true,
+    "browserVisualValidation": false,
+    "release": "6.0.0",
+    "updatedAt": "2026-12-07T22:58:55.220548+00:00"
+  },
+  "issues": {
+    "issues": [
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 2,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_lab_agent_requests",
+            "resource": {
+              "type": "table",
+              "name": "lab_agent_requests",
+              "schema": "private"
+            },
+            "detail": "Table `private.lab_agent_requests` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_lab_tutor_usage",
+            "resource": {
+              "type": "table",
+              "name": "lab_tutor_usage",
+              "schema": "private"
+            },
+            "detail": "Table `private.lab_tutor_usage` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_lab_agent_requests_lab_agent_requests_topic_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "lab_agent_requests",
+              "schema": "private"
+            },
+            "detail": "Table `private.lab_agent_requests` has a foreign key `lab_agent_requests_topic_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 4,
+        "affected": [
+          {
+            "id": "unused_index_private_lab_agent_requests_lab_agent_requests_owner_latest_idx",
+            "resource": {
+              "type": "table",
+              "name": "lab_agent_requests",
+              "schema": "private"
+            },
+            "detail": "Index `lab_agent_requests_owner_latest_idx` on table `private.lab_agent_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_lab_agent_requests_lab_agent_requests_purge_idx",
+            "resource": {
+              "type": "table",
+              "name": "lab_agent_requests",
+              "schema": "private"
+            },
+            "detail": "Index `lab_agent_requests_purge_idx` on table `private.lab_agent_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_lab_tutor_usage_lab_tutor_usage_expiry_idx",
+            "resource": {
+              "type": "table",
+              "name": "lab_tutor_usage",
+              "schema": "private"
+            },
+            "detail": "Index `lab_tutor_usage_expiry_idx` on table `private.lab_tutor_usage` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_lab_theory_chunks_lab_theory_chunks_search_idx",
+            "resource": {
+              "type": "table",
+              "name": "lab_theory_chunks",
+              "schema": "public"
+            },
+            "detail": "Index `lab_theory_chunks_search_idx` on table `public.lab_theory_chunks` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "issueAssessment": [
+    {
+      "id": "rls_enabled_no_policy",
+      "decision": "Expected for private.lab_tutor_usage: no browser grants or policies; only service_role has server access. Leave RLS forced.",
+      "docsUrl": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy"
+    },
+    {
+      "id": "unused_index",
+      "decision": "Informational in a new project without tutor traffic. Keep search and expiry indexes; evaluate after representative usage.",
+      "docsUrl": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index"
+    }
+  ],
+  "importBatches": [
+    {
+      "index": 0,
+      "kind": "topics",
+      "rows": 41,
+      "sqlSha256": "827b1256cf9fadbcdb20106953d189404fc3606893c92dfc1ab273c3f17666f4",
+      "status": "applied"
+    },
+    {
+      "index": 1,
+      "kind": "topics",
+      "rows": 43,
+      "sqlSha256": "2ce2af2ff4d607fbd9038154a41fb66ff250f8848390030e13eda57a51d8f2b4",
+      "status": "applied"
+    },
+    {
+      "index": 2,
+      "kind": "topics",
+      "rows": 40,
+      "sqlSha256": "a1d8545e2fa24632e6708b2c39704cb538315a7ff821893511b523b1e32bab51",
+      "status": "applied"
+    },
+    {
+      "index": 3,
+      "kind": "topics",
+      "rows": 40,
+      "sqlSha256": "522dc4bafc147a03a7139df9ccc97606c6bf0cbd2c47cf2f3c8f85364855ee95",
+      "status": "applied"
+    },
+    {
+      "index": 4,
+      "kind": "topics",
+      "rows": 40,
+      "sqlSha256": "884ab6498322fd89d577a4ce7d8d6da2600a89c92b91ceac4f456bc1c50b45f6",
+      "status": "applied"
+    },
+    {
+      "index": 5,
+      "kind": "topics",
+      "rows": 41,
+      "sqlSha256": "f3d49852d0adc3b8f2299d00798c0d3601bdd7e70f11bba8f8956a6910d0db0e",
+      "status": "applied"
+    },
+    {
+      "index": 6,
+      "kind": "topics",
+      "rows": 38,
+      "sqlSha256": "99caf491b5d9f726e5fd3003487db215bc10282bb8fd18caeebea5d55611bfea",
+      "status": "applied"
+    },
+    {
+      "index": 7,
+      "kind": "topics",
+      "rows": 36,
+      "sqlSha256": "23cccfaf7ee8787908f69197abc65b2fc7aac284202c7343d730def24c5aaae2",
+      "status": "applied"
+    },
+    {
+      "index": 8,
+      "kind": "topics",
+      "rows": 2,
+      "sqlSha256": "35cb393146e01922979cb8178e016b01b2b8fcbe9efdc3164cf281ec07edc0b3",
+      "status": "applied"
+    },
+    {
+      "index": 9,
+      "kind": "chunks",
+      "rows": 145,
+      "sqlSha256": "803eab070b052a7d0cd3d2e56384b8a8b75d65eeb8c348261322a3db3a554e47",
+      "status": "applied"
+    },
+    {
+      "index": 10,
+      "kind": "chunks",
+      "rows": 152,
+      "sqlSha256": "a21446b1ada358925a829063ca3c55a4234bdec86f7c4d9151aedf9e7ef1f323",
+      "status": "applied"
+    },
+    {
+      "index": 11,
+      "kind": "chunks",
+      "rows": 163,
+      "sqlSha256": "d71b8917fc4629d8fabee06a3d528be45ade40abee67f0562634bdc74be4a8c5",
+      "status": "applied"
+    },
+    {
+      "index": 12,
+      "kind": "chunks",
+      "rows": 157,
+      "sqlSha256": "2f4221bb6753f42cbe96f34d6c78f9a3f12be2142267de4cfb6af2a7d2c0f476",
+      "status": "applied"
+    },
+    {
+      "index": 13,
+      "kind": "chunks",
+      "rows": 151,
+      "sqlSha256": "8398e3991d5d4cde3f3b52461065abb82b16c158c7f529cd5473d728261378c1",
+      "status": "applied"
+    },
+    {
+      "index": 14,
+      "kind": "chunks",
+      "rows": 122,
+      "sqlSha256": "aca785e4ce241bfcd9efab49e9190ac57588cad0136c664b512a11df213c3ac4",
+      "status": "applied"
+    },
+    {
+      "index": 15,
+      "kind": "chunks",
+      "rows": 130,
+      "sqlSha256": "ca96589b22c74164f4a0dfbc0b42d025bad1a246c9b08e21da7bfd54fffa0276",
+      "status": "applied"
+    },
+    {
+      "index": 16,
+      "kind": "chunks",
+      "rows": 142,
+      "sqlSha256": "57b47083a1c7dbf7f2c4ffac52227689bcf033392da4a5b51772245a54628436",
+      "status": "applied"
+    },
+    {
+      "index": 17,
+      "kind": "chunks",
+      "rows": 141,
+      "sqlSha256": "060745a8a48b81472a7117876cb83020709a9947ec71fc8e8d4127e522701268",
+      "status": "applied"
+    },
+    {
+      "index": 18,
+      "kind": "chunks",
+      "rows": 132,
+      "sqlSha256": "8509a23b93ff8a45ead9e739aef6cc3d456dd5d843d97ba299689902236922e0",
+      "status": "applied"
+    },
+    {
+      "index": 19,
+      "kind": "chunks",
+      "rows": 156,
+      "sqlSha256": "b74d417bfd691dcffe337369bd1516a2e637eebdd9c170658e09b70c658eeb98",
+      "status": "applied"
+    },
+    {
+      "index": 20,
+      "kind": "chunks",
+      "rows": 158,
+      "sqlSha256": "c142c669ce5a3347a47ae3896b9023419238e3cb8b9bd95fe2adae9af474c88e",
+      "status": "applied"
+    },
+    {
+      "index": 21,
+      "kind": "chunks",
+      "rows": 130,
+      "sqlSha256": "c4f6fd00e6069b82d859a7411ddcc45a33919722b0eeb5c8f0349d604df73f63",
+      "status": "applied"
+    },
+    {
+      "index": 22,
+      "kind": "chunks",
+      "rows": 113,
+      "sqlSha256": "1ffab25acf354f2f57a1b61e4c2b84280ddf45e4f5ae8c537df6a7793d6c23e8",
+      "status": "applied"
+    },
+    {
+      "index": 23,
+      "kind": "chunks",
+      "rows": 110,
+      "sqlSha256": "419202702219351b6bb17db7e1bbbcfad84707f71aa574ab6413884af74058de",
+      "status": "applied"
+    },
+    {
+      "index": 24,
+      "kind": "chunks",
+      "rows": 112,
+      "sqlSha256": "42ba0206beaae1c06871b79b4e1f250b87b2c0a09d7b233e4a32177ce2b55256",
+      "status": "applied"
+    },
+    {
+      "index": 25,
+      "kind": "chunks",
+      "rows": 33,
+      "sqlSha256": "42a353903f7e05229bef72e6ea703fe541c05b40197ba0dedfbf442254092b7f",
+      "status": "applied"
+    }
+  ],
+  "liveProviderTested": false,
+  "hostedEmailAuthTested": false,
+  "browserVisualValidation": false,
+  "issueDecisions": [
+    {
+      "id": "rls_enabled_no_policy",
+      "decision": "Intentional for the two private service-only tables; no browser permissions or policies were added."
+    },
+    {
+      "id": "unindexed_foreign_keys",
+      "decision": "INFO for topic_id FK on short-lived request rows. Owner retrieval and purge have covering indexes. No curriculum deletion is part of this release; reassess this index with real usage."
+    },
+    {
+      "id": "unused_index",
+      "decision": "INFO for new search, quota and request indexes without production tutor traffic."
+    }
+  ],
+  "workspaceAgentVerification": "review/workspace_agent_cloud_validation.json",
+  "geminiSupportVerification": "review/gemini_deployment_validation.json"
+}

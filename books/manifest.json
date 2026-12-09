@@ -1,0 +1,128 @@
+{
+ "note": "Personal-use library. PDFs stay on this computer; only extracted text blocks with page references go to the private database. Never publish.",
+ "books": [
+  {
+   "id": "algebra_elementar",
+   "subject": "Matemática",
+   "title": "Tópicos de Álgebra Elementar",
+   "file": "Tópicos de Álgebra Elementar (Bruno Pedra, Ivan Monteiro, Alex Ricardo) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "avancado"
+  },
+  {
+   "id": "mat_basica_lins",
+   "subject": "Matemática",
+   "title": "Matemática Básica, 2ª edição",
+   "file": "Matemática Básica 2a Edição (Victor Lins) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "base"
+  },
+  {
+   "id": "tqm_fundamental",
+   "subject": "Matemática",
+   "title": "TQM Ensino Fundamental",
+   "file": "TQM Ensino Fundamental (Roberto Ávila) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "base"
+  },
+  {
+   "id": "tqm_medio",
+   "subject": "Matemática",
+   "title": "Teoria e Questões de Matemática (Ensino Médio)",
+   "file": "Teoria e Questões de Matemática (Ensino Médio) (Roberto Ávila) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio",
+   "footer_names": ["Roberto Ávila"],
+   "ocr": true
+  },
+  {
+   "id": "algebrista",
+   "subject": "Matemática",
+   "title": "O Algebrista",
+   "file": "O Algebrista.pdf",
+   "level": "base",
+   "ocr": true
+  },
+  {
+   "id": "poliedro_mat",
+   "subject": "Matemática",
+   "title": "Poliedro Matemática",
+   "file": "Poliedro Matemática ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "apostila_mat_1",
+   "subject": "Matemática",
+   "title": "Apostila de Matemática — Poliedro MED 2025",
+   "file": "Apostila de Matemática - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "apostila_mat_2",
+   "subject": "Matemática",
+   "title": "Apostila de Matemática 2 — Poliedro MED 2025",
+   "file": "Apostila de Matemática 2 - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "fundamentos_fisica_1",
+   "subject": "Física",
+   "title": "Os Fundamentos da Física 1",
+   "file": "Física 1 - Os Fundamentos da Física (Ramalho, Nicolau e Toledo) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "poliedro_fis_1",
+   "subject": "Física",
+   "title": "Poliedro Física",
+   "file": "Poliedro Física (Nicolau Arbex Sarkis etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "poliedro_fis_2",
+   "subject": "Física",
+   "title": "Poliedro Física — Livro 2 (2022)",
+   "file": "Poliedro Física - Livro 2, 2022 (Nicolau Arbex Sarkis etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio",
+   "ocr": true
+  },
+  {
+   "id": "apostila_fis_1",
+   "subject": "Física",
+   "title": "Apostila de Física — Poliedro MED 2025",
+   "file": "Apostila de Física - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "apostila_fis_2",
+   "subject": "Física",
+   "title": "Apostila de Física 2 — Poliedro MED 2025",
+   "file": "Apostila de Física 2 - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "poliedro_qui",
+   "subject": "Química",
+   "title": "Poliedro Química",
+   "file": "Poliedro Química (Editora Poliedro) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "apostila_qui",
+   "subject": "Química",
+   "title": "Apostila de Química — Poliedro MED 2025",
+   "file": "Apostila de Química - Pré-Vestibular POLIEDRO MED 2025 (Sistema de Ensino POLIEDRO) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "poliedro_bio_1",
+   "subject": "Biologia",
+   "title": "Poliedro Biologia — Livro 1 (2021)",
+   "file": "Poliedro Biologia Livro 1, 2021 (Poliedro) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  },
+  {
+   "id": "poliedro_bio_2",
+   "subject": "Biologia",
+   "title": "Poliedro Biologia — Livro 2 (2021)",
+   "file": "Poliedro Biologia Livro 2, 2021 (Poliedro) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "level": "medio"
+  }
+ ]
+}

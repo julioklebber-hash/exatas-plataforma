@@ -1,0 +1,2664 @@
+[
+  {
+    "topicId": "t_1",
+    "key": "conceito",
+    "correctText": "Unidade de milhar; 2.000",
+    "check": "2*10**3 == 2000",
+    "reasoning": [
+      "Unidades, dezenas e centenas formam o grupo 305.",
+      "O 2 está na quarta posição, a unidade de milhar.",
+      "Sua contribuição é 2×1.000=2.000."
+    ]
+  },
+  {
+    "topicId": "t_1",
+    "key": "aplicacao",
+    "correctText": "40.608",
+    "check": "4*10000+6*100+8 == 40608",
+    "reasoning": [
+      "Quatro dezenas de milhar correspondem a40.000.",
+      "Seis centenas e oito unidades somam608.",
+      "40.000+600+8=40.608."
+    ]
+  },
+  {
+    "topicId": "t_2",
+    "key": "conceito",
+    "correctText": "38=6×6+2",
+    "check": "divmod(38,6)==(6,2)",
+    "reasoning": [
+      "Seis grupos de6 totalizam36.",
+      "Sobram38−36=2 objetos.",
+      "38=6×6+2, com0≤2<6."
+    ]
+  },
+  {
+    "topicId": "t_2",
+    "key": "aplicacao",
+    "correctText": "79",
+    "check": "8*12-17 == 79",
+    "reasoning": [
+      "As8 caixas contêm8×12=96 lápis.",
+      "Distribuir17 significa retirar17 do estoque.",
+      "96−17=79 lápis."
+    ]
+  },
+  {
+    "topicId": "t_3",
+    "key": "conceito",
+    "correctText": "123",
+    "check": "123%3==0 and 123%9!=0",
+    "reasoning": [
+      "Em123, a soma1+2+3=6 é múltipla de3.",
+      "Seis não é múltiplo de9.",
+      "Logo123 é divisível por3, mas não por9."
+    ]
+  },
+  {
+    "topicId": "t_3",
+    "key": "aplicacao",
+    "correctText": "6",
+    "check": "(-74)%8 == 6",
+    "reasoning": [
+      "74=8×9+2.",
+      "Faltam8−2=6 unidades para completar o grupo seguinte.",
+      "74+6=80=8×10."
+    ]
+  },
+  {
+    "topicId": "t_4",
+    "key": "conceito",
+    "correctText": "Ele possui apenas um divisor positivo",
+    "check": null,
+    "reasoning": [
+      "Um primo tem exatamente dois divisores positivos distintos.",
+      "O único divisor positivo de1 é o próprio1.",
+      "Como possui apenas um,1 não é primo."
+    ]
+  },
+  {
+    "topicId": "t_4",
+    "key": "aplicacao",
+    "correctText": "36",
+    "check": "math.lcm(12,18)==36",
+    "reasoning": [
+      "12=2²×3 e18=2×3².",
+      "O MMC usa2² e3².",
+      "2²×3²=36 segundos."
+    ]
+  },
+  {
+    "topicId": "t_5",
+    "key": "conceito",
+    "correctText": "15/24",
+    "check": "5*24 == 8*15",
+    "reasoning": [
+      "Multiplicar numerador e denominador por3 preserva o valor.",
+      "5×3=15 e8×3=24.",
+      "Assim5/8=15/24."
+    ]
+  },
+  {
+    "topicId": "t_5",
+    "key": "aplicacao",
+    "correctText": "7/20 de litro",
+    "check": "abs(3/4-2/5-7/20)<1e-12",
+    "reasoning": [
+      "3/4=15/20 e2/5=8/20.",
+      "A retirada corresponde a15/20−8/20.",
+      "Restam7/20 de litro."
+    ]
+  },
+  {
+    "topicId": "t_6",
+    "key": "conceito",
+    "correctText": "0,7>0,65",
+    "check": "0.7>0.65",
+    "reasoning": [
+      "0,7 equivale a0,70.",
+      "70 centésimos são maiores que65 centésimos.",
+      "Portanto0,7>0,65."
+    ]
+  },
+  {
+    "topicId": "t_6",
+    "key": "aplicacao",
+    "correctText": "R$8,40",
+    "check": "abs(2.4*3.5-8.4)<1e-12",
+    "reasoning": [
+      "Três metros custam3×2,40=7,20 reais.",
+      "Meio metro custa1,20 real.",
+      "O total é7,20+1,20=8,40 reais."
+    ]
+  },
+  {
+    "topicId": "t_7",
+    "key": "conceito",
+    "correctText": "O primeiro vale16 e o segundo−16",
+    "check": "(-4)**2==16 and -(4**2)==-16",
+    "reasoning": [
+      "(−4)²=(−4)×(−4)=16.",
+      "Em−4², calcula-se4² antes do sinal externo.",
+      "Logo os valores são16 e−16."
+    ]
+  },
+  {
+    "topicId": "t_7",
+    "key": "aplicacao",
+    "correctText": "5 cm",
+    "check": "5**3==125",
+    "reasoning": [
+      "Se a é a aresta, a³=125.",
+      "5×5×5=125.",
+      "A aresta mede5 cm."
+    ]
+  },
+  {
+    "topicId": "t_8",
+    "key": "conceito",
+    "correctText": "−7/4",
+    "check": "-7/4 < min(-3/2,-1/4,1/2)",
+    "reasoning": [
+      "−7/4 é−7 quartos e−3/2 é−6 quartos.",
+      "−7 quartos é menor que−6 quartos e−1 quarto.",
+      "Assim−7/4 é o ponto mais à esquerda."
+    ]
+  },
+  {
+    "topicId": "t_8",
+    "key": "aplicacao",
+    "correctText": "1,5°C",
+    "check": "-3.5+5==1.5",
+    "reasoning": [
+      "Subir5°C corresponde a somar5.",
+      "Dos5 graus,3,5 levam a temperatura até zero.",
+      "Sobram1,5°C acima de zero."
+    ]
+  },
+  {
+    "topicId": "t_9",
+    "key": "conceito",
+    "correctText": "7/10",
+    "check": "7/(3+7)==0.7",
+    "reasoning": [
+      "A mistura contém3+7=10 partes.",
+      "A água ocupa7 dessas10 partes.",
+      "A fração de água é7/10."
+    ]
+  },
+  {
+    "topicId": "t_9",
+    "key": "aplicacao",
+    "correctText": "15 m",
+    "check": "6*250/100==15",
+    "reasoning": [
+      "Cada centímetro no desenho representa250 cm reais.",
+      "6×250=1.500 cm.",
+      "1.500÷100=15 m."
+    ]
+  },
+  {
+    "topicId": "t_10",
+    "key": "conceito",
+    "correctText": "O produto quantidade×tempo permanece constante",
+    "check": null,
+    "reasoning": [
+      "Uma tarefa fixa exige o mesmo total de trabalhador-horas.",
+      "Ao dobrar a quantidade, cada um precisa trabalhar metade do tempo.",
+      "O produto quantidade×tempo permanece constante."
+    ]
+  },
+  {
+    "topicId": "t_10",
+    "key": "aplicacao",
+    "correctText": "600 peças",
+    "check": "240/(4*3)*6*5==600",
+    "reasoning": [
+      "A taxa é240÷(4×3)=20 peças por máquina-hora.",
+      "Seis máquinas em5 horas totalizam30 máquina-horas.",
+      "30×20=600 peças."
+    ]
+  },
+  {
+    "topicId": "t_11",
+    "key": "conceito",
+    "correctText": "0,70P",
+    "check": null,
+    "reasoning": [
+      "O preço inicial corresponde a100% deP.",
+      "Depois do desconto permanecem70%.",
+      "70% deP=0,70P."
+    ]
+  },
+  {
+    "topicId": "t_11",
+    "key": "aplicacao",
+    "correctText": "R$187",
+    "check": "abs(200*1.1*.85-187)<1e-10",
+    "reasoning": [
+      "Após o aumento:200×1,10=220.",
+      "O desconto conserva85% do novo preço.",
+      "220×0,85=187 reais."
+    ]
+  },
+  {
+    "topicId": "t_12",
+    "key": "conceito",
+    "correctText": "Dobra o total de juros",
+    "check": null,
+    "reasoning": [
+      "Se o prazo passa de t para2t, J passa a C×i×2t.",
+      "Isso é2 vezes o juro anterior.",
+      "Portanto o total de juros dobra."
+    ]
+  },
+  {
+    "topicId": "t_12",
+    "key": "aplicacao",
+    "correctText": "R$1.740",
+    "check": "abs(1500*(1+.02*8)-1740)<1e-10",
+    "reasoning": [
+      "J=1.500×0,02×8=240 reais.",
+      "M=C+J.",
+      "M=1.500+240=1.740 reais."
+    ]
+  },
+  {
+    "topicId": "t_13",
+    "key": "conceito",
+    "correctText": "7,2×10⁻⁴",
+    "check": "abs(7.2*10**-4-.00072)<1e-15",
+    "reasoning": [
+      "Mover a vírgula quatro casas produz7,2.",
+      "Como o original é pequeno, a compensação usa10⁻⁴.",
+      "0,00072=7,2×10⁻⁴."
+    ]
+  },
+  {
+    "topicId": "t_13",
+    "key": "aplicacao",
+    "correctText": "10⁷",
+    "check": "round(math.log10(8e6))==7",
+    "reasoning": [
+      "O número já está normalizado.",
+      "Como8>√10, ele está mais próximo de10⁷ em escala logarítmica.",
+      "A ordem de grandeza adotada é10⁷."
+    ]
+  },
+  {
+    "topicId": "t_14",
+    "key": "conceito",
+    "correctText": "2x²",
+    "check": null,
+    "reasoning": [
+      "Primeiro, o quadrado de x é x².",
+      "Depois, o dobro desse resultado é2×x².",
+      "A expressão é2x²."
+    ]
+  },
+  {
+    "topicId": "t_14",
+    "key": "aplicacao",
+    "correctText": "12",
+    "check": "2*(-1)**2-3*(-1)*2+2**2==12",
+    "reasoning": [
+      "2(−1)²=2 e−3(−1)(2)=6.",
+      "2²=4.",
+      "A soma é2+6+4=12."
+    ]
+  },
+  {
+    "topicId": "t_15",
+    "key": "conceito",
+    "correctText": "Vazio",
+    "check": null,
+    "reasoning": [
+      "Para qualquer x,0x=0.",
+      "A equação se reduz a7=0.",
+      "Como essa igualdade é falsa, não há solução real."
+    ]
+  },
+  {
+    "topicId": "t_15",
+    "key": "aplicacao",
+    "correctText": "12 km",
+    "check": "(42-6)/3==12",
+    "reasoning": [
+      "Se d é a distância,6+3d=42.",
+      "3d=36.",
+      "d=12 km, e6+3×12=42."
+    ]
+  },
+  {
+    "topicId": "t_16",
+    "key": "conceito",
+    "correctText": "x≥4",
+    "check": null,
+    "reasoning": [
+      "−3x≤−12.",
+      "Dividir os dois lados por−3 inverte a desigualdade.",
+      "A solução é x≥4."
+    ]
+  },
+  {
+    "topicId": "t_16",
+    "key": "aplicacao",
+    "correctText": "6 horas",
+    "check": "(60-18)//7==6",
+    "reasoning": [
+      "18+7h≤60 leva a7h≤42.",
+      "Logo h≤6.",
+      "O maior inteiro permitido é6 horas, com custo60 reais."
+    ]
+  },
+  {
+    "topicId": "t_17",
+    "key": "conceito",
+    "correctText": "2x=24",
+    "check": null,
+    "reasoning": [
+      "No lado esquerdo,x+x+y−y=2x.",
+      "No lado direito,18+6=24.",
+      "Assim2x=24."
+    ]
+  },
+  {
+    "topicId": "t_17",
+    "key": "aplicacao",
+    "correctText": "18",
+    "check": "(46-10)/2==18",
+    "reasoning": [
+      "Se x é a primeira e y a segunda,x+y=46 e x−y=10.",
+      "Subtrair as equações dá2y=36.",
+      "Logo y=18 peças."
+    ]
+  },
+  {
+    "topicId": "t_18",
+    "key": "conceito",
+    "correctText": "(x−5)(x+5)",
+    "check": null,
+    "reasoning": [
+      "25=5².",
+      "A identidade a²−b²=(a−b)(a+b) vale para todos os reais.",
+      "Logo x²−25=(x−5)(x+5)."
+    ]
+  },
+  {
+    "topicId": "t_18",
+    "key": "aplicacao",
+    "correctText": "10.201",
+    "check": "101**2==10201",
+    "reasoning": [
+      "(100+1)²=100²+2×100×1+1².",
+      "As parcelas são10.000,200 e1.",
+      "A soma é10.201."
+    ]
+  },
+  {
+    "topicId": "t_19",
+    "key": "conceito",
+    "correctText": "Todos os reais, exceto−4",
+    "check": null,
+    "reasoning": [
+      "x+4=0 quando x=−4.",
+      "Esse valor produz divisão por zero.",
+      "O domínio éℝ sem−4."
+    ]
+  },
+  {
+    "topicId": "t_19",
+    "key": "aplicacao",
+    "correctText": "13",
+    "check": "(8**2-25)/(8-5)==13",
+    "reasoning": [
+      "x²−25=(x−5)(x+5).",
+      "Como x≠5, o quociente simplifica para x+5.",
+      "Em x=8, vale13."
+    ]
+  },
+  {
+    "topicId": "t_20",
+    "key": "conceito",
+    "correctText": "Há uma única raiz real distinta, de multiplicidade2",
+    "check": null,
+    "reasoning": [
+      "ComΔ=0,√Δ=0.",
+      "Os dois resultados da fórmula coincidem em−b/(2a).",
+      "Há uma raiz real distinta, de multiplicidade2."
+    ]
+  },
+  {
+    "topicId": "t_20",
+    "key": "aplicacao",
+    "correctText": "3 e4",
+    "check": "3+4==7 and 3*4==12",
+    "reasoning": [
+      "A soma das raízes é−(−7)/1=7.",
+      "O produto é12/1=12.",
+      "Os números3 e4 satisfazem ambas as condições."
+    ]
+  },
+  {
+    "topicId": "t_21",
+    "key": "conceito",
+    "correctText": "No semieixo negativo de y",
+    "check": null,
+    "reasoning": [
+      "A abscissa0 indica ausência de deslocamento horizontal.",
+      "A ordenada−6 situa o ponto abaixo da origem.",
+      "Ele pertence ao semieixo negativo de y."
+    ]
+  },
+  {
+    "topicId": "t_21",
+    "key": "aplicacao",
+    "correctText": "6 unidades para a direita",
+    "check": "4-(-2)==6",
+    "reasoning": [
+      "A variação horizontal é4−(−2)=6.",
+      "A variação vertical é5−5=0.",
+      "Houve deslocamento de6 unidades para a direita."
+    ]
+  },
+  {
+    "topicId": "t_22",
+    "key": "conceito",
+    "correctText": "Cada aumento de1 em x aumenta a saída em3",
+    "check": null,
+    "reasoning": [
+      "f(x+1)=3x+3+5.",
+      "Subtrair f(x)=3x+5 deixa3.",
+      "A variação por unidade é constante e igual a3."
+    ]
+  },
+  {
+    "topicId": "t_22",
+    "key": "aplicacao",
+    "correctText": "82 litros",
+    "check": "40+6*7==82",
+    "reasoning": [
+      "Entram6×7=42 litros.",
+      "O reservatório já continha40 litros.",
+      "O total é40+42=82 litros."
+    ]
+  },
+  {
+    "topicId": "t_23",
+    "key": "conceito",
+    "correctText": "68°",
+    "check": null,
+    "reasoning": [
+      "A hipótese de paralelismo é essencial.",
+      "O par alterno interno tem medidas iguais.",
+      "Portanto o outro ângulo mede68°."
+    ]
+  },
+  {
+    "topicId": "t_23",
+    "key": "aplicacao",
+    "correctText": "50°",
+    "check": "(180-20-10)/3==50",
+    "reasoning": [
+      "(x+20)+(2x+10)=180.",
+      "3x+30=180 leva a3x=150.",
+      "Logo x=50°."
+    ]
+  },
+  {
+    "topicId": "t_24",
+    "key": "conceito",
+    "correctText": "70°",
+    "check": "180-35-75==70",
+    "reasoning": [
+      "35+75=110 graus.",
+      "O total é180 graus.",
+      "O terceiro mede180−110=70 graus."
+    ]
+  },
+  {
+    "topicId": "t_24",
+    "key": "aplicacao",
+    "correctText": "Não, pois4+7<12",
+    "check": "4+7<12",
+    "reasoning": [
+      "O maior lado seria12 cm.",
+      "Os outros dois somam11 cm.",
+      "Como11<12, eles não conseguem fechar o triângulo."
+    ]
+  },
+  {
+    "topicId": "t_25",
+    "key": "conceito",
+    "correctText": "6",
+    "check": "8-2==6",
+    "reasoning": [
+      "Um polígono convexo de n lados se divide em n−2 triângulos.",
+      "Para n=8, temos8−2.",
+      "A decomposição contém6 triângulos."
+    ]
+  },
+  {
+    "topicId": "t_25",
+    "key": "aplicacao",
+    "correctText": "144°",
+    "check": "(10-2)*180/10==144",
+    "reasoning": [
+      "A soma é(10−2)×180=1.440 graus.",
+      "Os dez ângulos são iguais.",
+      "Cada um mede1.440÷10=144 graus."
+    ]
+  },
+  {
+    "topicId": "t_26",
+    "key": "conceito",
+    "correctText": "m²",
+    "check": null,
+    "reasoning": [
+      "Um quadrado de1 metro de lado tem área1 m².",
+      "Medir o piso consiste em comparar superfícies.",
+      "A unidade adequada é m²."
+    ]
+  },
+  {
+    "topicId": "t_26",
+    "key": "aplicacao",
+    "correctText": "54 cm²",
+    "check": "9*(30/2-9)==54",
+    "reasoning": [
+      "2(9+h)=30 implica9+h=15.",
+      "Logo h=6 cm.",
+      "A área é9×6=54 cm²."
+    ]
+  },
+  {
+    "topicId": "t_27",
+    "key": "conceito",
+    "correctText": "25π cm²",
+    "check": "(10/2)**2==25",
+    "reasoning": [
+      "r=10/2=5 cm.",
+      "A área éπr².",
+      "Logo A=25π cm²."
+    ]
+  },
+  {
+    "topicId": "t_27",
+    "key": "aplicacao",
+    "correctText": "12π cm²",
+    "check": "120/360*6**2==12",
+    "reasoning": [
+      "120/360=1/3.",
+      "O círculo tem áreaπ×6²=36π.",
+      "A área do setor é36π/3=12π cm²."
+    ]
+  },
+  {
+    "topicId": "t_28",
+    "key": "conceito",
+    "correctText": "5/2",
+    "check": "50/20==5/2",
+    "reasoning": [
+      "Comprimentos correspondentes são multiplicados pelo mesmo fator.",
+      "Esse fator também multiplica o perímetro.",
+      "A razão é50/20=5/2."
+    ]
+  },
+  {
+    "topicId": "t_28",
+    "key": "aplicacao",
+    "correctText": "8 cm²",
+    "check": "128*(1/4)**2==8",
+    "reasoning": [
+      "A razão de áreas é(1/4)²=1/16.",
+      "Multiplique a área real por1/16.",
+      "128÷16=8 cm²."
+    ]
+  },
+  {
+    "topicId": "t_29",
+    "key": "conceito",
+    "correctText": "6²+8²=10²",
+    "check": "6**2+8**2==10**2",
+    "reasoning": [
+      "6²+8²=36+64=100.",
+      "10²=100.",
+      "Pela recíproca de Pitágoras, o triângulo é retângulo."
+    ]
+  },
+  {
+    "topicId": "t_29",
+    "key": "aplicacao",
+    "correctText": "12 m",
+    "check": "13**2-5**2==12**2",
+    "reasoning": [
+      "h²+5²=13².",
+      "h²=169−25=144.",
+      "Como h é um comprimento,h=12 m."
+    ]
+  },
+  {
+    "topicId": "t_30",
+    "key": "conceito",
+    "correctText": "10 cm",
+    "check": "2+8==10",
+    "reasoning": [
+      "A hipotenusa é a união dos dois segmentos.",
+      "Seu comprimento é a soma das projeções.",
+      "2+8=10 cm."
+    ]
+  },
+  {
+    "topicId": "t_30",
+    "key": "aplicacao",
+    "correctText": "150 cm²",
+    "check": "(9+16)*math.sqrt(9*16)/2==150",
+    "reasoning": [
+      "A base mede9+16=25 cm.",
+      "A altura é√(9×16)=12 cm.",
+      "A área é25×12/2=150 cm²."
+    ]
+  },
+  {
+    "topicId": "t_31",
+    "key": "conceito",
+    "correctText": "3/4",
+    "check": "6/8==3/4",
+    "reasoning": [
+      "tanθ=oposto/adjacente.",
+      "Substituindo, tanθ=6/8.",
+      "Simplificando, tanθ=3/4."
+    ]
+  },
+  {
+    "topicId": "t_31",
+    "key": "aplicacao",
+    "correctText": "10 m",
+    "check": "abs(20*math.sin(math.pi/6)-10)<1e-12",
+    "reasoning": [
+      "sen30°=altura/20.",
+      "Como sen30°=1/2,altura=20/2.",
+      "A altura é10 m."
+    ]
+  },
+  {
+    "topicId": "t_32",
+    "key": "conceito",
+    "correctText": "πr²h",
+    "check": null,
+    "reasoning": [
+      "A base circular tem áreaπr².",
+      "O cilindro mantém essa seção ao longo de h.",
+      "Seu volume éπr²h."
+    ]
+  },
+  {
+    "topicId": "t_32",
+    "key": "aplicacao",
+    "correctText": "24 litros",
+    "check": "20*30*40/1000==24",
+    "reasoning": [
+      "V=20×30×40=24.000 cm³.",
+      "Cada litro corresponde a1.000 cm³.",
+      "A capacidade é24 litros."
+    ]
+  },
+  {
+    "topicId": "t_33",
+    "key": "conceito",
+    "correctText": "25",
+    "check": "5*5==25",
+    "reasoning": [
+      "Cada intervalo representa5 alunos.",
+      "A barra alcança5 intervalos acima de zero.",
+      "Ela representa5×5=25 alunos."
+    ]
+  },
+  {
+    "topicId": "t_33",
+    "key": "aplicacao",
+    "correctText": "45%",
+    "check": "9/(4+7+9)*100==45",
+    "reasoning": [
+      "O total é4+7+9=20 livros.",
+      "A terceira semana reúne9/20 do total.",
+      "9/20×100=45%."
+    ]
+  },
+  {
+    "topicId": "t_34",
+    "key": "conceito",
+    "correctText": "4",
+    "check": null,
+    "reasoning": [
+      "O número4 aparece duas vezes.",
+      "Os demais aparecem uma vez.",
+      "A moda é4."
+    ]
+  },
+  {
+    "topicId": "t_34",
+    "key": "aplicacao",
+    "correctText": "8",
+    "check": "4*7-(5+7+8)==8",
+    "reasoning": [
+      "As quatro notas devem somar4×7=28.",
+      "As três conhecidas somam5+7+8=20.",
+      "A nota faltante é28−20=8."
+    ]
+  },
+  {
+    "topicId": "t_35",
+    "key": "conceito",
+    "correctText": "12",
+    "check": "4*3==12",
+    "reasoning": [
+      "Para cada prato existem3 bebidas possíveis.",
+      "São4 grupos de3 refeições.",
+      "4×3=12 escolhas."
+    ]
+  },
+  {
+    "topicId": "t_35",
+    "key": "aplicacao",
+    "correctText": "19",
+    "check": "5*4-1==19",
+    "reasoning": [
+      "Sem restrições, existem5×4=20 pares.",
+      "Uma única combinação é excluída.",
+      "Restam20−1=19 trajes."
+    ]
+  },
+  {
+    "topicId": "t_36",
+    "key": "conceito",
+    "correctText": "1/5",
+    "check": "2/(2+8)==1/5",
+    "reasoning": [
+      "Há2+8=10 resultados equiprováveis.",
+      "Dois são favoráveis.",
+      "P(amarela)=2/10=1/5."
+    ]
+  },
+  {
+    "topicId": "t_36",
+    "key": "aplicacao",
+    "correctText": "8",
+    "check": "6/(10+8)==1/3",
+    "reasoning": [
+      "Se acrescentamos x azuis,6/(10+x)=1/3.",
+      "Logo18=10+x.",
+      "Portanto x=8 bolas azuis."
+    ]
+  },
+  {
+    "topicId": "t_37",
+    "key": "conceito",
+    "correctText": "{1,2}",
+    "check": null,
+    "reasoning": [
+      "Os elementos3 e4 de A também pertencem a B.",
+      "Eles são retirados na diferença A−B.",
+      "Sobram{1,2}."
+    ]
+  },
+  {
+    "topicId": "t_37",
+    "key": "aplicacao",
+    "correctText": "25",
+    "check": "18+12-5==25",
+    "reasoning": [
+      "A soma18+12=30 conta duas vezes quem estuda ambos.",
+      "Retiramos uma contagem de cada um dos5.",
+      "A união tem30−5=25 alunos."
+    ]
+  },
+  {
+    "topicId": "t_38",
+    "key": "conceito",
+    "correctText": "É real e irracional",
+    "check": null,
+    "reasoning": [
+      "√2 existe na reta real.",
+      "Não pode ser expresso como razão de dois inteiros.",
+      "Portanto é real e irracional."
+    ]
+  },
+  {
+    "topicId": "t_38",
+    "key": "aplicacao",
+    "correctText": "(2,4]",
+    "check": null,
+    "reasoning": [
+      "O limite inferior comum é2, que está excluído.",
+      "O limite superior comum é4, que está incluído.",
+      "A interseção é(2,4]."
+    ]
+  },
+  {
+    "topicId": "t_39",
+    "key": "conceito",
+    "correctText": "{0,1,4}",
+    "check": "set(x*x for x in [-2,-1,0,1,2])=={0,1,4}",
+    "reasoning": [
+      "As saídas são4,1,0,1,4.",
+      "Conjuntos não repetem elementos.",
+      "A imagem é{0,1,4}."
+    ]
+  },
+  {
+    "topicId": "t_39",
+    "key": "aplicacao",
+    "correctText": "Não, porque a entrada1 possui duas saídas diferentes",
+    "check": null,
+    "reasoning": [
+      "A entrada1 está associada simultaneamente a2 e3.",
+      "Essas saídas são diferentes.",
+      "A relação viola a unicidade e não é função nesse domínio."
+    ]
+  },
+  {
+    "topicId": "t_40",
+    "key": "conceito",
+    "correctText": "5",
+    "check": "4*5-20==0",
+    "reasoning": [
+      "4x−20=0.",
+      "4x=20.",
+      "x=5."
+    ]
+  },
+  {
+    "topicId": "t_40",
+    "key": "aplicacao",
+    "correctText": "16",
+    "check": "(10-4)/(3-1)*5+1==16",
+    "reasoning": [
+      "a=(10−4)/(3−1)=3.",
+      "Usando(1,4),4=3×1+b, então b=1.",
+      "f(5)=3×5+1=16."
+    ]
+  },
+  {
+    "topicId": "t_41",
+    "key": "conceito",
+    "correctText": "7",
+    "check": null,
+    "reasoning": [
+      "(x+1)²≥0.",
+      "Logo−2(x+1)²≤0.",
+      "A maior saída é7, obtida em x=−1."
+    ]
+  },
+  {
+    "topicId": "t_41",
+    "key": "aplicacao",
+    "correctText": "36 m²",
+    "check": "(24/4)**2==36",
+    "reasoning": [
+      "Se um lado é x, o outro é12−x.",
+      "A=x(12−x)=36−(x−6)².",
+      "A maior área é36 m², com lados6 m."
+    ]
+  },
+  {
+    "topicId": "t_42",
+    "key": "conceito",
+    "correctText": "{−4}",
+    "check": null,
+    "reasoning": [
+      "Módulo zero implica x+4=0.",
+      "Logo x=−4.",
+      "A única solução é−4."
+    ]
+  },
+  {
+    "topicId": "t_42",
+    "key": "aplicacao",
+    "correctText": "1≤x≤5",
+    "check": null,
+    "reasoning": [
+      "A condição equivale a−2≤x−3≤2.",
+      "Somando3 aos três membros,1≤x≤5.",
+      "O intervalo inclui os dois extremos."
+    ]
+  },
+  {
+    "topicId": "t_43",
+    "key": "conceito",
+    "correctText": "3x+2",
+    "check": null,
+    "reasoning": [
+      "Primeiro g(x)=3x.",
+      "Depois f recebe3x como entrada e acrescenta2.",
+      "f(g(x))=3x+2."
+    ]
+  },
+  {
+    "topicId": "t_43",
+    "key": "aplicacao",
+    "correctText": "5",
+    "check": "(18+7)/5==5",
+    "reasoning": [
+      "5x−7=18 implica5x=25.",
+      "Dividindo por5, x=5.",
+      "A verificação5×5−7=18 confirma a entrada."
+    ]
+  },
+  {
+    "topicId": "t_44",
+    "key": "conceito",
+    "correctText": "9",
+    "check": "abs((1/3)**-2-9)<1e-12",
+    "reasoning": [
+      "(1/3)⁻²=3².",
+      "3²=9.",
+      "O resultado é positivo e igual a9."
+    ]
+  },
+  {
+    "topicId": "t_44",
+    "key": "aplicacao",
+    "correctText": "720",
+    "check": "abs(500*1.2**2-720)<1e-10",
+    "reasoning": [
+      "Após uma hora:500×1,2=600.",
+      "Após duas:600×1,2=720.",
+      "Equivalentemente,500×1,2²=720 células."
+    ]
+  },
+  {
+    "topicId": "t_45",
+    "key": "conceito",
+    "correctText": "−3",
+    "check": "2**-3==1/8",
+    "reasoning": [
+      "1/8=2⁻³.",
+      "Pela definição,log₂(2⁻³)=−3.",
+      "O logaritmo é−3."
+    ]
+  },
+  {
+    "topicId": "t_45",
+    "key": "aplicacao",
+    "correctText": "1,0791",
+    "check": "abs(2*.3010+.4771-1.0791)<1e-12",
+    "reasoning": [
+      "12=2²×3.",
+      "log12=2log2+log3.",
+      "2×0,3010+0,4771=1,0791."
+    ]
+  },
+  {
+    "topicId": "t_46",
+    "key": "conceito",
+    "correctText": "x=7",
+    "check": "7-3==2**2",
+    "reasoning": [
+      "O domínio exige x>3.",
+      "x−3=2²=4.",
+      "Logo x=7, que pertence ao domínio."
+    ]
+  },
+  {
+    "topicId": "t_46",
+    "key": "aplicacao",
+    "correctText": "0<x≤1/4",
+    "check": null,
+    "reasoning": [
+      "A fronteira é x=(1/2)²=1/4.",
+      "Como a função é decrescente, valores menores dão logaritmos maiores.",
+      "Com o domínio, a solução é0<x≤1/4."
+    ]
+  },
+  {
+    "topicId": "t_47",
+    "key": "conceito",
+    "correctText": "−3",
+    "check": "9-12==-3 and 6-9==-3",
+    "reasoning": [
+      "9−12=−3.",
+      "6−9 também é−3.",
+      "A razão constante é−3."
+    ]
+  },
+  {
+    "topicId": "t_47",
+    "key": "aplicacao",
+    "correctText": "54",
+    "check": "18+(10-1)*4==54",
+    "reasoning": [
+      "a₁=18,r=4,n=10.",
+      "a₁₀=18+(10−1)×4.",
+      "a₁₀=54 assentos."
+    ]
+  },
+  {
+    "topicId": "t_48",
+    "key": "conceito",
+    "correctText": "80",
+    "check": "-40*(-2)==80",
+    "reasoning": [
+      "A razão é−10/5=−2.",
+      "Multiplicar−40 por−2 produz80.",
+      "O próximo termo é80."
+    ]
+  },
+  {
+    "topicId": "t_48",
+    "key": "aplicacao",
+    "correctText": "1",
+    "check": "abs(81*(1/3)**4-1)<1e-12",
+    "reasoning": [
+      "a₅=81×(1/3)⁴.",
+      "(1/3)⁴=1/81.",
+      "Logo a₅=1."
+    ]
+  },
+  {
+    "topicId": "t_49",
+    "key": "conceito",
+    "correctText": "9",
+    "check": "abs(6/(1-1/3)-9)<1e-12",
+    "reasoning": [
+      "q=2/6=1/3.",
+      "A soma converge porque o módulo de q é menor que1.",
+      "S=6/(1−1/3)=9."
+    ]
+  },
+  {
+    "topicId": "t_49",
+    "key": "aplicacao",
+    "correctText": "400",
+    "check": "sum(range(1,40,2))==400",
+    "reasoning": [
+      "O vigésimo termo é1+19×2=39.",
+      "A média entre os extremos é(1+39)/2=20.",
+      "A soma é20×20=400."
+    ]
+  },
+  {
+    "topicId": "t_50",
+    "key": "conceito",
+    "correctText": "150°",
+    "check": "5*180/6==150",
+    "reasoning": [
+      "(5π/6)×180/π=5×30.",
+      "O fatorπ se cancela.",
+      "O ângulo é150°."
+    ]
+  },
+  {
+    "topicId": "t_50",
+    "key": "aplicacao",
+    "correctText": "2π cm",
+    "check": "8*45/180==2",
+    "reasoning": [
+      "θ=45π/180=π/4.",
+      "s=rθ=8×π/4.",
+      "O comprimento é2π cm."
+    ]
+  },
+  {
+    "topicId": "t_51",
+    "key": "conceito",
+    "correctText": "4",
+    "check": null,
+    "reasoning": [
+      "cos x varia de−1 a1.",
+      "Multiplicar por−4 produz valores entre−4 e4.",
+      "A amplitude é4."
+    ]
+  },
+  {
+    "topicId": "t_51",
+    "key": "aplicacao",
+    "correctText": "π/2",
+    "check": "2/4==.5",
+    "reasoning": [
+      "O seno repete ao acrescentar2π ao argumento.",
+      "4T=2π.",
+      "Logo T=π/2."
+    ]
+  },
+  {
+    "topicId": "t_52",
+    "key": "conceito",
+    "correctText": "−4/5",
+    "check": "(3/5)**2+(-4/5)**2==1",
+    "reasoning": [
+      "cos²θ=1−9/25=16/25.",
+      "O módulo do cosseno é4/5.",
+      "No segundo quadrante,cosθ=−4/5."
+    ]
+  },
+  {
+    "topicId": "t_52",
+    "key": "aplicacao",
+    "correctText": "0",
+    "check": "abs(math.sin(math.radians(35))-math.cos(math.radians(55)))<1e-12",
+    "reasoning": [
+      "cos55°=sen(90°−55°)=sen35°.",
+      "A expressão fica sen35°−sen35°.",
+      "O resultado é0."
+    ]
+  },
+  {
+    "topicId": "t_53",
+    "key": "conceito",
+    "correctText": "39",
+    "check": "5**2+7**2-2*5*7*.5==39",
+    "reasoning": [
+      "cos60°=1/2.",
+      "c²=25+49−2×5×7×1/2.",
+      "c²=39."
+    ]
+  },
+  {
+    "topicId": "t_53",
+    "key": "aplicacao",
+    "correctText": "12 cm",
+    "check": "6/.5==12",
+    "reasoning": [
+      "6/sen30°=x/sen90°.",
+      "6/(1/2)=x/1.",
+      "Logo x=12 cm."
+    ]
+  },
+  {
+    "topicId": "t_54",
+    "key": "conceito",
+    "correctText": "2×4",
+    "check": null,
+    "reasoning": [
+      "As3 colunas de A correspondem às3 linhas de B.",
+      "O produto fica com as2 linhas de A e4 colunas de B.",
+      "AB tem dimensão2×4."
+    ]
+  },
+  {
+    "topicId": "t_54",
+    "key": "aplicacao",
+    "correctText": "10",
+    "check": "1*0+2*5==10",
+    "reasoning": [
+      "A linha escolhida é(1,2).",
+      "A coluna escolhida é(0,5).",
+      "O produto interno é1×0+2×5=10."
+    ]
+  },
+  {
+    "topicId": "t_55",
+    "key": "conceito",
+    "correctText": "2",
+    "check": "3*4-2*5==2",
+    "reasoning": [
+      "O produto principal é3×4=12.",
+      "O produto secundário é2×5=10.",
+      "det=12−10=2."
+    ]
+  },
+  {
+    "topicId": "t_55",
+    "key": "aplicacao",
+    "correctText": "−30",
+    "check": "2*(-3)*5==-30",
+    "reasoning": [
+      "Os termos fora da diagonal não alteram essa regra triangular.",
+      "det=2×(−3)×5.",
+      "O determinante é−30."
+    ]
+  },
+  {
+    "topicId": "t_56",
+    "key": "conceito",
+    "correctText": "Somar à segunda equação o dobro da primeira",
+    "check": null,
+    "reasoning": [
+      "Somar um múltiplo de uma equação à outra mantém toda solução original.",
+      "A operação pode ser desfeita subtraindo o mesmo múltiplo.",
+      "Assim o conjunto solução é preservado."
+    ]
+  },
+  {
+    "topicId": "t_56",
+    "key": "aplicacao",
+    "correctText": "(4,3)",
+    "check": "2*4+3==11 and 4-3==1",
+    "reasoning": [
+      "(2x+y)+(x−y)=11+1 fornece3x=12.",
+      "Então x=4.",
+      "Da segunda equação,4−y=1, logo y=3."
+    ]
+  },
+  {
+    "topicId": "t_57",
+    "key": "conceito",
+    "correctText": "Impossível",
+    "check": null,
+    "reasoning": [
+      "Dobrar a primeira produz2x+2y=10.",
+      "A segunda exige o mesmo lado esquerdo igual a12.",
+      "Como10≠12, não há solução."
+    ]
+  },
+  {
+    "topicId": "t_57",
+    "key": "aplicacao",
+    "correctText": "2",
+    "check": "2-2==0",
+    "reasoning": [
+      "Dobrar x+y=3 fornece2x+2y=6.",
+      "A igualdade com a segunda exige k=2.",
+      "As duas equações então representam a mesma reta."
+    ]
+  },
+  {
+    "topicId": "t_58",
+    "key": "conceito",
+    "correctText": "125",
+    "check": "5**3==125",
+    "reasoning": [
+      "São5 escolhas para a primeira posição.",
+      "As duas seguintes também têm5 escolhas cada.",
+      "O total é5³=125."
+    ]
+  },
+  {
+    "topicId": "t_58",
+    "key": "aplicacao",
+    "correctText": "120",
+    "check": "6*5*4==120",
+    "reasoning": [
+      "Há6 escolhas para a centena.",
+      "Restam5 para a dezena e4 para a unidade.",
+      "6×5×4=120 números."
+    ]
+  },
+  {
+    "topicId": "t_59",
+    "key": "conceito",
+    "correctText": "56",
+    "check": "8*7==56",
+    "reasoning": [
+      "Há8 escolhas para presidente.",
+      "Restam7 pessoas para vice.",
+      "O total é8×7=56."
+    ]
+  },
+  {
+    "topicId": "t_59",
+    "key": "aplicacao",
+    "correctText": "35",
+    "check": "math.comb(7,3)==35",
+    "reasoning": [
+      "Escolhas ordenadas:7×6×5=210.",
+      "Cada trio aparece3!=6 vezes.",
+      "210÷6=35 equipes."
+    ]
+  },
+  {
+    "topicId": "t_60",
+    "key": "conceito",
+    "correctText": "3",
+    "check": "math.factorial(3)//math.factorial(2)==3",
+    "reasoning": [
+      "A palavra tem três posições.",
+      "O V pode ocupar qualquer uma delas, e os O ocupam as restantes.",
+      "Existem3 anagramas."
+    ]
+  },
+  {
+    "topicId": "t_60",
+    "key": "aplicacao",
+    "correctText": "60",
+    "check": "math.factorial(6)//(math.factorial(3)*math.factorial(2))==60",
+    "reasoning": [
+      "Há6! ordenações se as letras fossem rotuladas.",
+      "Cada sequência aparece3!×2! vezes por trocas entre letras iguais.",
+      "6!/(3!2!)=60."
+    ]
+  },
+  {
+    "topicId": "t_61",
+    "key": "conceito",
+    "correctText": "3",
+    "check": "sum(a+b==4 for a in range(1,7) for b in range(1,7))==3",
+    "reasoning": [
+      "Os pares são(1,3),(2,2) e(3,1).",
+      "Todos têm soma4 e respeitam faces de1 a6.",
+      "Há3 resultados favoráveis."
+    ]
+  },
+  {
+    "topicId": "t_61",
+    "key": "aplicacao",
+    "correctText": "1/12",
+    "check": "sum(a+b>10 for a in range(1,7) for b in range(1,7))/36==1/12",
+    "reasoning": [
+      "Soma11 ocorre em(5,6) e(6,5); soma12 em(6,6).",
+      "Existem36 pares equiprováveis.",
+      "A probabilidade é3/36=1/12."
+    ]
+  },
+  {
+    "topicId": "t_62",
+    "key": "conceito",
+    "correctText": "1/2",
+    "check": "(3-1)/(3+2-1)==.5",
+    "reasoning": [
+      "Restam2 vermelhas e2 azuis.",
+      "Há4 bolas disponíveis.",
+      "A chance condicional é2/4=1/2."
+    ]
+  },
+  {
+    "topicId": "t_62",
+    "key": "aplicacao",
+    "correctText": "9/25",
+    "check": "abs((6/10)**2-9/25)<1e-12",
+    "reasoning": [
+      "Cada retirada azul tem probabilidade6/10.",
+      "As retiradas são independentes no modelo descrito.",
+      "P(duas azuis)=(6/10)²=9/25."
+    ]
+  },
+  {
+    "topicId": "t_63",
+    "key": "conceito",
+    "correctText": "32",
+    "check": "2**5==32",
+    "reasoning": [
+      "Com x=y=1, cada monômio vale1 e sobram os coeficientes.",
+      "(1+1)⁵=2⁵.",
+      "A soma é32."
+    ]
+  },
+  {
+    "topicId": "t_63",
+    "key": "aplicacao",
+    "correctText": "40",
+    "check": "math.comb(5,2)*2**2==40",
+    "reasoning": [
+      "O termo é C(5,2)x³2².",
+      "C(5,2)=10 e2²=4.",
+      "O coeficiente é10×4=40."
+    ]
+  },
+  {
+    "topicId": "t_64",
+    "key": "conceito",
+    "correctText": "30 cm²",
+    "check": "10*6/2==30",
+    "reasoning": [
+      "A área é Dd/2.",
+      "Substituindo, A=10×6/2.",
+      "A=30 cm²."
+    ]
+  },
+  {
+    "topicId": "t_64",
+    "key": "aplicacao",
+    "correctText": "6 cm",
+    "check": "2*42/(10+4)==6",
+    "reasoning": [
+      "42=(10+4)h/2=7h.",
+      "Dividindo por7, h=6.",
+      "A altura perpendicular mede6 cm."
+    ]
+  },
+  {
+    "topicId": "t_65",
+    "key": "conceito",
+    "correctText": "54 cm²",
+    "check": "6*3**2==54",
+    "reasoning": [
+      "Cada face tem área3²=9 cm².",
+      "O cubo possui6 faces.",
+      "A área total é6×9=54 cm²."
+    ]
+  },
+  {
+    "topicId": "t_65",
+    "key": "aplicacao",
+    "correctText": "7 cm",
+    "check": "2**2+3**2+6**2==7**2",
+    "reasoning": [
+      "d²=2²+3²+6².",
+      "d²=4+9+36=49.",
+      "Como d>0,d=7 cm."
+    ]
+  },
+  {
+    "topicId": "t_66",
+    "key": "conceito",
+    "correctText": "72 cm³",
+    "check": "24*9/3==72",
+    "reasoning": [
+      "V=A_b h/3.",
+      "V=24×9/3.",
+      "V=72 cm³."
+    ]
+  },
+  {
+    "topicId": "t_66",
+    "key": "aplicacao",
+    "correctText": "84 cm³",
+    "check": "4*(36+9+math.sqrt(36*9))/3==84",
+    "reasoning": [
+      "As bases têm áreas36 e9 cm².",
+      "√(36×9)=18.",
+      "V=4(36+9+18)/3=84 cm³."
+    ]
+  },
+  {
+    "topicId": "t_67",
+    "key": "conceito",
+    "correctText": "13 cm",
+    "check": "5**2+12**2==13**2",
+    "reasoning": [
+      "g²=5²+12²=25+144.",
+      "g²=169.",
+      "A geratriz mede13 cm."
+    ]
+  },
+  {
+    "topicId": "t_67",
+    "key": "aplicacao",
+    "correctText": "60π cm³",
+    "check": "abs(3**2*10*(1-1/3)-60)<1e-12",
+    "reasoning": [
+      "O cilindro tem volumeπ×3²×10=90π.",
+      "O cone tem volume90π/3=30π.",
+      "A diferença é60π cm³."
+    ]
+  },
+  {
+    "topicId": "t_68",
+    "key": "conceito",
+    "correctText": "4 cm",
+    "check": "5**2-3**2==4**2",
+    "reasoning": [
+      "ρ²+3²=5².",
+      "ρ²=25−9=16.",
+      "O raio da seção é4 cm."
+    ]
+  },
+  {
+    "topicId": "t_68",
+    "key": "aplicacao",
+    "correctText": "9",
+    "check": "3**2==9",
+    "reasoning": [
+      "A nova área é4π(3R)².",
+      "Isso equivale a9×4πR².",
+      "A área é multiplicada por9."
+    ]
+  },
+  {
+    "topicId": "t_69",
+    "key": "conceito",
+    "correctText": "7",
+    "check": "6+1==7",
+    "reasoning": [
+      "A base hexagonal possui6 vértices.",
+      "A pirâmide acrescenta um ápice.",
+      "O total é7."
+    ]
+  },
+  {
+    "topicId": "t_69",
+    "key": "aplicacao",
+    "correctText": "18",
+    "check": "12+8-2==18",
+    "reasoning": [
+      "12−A+8=2.",
+      "20−A=2.",
+      "Logo A=18 arestas."
+    ]
+  },
+  {
+    "topicId": "t_70",
+    "key": "conceito",
+    "correctText": "4 cm",
+    "check": "8/2==4",
+    "reasoning": [
+      "A esfera toca as duas faces opostas.",
+      "Seu diâmetro é8 cm.",
+      "Logo o raio é4 cm."
+    ]
+  },
+  {
+    "topicId": "t_70",
+    "key": "aplicacao",
+    "correctText": "4π√3 cm³",
+    "check": "abs((4/3)*math.sqrt(3)**3-4*math.sqrt(3))<1e-12",
+    "reasoning": [
+      "A diagonal do cubo é2√3, então R=√3.",
+      "V=4πR³/3.",
+      "Como(√3)³=3√3, V=4π√3 cm³."
+    ]
+  },
+  {
+    "topicId": "t_71",
+    "key": "conceito",
+    "correctText": "5",
+    "check": "math.hypot(4-1,2-(-2))==5",
+    "reasoning": [
+      "Δx=3 eΔy=4.",
+      "d²=3²+4²=25.",
+      "d=5."
+    ]
+  },
+  {
+    "topicId": "t_71",
+    "key": "aplicacao",
+    "correctText": "(4,7)",
+    "check": "(-2+4)/2==1 and (3+7)/2==5",
+    "reasoning": [
+      "(−2+x_B)/2=1 implica x_B=4.",
+      "(3+y_B)/2=5 implica y_B=7.",
+      "Logo B=(4,7)."
+    ]
+  },
+  {
+    "topicId": "t_72",
+    "key": "conceito",
+    "correctText": "−1/2",
+    "check": "2*(-.5)==-1",
+    "reasoning": [
+      "2m=−1.",
+      "Dividindo por2, m=−1/2.",
+      "Esse valor satisfaz o critério de perpendicularidade."
+    ]
+  },
+  {
+    "topicId": "t_72",
+    "key": "aplicacao",
+    "correctText": "(2,5)",
+    "check": "2*2+1==-2+7==5",
+    "reasoning": [
+      "2x+1=−x+7 implica3x=6.",
+      "x=2.",
+      "Substituindo,y=2×2+1=5."
+    ]
+  },
+  {
+    "topicId": "t_73",
+    "key": "conceito",
+    "correctText": "2",
+    "check": "abs(-10)/math.hypot(3,4)==2",
+    "reasoning": [
+      "O numerador é o módulo de−10, igual a10.",
+      "O denominador é√(3²+4²)=5.",
+      "A distância é10/5=2."
+    ]
+  },
+  {
+    "topicId": "t_73",
+    "key": "aplicacao",
+    "correctText": "12",
+    "check": "6*4/2==12",
+    "reasoning": [
+      "A base entre(0,0) e(6,0) mede6.",
+      "A distância do terceiro vértice ao eixo horizontal é4.",
+      "A área é6×4/2=12."
+    ]
+  },
+  {
+    "topicId": "t_74",
+    "key": "conceito",
+    "correctText": "Centro(2,−3), raio5",
+    "check": null,
+    "reasoning": [
+      "a=2 e b=−3.",
+      "r²=25, com r>0.",
+      "O centro é(2,−3) e o raio5."
+    ]
+  },
+  {
+    "topicId": "t_74",
+    "key": "aplicacao",
+    "correctText": "Uma está dentro da outra, sem interseção",
+    "check": "1<abs(5-2)",
+    "reasoning": [
+      "O módulo de5−2 é3.",
+      "A distância1 é menor que3.",
+      "A menor está estritamente dentro da maior, sem pontos comuns."
+    ]
+  },
+  {
+    "topicId": "t_75",
+    "key": "conceito",
+    "correctText": "Permanece igual",
+    "check": null,
+    "reasoning": [
+      "A nova média é a antiga mais10.",
+      "Cada desvio fica(x+10)−(média+10)=x−média.",
+      "Os desvios quadrados e a variância permanecem iguais."
+    ]
+  },
+  {
+    "topicId": "t_75",
+    "key": "aplicacao",
+    "correctText": "8/3",
+    "check": "sum((x-4)**2 for x in [2,4,6])/3==8/3",
+    "reasoning": [
+      "A média é4.",
+      "Os desvios quadrados são4,0 e4, somando8.",
+      "A variância populacional é8/3."
+    ]
+  },
+  {
+    "topicId": "t_76",
+    "key": "conceito",
+    "correctText": "2",
+    "check": "(90-70)/(80-70)==2",
+    "reasoning": [
+      "As alturas são80−70=10 e90−70=20.",
+      "A razão da segunda pela primeira é20/10.",
+      "Logo a razão visual é2."
+    ]
+  },
+  {
+    "topicId": "t_76",
+    "key": "aplicacao",
+    "correctText": "12,5%",
+    "check": "(90-80)/80*100==12.5",
+    "reasoning": [
+      "A diferença é90−80=10.",
+      "A base de comparação é80.",
+      "10/80×100=12,5%."
+    ]
+  },
+  {
+    "topicId": "t_77",
+    "key": "conceito",
+    "correctText": "21%",
+    "check": "abs((1.1**2-1)*100-21)<1e-10",
+    "reasoning": [
+      "O fator acumulado é1,10²=1,21.",
+      "O aumento corresponde à parcela acima de1.",
+      "1,21−1=0,21, ou21%."
+    ]
+  },
+  {
+    "topicId": "t_77",
+    "key": "aplicacao",
+    "correctText": "R$926,10",
+    "check": "abs(800*1.05**3-926.1)<1e-10",
+    "reasoning": [
+      "M=800×1,05³.",
+      "1,05³=1,157625.",
+      "M=926,10 reais."
+    ]
+  },
+  {
+    "topicId": "t_78",
+    "key": "conceito",
+    "correctText": "R$1.000",
+    "check": "abs(1100/1.1-1000)<1e-10",
+    "reasoning": [
+      "Se P é o valor presente,P×1,10=1.100.",
+      "P=1.100/1,10.",
+      "Logo P=1.000 reais."
+    ]
+  },
+  {
+    "topicId": "t_78",
+    "key": "aplicacao",
+    "correctText": "R$2.112",
+    "check": "2400*(1-.12)==2112",
+    "reasoning": [
+      "O desconto é2.400×0,12=288.",
+      "Preço à vista=2.400−288.",
+      "O pagamento é2.112 reais."
+    ]
+  },
+  {
+    "topicId": "t_79",
+    "key": "conceito",
+    "correctText": "1,0,2,−5",
+    "check": null,
+    "reasoning": [
+      "O coeficiente de x³ é1.",
+      "Não há termo x², então seu coeficiente é0.",
+      "A lista completa é1,0,2,−5."
+    ]
+  },
+  {
+    "topicId": "t_79",
+    "key": "aplicacao",
+    "correctText": "x²+x+1",
+    "check": "all(x**3-1==(x-1)*(x*x+x+1) for x in [-3,-1,0,2,4])",
+    "reasoning": [
+      "x³−1=(x−1)(x²+x+1).",
+      "Os termos internos se cancelam ao multiplicar.",
+      "O quociente é x²+x+1 e o resto é zero."
+    ]
+  },
+  {
+    "topicId": "t_80",
+    "key": "conceito",
+    "correctText": "18",
+    "check": "2*(-2)**2-3*(-2)+4==18",
+    "reasoning": [
+      "O resto éP(−2).",
+      "2(−2)²−3(−2)+4=8+6+4.",
+      "O resto é18."
+    ]
+  },
+  {
+    "topicId": "t_80",
+    "key": "aplicacao",
+    "correctText": "−1",
+    "check": "3**2+(-1)*3-6==0",
+    "reasoning": [
+      "3²+3k−6=0.",
+      "3+3k=0.",
+      "Logo k=−1."
+    ]
+  },
+  {
+    "topicId": "t_81",
+    "key": "conceito",
+    "correctText": "14",
+    "check": "1*2+1*4+2*4==14",
+    "reasoning": [
+      "Os produtos são1×2,1×4 e2×4.",
+      "Eles valem2,4 e8.",
+      "A soma é14."
+    ]
+  },
+  {
+    "topicId": "t_81",
+    "key": "aplicacao",
+    "correctText": "3",
+    "check": "-(-6)/2==3",
+    "reasoning": [
+      "Para ax³+bx²+cx+d, o produto é−d/a.",
+      "Aqui d=−6 e a=2.",
+      "O produto é−(−6)/2=3."
+    ]
+  },
+  {
+    "topicId": "t_82",
+    "key": "conceito",
+    "correctText": "−2−5i",
+    "check": null,
+    "reasoning": [
+      "A parte real−2 permanece.",
+      "A parte imaginária5 troca para−5.",
+      "O conjugado é−2−5i."
+    ]
+  },
+  {
+    "topicId": "t_82",
+    "key": "aplicacao",
+    "correctText": "8−i",
+    "check": "(2+1j)*(3-2j)==8-1j",
+    "reasoning": [
+      "(2+i)(3−2i)=6−4i+3i−2i².",
+      "Como i²=−1,−2i²=2.",
+      "O resultado é8−i."
+    ]
+  },
+  {
+    "topicId": "t_83",
+    "key": "conceito",
+    "correctText": "8",
+    "check": "2**3==8",
+    "reasoning": [
+      "O módulo de z³ é r³.",
+      "r=2.",
+      "Logo o módulo é2³=8."
+    ]
+  },
+  {
+    "topicId": "t_83",
+    "key": "aplicacao",
+    "correctText": "−1",
+    "check": "abs(complex(math.cos(math.pi/4),math.sin(math.pi/4))**4+1)<1e-12",
+    "reasoning": [
+      "O módulo inicial é1 e continua1.",
+      "O argumento da potência é4×45°=180°.",
+      "cos180°+i sen180°=−1."
+    ]
+  },
+  {
+    "topicId": "t_84",
+    "key": "conceito",
+    "correctText": "1<x<4",
+    "check": null,
+    "reasoning": [
+      "As raízes são1 e4.",
+      "Entre elas, um fator é positivo e o outro negativo.",
+      "O produto é negativo apenas em(1,4)."
+    ]
+  },
+  {
+    "topicId": "t_84",
+    "key": "aplicacao",
+    "correctText": "x<−1 ou x≥2",
+    "check": null,
+    "reasoning": [
+      "Para x<−1, numerador e denominador são negativos.",
+      "Para−1<x<2, os sinais diferem; para x≥2, o quociente é não negativo.",
+      "Excluindo−1, a solução é x<−1 ou x≥2."
+    ]
+  },
+  {
+    "topicId": "t_85",
+    "key": "conceito",
+    "correctText": "x≤3",
+    "check": null,
+    "reasoning": [
+      "8=2³.",
+      "Como a base2 é crescente,2ˣ≤2³ equivale a x≤3.",
+      "Não há restrição adicional no expoente real."
+    ]
+  },
+  {
+    "topicId": "t_85",
+    "key": "aplicacao",
+    "correctText": "0<x≤1/2",
+    "check": null,
+    "reasoning": [
+      "O domínio é x>0.",
+      "log₂x≤−1 equivale a x≤2⁻¹=1/2.",
+      "A solução é(0,1/2]."
+    ]
+  },
+  {
+    "topicId": "t_86",
+    "key": "conceito",
+    "correctText": "cos a cos b−sen a sen b",
+    "check": null,
+    "reasoning": [
+      "O cosseno da soma combina produtos de mesma função.",
+      "O produto dos senos aparece subtraído.",
+      "cos(a+b)=cos a cos b−sen a sen b."
+    ]
+  },
+  {
+    "topicId": "t_86",
+    "key": "aplicacao",
+    "correctText": "(√6+√2)/4",
+    "check": "abs(math.sin(math.radians(75))-(math.sqrt(6)+math.sqrt(2))/4)<1e-12",
+    "reasoning": [
+      "sen75°=sen45°cos30°+cos45°sen30°.",
+      "Substitua√2/2,√3/2 e1/2.",
+      "O resultado é(√6+√2)/4."
+    ]
+  },
+  {
+    "topicId": "t_87",
+    "key": "conceito",
+    "correctText": "2sen30°cos20°",
+    "check": null,
+    "reasoning": [
+      "(50+10)/2=30° e(50−10)/2=20°.",
+      "A identidade é sen a+sen b=2sen média cos meia diferença.",
+      "Logo a expressão é2sen30°cos20°."
+    ]
+  },
+  {
+    "topicId": "t_87",
+    "key": "aplicacao",
+    "correctText": "1/2",
+    "check": "abs(2*math.sin(math.radians(75))*math.sin(math.radians(15))-.5)<1e-12",
+    "reasoning": [
+      "2sen75°sen15°=cos60°−cos90°.",
+      "cos60°=1/2 e cos90°=0.",
+      "O resultado é1/2."
+    ]
+  },
+  {
+    "topicId": "t_88",
+    "key": "conceito",
+    "correctText": "210° e330°",
+    "check": null,
+    "reasoning": [
+      "O seno é negativo no terceiro e no quarto quadrantes.",
+      "Os ângulos correspondentes são180°+30° e360°−30°.",
+      "As soluções são210° e330°."
+    ]
+  },
+  {
+    "topicId": "t_88",
+    "key": "aplicacao",
+    "correctText": "60°≤x≤120°",
+    "check": null,
+    "reasoning": [
+      "A igualdade ocorre em60° e120°.",
+      "Entre esses ângulos, a coordenada vertical é maior ou igual ao limite.",
+      "A solução é o intervalo fechado[60°,120°]."
+    ]
+  },
+  {
+    "topicId": "t_89",
+    "key": "conceito",
+    "correctText": "120°",
+    "check": null,
+    "reasoning": [
+      "O cosseno de120° é−1/2.",
+      "120° pertence ao intervalo principal do arccos.",
+      "Logo arccos(−1/2)=120°."
+    ]
+  },
+  {
+    "topicId": "t_89",
+    "key": "aplicacao",
+    "correctText": "−30°",
+    "check": "abs(math.degrees(math.asin(math.sin(math.radians(210))))+30)<1e-10",
+    "reasoning": [
+      "sen210°=−1/2.",
+      "No intervalo[−90°,90°], o ângulo com esse seno é−30°.",
+      "Assim arcsen(sen210°)=−30°."
+    ]
+  },
+  {
+    "topicId": "t_90",
+    "key": "conceito",
+    "correctText": "21,5 m",
+    "check": "20+1.5==21.5",
+    "reasoning": [
+      "tan45°=(H−1,5)/20=1.",
+      "H−1,5=20.",
+      "A altura total é21,5 m."
+    ]
+  },
+  {
+    "topicId": "t_90",
+    "key": "aplicacao",
+    "correctText": "15 m",
+    "check": "abs(30*math.sin(math.pi/6)-15)<1e-12",
+    "reasoning": [
+      "sen30°=diferença vertical/30.",
+      "sen30°=1/2.",
+      "A diferença vertical é15 m."
+    ]
+  },
+  {
+    "topicId": "t_91",
+    "key": "conceito",
+    "correctText": "4",
+    "check": "5**2-3**2==4**2",
+    "reasoning": [
+      "c²=25−9=16.",
+      "Como c é distância,c=4.",
+      "Cada foco fica a4 unidades do centro."
+    ]
+  },
+  {
+    "topicId": "t_91",
+    "key": "aplicacao",
+    "correctText": "14",
+    "check": "4+10==14",
+    "reasoning": [
+      "A soma é4+10=14.",
+      "Essa constante é o comprimento2a do eixo maior.",
+      "O eixo maior mede14 unidades."
+    ]
+  },
+  {
+    "topicId": "t_92",
+    "key": "conceito",
+    "correctText": "5",
+    "check": "math.sqrt(9+16)==5",
+    "reasoning": [
+      "a²=9 e b²=16.",
+      "c²=a²+b²=25.",
+      "Logo c=5."
+    ]
+  },
+  {
+    "topicId": "t_92",
+    "key": "aplicacao",
+    "correctText": "y=±(3/2)x",
+    "check": null,
+    "reasoning": [
+      "a=2 e b=3.",
+      "As assíntotas passam pelo centro e têm inclinações±3/2.",
+      "Logo y=±(3/2)x."
+    ]
+  },
+  {
+    "topicId": "t_93",
+    "key": "conceito",
+    "correctText": "(0,3)",
+    "check": "12/4==3",
+    "reasoning": [
+      "4p=12, então p=3.",
+      "Na forma dada, o foco é(0,p).",
+      "Logo o foco é(0,3)."
+    ]
+  },
+  {
+    "topicId": "t_93",
+    "key": "aplicacao",
+    "correctText": "4",
+    "check": "math.hypot(4,16/8-2)==4",
+    "reasoning": [
+      "p=2 e y=16/8=2, logo P=(4,2).",
+      "O foco éF=(0,2).",
+      "A distância horizontal PF é4, igual à distância à diretriz y=−2."
+    ]
+  },
+  {
+    "topicId": "t_94",
+    "key": "conceito",
+    "correctText": "A reta x=0",
+    "check": null,
+    "reasoning": [
+      "O segmento AB é horizontal e tem ponto médio na origem.",
+      "Sua perpendicular pelo meio é o eixo vertical.",
+      "O lugar é x=0."
+    ]
+  },
+  {
+    "topicId": "t_94",
+    "key": "aplicacao",
+    "correctText": "(x−1)²+(y+2)²=25",
+    "check": null,
+    "reasoning": [
+      "A condição é√((x−1)²+(y+2)²)=5.",
+      "Elevar ambos os lados ao quadrado preserva a condição não negativa.",
+      "Obtemos(x−1)²+(y+2)²=25."
+    ]
+  },
+  {
+    "topicId": "t_95",
+    "key": "conceito",
+    "correctText": "(5,2)",
+    "check": "8-3==5",
+    "reasoning": [
+      "x′=8−3=5.",
+      "A origem não se moveu verticalmente, então y′=2.",
+      "As novas coordenadas são(5,2)."
+    ]
+  },
+  {
+    "topicId": "t_95",
+    "key": "aplicacao",
+    "correctText": "(0,−2)",
+    "check": null,
+    "reasoning": [
+      "Para rotação de eixos, x′=x cosθ+y senθ.",
+      "y′=−x senθ+y cosθ.",
+      "Comθ=90° eP=(2,0), obtemos(0,−2)."
+    ]
+  },
+  {
+    "topicId": "t_96",
+    "key": "conceito",
+    "correctText": "24",
+    "check": "math.factorial(5-1)==24",
+    "reasoning": [
+      "Fixar uma pessoa elimina as cinco rotações equivalentes.",
+      "As outras quatro podem ser ordenadas de4! maneiras.",
+      "O total é24."
+    ]
+  },
+  {
+    "topicId": "t_96",
+    "key": "aplicacao",
+    "correctText": "21",
+    "check": "math.comb(7,2)==21",
+    "reasoning": [
+      "Cada solução corresponde a uma sequência com5 estrelas e2 barras.",
+      "Escolhemos as posições das2 barras entre7 posições.",
+      "C(7,2)=21 soluções."
+    ]
+  },
+  {
+    "topicId": "t_97",
+    "key": "conceito",
+    "correctText": "14",
+    "check": "20-6==14",
+    "reasoning": [
+      "O total20 de A já inclui os6 da interseção.",
+      "Somente A=20−6.",
+      "Portanto são14 elementos."
+    ]
+  },
+  {
+    "topicId": "t_97",
+    "key": "aplicacao",
+    "correctText": "10",
+    "check": "50-(28+22-10)==10",
+    "reasoning": [
+      "A união tem28+22−10=40 pessoas.",
+      "O universo tem50.",
+      "Fora dos dois estão50−40=10 pessoas."
+    ]
+  },
+  {
+    "topicId": "t_98",
+    "key": "conceito",
+    "correctText": "1",
+    "check": "5*.2==1",
+    "reasoning": [
+      "Cada ensaio contribui em média0,2 sucesso.",
+      "Há5 ensaios.",
+      "E(X)=5×0,2=1."
+    ]
+  },
+  {
+    "topicId": "t_98",
+    "key": "aplicacao",
+    "correctText": "1/4",
+    "check": "math.comb(4,3)*.5**4==.25",
+    "reasoning": [
+      "Há C(4,3)=4 sequências favoráveis.",
+      "Cada sequência tem probabilidade(1/2)⁴=1/16.",
+      "P=4/16=1/4."
+    ]
+  },
+  {
+    "topicId": "t_99",
+    "key": "conceito",
+    "correctText": "9%",
+    "check": "(3/10)**2==.09",
+    "reasoning": [
+      "A razão de áreas é9π/100π.",
+      "O fatorπ se cancela.",
+      "A probabilidade é9/100=9%."
+    ]
+  },
+  {
+    "topicId": "t_99",
+    "key": "aplicacao",
+    "correctText": "64%",
+    "check": "abs(1-.6**2-.64)<1e-12",
+    "reasoning": [
+      "A região central ocupa0,6²=0,36 da área.",
+      "A região externa ocupa1−0,36.",
+      "A probabilidade externa é64%."
+    ]
+  },
+  {
+    "topicId": "t_100",
+    "key": "conceito",
+    "correctText": "30 e24",
+    "check": null,
+    "reasoning": [
+      "Um divisor de84 e30 também divide84−2×30=24.",
+      "Um divisor de30 e24 também divide2×30+24=84.",
+      "Logo MDC(84,30)=MDC(30,24)."
+    ]
+  },
+  {
+    "topicId": "t_100",
+    "key": "aplicacao",
+    "correctText": "18",
+    "check": "math.gcd(252,198)==18",
+    "reasoning": [
+      "252=1×198+54 e198=3×54+36.",
+      "54=1×36+18.",
+      "36=2×18+0, portanto o MDC é18."
+    ]
+  },
+  {
+    "topicId": "t_101",
+    "key": "conceito",
+    "correctText": "4",
+    "check": "(-3)%7==4",
+    "reasoning": [
+      "−3+7=4.",
+      "A diferença4−(−3)=7 é múltipla de7.",
+      "O representante solicitado é4."
+    ]
+  },
+  {
+    "topicId": "t_101",
+    "key": "aplicacao",
+    "correctText": "1",
+    "check": "(23*17)%5==1",
+    "reasoning": [
+      "23≡3 e17≡2 módulo5.",
+      "O produto é congruente a3×2=6.",
+      "Como6 deixa resto1, o resultado é1."
+    ]
+  },
+  {
+    "topicId": "t_102",
+    "key": "conceito",
+    "correctText": "4x+6y=7",
+    "check": "7%math.gcd(4,6)!=0",
+    "reasoning": [
+      "MDC(4,6)=2.",
+      "Toda combinação4x+6y com inteiros é par.",
+      "Ela não pode ser igual a7."
+    ]
+  },
+  {
+    "topicId": "t_102",
+    "key": "aplicacao",
+    "correctText": "x=2+5t; y=−1−3t",
+    "check": "all(3*(2+5*t)+5*(-1-3*t)==1 for t in range(-10,11))",
+    "reasoning": [
+      "x=2,y=−1 dá3×2+5×(−1)=1.",
+      "Aumentar x em5t acrescenta15t.",
+      "Diminuir y em3t retira15t, preservando1."
+    ]
+  },
+  {
+    "topicId": "t_103",
+    "key": "conceito",
+    "correctText": "4",
+    "check": "sum(math.gcd(k,12)==1 for k in range(1,13))==4",
+    "reasoning": [
+      "Os coprimos são1,5,7 e11.",
+      "São quatro números.",
+      "Logoφ(12)=4."
+    ]
+  },
+  {
+    "topicId": "t_103",
+    "key": "aplicacao",
+    "correctText": "1",
+    "check": "pow(3,100,10)==1",
+    "reasoning": [
+      "MDC(3,10)=1, então3⁴≡1 módulo10.",
+      "100=4×25.",
+      "3¹⁰⁰≡1²⁵≡1 módulo10."
+    ]
+  },
+  {
+    "topicId": "t_104",
+    "key": "conceito",
+    "correctText": "5",
+    "check": "math.ceil(22/5)==5",
+    "reasoning": [
+      "22/5=4,4.",
+      "Se todas tivessem no máximo4, caberiam apenas20.",
+      "Portanto alguma tem pelo menos5."
+    ]
+  },
+  {
+    "topicId": "t_104",
+    "key": "aplicacao",
+    "correctText": "37",
+    "check": "12*(4-1)+1==37",
+    "reasoning": [
+      "Podemos colocar3 pessoas em cada um dos12 meses, totalizando36.",
+      "Uma pessoa adicional obriga algum mês a alcançar4.",
+      "O mínimo é37."
+    ]
+  },
+  {
+    "topicId": "t_105",
+    "key": "conceito",
+    "correctText": "1+2+...+k=k(k+1)/2 para um k arbitrário",
+    "check": null,
+    "reasoning": [
+      "O caso base é tratado separadamente.",
+      "No passo, assume-se a identidade para um k arbitrário.",
+      "A partir dela, prova-se a identidade para k+1."
+    ]
+  },
+  {
+    "topicId": "t_105",
+    "key": "aplicacao",
+    "correctText": "(k+1)(k+2)/2",
+    "check": "all(k*(k+1)/2+k+1==(k+1)*(k+2)/2 for k in range(1,30))",
+    "reasoning": [
+      "k(k+1)/2+(k+1)=(k+1)(k/2+1).",
+      "k/2+1=(k+2)/2.",
+      "O resultado é(k+1)(k+2)/2."
+    ]
+  },
+  {
+    "topicId": "t_106",
+    "key": "conceito",
+    "correctText": "100",
+    "check": "(20/2)**2==100",
+    "reasoning": [
+      "(a+b)/2=10≥√(ab).",
+      "Logo ab≤100.",
+      "A igualdade ocorre em a=b=10, então100 é atingido."
+    ]
+  },
+  {
+    "topicId": "t_106",
+    "key": "aplicacao",
+    "correctText": "4",
+    "check": "(1**2+2**2)*(3**2+4**2)-(1*3+2*4)**2==4",
+    "reasoning": [
+      "As normas quadradas são5 e25, com produto125.",
+      "O produto interno é11 e seu quadrado121.",
+      "A folga é125−121=4."
+    ]
+  },
+  {
+    "topicId": "t_107",
+    "key": "conceito",
+    "correctText": "0",
+    "check": null,
+    "reasoning": [
+      "f(0)=f(0)+f(0).",
+      "Subtraindo f(0) dos dois lados,0=f(0).",
+      "Portanto f(0)=0."
+    ]
+  },
+  {
+    "topicId": "t_107",
+    "key": "aplicacao",
+    "correctText": "4",
+    "check": "(1+2)**2-1**2-2**2==4",
+    "reasoning": [
+      "f(3)=9,f(1)=1 e f(2)=4.",
+      "O defeito é9−1−4.",
+      "O resultado4 fornece um contraexemplo à aditividade."
+    ]
+  },
+  {
+    "topicId": "t_108",
+    "key": "conceito",
+    "correctText": "8",
+    "check": "(3+2)+3==8",
+    "reasoning": [
+      "u₂=3+2=5.",
+      "u₃=u₂+u₁=5+3.",
+      "Logo u₃=8."
+    ]
+  },
+  {
+    "topicId": "t_108",
+    "key": "aplicacao",
+    "correctText": "5",
+    "check": "13-(21-13)==5",
+    "reasoning": [
+      "u₃=u₅−u₄=21−13=8.",
+      "u₂=u₄−u₃=13−8.",
+      "Logo u₂=5."
+    ]
+  },
+  {
+    "topicId": "t_109",
+    "key": "conceito",
+    "correctText": "4/5",
+    "check": "abs(sum(1/(k*(k+1)) for k in range(1,5))-4/5)<1e-12",
+    "reasoning": [
+      "A soma vira(1−1/2)+(1/2−1/3)+(1/3−1/4)+(1/4−1/5).",
+      "Os termos internos se cancelam.",
+      "Restam1−1/5=4/5."
+    ]
+  },
+  {
+    "topicId": "t_109",
+    "key": "aplicacao",
+    "correctText": "10",
+    "check": "abs(math.prod((k+1)/k for k in range(1,10))-10)<1e-10",
+    "reasoning": [
+      "O numerador é2×3×...×10.",
+      "O denominador é1×2×...×9.",
+      "Cancelando2 até9, resta10."
+    ]
+  },
+  {
+    "topicId": "t_110",
+    "key": "conceito",
+    "correctText": "1−2i",
+    "check": null,
+    "reasoning": [
+      "Coeficientes reais permitem conjugar a igualdade P(z)=0.",
+      "Disso segue P(conjugado de z)=0.",
+      "O conjugado de1+2i é1−2i."
+    ]
+  },
+  {
+    "topicId": "t_110",
+    "key": "aplicacao",
+    "correctText": "x²+x+1",
+    "check": "all(x*x+x+1==y for x,y in [(0,1),(1,3),(2,7)])",
+    "reasoning": [
+      "Q(0)=1 dá c=1.",
+      "Q(1)=3 dá a+b=2;Q(2)=7 dá4a+2b=6.",
+      "Logo a=1,b=1 e Q=x²+x+1."
+    ]
+  },
+  {
+    "topicId": "t_111",
+    "key": "conceito",
+    "correctText": "−16 cm²",
+    "check": "3**2-5**2==-16",
+    "reasoning": [
+      "A potência é3²−5²=9−25.",
+      "O resultado é−16 cm².",
+      "O sinal negativo indica ponto interior."
+    ]
+  },
+  {
+    "topicId": "t_111",
+    "key": "aplicacao",
+    "correctText": "x=3",
+    "check": "6/2==3",
+    "reasoning": [
+      "x²+y²−r²=(x−6)²+y²−r².",
+      "Cancelando e expandindo,12x=36.",
+      "Logo o eixo radical é x=3."
+    ]
+  },
+  {
+    "topicId": "t_112",
+    "key": "conceito",
+    "correctText": "1/6",
+    "check": "2*3*(1/6)==1",
+    "reasoning": [
+      "2×3×r=1.",
+      "6r=1.",
+      "Portanto r=1/6."
+    ]
+  },
+  {
+    "topicId": "t_112",
+    "key": "aplicacao",
+    "correctText": "4 cm",
+    "check": "5**2-3**2==4**2",
+    "reasoning": [
+      "A mediana divide a base em segmentos de3 cm.",
+      "Seu quadrado é5²−3²=16, também obtido pelo caso médio de Stewart.",
+      "A mediana mede4 cm."
+    ]
+  },
+  {
+    "topicId": "t_113",
+    "key": "conceito",
+    "correctText": "Incentro",
+    "check": null,
+    "reasoning": [
+      "O encontro das bissetrizes tem a mesma distância aos três lados.",
+      "Esse ponto é o centro da circunferência inscrita.",
+      "Ele se chama incentro."
+    ]
+  },
+  {
+    "topicId": "t_113",
+    "key": "aplicacao",
+    "correctText": "8 cm",
+    "check": "12*2/3==8",
+    "reasoning": [
+      "A parte do vértice corresponde a2/3 da mediana.",
+      "(2/3)×12=8.",
+      "A distância é8 cm."
+    ]
+  },
+  {
+    "topicId": "t_114",
+    "key": "conceito",
+    "correctText": "68°",
+    "check": "180-112==68",
+    "reasoning": [
+      "A soma dos ângulos opostos é180°.",
+      "O outro vale180−112.",
+      "Portanto mede68°."
+    ]
+  },
+  {
+    "topicId": "t_114",
+    "key": "aplicacao",
+    "correctText": "5",
+    "check": "6+4-5==5",
+    "reasoning": [
+      "Pela tangência,6+4=5+d.",
+      "10=5+d.",
+      "Logo d=5."
+    ]
+  },
+  {
+    "topicId": "t_115",
+    "key": "conceito",
+    "correctText": "Não; os volumes são60 e72 cm³",
+    "check": "12*5==60 and 12*6==72",
+    "reasoning": [
+      "O primeiro prisma tem volume12×5=60 cm³.",
+      "O segundo tem volume12×6=72 cm³.",
+      "As áreas das bases iguais não compensam as alturas diferentes."
+    ]
+  },
+  {
+    "topicId": "t_115",
+    "key": "aplicacao",
+    "correctText": "112 cm³",
+    "check": "4**2*7==112",
+    "reasoning": [
+      "A base tem área4²=16 cm².",
+      "As seções mantêm essa área ao longo de7 cm de altura.",
+      "V=16×7=112 cm³."
+    ]
+  },
+  {
+    "topicId": "t_116",
+    "key": "conceito",
+    "correctText": "7",
+    "check": "math.sqrt(2**2+3**2+6**2)==7",
+    "reasoning": [
+      "d²=2²+3²+6².",
+      "d²=4+9+36=49.",
+      "Logo d=7."
+    ]
+  },
+  {
+    "topicId": "t_116",
+    "key": "aplicacao",
+    "correctText": "√3",
+    "check": "abs(3/math.sqrt(3)-math.sqrt(3))<1e-12",
+    "reasoning": [
+      "O numerador é1+1+1=3.",
+      "A norma da normal é√3.",
+      "A distância é3/√3=√3."
+    ]
+  },
+  {
+    "topicId": "t_117",
+    "key": "conceito",
+    "correctText": "2,3 e4",
+    "check": null,
+    "reasoning": [
+      "4=2²,9=3² e16=4².",
+      "Os interceptos em cada eixo ocorrem em±2,±3 e±4.",
+      "Os semieixos são2,3 e4."
+    ]
+  },
+  {
+    "topicId": "t_117",
+    "key": "aplicacao",
+    "correctText": "32π",
+    "check": "(4/3)*2*3*4==32",
+    "reasoning": [
+      "O fator de volume é2×3×4=24.",
+      "V=(4π/3)×24.",
+      "Logo V=32π."
+    ]
+  },
+  {
+    "topicId": "t_118",
+    "key": "conceito",
+    "correctText": "Possível e indeterminado",
+    "check": null,
+    "reasoning": [
+      "Postos iguais indicam que há soluções.",
+      "O posto é menor que3, deixando uma variável livre.",
+      "Logo existem infinitas soluções reais."
+    ]
+  },
+  {
+    "topicId": "t_118",
+    "key": "aplicacao",
+    "correctText": "[[1/2,0],[0,1/5]]",
+    "check": "2*(1/2)==1 and 5*(1/5)==1",
+    "reasoning": [
+      "Para matriz diagonal não singular, invertem-se as entradas da diagonal.",
+      "2×1/2=1 e5×1/5=1.",
+      "A inversa é[[1/2,0],[0,1/5]]."
+    ]
+  },
+  {
+    "topicId": "t_119",
+    "key": "conceito",
+    "correctText": "−2,3 e4",
+    "check": null,
+    "reasoning": [
+      "A diagonal de A−λI é−2−λ,3−λ,4−λ.",
+      "O determinante é o produto desses termos.",
+      "Seus zeros são−2,3 e4."
+    ]
+  },
+  {
+    "topicId": "t_119",
+    "key": "aplicacao",
+    "correctText": "Determinante0; não possui inversa",
+    "check": "2*0*7==0",
+    "reasoning": [
+      "det=2×0×7=0.",
+      "Determinante zero indica singularidade.",
+      "A matriz não tem inversa."
+    ]
+  },
+  {
+    "topicId": "t_120",
+    "key": "conceito",
+    "correctText": "6",
+    "check": null,
+    "reasoning": [
+      "x²−9=(x−3)(x+3).",
+      "Para x≠3, o quociente é x+3.",
+      "Quando x tende a3, x+3 tende a6."
+    ]
+  },
+  {
+    "topicId": "t_120",
+    "key": "aplicacao",
+    "correctText": "4",
+    "check": null,
+    "reasoning": [
+      "Para x≠2, a fração simplifica para x+2.",
+      "O limite em2 é4.",
+      "A continuidade exige f(2)=k=4."
+    ]
+  },
+  {
+    "topicId": "t_121",
+    "key": "conceito",
+    "correctText": "4,5",
+    "check": "(2.5**2-2**2)/(.5)==4.5",
+    "reasoning": [
+      "f(2,5)=6,25 e f(2)=4.",
+      "A variação horizontal é0,5.",
+      "A inclinação é(6,25−4)/0,5=4,5."
+    ]
+  },
+  {
+    "topicId": "t_121",
+    "key": "aplicacao",
+    "correctText": "9",
+    "check": "3**3/3==9",
+    "reasoning": [
+      "Uma antiderivada é x³/3.",
+      "Avalie em3 e em0 e subtraia.",
+      "3³/3−0=9."
+    ]
+  }
+]

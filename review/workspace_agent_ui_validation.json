@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "scope": "Actual shipped frontend handlers in deterministic Node DOM with controlled Auth, async agent envelopes and server quota/trigger counters. No real browser, server, live Auth, workspace agent or paid provider call.",
+  "htmlSha256": "baa52952235c4b9f104f65afb88abdaf1d70129c1b427a52c4466aa13234b3f0",
+  "files": {
+    "src/tutor_client.js": "c931d63d274f3eaa0790357f221a329c814acb1b2be91d92559ee8db1dedddec",
+    "src/tutor_ui.js": "a83d82a75907b47b64b393e17134a5f9f7a98d178ac3fdcbd2405b2b33a21229",
+    "src/theory.css": "dfaf5722fc77ca6edadd31a09ed7234cb8168daf32c10e00c99e1a30c9fb66c1",
+    "tests/check_workspace_agent_ui.js": "dc2964641a0b7b15c78b46daf8b8a49d7fdc79d62c73927d11144a0f3f63e03d"
+  },
+  "passed": 20,
+  "total": 20,
+  "checks": [
+    {
+      "name": "Disabled agent keeps offline material available and describes server/workspace retention accurately",
+      "status": "passed"
+    },
+    {
+      "name": "Login recovers latest without creating a request or consuming a mocked quota",
+      "status": "passed"
+    },
+    {
+      "name": "202, processing and awaiting delivery stay distinct from a validated final explanation",
+      "status": "passed",
+      "acceptedRequests": 1,
+      "statusReads": 3,
+      "quotaReservations": 1,
+      "externalTriggerCalls": 1
+    },
+    {
+      "name": "Polling uses bounded backoff and never invents a result while awaiting delivery",
+      "status": "passed",
+      "statusReads": 12,
+      "backoffMilliseconds": [
+        1000,
+        1500,
+        2250,
+        3375,
+        5063,
+        7595,
+        11393,
+        15000,
+        15000,
+        15000,
+        15000,
+        15000
+      ],
+      "maximumTrackingWindowMilliseconds": 120000
+    },
+    {
+      "name": "Stopping polling and resuming uses status with the same UUID, never another ask",
+      "status": "passed"
+    },
+    {
+      "name": "An uncertain dispatch retries only after the eligible retry button is explicitly clicked",
+      "status": "passed",
+      "explicitRetryCalls": 1,
+      "logicalTriggerEvents": 1,
+      "quotaReservations": 1
+    },
+    {
+      "name": "Suspended and nonretryable unknown states never expose retry or create a new trigger",
+      "status": "passed"
+    },
+    {
+      "name": "Reload and reopening recover latest for the authenticated owner without resending the prompt",
+      "status": "passed"
+    },
+    {
+      "name": "BFCache pagehide/pageshow clears drafts and remounts an existing request through latest",
+      "status": "passed"
+    },
+    {
+      "name": "Logout and a late result cannot expose the previous account request to the next account",
+      "status": "passed"
+    },
+    {
+      "name": "A late 401 from an old status request does not revoke the new account session",
+      "status": "passed"
+    },
+    {
+      "name": "Topic navigation ignores stale results and reopening follows the existing request",
+      "status": "passed"
+    },
+    {
+      "name": "Validation rejects mismatched envelopes, malformed completed results and private workspace links",
+      "status": "passed",
+      "invalidCases": [
+        "request mismatch",
+        "topic mismatch",
+        "corpus mismatch",
+        "unknown state",
+        "completed without result",
+        "noncanonical citation",
+        "private conversation URL",
+        "malformed citation"
+      ]
+    },
+    {
+      "name": "Final output is shown only after a valid completed envelope, with HTML escaped and canonical source labels",
+      "status": "passed"
+    },
+    {
+      "name": "Corpus mismatches stay distinguishable from request conflicts and retry needs explicit eligibility",
+      "status": "passed"
+    },
+    {
+      "name": "Terminal failure and expiry expose no answer and permit only a deliberate new question",
+      "status": "passed"
+    },
+    {
+      "name": "Definitive refusal before creation clears the local handle instead of locking the student out",
+      "status": "passed"
+    },
+    {
+      "name": "Uncertain send plus a not-found status can be explicitly dismissed without cancellation or automatic redispatch",
+      "status": "passed"
+    },
+    {
+      "name": "An uncertain local wait has a deadline and latest none remains recoverable instead of permanently blocked",
+      "status": "passed"
+    },
+    {
+      "name": "A failed latest check never creates a request, and the student can retry recovery safely",
+      "status": "passed"
+    }
+  ]
+}

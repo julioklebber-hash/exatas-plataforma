@@ -1,0 +1,566 @@
+[
+  {
+    "stem": "Um carrinho percorre 360 cm em 0,5 min. Qual é sua rapidez média em m/s?",
+    "computed": 0.12000000000000001,
+    "expected": 0.12,
+    "passed": true
+  },
+  {
+    "stem": "Escreva0,000728 em notação científica com dois algarismos significativos.",
+    "computed": 0.00073,
+    "expected": 0.00073,
+    "passed": true
+  },
+  {
+    "stem": "Para A=(3,−2) e B=(−1,4), em unidades genéricas u, qual é A·B?",
+    "computed": -11,
+    "expected": -11,
+    "passed": true
+  },
+  {
+    "stem": "Um móvel parte de x₀=18 m com velocidade constante−3 m/s. Em que instante cruza a origem?",
+    "computed": 6.0,
+    "expected": 6,
+    "passed": true
+  },
+  {
+    "stem": "Um móvel inicia em x₀=0 com v₀=4 m/s e a=−2 m/s². Qual distância percorre nos primeiros4 s?",
+    "computed": 8,
+    "expected": 8,
+    "passed": true
+  },
+  {
+    "stem": "Uma bola é lançada para cima do solo a15 m/s. Adote g=10 m/s² e despreze o ar. Qual altura máxima alcança?",
+    "computed": 11.25,
+    "expected": 11.25,
+    "passed": true
+  },
+  {
+    "stem": "Em um gráfico v×t, um trecho reto desce de+4 m/s para−4 m/s em2 s. Qual é a aceleração nesse intervalo?",
+    "computed": -4.0,
+    "expected": -4,
+    "passed": true
+  },
+  {
+    "stem": "A velocidade varia linearmente de2 m/s a6 m/s durante3 s, sem mudar de sentido. Qual é o deslocamento?",
+    "computed": 12.0,
+    "expected": 12,
+    "passed": true
+  },
+  {
+    "stem": "Uma esfera sai horizontalmente de uma plataforma de20 m de altura a8 m/s. Com g=10 m/s² e sem ar, a que distância horizontal atinge o solo?",
+    "computed": 16.0,
+    "expected": 16,
+    "passed": true
+  },
+  {
+    "stem": "Um corpo percorre uma circunferência de raio2 m com frequência0,5 Hz. Qual é sua aceleração centrípeta?",
+    "computed": 19.739208802178716,
+    "expected": 19.739208802178716,
+    "passed": true
+  },
+  {
+    "stem": "Um barco aponta perpendicularmente às margens com4 m/s em relação à água. O rio tem largura60 m e correnteza2 m/s. Qual é a deriva ao chegar à outra margem?",
+    "computed": 30.0,
+    "expected": 30,
+    "passed": true
+  },
+  {
+    "stem": "Um bloco de5 kg recebe30 N para a direita e10 N para a esquerda. Qual é sua aceleração?",
+    "computed": 4.0,
+    "expected": 4,
+    "passed": true
+  },
+  {
+    "stem": "Uma pessoa de60 kg está em um elevador com aceleração2 m/s² para baixo. Com g=10 m/s², qual é a normal do piso?",
+    "computed": 480,
+    "expected": 480,
+    "passed": true
+  },
+  {
+    "stem": "Um bloco de4 kg desliza numa mesa horizontal. Com μk=0,25, g=10 m/s² e força aplicada18 N no sentido do movimento, qual é a aceleração?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Na máquina de Atwood ideal, m₁=2 kg e m₂=3 kg. Adote g=10 m/s². Qual é o módulo da aceleração?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Uma mola de k=200 N/m é alongada de0,15 m. Qual energia elástica armazena?",
+    "computed": 2.25,
+    "expected": 2.25,
+    "passed": true
+  },
+  {
+    "stem": "Um corpo de2 kg percorre uma curva de raio8 m a6 m/s. Qual resultante centrípeta é necessária?",
+    "computed": 9.0,
+    "expected": 9,
+    "passed": true
+  },
+  {
+    "stem": "Dois satélites orbitam a mesma massa central. O segundo tem semieixo maior quatro vezes o do primeiro. Qual é a razão T₂/T₁?",
+    "computed": 8.0,
+    "expected": 8,
+    "passed": true
+  },
+  {
+    "stem": "Uma alavanca sem peso é apoiada no centro. À esquerda agem80 N a0,30 m do apoio. Que força para baixo, a0,60 m à direita, equilibra os torques?",
+    "computed": 40.0,
+    "expected": 40,
+    "passed": true
+  },
+  {
+    "stem": "Uma força constante de50 N forma60° com um deslocamento de4 m. Qual trabalho realiza?",
+    "computed": 100.0,
+    "expected": 100,
+    "passed": true
+  },
+  {
+    "stem": "Um corpo de2 kg move-se a3 m/s e está2 m acima do nível de referência. Com g=10 m/s² e sem mola, qual é K+Ug?",
+    "computed": 49.0,
+    "expected": 49,
+    "passed": true
+  },
+  {
+    "stem": "Um bloco de2 kg desce do repouso de5 m para3 m. Adote g=10 m/s². Se25% da energia potencial liberada é dissipada, qual energia cinética ganha?",
+    "computed": 30.0,
+    "expected": 30,
+    "passed": true
+  },
+  {
+    "stem": "Uma máquina recebe2400 J em12 s e transforma75% em trabalho útil. Qual é sua potência útil média?",
+    "computed": 150.0,
+    "expected": 150,
+    "passed": true
+  },
+  {
+    "stem": "Um corpo de3 kg move-se a4 m/s no sentido positivo. Recebe impulso de−6 N·s. Qual velocidade final atinge?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Um corpo de2 kg a6 m/s colide com outro de4 kg inicialmente parado. Eles ficam unidos, sem impulso externo. Qual velocidade final do conjunto?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Uma amostra tem massa1,8 kg e volume600 cm³. Qual é sua densidade em kg/m³?",
+    "computed": 3000.0000000000005,
+    "expected": 3000,
+    "passed": true
+  },
+  {
+    "stem": "Uma coluna de óleo de densidade800 kg/m³ e altura0,50 m equilibra uma coluna de água de1000 kg/m³, sob a mesma pressão externa. Qual altura de água é necessária?",
+    "computed": 0.4,
+    "expected": 0.4,
+    "passed": true
+  },
+  {
+    "stem": "Uma prensa ideal tem A₂/A₁=8. Aplicam-se40 N no pistão menor, que desce16 cm. Quanto sobe o pistão maior?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Um objeto homogêneo de densidade750 kg/m³ flutua em água de1000 kg/m³. Que porcentagem de seu volume fica submersa?",
+    "computed": 75.0,
+    "expected": 75,
+    "passed": true
+  },
+  {
+    "stem": "Uma amostra passa de20°C para50°C. Qual é sua variação em graus Fahrenheit?",
+    "computed": 54.0,
+    "expected": 54,
+    "passed": true
+  },
+  {
+    "stem": "Uma barra de1,5 m temα=2×10⁻⁵ K⁻¹ e é aquecida em40 K. Qual é sua dilatação linear?",
+    "computed": 1.2000000000000002,
+    "expected": 1.2,
+    "passed": true
+  },
+  {
+    "stem": "Quanto calor aquece0,5 kg de água de20°C para30°C? Use c=4200 J/(kg·K), sem perdas.",
+    "computed": 21000.0,
+    "expected": 21000,
+    "passed": true
+  },
+  {
+    "stem": "Para fundir totalmente0,20 kg de gelo já a0°C, use Lf=334000 J/kg. Qual energia deve ser fornecida, sem perdas?",
+    "computed": 66800.0,
+    "expected": 66800,
+    "passed": true
+  },
+  {
+    "stem": "Uma placa tem k=0,5 W/(m·K), área2 m² e espessura0,10 m. Com diferença de temperatura20 K, qual potência conduz em regime estacionário?",
+    "computed": 200.0,
+    "expected": 200,
+    "passed": true
+  },
+  {
+    "stem": "Um gás ideal sofre expansão isobárica de4 L para7 L sob pressão2×10⁵ Pa. Qual trabalho realiza?",
+    "computed": 600.0,
+    "expected": 600,
+    "passed": true
+  },
+  {
+    "stem": "Um gás recebe100 J de calor e realiza150 J de trabalho. Na convençãoΔU=Q−W, o que acontece com sua energia interna?",
+    "computed": -50,
+    "expected": -50,
+    "passed": true
+  },
+  {
+    "stem": "Uma máquina reversível opera entre600 K e300 K e recebe800 J por ciclo. Qual é o trabalho por ciclo?",
+    "computed": 400.0,
+    "expected": 400,
+    "passed": true
+  },
+  {
+    "stem": "Uma fonte pontual está40 cm antes de um disco opaco de raio3 cm. A tela fica80 cm depois do disco. Qual é o raio da sombra na tela?",
+    "computed": 9.0,
+    "expected": 9,
+    "passed": true
+  },
+  {
+    "stem": "Um raio forma25° com a superfície de um espelho plano. Qual é seu ângulo de reflexão, medido com a normal?",
+    "computed": 65,
+    "expected": 65,
+    "passed": true
+  },
+  {
+    "stem": "Uma pessoa está2,5 m diante de um espelho plano e avança0,5 m em direção a ele. Qual é a nova distância entre a pessoa e sua imagem?",
+    "computed": 4.0,
+    "expected": 4,
+    "passed": true
+  },
+  {
+    "stem": "Um espelho côncavo tem f=12 cm. Um objeto real está a36 cm. Qual é a distância da imagem ao vértice?",
+    "computed": 18.0,
+    "expected": 18,
+    "passed": true
+  },
+  {
+    "stem": "Um raio passa de um meio de índice2 para outro de índice1. Qual é o ângulo crítico, medido com a normal?",
+    "computed": 30.000000000000004,
+    "expected": 30,
+    "passed": true
+  },
+  {
+    "stem": "Uma lente divergente tem f=−15 cm e um objeto real a30 cm. Qual é p′?",
+    "computed": -10.0,
+    "expected": -10,
+    "passed": true
+  },
+  {
+    "stem": "Um olho míope tem ponto remoto a2 m. Na aproximação de lente junto ao olho, qual vergência permite observar objetos no infinito?",
+    "computed": -0.5,
+    "expected": -0.5,
+    "passed": true
+  },
+  {
+    "stem": "Uma onda tem comprimento0,80 m e frequência5 Hz. Qual é sua velocidade de propagação?",
+    "computed": 4.0,
+    "expected": 4,
+    "passed": true
+  },
+  {
+    "stem": "Duas ondas coerentes de amplitude2 cm têm diferença de fase120°. Qual é a amplitude resultante no modelo Ares=2A|cos(Δφ/2)|?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "O nível sonoro aumenta de50 dB para70 dB. Pela definiçãoβ=10log₁₀(I/I₀), por qual fator aumenta a intensidade?",
+    "computed": 100.0,
+    "expected": 100,
+    "passed": true
+  },
+  {
+    "stem": "Uma fonte de600 Hz aproxima-se de um observador parado a30 m/s. Use velocidade do som330 m/s. Qual frequência ele recebe?",
+    "computed": 660.0,
+    "expected": 660,
+    "passed": true
+  },
+  {
+    "stem": "Um tubo ideal aberto em uma ponta e fechado na outra tem comprimento0,85 m. Com v=340 m/s, qual é a frequência do terceiro modo permitido?",
+    "computed": 500.0,
+    "expected": 500,
+    "passed": true
+  },
+  {
+    "stem": "No vácuo, cargas de2 μC e3 μC estão a0,30 m. Use k=9×10⁹ N·m²/C². Qual módulo de força ocorre?",
+    "computed": 0.6,
+    "expected": 0.6,
+    "passed": true
+  },
+  {
+    "stem": "Cargas+2 μC e+1 μC estão separadas por2 m. No ponto médio, com a carga maior à esquerda e k=9×10⁹, qual é o campo resultante?",
+    "computed": 9000.0,
+    "expected": 9000,
+    "passed": true
+  },
+  {
+    "stem": "Uma carga+3 μC vai de80 V para20 V. Qual trabalho a força elétrica realiza?",
+    "computed": 180.0,
+    "expected": 180,
+    "passed": true
+  },
+  {
+    "stem": "Um capacitor de3 μF está submetido a20 V. Qual energia armazena?",
+    "computed": 600.0,
+    "expected": 600,
+    "passed": true
+  },
+  {
+    "stem": "Um fio temρ=2×10⁻⁸ Ω·m, comprimento10 m e área0,50 mm². Qual é sua resistência?",
+    "computed": 0.4,
+    "expected": 0.4,
+    "passed": true
+  },
+  {
+    "stem": "Resistores de6 Ω e12 Ω são ligados em paralelo a12 V. Qual corrente total a fonte fornece?",
+    "computed": 3.0,
+    "expected": 3,
+    "passed": true
+  },
+  {
+    "stem": "Uma malha tem gerador de18 V, receptor com contraeletromotriz6 V e resistência total4 Ω. Qual corrente circula no sentido motor normal?",
+    "computed": 3.0,
+    "expected": 3,
+    "passed": true
+  },
+  {
+    "stem": "Um nó recebe2 A de um ramo e0,5 A de outro. Um terceiro ramo retira1,2 A. Qual corrente deve sair pelo quarto ramo, em regime estacionário?",
+    "computed": 1.3,
+    "expected": 1.3,
+    "passed": true
+  },
+  {
+    "stem": "Um equipamento de1500 W funciona2 h por dia durante20 dias. Com tarifa hipotética deR$0,80/kWh, qual é o custo de energia?",
+    "computed": 48.0,
+    "expected": 48,
+    "passed": true
+  },
+  {
+    "stem": "Um dipolo de momento0,40 A·m² está a90° de um campo0,50 T. Qual módulo do torque sofre?",
+    "computed": 0.2,
+    "expected": 0.2,
+    "passed": true
+  },
+  {
+    "stem": "Um fio retilíneo de0,50 m conduz4 A perpendicularmente a um campo0,20 T. Qual é o módulo da força?",
+    "computed": 0.4,
+    "expected": 0.4,
+    "passed": true
+  },
+  {
+    "stem": "Um fio retilíneo muito longo e uma espira circular no vácuo conduzem a mesma corrente I. Comparam-se o campo a distância r do fio e o campo no centro da espira de raio r. Qual é a razão B_espira/B_fio?",
+    "computed": 3.141592653589793,
+    "expected": 3.141592653589793,
+    "passed": true
+  },
+  {
+    "stem": "Um fio muito longo conduz 10 A no vácuo. Qual é o campo magnético a 5,0 cm do fio? Use μ₀=4π·10⁻⁷ T·m/A.",
+    "computed": 4e-05,
+    "expected": 4e-05,
+    "passed": true
+  },
+  {
+    "stem": "Uma bobina de 50 espiras tem área de 20 cm² por espira. O campo normal passa uniformemente de 0,10 T a 0,40 T em 0,10 s. Qual é o módulo da força eletromotriz média?",
+    "computed": 0.3,
+    "expected": 0.3,
+    "passed": true
+  },
+  {
+    "stem": "Um transformador ideal alimenta uma carga resistiva de 60 W. A tensão primária eficaz é 120 V e N₂/N₁=0,25. Quais são a tensão e a corrente eficazes no secundário?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Fótons de comprimento de onda 248 nm atingem um metal de função trabalho 2,0 eV. Use hc=1240 eV·nm. Qual é a energia cinética máxima dos elétrons emitidos?",
+    "computed": 3.0,
+    "expected": 3,
+    "passed": true
+  },
+  {
+    "stem": "No modelo de Bohr para o hidrogênio, E_n=−13,6/n² eV. Quanta energia o átomo deve absorver para passar de n=1 para n=2?",
+    "computed": 10.2,
+    "expected": 10.2,
+    "passed": true
+  },
+  {
+    "stem": "Um objeto tem u=0,60c em um laboratório. Um observador move-se com v=0,20c no mesmo sentido. Qual velocidade esse observador mede?",
+    "computed": 0.45454545454545453,
+    "expected": 0.45454545454545453,
+    "passed": true
+  },
+  {
+    "stem": "O núcleo de polônio-210, com Z=84, emite uma partícula alfa. Quais são A e Z do núcleo resultante?",
+    "computed": 206,
+    "expected": 206,
+    "passed": true
+  },
+  {
+    "stem": "Um oscilador obedece a x(t)=0,20·cos(πt), em metros e segundos. Qual é sua velocidade em t=0,50 s?",
+    "computed": -0.6283185307179586,
+    "expected": -0.6283185307179586,
+    "passed": true
+  },
+  {
+    "stem": "Um pêndulo simples de pequeno ângulo tem seu comprimento multiplicado por quatro, mantendo a gravidade. Como fica o período?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Uma massa de 1,0 kg oscila presa a uma mola ideal de constante 100 N/m, sem atrito. Qual é o período?",
+    "computed": 0.6283185307179586,
+    "expected": 0.6283185307179586,
+    "passed": true
+  },
+  {
+    "stem": "Um disco maciço de 4,0 kg rola sem deslizar com velocidade do centro de 3,0 m/s. Sabendo I=mR²/2, qual é sua energia cinética total?",
+    "computed": 27.0,
+    "expected": 27,
+    "passed": true
+  },
+  {
+    "stem": "Duas partículas iguais giram a 1,0 m do eixo com ω=2,0 rad/s. Seus raios são reduzidos para 0,50 m, sem torque externo. Qual é a nova velocidade angular?",
+    "computed": 8.0,
+    "expected": 8,
+    "passed": true
+  },
+  {
+    "stem": "Em certa distância de um planeta esférico, a velocidade circular é 8,0 km/s. Qual é a velocidade mínima de escape a partir dessa mesma distância, no modelo gravitacional ideal?",
+    "computed": 11.313708498984761,
+    "expected": 11.313708498984761,
+    "passed": true
+  },
+  {
+    "stem": "Um corpo de 2,0 kg está em repouso relativo a uma plataforma que gira uniformemente com ω=3,0 rad/s, a 0,50 m do eixo. Qual é o módulo do termo centrífugo no referencial da plataforma?",
+    "computed": 9.0,
+    "expected": 9,
+    "passed": true
+  },
+  {
+    "stem": "Água de densidade 1000 kg/m³ escoa em um tubo horizontal ideal. Na seção 1, v₁=2,0 m/s; a área da seção 2 é metade da primeira. Quanto vale p₂−p₁?",
+    "computed": -6000.0,
+    "expected": -6000,
+    "passed": true
+  },
+  {
+    "stem": "A temperatura absoluta de um gás ideal passa de 200 K a 800 K, sem mudar a espécie molecular. Sua velocidade quadrática média inicial era 400 m/s. Qual é o valor final?",
+    "computed": 800.0,
+    "expected": 800,
+    "passed": true
+  },
+  {
+    "stem": "Uma máquina recebe 1000 J de uma fonte a 600 K e realiza 400 J de trabalho por ciclo, rejeitando o restante a uma fonte a 300 K. Qual é a variação total de entropia das fontes por ciclo?",
+    "computed": 0.33333333333333326,
+    "expected": 0.3333333333333333,
+    "passed": true
+  },
+  {
+    "stem": "Uma barra de alumínio de 1,0 kg a 80 °C é colocada em 0,30 kg de água a 20 °C, em recipiente ideal isolado. Use c_Al=900 J/(kg·K) e c_água=4200 J/(kg·K), constantes e sem mudança de fase. Qual é a temperatura final?",
+    "computed": 45.0,
+    "expected": 45,
+    "passed": true
+  },
+  {
+    "stem": "Na experiência de Young com pequenos ângulos, a separação entre as fendas é duplicada, mantendo comprimento de onda e distância à tela. Como muda o espaçamento entre franjas consecutivas?",
+    "computed": 0.5,
+    "expected": 0.5,
+    "passed": true
+  },
+  {
+    "stem": "Duas fendas separadas por 0,50 mm são iluminadas por luz de 500 nm. Uma tela fica a 2,0 m. Na aproximação de pequenos ângulos, qual é a distância entre franjas claras consecutivas?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Em um sistema de duas lentes delgadas, as ampliações laterais de cada etapa são −0,5 e −2,0. Como é a imagem final em relação ao objeto original?",
+    "computed": 1.0,
+    "expected": 1,
+    "passed": true
+  },
+  {
+    "stem": "Duas lentes convergentes de foco 10 cm estão separadas por 35 cm. Um objeto fica a 30 cm antes da primeira. Na aproximação de lentes delgadas, a que distância após a segunda lente se forma a imagem final?",
+    "computed": 19.999999999999993,
+    "expected": 20,
+    "passed": true
+  },
+  {
+    "stem": "Uma esfera isolante de raio R contém carga Q uniformemente distribuída no volume. Que fração da carga fica dentro de uma superfície concêntrica de raio R/2?",
+    "computed": 0.125,
+    "expected": 0.125,
+    "passed": true
+  },
+  {
+    "stem": "Um capacitor inicialmente descarregado de 100 μF é carregado por uma fonte de 12 V através de 20 Ω. Qual é sua constante de tempo?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Um RLC série tem R=30 Ω, X_L=50 Ω e X_C=10 Ω na frequência de operação. Uma fonte fornece 100 V eficazes. Qual é a corrente eficaz?",
+    "computed": 2.0,
+    "expected": 2,
+    "passed": true
+  },
+  {
+    "stem": "Um seletor ideal usa E=4000 V/m e B=0,020 T, com forças opostas. Qual velocidade permite atravessá-lo sem deflexão?",
+    "computed": 200.0,
+    "expected": 200,
+    "passed": true
+  },
+  {
+    "stem": "A amplitude do campo elétrico de uma onda plana no vácuo dobra, sem alterar a frequência. Como muda sua intensidade média?",
+    "computed": 4,
+    "expected": 4,
+    "passed": true
+  },
+  {
+    "stem": "Uma onda eletromagnética de 600 MHz propaga-se no vácuo. Use c=3,0·10⁸ m/s. Qual é seu comprimento de onda?",
+    "computed": 0.5,
+    "expected": 0.5,
+    "passed": true
+  },
+  {
+    "stem": "Uma nave move-se a 0,60c. Seu relógio marca 4,0 s entre dois eventos no mesmo ponto da nave, e uma régua paralela tem comprimento próprio 10 m. Quais valores mede o laboratório para esse intervalo e para o comprimento da régua, com os procedimentos relativísticos adequados?",
+    "computed": 5.0,
+    "expected": 5,
+    "passed": true
+  },
+  {
+    "stem": "No modelo de Bohr para o hidrogênio, o raio é r_n=a₀n². Como o raio do nível n=2 se compara ao do nível n=1?",
+    "computed": 4.0,
+    "expected": 4,
+    "passed": true
+  },
+  {
+    "stem": "No modelo de Bohr, a energia do hidrogênio no nível n=2 é −3,4 eV e a energia do elétron separado é tomada como zero. Qual é a energia mínima para ionizar o átomo a partir desse nível?",
+    "computed": 3.4,
+    "expected": 3.4,
+    "passed": true
+  },
+  {
+    "stem": "Uma partícula tem momento de módulo 6,626·10⁻²⁴ kg·m/s. Use h=6,626·10⁻³⁴ J·s. Qual é seu comprimento de de Broglie?",
+    "computed": 0.09999999999999999,
+    "expected": 0.1,
+    "passed": true
+  },
+  {
+    "stem": "Uma amostra começa com 8000 núcleos e tem meia-vida de 4,0 s. Após 8,0 s, qual é a atividade esperada? Use ln2≈0,693.",
+    "computed": 346.5,
+    "expected": 346.5,
+    "passed": true
+  }
+]

@@ -1,0 +1,3110 @@
+{
+  "status": "passed",
+  "topicCount": 121,
+  "newQuestions": 242,
+  "legacySolutions": 111,
+  "correctOptionDistribution": {
+    "0": 60,
+    "1": 61,
+    "2": 60,
+    "3": 61
+  },
+  "schema": {
+    "passed": true,
+    "overviewWordRange": [
+      66,
+      81
+    ],
+    "pitfallWordRange": [
+      25,
+      37
+    ],
+    "duplicatesExactNewOrLegacy": 0,
+    "perTopic": [
+      {
+        "topicId": "t_1",
+        "overviewWords": 66,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_2",
+        "overviewWords": 67,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_3",
+        "overviewWords": 69,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_4",
+        "overviewWords": 71,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_5",
+        "overviewWords": 71,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_6",
+        "overviewWords": 69,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_7",
+        "overviewWords": 72,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_8",
+        "overviewWords": 70,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_9",
+        "overviewWords": 74,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_10",
+        "overviewWords": 74,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_11",
+        "overviewWords": 73,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_12",
+        "overviewWords": 70,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_13",
+        "overviewWords": 72,
+        "pitfallWords": 35,
+        "questions": 2
+      },
+      {
+        "topicId": "t_14",
+        "overviewWords": 75,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_15",
+        "overviewWords": 69,
+        "pitfallWords": 27,
+        "questions": 2
+      },
+      {
+        "topicId": "t_16",
+        "overviewWords": 69,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_17",
+        "overviewWords": 67,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_18",
+        "overviewWords": 71,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_19",
+        "overviewWords": 74,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_20",
+        "overviewWords": 67,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_21",
+        "overviewWords": 71,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_22",
+        "overviewWords": 70,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_23",
+        "overviewWords": 71,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_24",
+        "overviewWords": 73,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_25",
+        "overviewWords": 70,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_26",
+        "overviewWords": 74,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_27",
+        "overviewWords": 70,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_28",
+        "overviewWords": 72,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_29",
+        "overviewWords": 73,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_30",
+        "overviewWords": 70,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_31",
+        "overviewWords": 68,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_32",
+        "overviewWords": 76,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_33",
+        "overviewWords": 73,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_34",
+        "overviewWords": 72,
+        "pitfallWords": 37,
+        "questions": 2
+      },
+      {
+        "topicId": "t_35",
+        "overviewWords": 74,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_36",
+        "overviewWords": 78,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_37",
+        "overviewWords": 73,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_38",
+        "overviewWords": 75,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_39",
+        "overviewWords": 73,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_40",
+        "overviewWords": 76,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_41",
+        "overviewWords": 72,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_42",
+        "overviewWords": 75,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_43",
+        "overviewWords": 73,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_44",
+        "overviewWords": 71,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_45",
+        "overviewWords": 74,
+        "pitfallWords": 26,
+        "questions": 2
+      },
+      {
+        "topicId": "t_46",
+        "overviewWords": 73,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_47",
+        "overviewWords": 72,
+        "pitfallWords": 26,
+        "questions": 2
+      },
+      {
+        "topicId": "t_48",
+        "overviewWords": 71,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_49",
+        "overviewWords": 76,
+        "pitfallWords": 26,
+        "questions": 2
+      },
+      {
+        "topicId": "t_50",
+        "overviewWords": 72,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_51",
+        "overviewWords": 72,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_52",
+        "overviewWords": 70,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_53",
+        "overviewWords": 73,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_54",
+        "overviewWords": 74,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_55",
+        "overviewWords": 76,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_56",
+        "overviewWords": 76,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_57",
+        "overviewWords": 75,
+        "pitfallWords": 27,
+        "questions": 2
+      },
+      {
+        "topicId": "t_58",
+        "overviewWords": 70,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_59",
+        "overviewWords": 74,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_60",
+        "overviewWords": 72,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_61",
+        "overviewWords": 70,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_62",
+        "overviewWords": 73,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_63",
+        "overviewWords": 72,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_64",
+        "overviewWords": 74,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_65",
+        "overviewWords": 76,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_66",
+        "overviewWords": 75,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_67",
+        "overviewWords": 77,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_68",
+        "overviewWords": 76,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_69",
+        "overviewWords": 75,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_70",
+        "overviewWords": 68,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_71",
+        "overviewWords": 75,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_72",
+        "overviewWords": 71,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_73",
+        "overviewWords": 74,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_74",
+        "overviewWords": 71,
+        "pitfallWords": 25,
+        "questions": 2
+      },
+      {
+        "topicId": "t_75",
+        "overviewWords": 77,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_76",
+        "overviewWords": 76,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_77",
+        "overviewWords": 75,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_78",
+        "overviewWords": 76,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_79",
+        "overviewWords": 71,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_80",
+        "overviewWords": 69,
+        "pitfallWords": 25,
+        "questions": 2
+      },
+      {
+        "topicId": "t_81",
+        "overviewWords": 78,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_82",
+        "overviewWords": 77,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_83",
+        "overviewWords": 70,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_84",
+        "overviewWords": 77,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_85",
+        "overviewWords": 75,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_86",
+        "overviewWords": 75,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_87",
+        "overviewWords": 74,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_88",
+        "overviewWords": 77,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_89",
+        "overviewWords": 75,
+        "pitfallWords": 35,
+        "questions": 2
+      },
+      {
+        "topicId": "t_90",
+        "overviewWords": 78,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_91",
+        "overviewWords": 76,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_92",
+        "overviewWords": 77,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_93",
+        "overviewWords": 77,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_94",
+        "overviewWords": 71,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_95",
+        "overviewWords": 73,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_96",
+        "overviewWords": 78,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_97",
+        "overviewWords": 72,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_98",
+        "overviewWords": 70,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_99",
+        "overviewWords": 77,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_100",
+        "overviewWords": 73,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_101",
+        "overviewWords": 80,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_102",
+        "overviewWords": 73,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_103",
+        "overviewWords": 78,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_104",
+        "overviewWords": 75,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_105",
+        "overviewWords": 71,
+        "pitfallWords": 32,
+        "questions": 2
+      },
+      {
+        "topicId": "t_106",
+        "overviewWords": 77,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_107",
+        "overviewWords": 74,
+        "pitfallWords": 33,
+        "questions": 2
+      },
+      {
+        "topicId": "t_108",
+        "overviewWords": 76,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_109",
+        "overviewWords": 74,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_110",
+        "overviewWords": 77,
+        "pitfallWords": 26,
+        "questions": 2
+      },
+      {
+        "topicId": "t_111",
+        "overviewWords": 80,
+        "pitfallWords": 31,
+        "questions": 2
+      },
+      {
+        "topicId": "t_112",
+        "overviewWords": 78,
+        "pitfallWords": 34,
+        "questions": 2
+      },
+      {
+        "topicId": "t_113",
+        "overviewWords": 77,
+        "pitfallWords": 28,
+        "questions": 2
+      },
+      {
+        "topicId": "t_114",
+        "overviewWords": 76,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_115",
+        "overviewWords": 80,
+        "pitfallWords": 27,
+        "questions": 2
+      },
+      {
+        "topicId": "t_116",
+        "overviewWords": 81,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_117",
+        "overviewWords": 73,
+        "pitfallWords": 30,
+        "questions": 2
+      },
+      {
+        "topicId": "t_118",
+        "overviewWords": 76,
+        "pitfallWords": 27,
+        "questions": 2
+      },
+      {
+        "topicId": "t_119",
+        "overviewWords": 76,
+        "pitfallWords": 26,
+        "questions": 2
+      },
+      {
+        "topicId": "t_120",
+        "overviewWords": 69,
+        "pitfallWords": 29,
+        "questions": 2
+      },
+      {
+        "topicId": "t_121",
+        "overviewWords": 80,
+        "pitfallWords": 35,
+        "questions": 2
+      }
+    ]
+  },
+  "numericChecks": {
+    "count": 185,
+    "passed": 185,
+    "method": "Expressões independentes do motor executável, avaliadas em Python/math; tolerância1e−10 ou mais estrita nas contas com ponto flutuante. Gabarito selecionado conferido contra o texto correto autorado antes da rotação das alternativas.",
+    "cases": [
+      {
+        "topicId": "t_1",
+        "key": "conceito",
+        "expression": "2*10**3 == 2000",
+        "passed": true
+      },
+      {
+        "topicId": "t_1",
+        "key": "aplicacao",
+        "expression": "4*10000+6*100+8 == 40608",
+        "passed": true
+      },
+      {
+        "topicId": "t_2",
+        "key": "conceito",
+        "expression": "divmod(38,6)==(6,2)",
+        "passed": true
+      },
+      {
+        "topicId": "t_2",
+        "key": "aplicacao",
+        "expression": "8*12-17 == 79",
+        "passed": true
+      },
+      {
+        "topicId": "t_3",
+        "key": "conceito",
+        "expression": "123%3==0 and 123%9!=0",
+        "passed": true
+      },
+      {
+        "topicId": "t_3",
+        "key": "aplicacao",
+        "expression": "(-74)%8 == 6",
+        "passed": true
+      },
+      {
+        "topicId": "t_4",
+        "key": "aplicacao",
+        "expression": "math.lcm(12,18)==36",
+        "passed": true
+      },
+      {
+        "topicId": "t_5",
+        "key": "conceito",
+        "expression": "5*24 == 8*15",
+        "passed": true
+      },
+      {
+        "topicId": "t_5",
+        "key": "aplicacao",
+        "expression": "abs(3/4-2/5-7/20)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_6",
+        "key": "conceito",
+        "expression": "0.7>0.65",
+        "passed": true
+      },
+      {
+        "topicId": "t_6",
+        "key": "aplicacao",
+        "expression": "abs(2.4*3.5-8.4)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_7",
+        "key": "conceito",
+        "expression": "(-4)**2==16 and -(4**2)==-16",
+        "passed": true
+      },
+      {
+        "topicId": "t_7",
+        "key": "aplicacao",
+        "expression": "5**3==125",
+        "passed": true
+      },
+      {
+        "topicId": "t_8",
+        "key": "conceito",
+        "expression": "-7/4 < min(-3/2,-1/4,1/2)",
+        "passed": true
+      },
+      {
+        "topicId": "t_8",
+        "key": "aplicacao",
+        "expression": "-3.5+5==1.5",
+        "passed": true
+      },
+      {
+        "topicId": "t_9",
+        "key": "conceito",
+        "expression": "7/(3+7)==0.7",
+        "passed": true
+      },
+      {
+        "topicId": "t_9",
+        "key": "aplicacao",
+        "expression": "6*250/100==15",
+        "passed": true
+      },
+      {
+        "topicId": "t_10",
+        "key": "aplicacao",
+        "expression": "240/(4*3)*6*5==600",
+        "passed": true
+      },
+      {
+        "topicId": "t_11",
+        "key": "aplicacao",
+        "expression": "abs(200*1.1*.85-187)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_12",
+        "key": "aplicacao",
+        "expression": "abs(1500*(1+.02*8)-1740)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_13",
+        "key": "conceito",
+        "expression": "abs(7.2*10**-4-.00072)<1e-15",
+        "passed": true
+      },
+      {
+        "topicId": "t_13",
+        "key": "aplicacao",
+        "expression": "round(math.log10(8e6))==7",
+        "passed": true
+      },
+      {
+        "topicId": "t_14",
+        "key": "aplicacao",
+        "expression": "2*(-1)**2-3*(-1)*2+2**2==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_15",
+        "key": "aplicacao",
+        "expression": "(42-6)/3==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_16",
+        "key": "aplicacao",
+        "expression": "(60-18)//7==6",
+        "passed": true
+      },
+      {
+        "topicId": "t_17",
+        "key": "aplicacao",
+        "expression": "(46-10)/2==18",
+        "passed": true
+      },
+      {
+        "topicId": "t_18",
+        "key": "aplicacao",
+        "expression": "101**2==10201",
+        "passed": true
+      },
+      {
+        "topicId": "t_19",
+        "key": "aplicacao",
+        "expression": "(8**2-25)/(8-5)==13",
+        "passed": true
+      },
+      {
+        "topicId": "t_20",
+        "key": "aplicacao",
+        "expression": "3+4==7 and 3*4==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_21",
+        "key": "aplicacao",
+        "expression": "4-(-2)==6",
+        "passed": true
+      },
+      {
+        "topicId": "t_22",
+        "key": "aplicacao",
+        "expression": "40+6*7==82",
+        "passed": true
+      },
+      {
+        "topicId": "t_23",
+        "key": "aplicacao",
+        "expression": "(180-20-10)/3==50",
+        "passed": true
+      },
+      {
+        "topicId": "t_24",
+        "key": "conceito",
+        "expression": "180-35-75==70",
+        "passed": true
+      },
+      {
+        "topicId": "t_24",
+        "key": "aplicacao",
+        "expression": "4+7<12",
+        "passed": true
+      },
+      {
+        "topicId": "t_25",
+        "key": "conceito",
+        "expression": "8-2==6",
+        "passed": true
+      },
+      {
+        "topicId": "t_25",
+        "key": "aplicacao",
+        "expression": "(10-2)*180/10==144",
+        "passed": true
+      },
+      {
+        "topicId": "t_26",
+        "key": "aplicacao",
+        "expression": "9*(30/2-9)==54",
+        "passed": true
+      },
+      {
+        "topicId": "t_27",
+        "key": "conceito",
+        "expression": "(10/2)**2==25",
+        "passed": true
+      },
+      {
+        "topicId": "t_27",
+        "key": "aplicacao",
+        "expression": "120/360*6**2==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_28",
+        "key": "conceito",
+        "expression": "50/20==5/2",
+        "passed": true
+      },
+      {
+        "topicId": "t_28",
+        "key": "aplicacao",
+        "expression": "128*(1/4)**2==8",
+        "passed": true
+      },
+      {
+        "topicId": "t_29",
+        "key": "conceito",
+        "expression": "6**2+8**2==10**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_29",
+        "key": "aplicacao",
+        "expression": "13**2-5**2==12**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_30",
+        "key": "conceito",
+        "expression": "2+8==10",
+        "passed": true
+      },
+      {
+        "topicId": "t_30",
+        "key": "aplicacao",
+        "expression": "(9+16)*math.sqrt(9*16)/2==150",
+        "passed": true
+      },
+      {
+        "topicId": "t_31",
+        "key": "conceito",
+        "expression": "6/8==3/4",
+        "passed": true
+      },
+      {
+        "topicId": "t_31",
+        "key": "aplicacao",
+        "expression": "abs(20*math.sin(math.pi/6)-10)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_32",
+        "key": "aplicacao",
+        "expression": "20*30*40/1000==24",
+        "passed": true
+      },
+      {
+        "topicId": "t_33",
+        "key": "conceito",
+        "expression": "5*5==25",
+        "passed": true
+      },
+      {
+        "topicId": "t_33",
+        "key": "aplicacao",
+        "expression": "9/(4+7+9)*100==45",
+        "passed": true
+      },
+      {
+        "topicId": "t_34",
+        "key": "aplicacao",
+        "expression": "4*7-(5+7+8)==8",
+        "passed": true
+      },
+      {
+        "topicId": "t_35",
+        "key": "conceito",
+        "expression": "4*3==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_35",
+        "key": "aplicacao",
+        "expression": "5*4-1==19",
+        "passed": true
+      },
+      {
+        "topicId": "t_36",
+        "key": "conceito",
+        "expression": "2/(2+8)==1/5",
+        "passed": true
+      },
+      {
+        "topicId": "t_36",
+        "key": "aplicacao",
+        "expression": "6/(10+8)==1/3",
+        "passed": true
+      },
+      {
+        "topicId": "t_37",
+        "key": "aplicacao",
+        "expression": "18+12-5==25",
+        "passed": true
+      },
+      {
+        "topicId": "t_39",
+        "key": "conceito",
+        "expression": "set(x*x for x in [-2,-1,0,1,2])=={0,1,4}",
+        "passed": true
+      },
+      {
+        "topicId": "t_40",
+        "key": "conceito",
+        "expression": "4*5-20==0",
+        "passed": true
+      },
+      {
+        "topicId": "t_40",
+        "key": "aplicacao",
+        "expression": "(10-4)/(3-1)*5+1==16",
+        "passed": true
+      },
+      {
+        "topicId": "t_41",
+        "key": "aplicacao",
+        "expression": "(24/4)**2==36",
+        "passed": true
+      },
+      {
+        "topicId": "t_43",
+        "key": "aplicacao",
+        "expression": "(18+7)/5==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_44",
+        "key": "conceito",
+        "expression": "abs((1/3)**-2-9)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_44",
+        "key": "aplicacao",
+        "expression": "abs(500*1.2**2-720)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_45",
+        "key": "conceito",
+        "expression": "2**-3==1/8",
+        "passed": true
+      },
+      {
+        "topicId": "t_45",
+        "key": "aplicacao",
+        "expression": "abs(2*.3010+.4771-1.0791)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_46",
+        "key": "conceito",
+        "expression": "7-3==2**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_47",
+        "key": "conceito",
+        "expression": "9-12==-3 and 6-9==-3",
+        "passed": true
+      },
+      {
+        "topicId": "t_47",
+        "key": "aplicacao",
+        "expression": "18+(10-1)*4==54",
+        "passed": true
+      },
+      {
+        "topicId": "t_48",
+        "key": "conceito",
+        "expression": "-40*(-2)==80",
+        "passed": true
+      },
+      {
+        "topicId": "t_48",
+        "key": "aplicacao",
+        "expression": "abs(81*(1/3)**4-1)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_49",
+        "key": "conceito",
+        "expression": "abs(6/(1-1/3)-9)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_49",
+        "key": "aplicacao",
+        "expression": "sum(range(1,40,2))==400",
+        "passed": true
+      },
+      {
+        "topicId": "t_50",
+        "key": "conceito",
+        "expression": "5*180/6==150",
+        "passed": true
+      },
+      {
+        "topicId": "t_50",
+        "key": "aplicacao",
+        "expression": "8*45/180==2",
+        "passed": true
+      },
+      {
+        "topicId": "t_51",
+        "key": "aplicacao",
+        "expression": "2/4==.5",
+        "passed": true
+      },
+      {
+        "topicId": "t_52",
+        "key": "conceito",
+        "expression": "(3/5)**2+(-4/5)**2==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_52",
+        "key": "aplicacao",
+        "expression": "abs(math.sin(math.radians(35))-math.cos(math.radians(55)))<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_53",
+        "key": "conceito",
+        "expression": "5**2+7**2-2*5*7*.5==39",
+        "passed": true
+      },
+      {
+        "topicId": "t_53",
+        "key": "aplicacao",
+        "expression": "6/.5==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_54",
+        "key": "aplicacao",
+        "expression": "1*0+2*5==10",
+        "passed": true
+      },
+      {
+        "topicId": "t_55",
+        "key": "conceito",
+        "expression": "3*4-2*5==2",
+        "passed": true
+      },
+      {
+        "topicId": "t_55",
+        "key": "aplicacao",
+        "expression": "2*(-3)*5==-30",
+        "passed": true
+      },
+      {
+        "topicId": "t_56",
+        "key": "aplicacao",
+        "expression": "2*4+3==11 and 4-3==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_57",
+        "key": "aplicacao",
+        "expression": "2-2==0",
+        "passed": true
+      },
+      {
+        "topicId": "t_58",
+        "key": "conceito",
+        "expression": "5**3==125",
+        "passed": true
+      },
+      {
+        "topicId": "t_58",
+        "key": "aplicacao",
+        "expression": "6*5*4==120",
+        "passed": true
+      },
+      {
+        "topicId": "t_59",
+        "key": "conceito",
+        "expression": "8*7==56",
+        "passed": true
+      },
+      {
+        "topicId": "t_59",
+        "key": "aplicacao",
+        "expression": "math.comb(7,3)==35",
+        "passed": true
+      },
+      {
+        "topicId": "t_60",
+        "key": "conceito",
+        "expression": "math.factorial(3)//math.factorial(2)==3",
+        "passed": true
+      },
+      {
+        "topicId": "t_60",
+        "key": "aplicacao",
+        "expression": "math.factorial(6)//(math.factorial(3)*math.factorial(2))==60",
+        "passed": true
+      },
+      {
+        "topicId": "t_61",
+        "key": "conceito",
+        "expression": "sum(a+b==4 for a in range(1,7) for b in range(1,7))==3",
+        "passed": true
+      },
+      {
+        "topicId": "t_61",
+        "key": "aplicacao",
+        "expression": "sum(a+b>10 for a in range(1,7) for b in range(1,7))/36==1/12",
+        "passed": true
+      },
+      {
+        "topicId": "t_62",
+        "key": "conceito",
+        "expression": "(3-1)/(3+2-1)==.5",
+        "passed": true
+      },
+      {
+        "topicId": "t_62",
+        "key": "aplicacao",
+        "expression": "abs((6/10)**2-9/25)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_63",
+        "key": "conceito",
+        "expression": "2**5==32",
+        "passed": true
+      },
+      {
+        "topicId": "t_63",
+        "key": "aplicacao",
+        "expression": "math.comb(5,2)*2**2==40",
+        "passed": true
+      },
+      {
+        "topicId": "t_64",
+        "key": "conceito",
+        "expression": "10*6/2==30",
+        "passed": true
+      },
+      {
+        "topicId": "t_64",
+        "key": "aplicacao",
+        "expression": "2*42/(10+4)==6",
+        "passed": true
+      },
+      {
+        "topicId": "t_65",
+        "key": "conceito",
+        "expression": "6*3**2==54",
+        "passed": true
+      },
+      {
+        "topicId": "t_65",
+        "key": "aplicacao",
+        "expression": "2**2+3**2+6**2==7**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_66",
+        "key": "conceito",
+        "expression": "24*9/3==72",
+        "passed": true
+      },
+      {
+        "topicId": "t_66",
+        "key": "aplicacao",
+        "expression": "4*(36+9+math.sqrt(36*9))/3==84",
+        "passed": true
+      },
+      {
+        "topicId": "t_67",
+        "key": "conceito",
+        "expression": "5**2+12**2==13**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_67",
+        "key": "aplicacao",
+        "expression": "abs(3**2*10*(1-1/3)-60)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_68",
+        "key": "conceito",
+        "expression": "5**2-3**2==4**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_68",
+        "key": "aplicacao",
+        "expression": "3**2==9",
+        "passed": true
+      },
+      {
+        "topicId": "t_69",
+        "key": "conceito",
+        "expression": "6+1==7",
+        "passed": true
+      },
+      {
+        "topicId": "t_69",
+        "key": "aplicacao",
+        "expression": "12+8-2==18",
+        "passed": true
+      },
+      {
+        "topicId": "t_70",
+        "key": "conceito",
+        "expression": "8/2==4",
+        "passed": true
+      },
+      {
+        "topicId": "t_70",
+        "key": "aplicacao",
+        "expression": "abs((4/3)*math.sqrt(3)**3-4*math.sqrt(3))<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_71",
+        "key": "conceito",
+        "expression": "math.hypot(4-1,2-(-2))==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_71",
+        "key": "aplicacao",
+        "expression": "(-2+4)/2==1 and (3+7)/2==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_72",
+        "key": "conceito",
+        "expression": "2*(-.5)==-1",
+        "passed": true
+      },
+      {
+        "topicId": "t_72",
+        "key": "aplicacao",
+        "expression": "2*2+1==-2+7==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_73",
+        "key": "conceito",
+        "expression": "abs(-10)/math.hypot(3,4)==2",
+        "passed": true
+      },
+      {
+        "topicId": "t_73",
+        "key": "aplicacao",
+        "expression": "6*4/2==12",
+        "passed": true
+      },
+      {
+        "topicId": "t_74",
+        "key": "aplicacao",
+        "expression": "1<abs(5-2)",
+        "passed": true
+      },
+      {
+        "topicId": "t_75",
+        "key": "aplicacao",
+        "expression": "sum((x-4)**2 for x in [2,4,6])/3==8/3",
+        "passed": true
+      },
+      {
+        "topicId": "t_76",
+        "key": "conceito",
+        "expression": "(90-70)/(80-70)==2",
+        "passed": true
+      },
+      {
+        "topicId": "t_76",
+        "key": "aplicacao",
+        "expression": "(90-80)/80*100==12.5",
+        "passed": true
+      },
+      {
+        "topicId": "t_77",
+        "key": "conceito",
+        "expression": "abs((1.1**2-1)*100-21)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_77",
+        "key": "aplicacao",
+        "expression": "abs(800*1.05**3-926.1)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_78",
+        "key": "conceito",
+        "expression": "abs(1100/1.1-1000)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_78",
+        "key": "aplicacao",
+        "expression": "2400*(1-.12)==2112",
+        "passed": true
+      },
+      {
+        "topicId": "t_79",
+        "key": "aplicacao",
+        "expression": "all(x**3-1==(x-1)*(x*x+x+1) for x in [-3,-1,0,2,4])",
+        "passed": true
+      },
+      {
+        "topicId": "t_80",
+        "key": "conceito",
+        "expression": "2*(-2)**2-3*(-2)+4==18",
+        "passed": true
+      },
+      {
+        "topicId": "t_80",
+        "key": "aplicacao",
+        "expression": "3**2+(-1)*3-6==0",
+        "passed": true
+      },
+      {
+        "topicId": "t_81",
+        "key": "conceito",
+        "expression": "1*2+1*4+2*4==14",
+        "passed": true
+      },
+      {
+        "topicId": "t_81",
+        "key": "aplicacao",
+        "expression": "-(-6)/2==3",
+        "passed": true
+      },
+      {
+        "topicId": "t_82",
+        "key": "aplicacao",
+        "expression": "(2+1j)*(3-2j)==8-1j",
+        "passed": true
+      },
+      {
+        "topicId": "t_83",
+        "key": "conceito",
+        "expression": "2**3==8",
+        "passed": true
+      },
+      {
+        "topicId": "t_83",
+        "key": "aplicacao",
+        "expression": "abs(complex(math.cos(math.pi/4),math.sin(math.pi/4))**4+1)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_86",
+        "key": "aplicacao",
+        "expression": "abs(math.sin(math.radians(75))-(math.sqrt(6)+math.sqrt(2))/4)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_87",
+        "key": "aplicacao",
+        "expression": "abs(2*math.sin(math.radians(75))*math.sin(math.radians(15))-.5)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_89",
+        "key": "aplicacao",
+        "expression": "abs(math.degrees(math.asin(math.sin(math.radians(210))))+30)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_90",
+        "key": "conceito",
+        "expression": "20+1.5==21.5",
+        "passed": true
+      },
+      {
+        "topicId": "t_90",
+        "key": "aplicacao",
+        "expression": "abs(30*math.sin(math.pi/6)-15)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_91",
+        "key": "conceito",
+        "expression": "5**2-3**2==4**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_91",
+        "key": "aplicacao",
+        "expression": "4+10==14",
+        "passed": true
+      },
+      {
+        "topicId": "t_92",
+        "key": "conceito",
+        "expression": "math.sqrt(9+16)==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_93",
+        "key": "conceito",
+        "expression": "12/4==3",
+        "passed": true
+      },
+      {
+        "topicId": "t_93",
+        "key": "aplicacao",
+        "expression": "math.hypot(4,16/8-2)==4",
+        "passed": true
+      },
+      {
+        "topicId": "t_95",
+        "key": "conceito",
+        "expression": "8-3==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_96",
+        "key": "conceito",
+        "expression": "math.factorial(5-1)==24",
+        "passed": true
+      },
+      {
+        "topicId": "t_96",
+        "key": "aplicacao",
+        "expression": "math.comb(7,2)==21",
+        "passed": true
+      },
+      {
+        "topicId": "t_97",
+        "key": "conceito",
+        "expression": "20-6==14",
+        "passed": true
+      },
+      {
+        "topicId": "t_97",
+        "key": "aplicacao",
+        "expression": "50-(28+22-10)==10",
+        "passed": true
+      },
+      {
+        "topicId": "t_98",
+        "key": "conceito",
+        "expression": "5*.2==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_98",
+        "key": "aplicacao",
+        "expression": "math.comb(4,3)*.5**4==.25",
+        "passed": true
+      },
+      {
+        "topicId": "t_99",
+        "key": "conceito",
+        "expression": "(3/10)**2==.09",
+        "passed": true
+      },
+      {
+        "topicId": "t_99",
+        "key": "aplicacao",
+        "expression": "abs(1-.6**2-.64)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_100",
+        "key": "aplicacao",
+        "expression": "math.gcd(252,198)==18",
+        "passed": true
+      },
+      {
+        "topicId": "t_101",
+        "key": "conceito",
+        "expression": "(-3)%7==4",
+        "passed": true
+      },
+      {
+        "topicId": "t_101",
+        "key": "aplicacao",
+        "expression": "(23*17)%5==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_102",
+        "key": "conceito",
+        "expression": "7%math.gcd(4,6)!=0",
+        "passed": true
+      },
+      {
+        "topicId": "t_102",
+        "key": "aplicacao",
+        "expression": "all(3*(2+5*t)+5*(-1-3*t)==1 for t in range(-10,11))",
+        "passed": true
+      },
+      {
+        "topicId": "t_103",
+        "key": "conceito",
+        "expression": "sum(math.gcd(k,12)==1 for k in range(1,13))==4",
+        "passed": true
+      },
+      {
+        "topicId": "t_103",
+        "key": "aplicacao",
+        "expression": "pow(3,100,10)==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_104",
+        "key": "conceito",
+        "expression": "math.ceil(22/5)==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_104",
+        "key": "aplicacao",
+        "expression": "12*(4-1)+1==37",
+        "passed": true
+      },
+      {
+        "topicId": "t_105",
+        "key": "aplicacao",
+        "expression": "all(k*(k+1)/2+k+1==(k+1)*(k+2)/2 for k in range(1,30))",
+        "passed": true
+      },
+      {
+        "topicId": "t_106",
+        "key": "conceito",
+        "expression": "(20/2)**2==100",
+        "passed": true
+      },
+      {
+        "topicId": "t_106",
+        "key": "aplicacao",
+        "expression": "(1**2+2**2)*(3**2+4**2)-(1*3+2*4)**2==4",
+        "passed": true
+      },
+      {
+        "topicId": "t_107",
+        "key": "aplicacao",
+        "expression": "(1+2)**2-1**2-2**2==4",
+        "passed": true
+      },
+      {
+        "topicId": "t_108",
+        "key": "conceito",
+        "expression": "(3+2)+3==8",
+        "passed": true
+      },
+      {
+        "topicId": "t_108",
+        "key": "aplicacao",
+        "expression": "13-(21-13)==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_109",
+        "key": "conceito",
+        "expression": "abs(sum(1/(k*(k+1)) for k in range(1,5))-4/5)<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_109",
+        "key": "aplicacao",
+        "expression": "abs(math.prod((k+1)/k for k in range(1,10))-10)<1e-10",
+        "passed": true
+      },
+      {
+        "topicId": "t_110",
+        "key": "aplicacao",
+        "expression": "all(x*x+x+1==y for x,y in [(0,1),(1,3),(2,7)])",
+        "passed": true
+      },
+      {
+        "topicId": "t_111",
+        "key": "conceito",
+        "expression": "3**2-5**2==-16",
+        "passed": true
+      },
+      {
+        "topicId": "t_111",
+        "key": "aplicacao",
+        "expression": "6/2==3",
+        "passed": true
+      },
+      {
+        "topicId": "t_112",
+        "key": "conceito",
+        "expression": "2*3*(1/6)==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_112",
+        "key": "aplicacao",
+        "expression": "5**2-3**2==4**2",
+        "passed": true
+      },
+      {
+        "topicId": "t_113",
+        "key": "aplicacao",
+        "expression": "12*2/3==8",
+        "passed": true
+      },
+      {
+        "topicId": "t_114",
+        "key": "conceito",
+        "expression": "180-112==68",
+        "passed": true
+      },
+      {
+        "topicId": "t_114",
+        "key": "aplicacao",
+        "expression": "6+4-5==5",
+        "passed": true
+      },
+      {
+        "topicId": "t_115",
+        "key": "conceito",
+        "expression": "12*5==60 and 12*6==72",
+        "passed": true
+      },
+      {
+        "topicId": "t_115",
+        "key": "aplicacao",
+        "expression": "4**2*7==112",
+        "passed": true
+      },
+      {
+        "topicId": "t_116",
+        "key": "conceito",
+        "expression": "math.sqrt(2**2+3**2+6**2)==7",
+        "passed": true
+      },
+      {
+        "topicId": "t_116",
+        "key": "aplicacao",
+        "expression": "abs(3/math.sqrt(3)-math.sqrt(3))<1e-12",
+        "passed": true
+      },
+      {
+        "topicId": "t_117",
+        "key": "aplicacao",
+        "expression": "(4/3)*2*3*4==32",
+        "passed": true
+      },
+      {
+        "topicId": "t_118",
+        "key": "aplicacao",
+        "expression": "2*(1/2)==1 and 5*(1/5)==1",
+        "passed": true
+      },
+      {
+        "topicId": "t_119",
+        "key": "aplicacao",
+        "expression": "2*0*7==0",
+        "passed": true
+      },
+      {
+        "topicId": "t_121",
+        "key": "conceito",
+        "expression": "(2.5**2-2**2)/(.5)==4.5",
+        "passed": true
+      },
+      {
+        "topicId": "t_121",
+        "key": "aplicacao",
+        "expression": "3**3/3==9",
+        "passed": true
+      }
+    ]
+  },
+  "symbolicAndBoundaryChecks": {
+    "count": 36,
+    "passed": 36,
+    "method": "SymPy e enumeração independente para identidades, intervalos, singularidades, polinômios, matrizes, limites e um caso de unicidade entre distratores de MDC.",
+    "cases": [
+      {
+        "name": "t_16: desigualdade com coeficiente negativo",
+        "passed": true
+      },
+      {
+        "name": "t_18: diferença de quadrados",
+        "passed": true
+      },
+      {
+        "name": "t_19: simplificação fora do domínio excluído",
+        "passed": true
+      },
+      {
+        "name": "t_20: raízes e discriminante",
+        "passed": true
+      },
+      {
+        "name": "t_38: extremos de interseção",
+        "passed": true
+      },
+      {
+        "name": "t_41: máximo de área retangular",
+        "passed": true
+      },
+      {
+        "name": "t_42: inequação modular",
+        "passed": true
+      },
+      {
+        "name": "t_43: composição e inversa",
+        "passed": true
+      },
+      {
+        "name": "t_46: inversão de ordem logarítmica",
+        "passed": true
+      },
+      {
+        "name": "t_54: produto matricial por linha-coluna",
+        "passed": true
+      },
+      {
+        "name": "t_55: determinante triangular",
+        "passed": true
+      },
+      {
+        "name": "t_56: solução simultânea",
+        "passed": true
+      },
+      {
+        "name": "t_57: compatibilidade e parâmetro crítico",
+        "passed": true
+      },
+      {
+        "name": "t_63: coeficiente binomial",
+        "passed": true
+      },
+      {
+        "name": "t_75: translação preserva variância",
+        "passed": true
+      },
+      {
+        "name": "t_79: quociente e resto",
+        "passed": true
+      },
+      {
+        "name": "t_81: Girard cúbico",
+        "passed": true
+      },
+      {
+        "name": "t_82: multiplicação complexa",
+        "passed": true
+      },
+      {
+        "name": "t_84: produto estrito",
+        "passed": true
+      },
+      {
+        "name": "t_84: quociente com zero excluído",
+        "passed": true
+      },
+      {
+        "name": "t_86: seno75 exato",
+        "passed": true
+      },
+      {
+        "name": "t_87: produto de senos",
+        "passed": true
+      },
+      {
+        "name": "t_88: soluções negativas no ciclo",
+        "passed": true
+      },
+      {
+        "name": "t_95: rotação de eixos conserva distância",
+        "passed": true
+      },
+      {
+        "name": "t_100: somente uma alternativa de MDC",
+        "passed": true
+      },
+      {
+        "name": "t_102: família diofantina completa de direção",
+        "passed": true
+      },
+      {
+        "name": "t_105: passo indutivo algébrico",
+        "passed": true
+      },
+      {
+        "name": "t_106: folga de Cauchy é quadrado",
+        "passed": true
+      },
+      {
+        "name": "t_107: defeito da aditividade quadrática",
+        "passed": true
+      },
+      {
+        "name": "t_109: telescopagem simbólica",
+        "passed": true
+      },
+      {
+        "name": "t_110: interpolação única grau≤2",
+        "passed": true
+      },
+      {
+        "name": "t_111: eixo radical",
+        "passed": true
+      },
+      {
+        "name": "t_118: inversa diagonal",
+        "passed": true
+      },
+      {
+        "name": "t_119: autovalores triangulares",
+        "passed": true
+      },
+      {
+        "name": "t_120: limite removível",
+        "passed": true
+      },
+      {
+        "name": "t_121: secante, derivada e integral",
+        "passed": true
+      }
+    ]
+  },
+  "legacyReview": {
+    "count": 111,
+    "method": "Leitura individual do enunciado e da alternativa correta no manifesto; três passos específicos por desafio, sem alteração de enunciado ou índice de gabarito.",
+    "numericCases": [
+      {
+        "topicId": "t_11",
+        "expression": "1.2*.8",
+        "expected": "0.96",
+        "passed": true
+      },
+      {
+        "topicId": "t_13",
+        "expression": "4.5*10**3",
+        "expected": "4500",
+        "passed": true
+      },
+      {
+        "topicId": "t_14",
+        "expression": "2*2**2-3*2*1+1",
+        "expected": "3",
+        "passed": true
+      },
+      {
+        "topicId": "t_15",
+        "expression": "6/2",
+        "expected": "3",
+        "passed": true
+      },
+      {
+        "topicId": "t_17",
+        "expression": "(12+4)/2",
+        "expected": "8",
+        "passed": true
+      },
+      {
+        "topicId": "t_25",
+        "expression": "(4-2)*180",
+        "expected": "360",
+        "passed": true
+      },
+      {
+        "topicId": "t_26",
+        "expression": "2*2",
+        "expected": "4",
+        "passed": true
+      },
+      {
+        "topicId": "t_27",
+        "expression": "2**2",
+        "expected": "4",
+        "passed": true
+      },
+      {
+        "topicId": "t_28",
+        "expression": "3**2",
+        "expected": "9",
+        "passed": true
+      },
+      {
+        "topicId": "t_29",
+        "expression": "math.hypot(3,4)",
+        "expected": "5",
+        "passed": true
+      },
+      {
+        "topicId": "t_30",
+        "expression": "math.sqrt(4*9)",
+        "expected": "6",
+        "passed": true
+      },
+      {
+        "topicId": "t_32",
+        "expression": "10**3",
+        "expected": "1000",
+        "passed": true
+      },
+      {
+        "topicId": "t_33",
+        "expression": "7-4",
+        "expected": "3",
+        "passed": true
+      },
+      {
+        "topicId": "t_35",
+        "expression": "3*2",
+        "expected": "6",
+        "passed": true
+      },
+      {
+        "topicId": "t_36",
+        "expression": "3/(3+7)*100",
+        "expected": "30",
+        "passed": true
+      },
+      {
+        "topicId": "t_40",
+        "expression": "-2",
+        "expected": "-2",
+        "passed": true
+      },
+      {
+        "topicId": "t_41",
+        "expression": "(3,1)",
+        "expected": "(3, 1)",
+        "passed": true
+      },
+      {
+        "topicId": "t_42",
+        "expression": "(2-3,2+3)",
+        "expected": "(-1, 5)",
+        "passed": true
+      },
+      {
+        "topicId": "t_47",
+        "expression": "5-2",
+        "expected": "3",
+        "passed": true
+      },
+      {
+        "topicId": "t_48",
+        "expression": "6/3",
+        "expected": "2",
+        "passed": true
+      },
+      {
+        "topicId": "t_58",
+        "expression": "4**2",
+        "expected": "16",
+        "passed": true
+      },
+      {
+        "topicId": "t_60",
+        "expression": "math.factorial(3)//math.factorial(2)",
+        "expected": "3",
+        "passed": true
+      },
+      {
+        "topicId": "t_63",
+        "expression": "math.comb(4,2)",
+        "expected": "6",
+        "passed": true
+      },
+      {
+        "topicId": "t_64",
+        "expression": "(8+4)*3/2",
+        "expected": "18",
+        "passed": true
+      },
+      {
+        "topicId": "t_65",
+        "expression": "math.sqrt(3**2+4**2+12**2)",
+        "expected": "13",
+        "passed": true
+      },
+      {
+        "topicId": "t_67",
+        "expression": "math.hypot(3,4)",
+        "expected": "5",
+        "passed": true
+      },
+      {
+        "topicId": "t_68",
+        "expression": "2**3",
+        "expected": "8",
+        "passed": true
+      },
+      {
+        "topicId": "t_69",
+        "expression": "2-8+12",
+        "expected": "6",
+        "passed": true
+      },
+      {
+        "topicId": "t_71",
+        "expression": "((0+4)/2,(2+6)/2)",
+        "expected": "(2, 4)",
+        "passed": true
+      },
+      {
+        "topicId": "t_74",
+        "expression": "3+2",
+        "expected": "5",
+        "passed": true
+      },
+      {
+        "topicId": "t_78",
+        "expression": "1200/12",
+        "expected": "100",
+        "passed": true
+      },
+      {
+        "topicId": "t_82",
+        "expression": "(1j)**2",
+        "expected": "-1",
+        "passed": true
+      },
+      {
+        "topicId": "t_89",
+        "expression": "math.degrees(math.asin(math.sin(math.radians(150))))",
+        "expected": "30",
+        "passed": true
+      },
+      {
+        "topicId": "t_96",
+        "expression": "math.factorial(3)",
+        "expected": "6",
+        "passed": true
+      },
+      {
+        "topicId": "t_99",
+        "expression": "(.5**2)*100",
+        "expected": "25",
+        "passed": true
+      },
+      {
+        "topicId": "t_101",
+        "expression": "17-5",
+        "expected": "12",
+        "passed": true
+      },
+      {
+        "topicId": "t_102",
+        "expression": "math.gcd(6,9)",
+        "expected": "3",
+        "passed": true
+      },
+      {
+        "topicId": "t_104",
+        "expression": "math.ceil(13/12)",
+        "expected": "2",
+        "passed": true
+      },
+      {
+        "topicId": "t_109",
+        "expression": "Fraction(1,3)-Fraction(1,4)",
+        "expected": "1/12",
+        "passed": true
+      },
+      {
+        "topicId": "t_111",
+        "expression": "5**2-5**2",
+        "expected": "0",
+        "passed": true
+      },
+      {
+        "topicId": "t_114",
+        "expression": "360/2",
+        "expected": "180",
+        "passed": true
+      },
+      {
+        "topicId": "t_116",
+        "expression": "math.hypot(3,4)",
+        "expected": "5",
+        "passed": true
+      },
+      {
+        "topicId": "t_121",
+        "expression": "2*3",
+        "expected": "6",
+        "passed": true
+      }
+    ],
+    "records": [
+      {
+        "topicId": "t_11",
+        "stem": "Um preço aumenta 20% e depois cai 20%. Em relação ao início, ele fica:",
+        "originalCorrectAnswer": "4% menor.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_12",
+        "stem": "Nos juros simples, a taxa incide sobre qual base?",
+        "originalCorrectAnswer": "Sempre sobre o capital inicial.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_13",
+        "stem": "Qual é a notação científica normalizada de 4500?",
+        "originalCorrectAnswer": "4,5 × 10³.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_14",
+        "stem": "Para x=2 e y=1, quanto vale 2x²−3xy+y²?",
+        "originalCorrectAnswer": "3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_15",
+        "stem": "Qual é a solução de 2x−6=0?",
+        "originalCorrectAnswer": "x=3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_16",
+        "stem": "Qual é a solução de −2x+6>0?",
+        "originalCorrectAnswer": "x<3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_17",
+        "stem": "Se x+y=12 e x−y=4, qual é o par (x,y)?",
+        "originalCorrectAnswer": "(8,4).",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_18",
+        "stem": "Qual termo falta em (a+b)²=a²+...+b²?",
+        "originalCorrectAnswer": "2ab.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_19",
+        "stem": "Ao simplificar (x²−4)/(x−2) para x+2, qual restrição permanece?",
+        "originalCorrectAnswer": "x≠2.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_20",
+        "stem": "Se Δ<0 numa equação quadrática real, o que ocorre?",
+        "originalCorrectAnswer": "Não há raízes reais; há duas raízes complexas conjugadas.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_21",
+        "stem": "O ponto (−3,4) pertence a qual quadrante?",
+        "originalCorrectAnswer": "Segundo quadrante.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_22",
+        "stem": "Qual função representa proporcionalidade direta?",
+        "originalCorrectAnswer": "y=2x.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_23",
+        "stem": "Em paralelas, dois ângulos colaterais internos somam:",
+        "originalCorrectAnswer": "180°.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_24",
+        "stem": "Dois triângulos com os três ângulos iguais são necessariamente:",
+        "originalCorrectAnswer": "Semelhantes, podendo ter tamanhos diferentes.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_25",
+        "stem": "Qual é a soma dos ângulos internos de qualquer quadrilátero simples convexo?",
+        "originalCorrectAnswer": "360°.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_26",
+        "stem": "Ao dobrar base e altura de um retângulo, a área:",
+        "originalCorrectAnswer": "Quadruplica.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_27",
+        "stem": "Se o raio dobra, qual mudança ocorre na área do círculo?",
+        "originalCorrectAnswer": "Multiplica por 4.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_28",
+        "stem": "A razão entre lados de triângulos semelhantes é 3. A razão entre suas áreas é:",
+        "originalCorrectAnswer": "9.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_29",
+        "stem": "Catetos de 3 e 4 cm determinam hipotenusa de:",
+        "originalCorrectAnswer": "5 cm.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_30",
+        "stem": "Se as projeções na hipotenusa são 4 e 9 cm, a altura relativa é:",
+        "originalCorrectAnswer": "6 cm.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_31",
+        "stem": "Num triângulo retângulo, seno é:",
+        "originalCorrectAnswer": "Cateto oposto dividido pela hipotenusa.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_32",
+        "stem": "Quantos centímetros cúbicos correspondem a 1 litro?",
+        "originalCorrectAnswer": "1000 cm³.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_33",
+        "stem": "Uma barra representa 7 e outra 4 na mesma escala. A diferença é:",
+        "originalCorrectAnswer": "3 unidades.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_34",
+        "stem": "Qual medida corresponde ao valor central após ordenar uma lista de tamanho ímpar?",
+        "originalCorrectAnswer": "Mediana.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_35",
+        "stem": "Com 3 camisetas e 2 calças, quantos trajes completos são possíveis?",
+        "originalCorrectAnswer": "6.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_36",
+        "stem": "Há 3 bolas vermelhas e 7 azuis equiprováveis. P(vermelha) é:",
+        "originalCorrectAnswer": "30%.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_37",
+        "stem": "Um elemento pertence a A∩B quando:",
+        "originalCorrectAnswer": "Pertence simultaneamente a A e B.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_38",
+        "stem": "O número 2 pertence ao intervalo aberto (2,5)?",
+        "originalCorrectAnswer": "Não; o extremo 2 está excluído.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_39",
+        "stem": "Qual conjunto contém apenas os valores efetivamente obtidos pela função?",
+        "originalCorrectAnswer": "Imagem.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_40",
+        "stem": "Na função f(x)=−2x+3, qual é a taxa de variação?",
+        "originalCorrectAnswer": "−2.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_41",
+        "stem": "Para f(x)=2(x−3)²+1, o vértice é:",
+        "originalCorrectAnswer": "(3,1).",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_42",
+        "stem": "Qual é o conjunto de soluções de |x−2|=3?",
+        "originalCorrectAnswer": "x=−1 ou x=5.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_43",
+        "stem": "Para desfazer f(x)=2x+3, qual é a inversa?",
+        "originalCorrectAnswer": "f⁻¹(y)=(y−3)/2.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_44",
+        "stem": "Qual base produz decaimento exponencial?",
+        "originalCorrectAnswer": "0,5.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_45",
+        "stem": "Qual identidade é válida para argumentos positivos?",
+        "originalCorrectAnswer": "log_b(xy)=log_b x+log_b y.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_46",
+        "stem": "Se 0<b<1, a função log_b x é:",
+        "originalCorrectAnswer": "Decrescente.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_47",
+        "stem": "Na PA 2,5,8,..., qual é a razão?",
+        "originalCorrectAnswer": "3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_48",
+        "stem": "Na PG 3,6,12,..., qual é a razão?",
+        "originalCorrectAnswer": "2.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_49",
+        "stem": "Quando a soma infinita de uma PG de primeiro termo não nulo converge?",
+        "originalCorrectAnswer": "Quando |q|<1.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_50",
+        "stem": "Quantos radianos correspondem a 180°?",
+        "originalCorrectAnswer": "π.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_51",
+        "stem": "O período de sen(2x), com x em radianos, é:",
+        "originalCorrectAnswer": "π.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_52",
+        "stem": "Para qualquer ângulo real, sen²θ+cos²θ vale:",
+        "originalCorrectAnswer": "1.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_53",
+        "stem": "Quando o ângulo entre dois lados é 90°, a lei dos cossenos se reduz a:",
+        "originalCorrectAnswer": "Teorema de Pitágoras.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_54",
+        "stem": "A multiplicação de matrizes é comutativa em geral?",
+        "originalCorrectAnswer": "Não; AB pode diferir de BA.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_55",
+        "stem": "A regra de Sarrus é uma regra direta para determinantes de qual ordem?",
+        "originalCorrectAnswer": "3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_56",
+        "stem": "A regra de Cramer fornece solução única diretamente quando:",
+        "originalCorrectAnswer": "O determinante da matriz de coeficientes é não nulo.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_57",
+        "stem": "Duas equações idênticas em duas incógnitas definem:",
+        "originalCorrectAnswer": "Infinitas soluções.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_58",
+        "stem": "Com 4 símbolos e senha de 2 posições, admitindo repetição, há:",
+        "originalCorrectAnswer": "16 senhas.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_59",
+        "stem": "Para formar uma comissão sem cargos, a ordem dos nomes:",
+        "originalCorrectAnswer": "Não importa; usa-se combinação.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_60",
+        "stem": "Quantos anagramas distintos tem AAB?",
+        "originalCorrectAnswer": "3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_61",
+        "stem": "Em dois dados comuns justos, somas 2 e 7 são igualmente prováveis?",
+        "originalCorrectAnswer": "Não; soma 7 tem seis pares e soma 2 tem um.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_62",
+        "stem": "Sem reposição, retirar uma bola vermelha de uma urna com duas cores geralmente:",
+        "originalCorrectAnswer": "Altera a probabilidade de outra vermelha.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_63",
+        "stem": "Qual é o coeficiente de a²b² em (a+b)⁴?",
+        "originalCorrectAnswer": "6.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_64",
+        "stem": "A área de um trapézio com bases 8 e 4 e altura 3 é:",
+        "originalCorrectAnswer": "18 unidades quadradas.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_65",
+        "stem": "Uma caixa 3×4×12 tem diagonal espacial:",
+        "originalCorrectAnswer": "13.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_66",
+        "stem": "Uma pirâmide e um prisma têm mesma base e altura. O volume da pirâmide é:",
+        "originalCorrectAnswer": "Um terço do volume do prisma.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_67",
+        "stem": "A geratriz de um cone reto com raio 3 e altura 4 é:",
+        "originalCorrectAnswer": "5.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_68",
+        "stem": "Ao dobrar o raio de uma esfera, o volume:",
+        "originalCorrectAnswer": "Multiplica por 8.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_69",
+        "stem": "Um poliedro convexo com 8 vértices e 12 arestas tem quantas faces?",
+        "originalCorrectAnswer": "6.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_70",
+        "stem": "Para um cubo de aresta a, o raio da esfera circunscrita é:",
+        "originalCorrectAnswer": "a√3/2.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_71",
+        "stem": "O ponto médio entre (0,2) e (4,6) é:",
+        "originalCorrectAnswer": "(2,4).",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_72",
+        "stem": "Duas retas não verticais com mesma inclinação e interceptos diferentes são:",
+        "originalCorrectAnswer": "Paralelas distintas.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_73",
+        "stem": "Se um ponto satisfaz ax+by+c=0, sua distância à reta é:",
+        "originalCorrectAnswer": "Zero.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_74",
+        "stem": "Circunferências de raios 3 e 2 têm centros a distância 5. Elas são:",
+        "originalCorrectAnswer": "Tangentes externamente.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_75",
+        "stem": "Se todos os valores de uma lista são iguais, sua variância é:",
+        "originalCorrectAnswer": "Zero.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_76",
+        "stem": "Alterar apenas a origem vertical de um gráfico muda os dados?",
+        "originalCorrectAnswer": "Não; muda a representação visual.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_77",
+        "stem": "Nos juros compostos, os juros de um período incidem sobre:",
+        "originalCorrectAnswer": "O saldo acumulado até o início desse período.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_78",
+        "stem": "Com taxa zero e preço de R$1200 dividido em 12 parcelas iguais, cada parcela é:",
+        "originalCorrectAnswer": "R$100.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_79",
+        "stem": "Na divisão por x−r, o último número de Briot–Ruffini é:",
+        "originalCorrectAnswer": "O resto da divisão.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_80",
+        "stem": "Se P(2)=0, qual afirmação segue?",
+        "originalCorrectAnswer": "x−2 é fator de P.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_81",
+        "stem": "Em x³+ax²+bx+c, a soma das três raízes complexas com multiplicidade é:",
+        "originalCorrectAnswer": "−a.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_82",
+        "stem": "Quanto vale i²?",
+        "originalCorrectAnswer": "−1.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_83",
+        "stem": "Se z tem argumento θ, o argumento de z³ é equivalente a:",
+        "originalCorrectAnswer": "3θ módulo 360°.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_84",
+        "stem": "Ao resolver uma inequação racional, um zero do denominador deve ser:",
+        "originalCorrectAnswer": "Excluído do domínio.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_85",
+        "stem": "A inequação |x|≤3 tem solução:",
+        "originalCorrectAnswer": "−3≤x≤3.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_86",
+        "stem": "Qual identidade expressa sen(2a)?",
+        "originalCorrectAnswer": "2 sen a cos a.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_87",
+        "stem": "sen a·sen b corresponde a:",
+        "originalCorrectAnswer": "[cos(a−b)−cos(a+b)]/2.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_88",
+        "stem": "Em [0°,360°), sen x=1/2 possui soluções:",
+        "originalCorrectAnswer": "30° e 150°.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_89",
+        "stem": "Qual é arcsen(sen 150°) no ramo principal?",
+        "originalCorrectAnswer": "30°.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_90",
+        "stem": "Em terreno horizontal, a diferença de altura é dada por:",
+        "originalCorrectAnswer": "Distância horizontal × tangente da elevação.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_91",
+        "stem": "Na elipse, qual quantidade é constante?",
+        "originalCorrectAnswer": "A soma das distâncias aos focos.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_92",
+        "stem": "A excentricidade de uma hipérbole não degenerada é:",
+        "originalCorrectAnswer": "Maior que 1.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_93",
+        "stem": "A parábola é definida por pontos equidistantes de:",
+        "originalCorrectAnswer": "Um foco e uma diretriz.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_94",
+        "stem": "O lugar dos pontos equidistantes de duas extremidades distintas de um segmento é:",
+        "originalCorrectAnswer": "Sua mediatriz.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_95",
+        "stem": "Ao apenas girar os eixos ortonormais, a distância do ponto à origem:",
+        "originalCorrectAnswer": "É preservada.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_96",
+        "stem": "Em uma mesa circular sem lugar marcado, 4 pessoas distintas têm quantas ordens, contando reflexos como diferentes?",
+        "originalCorrectAnswer": "6.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_97",
+        "stem": "Para somar dois conjuntos com interseção, devemos:",
+        "originalCorrectAnswer": "Subtrair uma vez o tamanho da interseção.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_98",
+        "stem": "Uma condição para o modelo binomial é:",
+        "originalCorrectAnswer": "Ensaios independentes com probabilidade constante.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_99",
+        "stem": "Uma região central tem metade do raio do alvo circular uniforme. Sua probabilidade é:",
+        "originalCorrectAnswer": "25%.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_100",
+        "stem": "No algoritmo de Euclides, o MDC é:",
+        "originalCorrectAnswer": "O último divisor não nulo.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_101",
+        "stem": "17 e 5 são congruentes módulo 6 porque:",
+        "originalCorrectAnswer": "A diferença 12 é múltipla de 6.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_102",
+        "stem": "A equação 6x+9y=5 possui solução inteira?",
+        "originalCorrectAnswer": "Não, porque MDC(6,9)=3 não divide 5.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_103",
+        "stem": "Para aplicar a^φ(m)≡1 mod m, é necessário:",
+        "originalCorrectAnswer": "MDC(a,m)=1.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_104",
+        "stem": "Com 13 pessoas e 12 meses, o que é garantido?",
+        "originalCorrectAnswer": "Pelo menos duas nasceram no mesmo mês.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_105",
+        "stem": "Verificar os primeiros 100 casos de uma identidade basta para demonstrá-la para todo n natural?",
+        "originalCorrectAnswer": "Não; é preciso argumento geral, como base e passo indutivo.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_106",
+        "stem": "A igualdade AM=GM para dois números positivos ocorre quando:",
+        "originalCorrectAnswer": "Os dois números são iguais.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_107",
+        "stem": "Um único contraexemplo a uma igualdade proposta para todo x,y:",
+        "originalCorrectAnswer": "É suficiente para refutar a proposta universal.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_108",
+        "stem": "Uma recorrência linear de segunda ordem geralmente precisa de:",
+        "originalCorrectAnswer": "Duas condições iniciais.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_109",
+        "stem": "Qual decomposição produz a telescopagem de 1/[k(k+1)]?",
+        "originalCorrectAnswer": "1/k−1/(k+1).",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_110",
+        "stem": "Se um polinômio com coeficientes reais tem raiz 2i, então também tem raiz:",
+        "originalCorrectAnswer": "−2i.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_111",
+        "stem": "Um ponto sobre uma circunferência tem potência:",
+        "originalCorrectAnswer": "Zero.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_112",
+        "stem": "Qual teorema caracteriza três cevianas concorrentes por um produto de razões?",
+        "originalCorrectAnswer": "Ceva.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_113",
+        "stem": "Qual centro é equidistante dos três vértices?",
+        "originalCorrectAnswer": "Circuncentro.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_114",
+        "stem": "Em um quadrilátero convexo inscrito numa circunferência, ângulos opostos somam:",
+        "originalCorrectAnswer": "180°.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_115",
+        "stem": "Cavalieri exige comparar áreas de seção:",
+        "originalCorrectAnswer": "Em todas as alturas correspondentes.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_116",
+        "stem": "A distância de (3,4,7) ao eixo z é:",
+        "originalCorrectAnswer": "5.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_117",
+        "stem": "Escalar as três direções de um sólido por fatores a,b,c multiplica seu volume por:",
+        "originalCorrectAnswer": "abc.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_118",
+        "stem": "Se posto(A)<posto([A|b]), o sistema é:",
+        "originalCorrectAnswer": "Impossível.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_119",
+        "stem": "Em uma matriz triangular, o determinante é:",
+        "originalCorrectAnswer": "O produto das entradas da diagonal.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_120",
+        "stem": "Mudar apenas f(1) de 2 para 3 nessa função altera o limite quando x→1?",
+        "originalCorrectAnswer": "Não; o limite continua 2, mas a continuidade se perde.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      },
+      {
+        "topicId": "t_121",
+        "stem": "A derivada de f(x)=x² no ponto x=3 é:",
+        "originalCorrectAnswer": "6.",
+        "stepCount": 3,
+        "statementAndKeyChanged": false
+      }
+    ],
+    "contextClarifications": [
+      {
+        "topicId": "t_57",
+        "note": "A solução explicita equações lineares não degeneradas, como no modelo. A frase legada sobre equações idênticas é ampla se alguém incluir a igualdade falsa0x+0y=1."
+      },
+      {
+        "topicId": "t_120",
+        "note": "O enunciado legado usa “nessa função”; a resolução agora explicita a função(x²−1)/(x−1) fora de1 e o valor atribuído no ponto. Para tela isolada, manter o contexto do modelo visível."
+      }
+    ]
+  },
+  "sources": {
+    "bookCount": 2,
+    "coverageCounts": {
+      "Direta": 65,
+      "Parcial": 30,
+      "Base existente": 26
+    },
+    "actualTextExcerptPages": {
+      "M1": 100,
+      "M2": 74
+    },
+    "actualVisualPages": {
+      "M1": [
+        1,
+        125,
+        288
+      ],
+      "M2": [
+        1,
+        106,
+        195,
+        236
+      ]
+    },
+    "pageReferencesTraceableToConsultation": true
+  },
+  "reviewScope": {
+    "originalContent": "242 enunciados, opções, dicas, soluções e feedbacks autorais. Referências documentam fundamentos; não atribuem questões a provas ou livros.",
+    "controls": "Roteiros escritos contra os nomes e recortes do model_manifest.json; não foram criados controles inexistentes. Verificação editorial, não sessão de navegador.",
+    "fullBookReading": false,
+    "browserValidation": "Não realizada por este agente; integração e testes da aplicação são responsabilidade do agente principal.",
+    "conceptualQuestions": "Argumentos revisados individualmente; verificações computacionais não substituem validação pedagógica da equipe.",
+    "bookGaps": "26 assuntos com Base existente e30 com cobertura parcial explicitamente sinalizados. Não se atribuiu cobertura integral aos livros.",
+    "legacySourceCaveat": "Não foi importada a definição restritiva de fração presente em edição anterior de Lins. A plataforma admite quocientes racionais a/b com b≠0, inclusive a=0 e b=±1 quando disponíveis."
+  },
+  "errors": [],
+  "contentSha256": "775cfdb3205c64357053c45a2c70f8909d37e87c3435387d349edd8bc99b016e"
+}
