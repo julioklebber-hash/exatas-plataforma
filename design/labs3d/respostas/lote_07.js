@@ -18,9 +18,9 @@
 
   S.t_146 = {
     title: 'Densidade e pressão',
-    distance: 9.1,
+    distance: 10.1,
     yaw: -0.19,
-    pitch: 0.38,
+    pitch: 0.23,
     spin: false,
     build: api => ({
       update(p, r) {
@@ -41,10 +41,11 @@
           Array.from({length: Math.round(massa * 4)}, () => ({
             p: [esquerda + coordenada(), centro + coordenada(), coordenada()]
           })));
-        rotulo(`ρ = ${fmt(densidade)} kg/m³`, [esquerda, bancada + lado + 0.39, 0],
-          {cor: cores.ciano});
-        rotulo(`m = ${fmt(massa)} kg · V = ${fmt(volume)} L`, [esquerda, bancada - 0.16, 1.37],
-          {cor: cores.ciano});
+        rotulo('Densidade', [esquerda, 2.52, 0], {cor: cores.ciano, tipo: 'titulo'});
+        rotulo(`ρ = ${fmt(densidade)} kg/m³`, [esquerda, bancada + lado + 0.51, 0.32],
+          {cor: cores.ciano, tipo: 'destaque'});
+        rotulo(`m = ${fmt(massa)} kg · V = ${fmt(volume)} L`, [esquerda, bancada - 0.53, 1.37],
+          {cor: cores.ciano, tipo: 'valor'});
 
         const contato = bancada + 0.025;
         fis.bloco([direita, contato, 0], [largura, 0.05, largura], cores.laranja);
@@ -55,12 +56,14 @@
         const comp = 0.32 + 1.46 * massa / 50;
         geral.seta([direita, 0.95 + comp, frenteCarga], [direita, 0.95, frenteCarga],
           cores.vermelho, {raio: 0.036});
-        rotulo(`P = ${fmt(pressao * area * 1e-4)} N`, [direita - 0.90, 0.70, frenteCarga],
-          {cor: cores.vermelho});
+        rotulo('Pressão no apoio', [direita - 0.18, 2.93, -0.15], {cor: cores.laranja, tipo: 'titulo'});
+        rotulo(`P = ${fmt(pressao * area * 1e-4)} N`, [direita + 0.56, 0.32, frenteCarga],
+          {cor: cores.vermelho, tipo: 'valor'});
         geral.medida([direita - largura / 2, contato, 1.20], [direita + largura / 2, contato, 1.20],
           null, {cor: cores.laranja, tique: 0.065});
-        rotulo(`A = ${fmt(area)} cm²`, [direita, bancada - 0.16, 1.37], {cor: cores.laranja});
-        rotulo(`p = ${fmt(pressao / 1000, 3)} kPa`, [direita, -0.16, 0.55], {cor: cores.laranja});
+        rotulo(`A = ${fmt(area)} cm²`, [direita, bancada - 0.53, 1.37], {cor: cores.laranja, tipo: 'valor'});
+        rotulo(`p = ${fmt(pressao / 1000, 3)} kPa`, [direita, -0.47, 0.85],
+          {cor: cores.laranja, tipo: 'destaque'});
 
         api.caption('À esquerda, os pontos representam porções iguais de massa no volume da amostra. '
           + 'À direita, a mesma massa está apoiada na sapata laranja, com pressão média p = P/A. '
@@ -98,16 +101,18 @@
           api.circle(raio * 0.94, cor, {at: [x, nivel, 0], n: 48});
           const cota = x + lado * 0.80;
           geral.medida([cota, referencia, 0.40], [cota, nivel, 0.40], null, {cor, tique: 0.09});
-          const yRotulo = Math.max(referencia + 0.36, nivel + 0.19);
-          rotulo(`h${indice} = ${fmt(altura, 2)} m`, [x, yRotulo, 0.57], {cor});
-          rotulo(`ρ${indice} = ${fmt(rho)} kg/m³`, [x, base - 0.13, 0.91], {cor});
+          const yRotulo = Math.max(-0.45, nivel + 0.41);
+          rotulo(`h${indice} = ${fmt(altura, 2)} m`, [x, yRotulo, 0.57],
+            {cor, tipo: lado > 0 ? 'destaque' : 'valor'});
+          rotulo(`ρ${indice} = ${fmt(rho)} kg/m³`, [x, base - 0.36, 0.91], {cor, tipo: 'valor'});
         }
         api.line([[x1, referencia, 0.51], [x2, referencia, 0.51]], cores.amarelo,
           {dashed: true, dash: 0.13, gap: 0.08});
         api.ball([x1, referencia, 0.51], 0.062, cores.amarelo, {seg: 12});
         api.ball([x2, referencia, 0.51], 0.062, cores.amarelo, {seg: 12});
-        rotulo(`Δp = ${fmt(pressao / 1000, 3)} kPa`, [0, referencia + 0.06, 0.51],
-          {cor: cores.amarelo});
+        rotulo('Vasos comunicantes', [0, 2.52, 0], {tipo: 'titulo'});
+        rotulo(`Δp = ${fmt(pressao / 1000, 3)} kPa`, [0, referencia + 0.48, 0.51],
+          {cor: cores.amarelo, tipo: 'destaque'});
 
         api.caption('As superfícies estão abertas ao ar. No nível amarelo, que passa pela interface '
           + 'entre os líquidos no ramo direito, os dois lados têm a mesma pressão acima da atmosférica (ρ₁gh₁ = ρ₂gh₂). '
@@ -156,15 +161,18 @@
           } else {
             geral.seta([0, y, z], [0, y + comp(f), z], cor, {raio: 0.035, parent: pistao});
           }
-          rotulo(`F${indice} = ${fmt(f)} N`, [sentido * (0.64 + raio * 0.56), 0.23, z],
-            {cor, parent: pistao});
+          rotulo(`F${indice} = ${fmt(f)} N`, [x + sentido * 0.96, -0.07, 0.30],
+            {cor, tipo: sentido > 0 ? 'destaque' : 'valor'});
           geral.medida([x, partida, raio + 0.28], [x, partida + sentido * deslocamento * curso, raio + 0.28],
             null, {cor, tique: 0.095});
-          rotulo(`d${indice} = ${fmt(deslocamento, 2)} cm`, [x, base - 0.12, 1.50], {cor});
+          rotulo(`d${indice} = ${fmt(deslocamento, 2)} cm`, [x, base - 0.30, 1.50],
+            {cor, tipo: sentido > 0 ? 'destaque' : 'valor'});
           lados.push({liquido, pistao, x, cursoFinal: sentido * deslocamento * curso});
         }
-        rotulo(`A₂/A₁ = ${fmt(razao)}`, [0, partida + 0.09, 0], {cor: cores.ciano});
-        rotulo(`W = ${fmt(trabalho)} J`, [0, base + 0.26, 0.42], {cor: cores.ciano});
+        rotulo('Êmbolo menor', [x1, 2.60, 0], {cor: cores.laranja, tipo: 'titulo'});
+        rotulo('Êmbolo maior', [x2, 2.60, 0], {cor: cores.verde, tipo: 'titulo'});
+        rotulo(`A₂/A₁ = ${fmt(razao)}`, [0, 0.46, 0], {cor: cores.ciano, tipo: 'valor'});
+        rotulo(`W = ${fmt(trabalho)} J`, [0, base + 0.68, 0.42], {cor: cores.ciano, tipo: 'valor'});
 
         const cursoNaCena = fracao => {
           for (const {liquido, pistao, x, cursoFinal} of lados) {
@@ -224,12 +232,13 @@
         }
         geral.seta([xSeta, 0, z], [xSeta, -comp(peso), z], cores.vermelho,
           {raio: 0.037, parent: corpo});
-        rotulo(`E = ${fmt(empuxo, 2)} N`, [-1.40, yEmpuxo + 0.38, z],
-          {cor: cores.verde, parent: corpo});
-        rotulo(`P = ${fmt(peso, 2)} N`, [1.29, -0.31, z], {cor: cores.vermelho, parent: corpo});
-        rotulo(`ρc = ${fmt(+p.rho)} kg/m³`, [0.38, lado / 2 + 0.83, -0.24],
-          {cor: cores.laranja, parent: corpo});
-        rotulo(`ρf = ${fmt(+p.fluid)} kg/m³`, [x - 0.74, base - 0.10, 1.68], {cor: cores.ciano});
+        rotulo('Corpo no fluido', [x - 0.58, 2.89, 0], {tipo: 'titulo'});
+        rotulo(`E = ${fmt(empuxo, 2)} N`, [x - 1.32, 0.75, 0.32],
+          {cor: cores.verde, tipo: 'destaque'});
+        rotulo(`P = ${fmt(peso, 2)} N`, [0.04, -0.48, 0.87], {cor: cores.vermelho, tipo: 'valor'});
+        rotulo(`ρc = ${fmt(+p.rho)} kg/m³`, [x + 0.22, 2.22, 0],
+          {cor: cores.laranja, tipo: 'valor'});
+        rotulo(`ρf = ${fmt(+p.fluid)} kg/m³`, [x - 0.74, base - 0.34, 1.40], {cor: cores.ciano, tipo: 'valor'});
 
         const direita = 1.92, alturaBase = base + 0.15;
         fis.bloco([direita, base + 0.075, 0], [2.16, 0.15, 2.10], cores.azul);
@@ -239,12 +248,14 @@
           api.solid(new api.THREE.BoxGeometry(lado, imersa, lado), corFluido,
             {at: [direita, alturaBase + imersa / 2, 0], opacity: opacidade + 0.25, edgeColor: cores.ciano});
         }
-        rotulo(`V deslocado = ${fmt(submersa * volume, 3)} L`, [direita + 0.28, alturaBase + lado + 0.33, 0],
-          {cor: cores.ciano});
-        rotulo(`Imersão: ${fmt(+p.sub)}%`, [direita, base - 0.10, 1.12], {cor: cores.ciano});
+        rotulo('Líquido deslocado', [direita, 1.54, 0], {cor: cores.ciano, tipo: 'titulo'});
+        rotulo(`V = ${fmt(submersa * volume, 3)} L`, [direita, 0.92, 0], {cor: cores.ciano, tipo: 'valor'});
+        rotulo(`Imersão: ${fmt(+p.sub)}%`, [direita, base - 0.34, 1.12], {cor: cores.ciano, tipo: 'valor'});
 
         const tendencia = Math.abs(resultante) < 1e-9 ? 'equilíbrio vertical'
           : resultante > 0 ? 'tendência de subir' : 'tendência de descer';
+        rotulo(`E − P = ${fmt(resultante, 2)} N`, [0.48, -1.19, 0.60],
+          {cor: cores.amarelo, tipo: 'destaque'});
         api.caption(`À direita, o líquido deslocado ocupa ${fmt(+p.sub)}% do volume do cubo. `
           + `E = ${fmt(empuxo, 3)} N e P = ${fmt(peso, 3)} N. `
           + `Na posição imposta, E − P = ${fmt(resultante, 3)} N (${tendencia}, considerando só essas forças). `

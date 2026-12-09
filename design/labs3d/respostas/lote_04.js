@@ -109,7 +109,7 @@
     pitch: 0.28,
     spin: false,
     build: api => ({
-      update(p) {
+      update(p, resultado) {
         const T = api.THREE;
         const fd = clamp(num(p.fd, 40), 0, 100);
         const fe = clamp(num(p.fe, 10), 0, 100);
@@ -179,22 +179,24 @@
           safeArrow(api, [0, yVecTop + 0.36, zTrack], [sgn * lenA, yVecTop + 0.36, zTrack], PAL.verde, { parent: bloco });
         }
 
-        api.label(`m = ${fmt(mass, 1)} kg`, [0, yTrack - 0.45, zTrack + 0.45], { color: PAL.roxo, cls: 'x3d-small' });
-        api.label(`F_d = ${fmt(fd, 0)} N`, [2.5, yCentro + 0.45, zTrack], { color: PAL.azul, cls: 'x3d-small' });
-        api.label(`F_e = ${fmt(fe, 0)} N`, [-2.5, yCentro + 0.45, zTrack], { color: PAL.vermelho, cls: 'x3d-small' });
-        api.label(`ΣF = ${fmt(fres, 1)} N`, [0, yVecTop + 0.9, zTrack], { color: PAL.laranja });
-        api.label(`a = ${fmt(acc, 2)} m/s²`, [0, yVecTop + 1.35, zTrack], { color: PAL.verde });
+        const [aceleracaoLab, resultanteLab] = resultado.metrics;
+        api.label('Forças no bloco', [0, -2.55, zTrack], { cls: 'x3d-titulo' });
+        api.label(`m = ${fmt(mass, 1)} kg`, [0, yTrack - 0.52, zTrack + 0.45], { color: PAL.roxo, cls: 'x3d-valor' });
+        api.label(`F_d = ${fmt(fd, 0)} N`, [2.5, yCentro - 0.51, zTrack + 0.55], { color: PAL.azul, cls: 'x3d-valor' });
+        api.label(`F_e = ${fmt(fe, 0)} N`, [-2.5, yCentro - 0.51, zTrack + 0.55], { color: PAL.vermelho, cls: 'x3d-valor' });
+        api.label(`ΣF = ${fmt(resultanteLab.value, 1)} N`, [-1.84, yVecTop + 1.17, zTrack], { color: PAL.laranja, cls: 'x3d-valor x3d-destaque' });
+        api.label(`a = ${fmt(aceleracaoLab.value, 2)} m/s²`, [1.84, yVecTop + 1.17, zTrack], { color: PAL.verde, cls: 'x3d-valor x3d-destaque' });
 
         const z3 = -2.1;
-        const y3 = 0.85;
+        const y3 = 2.25;
         api.solid(new T.BoxGeometry(4.6, 1.4, 0.08), PAL.cinza, { at: [0, y3, z3 - 0.25], opacity: 0.16, edges: true });
         api.solid(new T.BoxGeometry(0.55, 0.55, 0.55), PAL.azul, { at: [-0.95, y3 - 0.1, z3], opacity: 0.85 });
         api.solid(new T.BoxGeometry(0.55, 0.55, 0.55), PAL.verde, { at: [0.95, y3 - 0.1, z3], opacity: 0.85 });
         safeArrow(api, [0.95, y3 - 0.1, z3 + 0.34], [1.9, y3 - 0.1, z3 + 0.34], PAL.azul);
         safeArrow(api, [-0.95, y3 - 0.1, z3 + 0.34], [-1.9, y3 - 0.1, z3 + 0.34], PAL.verde);
-        api.label('3ª Lei: ação e reação em corpos distintos', [0, y3 + 0.52, z3], { color: PAL.amarelo, cls: 'x3d-small' });
-        api.label('F_BA', [-1.55, y3 - 0.55, z3 + 0.2], { color: PAL.verde, cls: 'x3d-small' });
-        api.label('F_AB', [1.55, y3 - 0.55, z3 + 0.2], { color: PAL.azul, cls: 'x3d-small' });
+        api.label('Ação e reação', [0, y3 + 1.12, z3], { color: PAL.amarelo, cls: 'x3d-titulo' });
+        api.label('F_BA', [-2.45, y3 + 0.32, z3 + 0.2], { color: PAL.verde, cls: 'x3d-valor' });
+        api.label('F_AB', [2.30, y3 + 0.41, z3 + 0.2], { color: PAL.azul, cls: 'x3d-valor' });
 
         if (!api.reduceMotion) {
           if (Math.abs(acc) < 1e-3) {
@@ -230,7 +232,7 @@
     pitch: 0.22,
     spin: false,
     build: api => ({
-      update(p) {
+      update(p, resultado) {
         const T = api.THREE;
         const mass = clamp(num(p.mass, 20), 1, 100);
         const a = clamp(num(p.a, 2), -8, 8);
@@ -307,9 +309,9 @@
           const sgnA = a > 0 ? 1 : -1;
           const lenA = clamp(0.45 + (Math.abs(a) / 8) * 1.45, 0.45, 1.9);
           safeArrow(api, [xSys - 1.95, 0, 0.2], [xSys - 1.95, sgnA * lenA, 0.2], PAL.ciano);
-          api.label(`a = ${fmt(a, 1)} m/s²`, [xSys - 2.35, sgnA * (lenA + 0.35), 0.2], { color: PAL.ciano, cls: 'x3d-small' });
+          api.label(`a = ${fmt(a, 1)} m/s²`, [xSys - 2.14, sgnA * (lenA + 0.53), 0.2], { color: PAL.ciano, cls: 'x3d-valor' });
         } else {
-          api.label('a = 0 (equilíbrio)', [xSys - 2.3, 0.25, 0.2], { color: PAL.ciano, cls: 'x3d-small' });
+          api.label('a = 0 m/s²', [xSys - 2.15, 0.25, 0.2], { color: PAL.ciano, cls: 'x3d-valor' });
         }
 
         const xBar = 2.65;
@@ -321,10 +323,12 @@
         api.solid(new T.BoxGeometry(0.55, hP, 0.55), PAL.vermelho, { at: [xBar - 0.52, yBar0 + hP * 0.5, 0], opacity: 0.85 });
         api.solid(new T.BoxGeometry(0.55, hS, 0.55), PAL.verde, { at: [xBar + 0.52, yBar0 + hS * 0.5, 0], opacity: 0.85 });
 
-        api.label(`P = ${fmt(peso, 1)} N`, [xBar - 0.55, yBar0 + hP + 0.32, 0.1], { color: PAL.vermelho, cls: 'x3d-small' });
-        api.label(`${simbSust} = ${fmt(sust, 1)} N`, [xBar + 0.62, yBar0 + hS + 0.32, 0.1], { color: PAL.verde });
-        api.label(`ΣF = ${fmt(fres, 1)} N`, [xBar, yBar0 - 0.45, 0.1], { color: PAL.laranja, cls: 'x3d-small' });
-        api.label(`m = ${fmt(mass, 0)} kg (${nomeSust})`, [xSys, -2.25, 0.2], { color: PAL.azul, cls: 'x3d-small' });
+        const [sustentacaoLab, , resultanteLab] = resultado.metrics;
+        api.label('Forças verticais', [xBar - 0.25, 3.10, 0], { cls: 'x3d-titulo' });
+        api.label(`P = ${fmt(peso, 1)} N`, [xBar - 0.68, yBar0 + hP + 0.38, 0.1], { color: PAL.vermelho, cls: 'x3d-valor' });
+        api.label(`${simbSust} = ${fmt(sustentacaoLab.value, 1)} N`, [xBar + 0.29, 2.35, 0.1], { color: PAL.verde, cls: 'x3d-valor x3d-destaque' });
+        api.label(`ΣF = ${fmt(resultanteLab.value, 1)} N`, [xBar, yBar0 - 0.57, 0.1], { color: PAL.laranja, cls: 'x3d-valor x3d-destaque' });
+        api.label(`m = ${fmt(mass, 0)} kg`, [xSys + 0.60, -2.70, 0.2], { color: PAL.azul, cls: 'x3d-valor' });
 
         if (!api.reduceMotion && Math.abs(a) > 0.05) {
           const sgnA = a > 0 ? 1 : -1;
@@ -358,7 +362,7 @@
     pitch: 0.26,
     spin: false,
     build: api => ({
-      update(p) {
+      update(p, resultado) {
         const T = api.THREE;
         const F = clamp(num(p.F, 20), 0, 100);
         const mass = clamp(num(p.mass, 5), 1, 20);
@@ -414,11 +418,11 @@
         safeArrow(api, [-0.15, yCentro + lado * 0.5, zTrack], [-0.15, yCentro + lado * 0.5 + lenNP, zTrack], PAL.verde, { parent: bloco });
         safeArrow(api, [0.15, yCentro, zTrack], [0.15, yCentro - lenNP, zTrack], PAL.roxo, { parent: bloco });
 
-        api.label(`F = ${fmt(F, 0)} N`, [1.5, yCentro + 0.42, zTrack], { color: PAL.azul, cls: 'x3d-small' });
-        api.label(`f_at = ${fmt(fat, 1)} N`, [-1.6, yTrack + 0.42, zTrack + 0.45], { color: desliza ? PAL.vermelho : PAL.amarelo });
-        api.label(`N = P = ${fmt(N, 1)} N`, [-0.15, yCentro + lado * 0.5 + lenNP + 0.28, zTrack], { color: PAL.verde, cls: 'x3d-small' });
-        api.label(desliza ? `Deslizando: a = ${fmt(acc, 2)} m/s²` : 'Repouso (atrito estático)', [0, yTrack - 0.52, zTrack + 0.35], {
-          color: desliza ? PAL.vermelho : PAL.verde
+        const [aceleracaoLab, atritoLab] = resultado.metrics;
+        api.label(`F = ${fmt(F, 0)} N`, [2.35, yCentro + 0.54, zTrack], { color: PAL.azul, cls: 'x3d-valor' });
+        api.label(`f_at = ${fmt(atritoLab.value, 1)} N`, [-2.45, yTrack - 0.69, zTrack + 0.30], { color: desliza ? PAL.vermelho : PAL.amarelo, cls: 'x3d-valor x3d-destaque' });
+        api.label(`a = ${fmt(aceleracaoLab.value, 2)} m/s²`, [1.75, yTrack - 0.69, zTrack + 0.30], {
+          color: desliza ? PAL.vermelho : PAL.verde, cls: 'x3d-valor x3d-destaque'
         });
 
         // Gráfico 3D f_at × F
@@ -432,14 +436,14 @@
         api.solid(new T.BoxGeometry(5.1, 2.8, 0.06), PAL.cinza, { at: [-1.55, 1.5, zG - 0.08], opacity: 0.14, edges: true });
         safeArrow(api, [xG0, yG0, zG], [xG1 + 0.25, yG0, zG], PAL.cinza);
         safeArrow(api, [xG0, yG0, zG], [xG0, yG1 + 0.25, zG], PAL.cinza);
-        api.label('F (N)', [xG1 + 0.45, yG0 - 0.1, zG], { color: PAL.cinza, cls: 'x3d-small' });
-        api.label('f_at (N)', [xG0 - 0.1, yG1 + 0.42, zG], { color: PAL.cinza, cls: 'x3d-small' });
+        api.label('Atrito (N)', [-2.5, yG1 + 0.72, zG], { color: PAL.cinza, cls: 'x3d-titulo' });
+        api.label('F (N)', [xG1 + 0.52, yG0 - 0.37, zG], { color: PAL.cinza, cls: 'x3d-small' });
 
         if (fMax > 0.1) {
           api.line([[mapFX(0), mapFY(0), zG + 0.04], [mapFX(fMax), mapFY(fMax), zG + 0.04]], PAL.amarelo);
           api.line([[mapFX(fMax), mapFY(fMax), zG + 0.04], [mapFX(fMax), mapFY(fk), zG + 0.04]], PAL.cinza, { dashed: true });
           api.line([[mapFX(fMax), mapFY(fk), zG + 0.04], [mapFX(maxAxis), mapFY(fk), zG + 0.04]], PAL.vermelho);
-          api.label(`μ_s·N = ${fmt(fMax, 1)} N`, [clamp(mapFX(fMax), xG0 + 0.8, xG1 - 0.5), mapFY(fMax) + 0.28, zG + 0.08], {
+          api.label(`μ_s·N = ${fmt(fMax, 1)} N`, [-2.00, 2.56, zG + 0.08], {
             color: PAL.amarelo,
             cls: 'x3d-small'
           });
@@ -463,7 +467,7 @@
         api.line(ptsBase, PAL.cinza);
         const topoMic = api.group();
         api.line(ptsTopo, desliza ? PAL.vermelho : PAL.amarelo, { parent: topoMic });
-        api.label('Contato microscópico', [xMic, yMic + 1.38, zMic], { color: PAL.ciano, cls: 'x3d-small' });
+        api.label('Asperezas', [xMic, yMic + 1.50, zMic], { color: PAL.ciano, cls: 'x3d-titulo' });
 
         if (!api.reduceMotion) {
           if (desliza) {
@@ -500,7 +504,7 @@
     pitch: 0.22,
     spin: false,
     build: api => ({
-      update(p) {
+      update(p, resultado) {
         const T = api.THREE;
         const mode = p.mode === 'atwood' ? 'atwood' : 'incline';
         const thetaDeg = clamp(num(p.theta, 30), 0, 70);
@@ -538,10 +542,8 @@
               arcPts.push([xDir - Math.cos(ang) * rArc, yBase + Math.sin(ang) * rArc, 0.78]);
             }
             api.line(arcPts, PAL.amarelo);
-            api.label(`θ = ${fmt(thetaDeg, 0)}°`, [xDir - 1.45, yBase + 0.36, 0.82], { color: PAL.amarelo, cls: 'x3d-small' });
           } else {
             api.solid(new T.BoxGeometry(L, 0.14, 1.5), PAL.cinza, { at: [0, yBase + 0.07, 0], opacity: 0.4 });
-            api.label('θ = 0° (plano horizontal)', [0, yBase - 0.4, 0.9], { color: PAL.amarelo, cls: 'x3d-small' });
           }
 
           const uPar = [cosT, -sinT];
@@ -584,11 +586,16 @@
             safeArrow(api, offTop, [offTop[0] + uPar[0] * lenA, offTop[1] + uPar[1] * lenA, 0.16], PAL.laranja, { parent: blocoGrupo });
           }
 
-          api.label('P = mg', [c0[0] - 0.15, c0[1] - sc - 0.25, 0.12], { color: PAL.roxo, cls: 'x3d-small' });
-          api.label(`N = P⊥ = mg·${fmt(cosT, 2)}`, [c0[0] - pPerpVec[0] + 0.5, c0[1] - pPerpVec[1] + 0.2, 0.12], { color: PAL.verde, cls: 'x3d-small' });
-          api.label(`P∥ = mg·${fmt(sinT, 2)}`, [c0[0] + pParVec[0] + 0.65, c0[1] + pParVec[1], 0.12], { color: PAL.azul, cls: 'x3d-small' });
-          api.label(`f_c = μ·N (μ=${fmt(mu, 2)})`, [c0[0] - uPar[0] * 1.15, c0[1] - uPar[1] * 1.15 + 0.3, 0.16], { color: PAL.vermelho, cls: 'x3d-small' });
-          api.label(`a = ${fmt(a, 2)} m/s²`, [2.1, 2.0, 0], { color: PAL.laranja });
+          api.label('Rampa', [-2.66, 3.28, -0.7], { cls: 'x3d-titulo' });
+          api.label(`θ = ${fmt(thetaDeg, 0)}°`, [-3.31, -0.68, 0], { color: PAL.amarelo, cls: 'x3d-valor' });
+          api.label('P = mg', [-3.13, 2.42, 0], { color: PAL.roxo, cls: 'x3d-valor' });
+          api.label('N = P⊥', [-3.13, 1.67, 0], { color: PAL.verde, cls: 'x3d-valor' });
+          api.label('P∥', [-3.31, 0.92, 0], { color: PAL.azul, cls: 'x3d-valor' });
+          api.label(`μ = ${fmt(mu, 2)}`, [-3.31, 0.15, 0], { color: PAL.vermelho, cls: 'x3d-valor' });
+          const rampaAlta = thetaDeg >= 48;
+          api.label(`a = ${fmt(resultado.metrics[0].value, 2)} m/s²`,
+            rampaAlta ? [0.83, -3.33, 0] : [2.14, 2.85, -0.45], { color: PAL.laranja, cls: 'x3d-valor x3d-destaque' });
+          api.label(`Polia · m₂/m₁ = ${fmt(ratio, 1)}`, [0.51, 3.65, -0.50], { color: PAL.cinza, cls: 'x3d-small' });
 
           if (!api.reduceMotion) {
             const sMin = 0.8, sMax = L - 0.8;
@@ -675,10 +682,11 @@
             safeArrow(api, [rPolia + 1.1, yMid, 0], [rPolia + 1.1, yMid - sgn * lenA, 0], PAL.laranja);
           }
 
-          api.label('m₁ (1×)', [-rPolia - 0.95, yMid + 0.65, 0.15], { color: PAL.azul });
-          api.label(`m₂ (${fmt(ratio, 1)}×)`, [rPolia + 0.95, yMid + 0.65, 0.15], { color: PAL.roxo });
-          api.label(`T = ${fmt(Tforca / G, 2)}·m₁g`, [0, yPolia - 1.25, 0.25], { color: PAL.verde, cls: 'x3d-small' });
-          api.label(`a = ${fmt(a, 2)} m/s²`, [0, -2.55, 0.15], { color: PAL.laranja });
+          api.label('Máquina de Atwood', [0, yPolia + 1.39, 0], { cls: 'x3d-titulo' });
+          api.label('m₁ (1×)', [-rPolia - 1.17, yMid + 1.65, 0.15], { color: PAL.azul, cls: 'x3d-valor' });
+          api.label(`m₂ (${fmt(ratio, 1)}×)`, [rPolia + 1.17, yMid + 1.65, 0.15], { color: PAL.roxo, cls: 'x3d-valor' });
+          api.label(`T = ${fmt(Tforca / G, 2)}·m₁g`, [-1.88, -3.40, 0.15], { color: PAL.verde, cls: 'x3d-valor' });
+          api.label(`a = ${fmt(resultado.metrics[0].value, 2)} m/s²`, [1.82, -3.40, 0.15], { color: PAL.laranja, cls: 'x3d-valor x3d-destaque' });
 
           if (!api.reduceMotion && Math.abs(a) > 0.05) {
             const sgn = a > 0 ? 1 : -1;
@@ -715,7 +723,7 @@
     pitch: 0.24,
     spin: false,
     build: api => ({
-      update(p) {
+      update(p, resultado) {
         const T = api.THREE;
         const K = clamp(num(p.K, 100), 10, 500);
         const x = clamp(num(p.x, 0.1), -0.5, 0.5);
@@ -735,7 +743,7 @@
 
         api.line([[xEq, yFloor + 0.02, zMain - 0.55], [xEq, yFloor + 1.55, zMain - 0.55]], PAL.verde, { dashed: true });
         safeStick(api, [xEq, yFloor + 0.02, zMain - 0.55], [xEq, yFloor + 0.02, zMain + 0.55], 0.02, PAL.verde);
-        api.label('Equilíbrio (x = 0)', [xEq, yFloor - 0.42, zMain + 0.45], { color: PAL.verde, cls: 'x3d-small' });
+        api.label('Equilíbrio', [-2.66, yFloor - 0.81, zMain], { color: PAL.verde, cls: 'x3d-valor' });
 
         const yCentro = yFloor + 0.48;
         const lado = 0.78;
@@ -752,9 +760,10 @@
           safeArrow(api, [xBloco, yCentro + 0.62, zMain], [xBloco + sgnF * lenF, yCentro + 0.62, zMain], PAL.laranja);
         }
 
-        api.label(`x = ${fmt(x, 2)} m`, [(xEq + xBloco) * 0.5, yFloor + 0.4, zMain + 0.58], { color: PAL.ciano, cls: 'x3d-small' });
-        api.label(`F = ${fmt(F, 1)} N`, [clamp(xBloco, -3.2, 3.2), yCentro + 1.05, zMain], { color: PAL.laranja });
-        api.label(`k = ${fmt(K, 0)} N/m`, [(xParede + xBloco) * 0.5, yCentro + 0.52, zMain - 0.15], { color: corMola, cls: 'x3d-small' });
+        api.label(`x = ${fmt(x, 2)} m`, [0.13, yFloor - 0.81, zMain], { color: PAL.ciano, cls: 'x3d-valor' });
+        const [forcaLab, energiaLab] = resultado.metrics;
+        api.label(`F = ${fmt(forcaLab.value, 1)} N`, [clamp(xBloco, -3.2, 3.2), yCentro + 1.19, zMain], { color: PAL.laranja, cls: 'x3d-valor x3d-destaque' });
+        api.label(`k = ${fmt(K, 0)} N/m`, [-2.57, yCentro, zMain + 0.52], { color: corMola, cls: 'x3d-valor' });
 
         // Gráfico F × x
         const zG = -1.9;
@@ -772,7 +781,7 @@
           criarArea2D(api, [[mapXF(0), yF0], [mapXF(x), mapYF(F)]], yF0, zG + 0.02, PAL.amarelo, 0.34);
         }
         api.ball([mapXF(x), mapYF(F), zG + 0.08], 0.1, PAL.amarelo, { glow: 0xffd84d });
-        api.label('F(x) = −kx (área = U)', [xF0, yF0 + halfGY + 0.36, zG], { color: PAL.laranja, cls: 'x3d-small' });
+        api.label('Força (N)', [xF0, yF0 + halfGY + 0.73, zG], { color: PAL.laranja, cls: 'x3d-titulo' });
 
         // Parábola U(x) = kx²/2
         const xU0 = 2.15, yU0 = 0.3;
@@ -791,7 +800,8 @@
         }
         api.line(uPts, PAL.amarelo);
         api.ball([mapXU(x), mapYU(U), zG + 0.08], 0.11, PAL.verde, { glow: 0x5fdc9e });
-        api.label(`U = ${fmt(U, 2)} J (simétrica em ±x)`, [xU0, yU0 + hUG + 0.36, zG], { color: PAL.amarelo, cls: 'x3d-small' });
+        api.label('Energia (J)', [xU0, 3.54, zG], { color: PAL.amarelo, cls: 'x3d-titulo' });
+        api.label(`U = ${fmt(energiaLab.value, 2)} J`, [xU0, 2.78, zG], { color: PAL.amarelo, cls: 'x3d-valor x3d-destaque' });
 
         if (!api.reduceMotion && Math.abs(x) > 0.01) {
           const zMhs = 2.1;
@@ -801,7 +811,7 @@
           api.tick = t => {
             ghost.position.x = xEq + x * scX * Math.cos(omegaVis * t);
           };
-          api.label('Oscilação livre (MHS)', [xEq, yFloor + 0.45, zMhs], { color: PAL.verde, cls: 'x3d-small' });
+          api.label('MHS', [2.70, yFloor - 0.64, zMhs], { color: PAL.verde, cls: 'x3d-titulo' });
         }
 
         const estado = Math.abs(x) < 1e-4
@@ -818,11 +828,11 @@
   S['t_137'] = {
     title: 'Resultante centrípeta em trajetória circular',
     distance: 11.8,
-    yaw: -0.45,
+    yaw: -0.13,
     pitch: 0.46,
     spin: false,
     build: api => ({
-      update(p) {
+      update(p, resultado) {
         const T = api.THREE;
         const mass = clamp(num(p.mass, 10), 1, 100);
         const v = clamp(num(p.v, 5), 0, 20);
@@ -894,11 +904,12 @@
           });
         }
 
-        api.label(`F_c = ${fmt(fc, 1)} N`, [xMed, yPlano + hMax + 0.38, zMed], { color: PAL.vermelho });
-        api.label(`a_c = ${fmt(ac, 2)} m/s²`, [xMed, yPlano - 0.38, zMed], { color: PAL.laranja, cls: 'x3d-small' });
-        api.label(`v = ${fmt(v, 1)} m/s`, [rVis + 0.55, yPlano + yC + 0.35, -1.1], { color: PAL.ciano });
-        api.label(`m = ${fmt(mass, 0)} kg | r = ${fmt(r, 0)} m`, [0, yPlano - 0.55, rVis + 0.55], { color: PAL.roxo, cls: 'x3d-small' });
-        api.label('N e P se anulam (vertical)', [rVis + 0.3, yPlano + yC + lenPN + 0.3, 0.3], { color: PAL.verde, cls: 'x3d-small' });
+        const [forcaLab, aceleracaoLab] = resultado.metrics;
+        api.label('Trajetória circular', [0.05, 3.27, -0.25], { cls: 'x3d-titulo' });
+        api.label(`F_c = ${fmt(forcaLab.value, 1)} N`, [2.57, 2.39, -0.55], { color: PAL.vermelho, cls: 'x3d-valor x3d-destaque' });
+        api.label(`a_c = ${fmt(aceleracaoLab.value, 2)} m/s²`, [-2.49, 2.39, -0.55], { color: PAL.laranja, cls: 'x3d-valor x3d-destaque' });
+        api.label(`v = ${fmt(v, 1)} m/s`, [-2.78, yPlano - 0.70, 1.80], { color: PAL.ciano, cls: 'x3d-valor' });
+        api.label(`m = ${fmt(mass, 0)} kg | r = ${fmt(r, 0)} m`, [0, yPlano - 0.52, Math.min(rVis + 0.55, 3.65)], { color: PAL.roxo, cls: 'x3d-small' });
 
         if (!api.reduceMotion && v > 0.05) {
           const omegaVis = clamp(omega * 0.85, 0.35, 4.5);

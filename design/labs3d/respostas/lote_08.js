@@ -40,7 +40,7 @@
     }
   }
 
-  S.t_150 = cena('Temperatura e escalas termométricas', 11.6, -0.08, 0.02, (api, p, valores) => {
+  S.t_150 = cena('Temperatura e escalas termométricas', 10.8, -0.08, 0.02, (api, p, valores) => {
     const {geral, fis, cores, fmt, rotulo, segmentos} = api.kit;
     const [kelvinInicial, fahrenheitInicial, kelvinFinal, deltaF] = valores;
     const inicial = +p.T;
@@ -64,18 +64,20 @@
         if (y > base && y < base + altura) marcas.push([[x + 0.21, y, 0.02], [x + (t % 100 ? 0.38 : 0.55), y, 0.02]]);
       }
       segmentos(marcas, cores.cinza);
-      rotulo(nome, [x, 2.03, 0], {grande: true});
-      rotulo(`${fmt(antes)} ${unidade}`, [x, -1.9, 0], {cor: cores.ciano});
-      rotulo(`${fmt(depois)} ${unidade}`, [x, -2.42, 0], {cor: cores.laranja});
+      rotulo(nome, [x, 2.18, 0], {tipo: 'titulo'});
+      rotulo(`${fmt(antes)} ${unidade}`, [x, -1.89, 0], {cor: cores.ciano, tipo: 'valor'});
+      rotulo(`${fmt(depois)} ${unidade}`, [x, -2.53, 0], {cor: cores.laranja, tipo: 'valor'});
     }
     for (const [t, cor] of [[inicial, cores.ciano], [inicial + delta, cores.laranja]]) {
       const y = nivel(t);
       api.line([[-2.94, y, -0.02], [3.03, y, -0.02]], cor, {dashed: true, dash: 0.09, gap: 0.07, opacity: 0.68});
     }
+    rotulo(`ΔT = ${fmt(kelvinFinal - kelvinInicial)} K = ${fmt(deltaF)} °F`, [0, -3.27, 0],
+      {cor: cores.amarelo, tipo: 'destaque'});
     api.caption(`Da marca inicial ciano à final laranja, o aquecimento ocupa a mesma altura nas três colunas: ΔT = ${fmt(delta)} °C = ${fmt(delta)} K = ${fmt(deltaF)} °F. Os termômetros estão fora de escala física.`);
   });
 
-  S.t_151 = cena('Dilatação térmica de um cubo', 10.1, -0.23, 0.26, (api, p, [dL, dA, dV]) => {
+  S.t_151 = cena('Dilatação térmica de um cubo', 10.1, -0.18, 0.19, (api, p, [dL, dA, dV]) => {
     const {fis, geral, cores, fmt, rotulo, segmentos} = api.kit;
     const [material, alpha, tom] = materiais[p.material];
     const cor = cores[tom];
@@ -93,15 +95,15 @@
           [[x + s, y - h, h + 0.006], [x + s, y + h, h + 0.006]]);
       }
       segmentos(face, cores.amarelo, {opacity: 0.75});
-      rotulo(titulo, [x, y + h + 0.64, 0], {grande: true});
+      rotulo(titulo, [x, y + h + 0.75, 0], {tipo: 'titulo'});
     }
     if (dL !== 0) api.solid(new api.THREE.BoxGeometry(inicial, inicial, inicial), cores.cinza,
       {at: [1.8, y, 0], opacity: 0, edgeColor: cores.cinza});
     geral.medida([-2.05 - inicial / 2, -1.85, 0.5], [-2.05 + inicial / 2, -1.85, 0.5],
       `L₀ = ${fmt(L)} m`, {normal: [0, -1, 0], cor: cores.cinza});
-    rotulo(`ΔL = ${fmt(dL, 4)} mm`, [1.8, -1.48, 0.65], {cor});
-    rotulo(`ΔA ≈ ${fmt(dA, 4)} cm²`, [1.8, -1.97, 0.65], {cor: cores.amarelo});
-    rotulo(`ΔV ≈ ${fmt(dV, 3)} cm³`, [1.8, -2.46, 0.65], {cor});
+    rotulo(`ΔL = ${fmt(dL, 4)} mm`, [1.8, -1.48, 0.65], {cor, tipo: 'destaque'});
+    rotulo(`ΔA ≈ ${fmt(dA, 4)} cm²`, [1.8, -2.06, 0.65], {cor: cores.amarelo, tipo: 'valor'});
+    rotulo(`ΔV ≈ ${fmt(dV, 3)} cm³`, [1.8, -2.64, 0.65], {cor, tipo: 'destaque'});
     api.caption(`${material}, com α ≈ ${alpha} × 10⁻⁶ K⁻¹ e ΔT = ${fmt(+p.dT)} °C. A malha amarela acompanha uma face e o contorno cinza marca o tamanho inicial. Cubos fora de escala, com deformação relativa ampliada 90 vezes.`);
   });
 
@@ -115,13 +117,14 @@
     const cor = fusao ? cores.azul : corTermica(api, fracao);
     const x = -2.58;
     amostra(api, x, escala, fusao ? fracao : 1, fusao ? 1 - fracao : 0, 0, cor);
-    rotulo(fusao ? 'Fusão a 0 °C' : 'Água líquida', [x, 2.14, 0], {grande: true});
-    rotulo(`${fmt(massa)} kg`, [x, -1.91, 0], {cor: cores.ciano});
-    rotulo(fusao ? `${fmt(ajuste)}% fundido` : `ΔT = ${fmt(ajuste)} °C`, [x, -2.44, 0], {cor});
+    rotulo(fusao ? 'Fusão a 0 °C' : 'Água líquida', [x, 2.48, 0], {tipo: 'titulo'});
+    rotulo(`${fmt(massa)} kg`, [x, -1.87, 0], {cor: cores.ciano, tipo: 'valor'});
+    rotulo(fusao ? `${fmt(ajuste)}% fundido` : `ΔT = ${fmt(ajuste)} °C`, [x, -2.56, 0], {cor, tipo: 'valor'});
     const limite = massa * (fusao ? 334 : 418);
     geral.grafico({at: [1.67, 0.21, 0], largura: 3.35, altura: 3.04, x: [0, 100], y: [0, limite],
       pontos: [[0, 0], [100, limite]], cor, marcador: [ajuste, Q], titulo: 'Calor absorvido (kJ)'});
-    rotulo(fusao ? 'Fusão (%)' : 'ΔT (°C)', [1.67, -2.15, 0]);
+    rotulo(fusao ? 'Fusão (%)' : 'ΔT (°C)', [1.67, -1.84, 0], {tipo: 'nota'});
+    rotulo(`Q = ${fmt(Q)} kJ`, [1.67, -2.53, 0], {cor, tipo: 'destaque'});
     api.caption(fusao
       ? `Q = ${fmt(Q)} kJ. A energia funde ${fmt(massa * fracao)} kg do gelo a 0 °C e pressão constante. O béquer e a amostra estão fora de escala física.`
       : `Q = ${fmt(Q)} kJ para elevar a temperatura de ${fmt(massa)} kg de água líquida em ${fmt(ajuste)} °C. A cor indica ΔT. O béquer e a amostra estão fora de escala física.`);
@@ -138,8 +141,9 @@
     const vapor = fervendo ? fracao : 0;
     const x = -2.75;
     amostra(api, x, 0.76 + 0.31 * Math.cbrt(massa / 3), liquido, gelo, vapor, cores.agua);
-    rotulo(`${fmt(T)} °C`, [x, -1.92, 0.3], {grande: true, cor: cores.ciano});
-    rotulo(estado, [x, -2.42, 0.3]);
+    rotulo('Amostra de água', [x, 2.51, 0], {tipo: 'titulo'});
+    rotulo(`T = ${fmt(T)} °C`, [x, -1.99, 0.3], {tipo: 'destaque', cor: cores.ciano});
+    rotulo(estado, [x, -2.69, 0.3], {tipo: 'valor'});
 
     const fases = [[0, -20], [42 * massa, 0], [376 * massa, 0], [794 * massa, 100], [3050 * massa, 100]];
     const inicioVaporizacao = fases[3][0];
@@ -153,24 +157,26 @@
       x: [0, limiteQ], y: [-30, 120],
       series, marcador: [Q, T], titulo: 'Temperatura (°C)'});
     const borda = sx(0);
-    for (const temperatura of [-30, 0, 100]) {
+    for (const temperatura of [0, 100]) {
       const y = sy(temperatura);
       api.line([[borda - 0.14, y, 0], [borda, y, 0]], cores.cinza, {parent: grupo});
-      rotulo(`${fmt(temperatura)} °C`, [borda - 0.43, y, 0], {parent: grupo});
+      rotulo(`${fmt(temperatura)} °C`, [borda + 0.24, y - 0.13, 0], {parent: grupo, tipo: 'nota'});
     }
     api.line([[borda, sy(100), 0], [sx(inicioVaporizacao), sy(100), 0]], cores.cinza,
       {parent: grupo, dashed: true, opacity: 0.55});
     const meioFusao = (fases[1][0] + fases[2][0]) / 2;
     const meioVaporizacao = (inicioVaporizacao + Math.min(fases[4][0], limiteQ)) / 2;
-    rotulo('Fusão', [sx(meioFusao), sy(0) - 0.29, 0], {parent: grupo, cor: tons[1]});
-    rotulo('Vaporização', [sx(meioVaporizacao), sy(100) + 0.31, 0], {parent: grupo, cor: tons[3]});
-    rotulo('Q acumulado (kJ)', [1.65, -2.26, 0]);
+    rotulo('Fusão', [Math.max(borda + 0.92, sx(meioFusao) + 0.22), sy(0) + 0.56, 0],
+      {parent: grupo, cor: tons[1], tipo: 'valor'});
+    rotulo('Vaporização', [sx(meioVaporizacao) - 0.29, sy(100) - 0.48, 0],
+      {parent: grupo, cor: tons[3], tipo: 'valor'});
+    rotulo('Q acumulado (kJ)', [1.65, -2.19, 0], {tipo: 'nota'});
     const transicao = fervendo ? ` ${fmt(percentual)}% vaporizado.`
       : estado === 'Mistura de gelo e água' ? ` ${fmt(percentual)}% fundido.` : '';
     api.caption(`O ponto amarelo marca ${fmt(Q)} kJ absorvidos por ${fmt(massa)} kg de água, inicialmente gelo a −20 °C, a 1 atm.${transicao} A amostra, o recipiente e o movimento das partículas estão fora de escala.`);
   });
 
-  S.t_154 = cena('Condução e radiação térmica', 9.25, -0.25, 0.25, (api, p, [potencia, parametro]) => {
+  S.t_154 = cena('Condução e radiação térmica', 10.05, -0.17, 0.18, (api, p, [potencia, parametro]) => {
     const {geral, fis, cores, fmt, rotulo} = api.kit;
     const radiacao = p.mode === 'radiation';
     const T = +p.T;
@@ -185,8 +191,10 @@
     const bordaFria = radiacao ? 2.55 : 2.04;
     fis.bloco([bordaQuente - 0.14, centroY, 0], [0.28, altura, profundidade], quente, {opacity: 0.92});
     fis.bloco([bordaFria + 0.14, centroY, 0], [0.28, altura, profundidade], cores.azul, {opacity: 0.85});
-    rotulo(`${fmt(T)} °C`, [bordaQuente, centroY + altura / 2 + 0.53, 0], {cor: quente, grande: true});
-    rotulo(radiacao ? 'Ambiente a 20 °C' : 'Face a 20 °C', [bordaFria, centroY + altura / 2 + 0.53, 0], {cor: cores.ciano});
+    rotulo(radiacao ? 'Radiação' : 'Condução', [-0.32, 2.99, -0.26], {tipo: 'titulo'});
+    rotulo(`${fmt(T)} °C`, [bordaQuente, centroY + altura / 2 + 0.64, 0], {cor: quente, tipo: 'valor'});
+    rotulo(radiacao ? 'Ar · 20 °C' : 'Face · 20 °C', [bordaFria - 0.18, centroY + altura / 2 + 0.64, 0],
+      {cor: cores.ciano, tipo: 'valor'});
 
     if (radiacao) {
       const emissao = ((T + 273.15) / 473.15) ** 4;
@@ -218,9 +226,9 @@
       const zSeta = radiacao ? 0.18 : profundidade / 2 + 0.15;
       geral.seta([-tamanho / 2, ySeta, zSeta], [tamanho / 2, ySeta, zSeta], cores.amarelo, {raio: 0.045, ponta: 0.25});
     }
-    rotulo(`P líquida = ${fmt(potencia)} W`, [0, -2.06, 0.55], {cor: cores.amarelo, grande: true});
-    rotulo(`A = ${fmt(A)} m²`, [-2.82, -2.55, 0.2]);
-    rotulo(radiacao ? `ε = ${fmt(parametro)}` : `k = ${fmt(parametro)} W/(m·K)`, [2.38, -2.49, 0.54]);
+    rotulo(`P líquida = ${fmt(potencia)} W`, [0, -2.05, 0.55], {cor: cores.amarelo, tipo: 'destaque'});
+    rotulo(`A = ${fmt(A)} m²`, [-2.46, -3.04, 0.2]);
+    rotulo(radiacao ? `ε = ${fmt(parametro)}` : `k = ${fmt(parametro)} W/(m·K)`, [2.00, -2.90, 0.2]);
     geral.barra([3.13, -1.18, 0.1], material, 100, cores.roxo, {altura: 1.78, raio: 0.09, rotulo: false});
     api.caption(radiacao
       ? 'A trilha laranja representa a emissão da superfície. A trilha ciano representa a radiação do ambiente que ela absorve. A seta amarela indica o saldo e a barra roxa indica a emissividade. Placas, ondas e setas fora de escala.'
@@ -250,9 +258,10 @@
       for (const lateral of [-0.74, 0.74]) {
         api.stick([x + lateral, fundo, -0.66], [x + lateral, fundo + alturaMaxima + 0.29, -0.66], 0.029, cores.cinza);
       }
-      rotulo(nomeEstado, [x, 2.35, 0], {grande: true});
-      rotulo(`${fmt(volume)} L`, [x, -1.85, 0]);
-      rotulo(`${fmt(pressao)} kPa`, [x, -2.42, 0], {cor: cores.ciano});
+      rotulo(nomeEstado, [x, 2.49, 0], {tipo: 'titulo'});
+      rotulo(`${fmt(volume)} L`, [x, -1.82, 0], {tipo: 'valor'});
+      rotulo(`${fmt(pressao, 1)} kPa`, [x, -2.51, 0],
+        {cor: cores.ciano, tipo: nomeEstado === 'Final' ? 'destaque' : 'valor'});
     }
     const maxV = Math.ceil(Math.max(V1, V2) / 5) * 5;
     const maxP = Math.ceil(Math.max(P1, P2) / 50) * 50;
@@ -262,7 +271,8 @@
       return [v, isoT ? P1 * V1 / v : P1 + s * (P2 - P1)];
     });
     const grafico = geral.grafico({at: [2.06, 0.20, 0], largura: 2.88, altura: 3.00,
-      x: [0, maxV], y: [0, maxP], pontos, cor: cores.ciano, marcador: [V2, P2], titulo: 'Pressão (kPa)'});
+      x: [0, maxV], y: [0, maxP], pontos, cor: cores.ciano, marcador: [V2, P2]});
+    rotulo('Pressão (kPa)', [2.16, 2.45, 0], {tipo: 'titulo'});
     if (W !== 0) {
       const vertices = [];
       const y0 = grafico.sy(0);
@@ -284,8 +294,8 @@
       api.circle(0.095, cores.ciano, {at: [grafico.sx(V1), grafico.sy(P1), 0.05],
         rot: [Math.PI / 2, 0, 0], parent: grafico.grupo, n: 24});
     }
-    rotulo('Volume (L)', [2.06, -1.89, 0]);
-    rotulo(`W = ${fmt(W)} J`, [2.06, -2.45, 0], {cor: cores.amarelo});
+    rotulo('Volume (L)', [2.06, -1.99, 0], {tipo: 'nota'});
+    rotulo(`W = ${fmt(W)} J`, [2.06, -2.61, 0], {cor: cores.amarelo, tipo: 'destaque'});
     api.caption(`${nome} de 1 mol de gás ideal, de ${fmt(T1)} K a ${fmt(T2)} K. A altura do gás sob cada êmbolo é proporcional ao volume. No gráfico, o anel ciano marca o início e o ponto amarelo marca o fim. A área sombreada dá o módulo de W. Êmbolos e partículas fora de escala.`);
   });
 })();

@@ -39,14 +39,15 @@
       const escala = 0.048;
       const dx = escala * paralela, dy = escala * F * Math.sin(theta);
       const alcance = Math.max(-inicio - dx, fim + dx + 0.3);
-      api.frame(Math.max(9.4, 2.65 * (alcance + 0.5), 3 * (dy + 0.5)));
+      const distancia = Math.max(9.4, 2.65 * (alcance + 0.5), 3 * (dy + 0.5));
+      api.frame(distancia);
 
       trilho(api, -3.20, 3.20, eixo, 0);
       geral.trilha([[inicio, eixo + 0.04, 0], [fim, eixo + 0.04, 0]], cores.ciano);
       const cota = -1.52;
       for (const x of [inicio, fim]) api.line([[x, eixo, 0.39], [x, cota, 0.68]], cores.ciano, {dashed: true});
       geral.medida([inicio, cota, 0.68], [fim, cota, 0.68], null, {cor: cores.ciano, tique: 0.09});
-      rotulo(`d = ${fmt(d)} m`, [(inicio + fim) / 2, cota - 0.31, 0.68], {cor: cores.ciano});
+      rotulo(`d = ${fmt(d)} m`, [-0.18 * distancia, -0.194 * distancia, 0], {cor: cores.ciano});
 
       const bloco = fis.bloco([inicio, eixo + 0.36, 0], [0.88, 0.72, 0.74], cores.azul);
       const origem = [0, 0.25, 0.38];
@@ -59,12 +60,8 @@
         {parent: bloco, raio: 0.015, ponta: 0.08});
 
       const raioArco = k.clamp(0.55 * F * escala, 0.30, 0.58);
-      const anguloMeio = theta / 2;
       geral.angulo(origem, [1, 0, 0], dir, raioArco, '',
         {parent: bloco, normal: [0, 0, 1], cor: cores.amarelo});
-      rotulo(`θ = ${fmt(graus)}°`, [(raioArco + 0.32) * Math.cos(anguloMeio),
-        origem[1] + (raioArco + 0.32) * Math.sin(anguloMeio) + 0.10, origem[2]],
-        {parent: bloco, cor: cores.amarelo});
 
       // Se os vetores são colineares, separe as setas na face do bloco para que ambas apareçam.
       const yParalela = graus === 0 || graus === 180 ? origem[1] - 0.19 : origem[1];
@@ -82,14 +79,14 @@
           {parent: bloco, raio: 0.037, ponta: 0.22});
         geral.seta(origem, ponta, cores.laranja, {parent: bloco, raio: 0.050, ponta: 0.28});
       }
-      rotulo(`F = ${fmt(F)} N`, [ponta[0] - (dx <= 0 ? 0.29 : 0), ponta[1] + 0.47, ponta[2]],
-        {parent: bloco, cor: cores.laranja});
-      rotulo(`F∥ = ${fmt(paralela)} N`, [dx + 0.20 * Math.sign(dx), yParalela - 0.36, origem[2]],
-        {parent: bloco, cor: cores.verde});
+      const linhaValores = -0.283 * distancia;
+      rotulo(`F = ${fmt(F)} N`, [-0.23 * distancia, linhaValores, 0], {cor: cores.laranja, tipo: 'valor'});
+      rotulo(`θ = ${fmt(graus)}°`, [0, linhaValores, 0], {cor: cores.amarelo, tipo: 'valor'});
+      rotulo(`F∥ = ${fmt(paralela)} N`, [0.23 * distancia, linhaValores, 0], {cor: cores.verde, tipo: 'valor'});
 
       const corTrabalho = W < 0 ? cores.vermelho : cores.ciano;
-      fis.bloco([2.14, -1.28, 0.64], [1.82, 0.48, 0.12], cores.cinza, {corBorda: corTrabalho});
-      rotulo(`W = ${fmt(W)} J`, [2.14, -1.28, 0.71], {cor: corTrabalho});
+      rotulo('Trilho', [-0.24 * distancia, 0.248 * distancia, -0.32], {tipo: 'titulo'});
+      rotulo(`W = ${fmt(W)} J`, [0.18 * distancia, -0.194 * distancia, 0], {cor: corTrabalho, tipo: 'destaque'});
 
       if (d > 0 && !api.reduceMotion) anima(t => {
         const fase = Math.min((t % 3.2) / 2.4, 1);
@@ -101,7 +98,7 @@
   };
 
   S.t_141 = {
-    title: 'Energia cinética e potencial', distance: 12.9, yaw: -0.1, pitch: 0.2, spin: false,
+    title: 'Energia cinética e potencial', distance: 11.7, yaw: -0.1, pitch: 0.12, spin: false,
     build: api => ({update(p, r) {
       const {fis, geral, cores, fmt, rotulo, anima} = api.kit;
       const [total, K, Ug, Ue] = r.metrics.map(m => +m.value);
@@ -127,12 +124,16 @@
       api.line([[livre, yBase + 0.08, 0.44], [livre, 1.04, 0.44]], cores.cinza, {dashed: true});
       geral.medida([atual, 1.04, 0.44], [livre, 1.04, 0.44], null, {cor: cores.roxo, tique: 0.10});
 
+      rotulo('Cinética', [-2.68, 3.18, 0], {cor: cores.ciano, tipo: 'titulo'});
+      rotulo('Gravitacional', [0, 3.18, 0], {cor: cores.verde, tipo: 'titulo'});
+      rotulo('Elástica', [2.73, 3.18, 0], {cor: cores.roxo, tipo: 'titulo'});
       rotulo(`v = ${fmt(v)} m/s`, [-2.68, 1.79, 0], {cor: cores.ciano});
-      rotulo(`h = ${fmt(h)} m`, [0, 2.60, 0], {cor: cores.verde});
+      rotulo(`h = ${fmt(h)} m`, [0, 2.46, 0], {cor: cores.verde});
       rotulo(`x = ${fmt(x)} m`, [2.73, 1.79, 0], {cor: cores.roxo});
       rotulo(`m = ${fmt(m)} kg`, [0, -0.42, 0.24], {cor: cores.cinza});
+      rotulo(`E total = ${fmt(total)} J`, [0, -3.52, 0.05], {cor: cores.amarelo, tipo: 'destaque'});
       const max = Math.max(15, K, Ug, Ue);
-      for (const [px, valor, nome, cor] of [[-2.68, K, 'K', cores.ciano], [0, Ug, 'U grav.', cores.verde], [2.73, Ue, 'Uₑ', cores.roxo]]) {
+      for (const [px, valor, nome, cor] of [[-2.85, K, 'K', cores.ciano], [0, Ug, 'Uᵍ', cores.verde], [2.77, Ue, 'Uₑ', cores.roxo]]) {
         geral.barra([px, -2.47, 0.05], valor, max, cor, {altura: 1.30, raio: 0.29, rotulo: false});
         rotulo(`${nome} = ${fmt(valor)} J`, [px, -2.78, 0.05], {cor});
       }
@@ -143,7 +144,7 @@
   };
 
   S.t_142 = {
-    title: 'Conservação da energia mecânica', distance: 9.6, yaw: -0.12, pitch: 0.16, spin: false,
+    title: 'Conservação da energia mecânica', distance: 10.9, yaw: -0.09, pitch: 0.12, spin: false,
     build: api => ({update(p, r) {
       const {fis, geral, cores, fmt, rotulo, anima, clamp} = api.kit;
       const [v, mecanica, dissipada] = r.metrics.map(m => +m.value);
@@ -176,9 +177,13 @@
       for (const [px, valor, nome, cor] of [[0.24, U, 'U', cores.verde],
         [1.64, K, 'K', cores.ciano], [3.03, dissipada, 'Diss.', cores.laranja]]) {
         const barra = geral.barra([px, -1.91, 0], valor, inicial, cor, {altura: 3.35, raio: 0.32, rotulo: false});
-        rotulo(`${nome} ${fmt(valor)} J`, [0, -0.39, 0], {parent: barra, cor});
+        rotulo(`${nome} ${fmt(valor)} J`, [0, nome === 'K' ? -1.26 : -0.49, 0],
+          {parent: barra, cor, tipo: 'valor'});
       }
-      rotulo(`E inicial = ${fmt(inicial)} J`, [1.70, 2.24, 0], {cor: cores.cinza});
+      rotulo('Queda', [x, 3.11, 0], {tipo: 'titulo'});
+      rotulo('Balanço de energia', [1.70, 3.11, 0], {tipo: 'titulo'});
+      rotulo(`E inicial = ${fmt(inicial)} J`, [1.70, 1.81, 0], {cor: cores.cinza});
+      rotulo(`E mecânica = ${fmt(mecanica)} J`, [1.70, 2.48, 0], {cor: cores.amarelo, tipo: 'destaque'});
       api.caption(`No nível ciano, E mecânica = ${fmt(mecanica)} J e ${fmt(dissipada)} J foram convertidos em outras formas. `
         + `A dissipação de ${fmt(+p.diss)}% incide só sobre a energia potencial liberada. `
         + 'O topo de cada medidor corresponde à energia inicial deste ensaio. Corpo e tempo de exibição fora de escala.');
@@ -186,7 +191,7 @@
   };
 
   S.t_143 = {
-    title: 'Potência e rendimento', distance: 12.9, yaw: -0.16, pitch: 0.24, spin: false,
+    title: 'Potência e rendimento', distance: 10.6, yaw: -0.11, pitch: 0.14, spin: false,
     build: api => ({update(p, r) {
       const k = api.kit;
       const {fis, geral, cores, fmt, rotulo, anima} = k;
@@ -199,7 +204,7 @@
       const trabalho = [[-0.19, 0.42, 0], [0.69, 1.03, 0], [3.36, 1.03, 0]];
       const calor = [[-0.19, -0.13, 0], [0.69, -0.73, 0], [3.36, -0.73, 0]];
       fis.bloco([-0.72, 0.16, 0], [1.12, 1.21, 0.91], cores.cinza);
-      rotulo('Máquina', [-0.72, 0.17, 0.51], {cor: cores.cinza});
+      rotulo('Máquina', [-0.79, 1.64, 0], {cor: cores.cinza, tipo: 'titulo'});
       for (const [pontos, valor, cor] of [[entrada, E, cores.azul], [trabalho, util, cores.verde], [calor, perda, cores.laranja]]) {
         geral.trilha(pontos, cor, {tracejada: valor === 0, opacity: valor === 0 ? 0.35 : 0.9});
         if (valor > 0) geral.fluxo(pontos, {n: 5, velocidade: 2.45 / Math.sqrt(tempo), cor, linha: false, raio: 0.085});
@@ -209,8 +214,8 @@
       rotulo(`Dissipada ${fmt(perda)} J`, [2.27, -1.20, 0], {cor: cores.laranja});
       faixa(k, 0.50, -1.79, wUtil, cores.verde);
       faixa(k, 0.50 + wUtil, -1.79, wPerda, cores.laranja);
-      rotulo(`η = ${fmt(eta)}%`, [2.16, -2.35, 0], {cor: cores.cinza});
-      rotulo(`P útil = ${fmt(P)} W`, [2.10, 2.38, 0], {cor: cores.verde});
+      rotulo(`η = ${fmt(eta)}%`, [2.16, -2.35, 0], {cor: cores.cinza, tipo: 'destaque'});
+      rotulo(`P útil = ${fmt(P)} W`, [2.10, 2.43, 0], {cor: cores.verde, tipo: 'destaque'});
 
       const centro = [-2.49, -1.33, 0.05], raio = 0.65;
       api.circle(raio, cores.cinza, {at: centro, rot: [Math.PI / 2, 0, 0]});
@@ -228,7 +233,7 @@
   };
 
   S.t_144 = {
-    title: 'Impulso e quantidade de movimento', distance: 13.4, yaw: -0.07, pitch: 0.14, spin: false,
+    title: 'Impulso e quantidade de movimento', distance: 11.0, yaw: -0.07, pitch: 0.09, spin: false,
     build: api => ({update(p, r) {
       const k = api.kit;
       const {fis, geral, cores, fmt, rotulo, anima} = k;
@@ -246,23 +251,24 @@
         const pausa = 0.8;
         anima(tempo => {cursor.position.x = sx(Math.min(t, tempo % (t + pausa)));});
       }
-      rotulo('Força (N) × tempo (s)', [-2.18, 2.28, 0], {cor: cores.cinza});
-      rotulo('−100', [-4.84, -1.43, 0], {cor: cores.cinza});
-      rotulo('0', [-4.13, -0.12, 0], {cor: cores.cinza});
-      rotulo(`${fmt(F)} N · ${fmt(t)} s`, [-2.18, -2.61, 0], {cor: corImpulso});
+      rotulo('Força (N) × tempo (s)', [-2.18, 2.28, 0], {cor: cores.cinza, tipo: 'titulo'});
+      rotulo('Momento linear', [1.93, 2.28, 0], {cor: cores.cinza, tipo: 'titulo'});
+      rotulo('−100', [sx(0) - 0.26, sy(-100) + 0.29, 0], {parent: grupo, cor: cores.cinza, tipo: 'nota'});
+      rotulo(`I = ${fmt(I)} N·s`, [-2.18, -2.60, 0], {cor: corImpulso, tipo: 'destaque'});
 
       const origem = 1.93, z = 0.27;
       const escala = 1.54 / Math.max(10, Math.abs(p0), Math.abs(pf), Math.abs(I));
-      for (const [y, valor, nome, cor] of [[1.16, p0, 'p inicial', cores.ciano], [-0.01, I, 'I', corImpulso], [-1.18, pf, 'p final', cores.verde]]) {
+      for (const [y, valor, nome, cor, tipo] of [[1.16, p0, 'p inicial', cores.ciano, 'valor'],
+        [-0.01, I, 'I', corImpulso, 'valor'], [-1.18, pf, 'p final', cores.verde, 'destaque']]) {
         api.line([[origem - 1.62, y, z], [origem + 1.62, y, z]], cores.cinza, {opacity: 0.62});
         api.line([[origem, y - 0.13, z], [origem, y + 0.13, z]], cores.cinza);
         setaHorizontal(k, origem, y, z, valor * escala, cor);
-        rotulo(`${nome} = ${fmt(valor)} ${nome === 'I' ? 'N·s' : 'kg·m/s'}`, [origem, y + 0.40, z], {cor});
+        rotulo(`${nome} = ${fmt(valor)} ${nome === 'I' ? 'N·s' : 'kg·m/s'}`, [origem, y + 0.48, z], {cor, tipo});
       }
       const tamanho = 0.40 + 0.25 * Math.cbrt(m / 20);
       fis.bloco([0.79, -2.42, 0.20], tamanho, cores.azul);
-      rotulo(`${fmt(m)} kg`, [2.30, -2.20, z], {cor: cores.ciano});
-      rotulo(`${fmt(v0)} → ${fmt(vf)} m/s`, [2.30, -2.83, z], {cor: cores.verde});
+      rotulo(`${fmt(m)} kg`, [1.42, -2.31, z], {cor: cores.ciano});
+      rotulo(`${fmt(v0)} → ${fmt(vf)} m/s`, [2.39, -2.98, z], {cor: cores.verde});
       api.caption(`O cursor percorre o intervalo no gráfico de força média. A área com sinal do retângulo dá ${fmt(I)} N·s. `
         + `Nas três réguas, a direita é positiva e a mesma escala representa p inicial, I e p final, pois 1 N·s = 1 kg·m/s. `
         + 'O tamanho do corpo e a escala absoluta dos vetores são ilustrativos.');
@@ -270,7 +276,7 @@
   };
 
   S.t_145 = {
-    title: 'Colisões elásticas e inelásticas', distance: 13.5, yaw: -0.10, pitch: 0.25, spin: false,
+    title: 'Colisões elásticas e inelásticas', distance: 11.2, yaw: -0.09, pitch: 0.14, spin: false,
     build: api => ({update(p, r) {
       const k = api.kit;
       const {fis, geral, cores, fmt, rotulo, anima} = k;
@@ -295,7 +301,7 @@
         B.position.x = x2 + escala * u2 * posChoque;
       });
       rotulo(`m₁ = ${fmt(m1)} kg`, [-2.64, 2.42, z], {cor: cores.ciano});
-      rotulo(`e = ${fmt(e)}`, [0, 2.42, z], {cor: cores.amarelo});
+      rotulo(`p total = ${fmt(momento)} kg·m/s`, [0, 3.06, z], {cor: cores.amarelo, tipo: 'destaque'});
       rotulo(`m₂ = ${fmt(m2)} kg`, [2.64, 2.42, z], {cor: cores.laranja});
 
       const escalaV = 1.54 / Math.max(v, Math.abs(u1), Math.abs(u2), 10);
@@ -311,10 +317,12 @@
       faixa(k, -1.84, -1.43, largura, cores.cinza);
       faixa(k, -1.84, -2.22, restante, cores.verde);
       faixa(k, -1.84 + restante, -2.22, largura * convertida / Ki, cores.laranja);
-      rotulo(`Antes ${fmt(Ki)} J`, [-3.01, -1.43, 0], {cor: cores.cinza});
-      rotulo(`Depois ${fmt(Kf)} J`, [-3.01, -2.22, 0], {cor: cores.verde});
-      rotulo(`Convertida ${fmt(convertida)} J`, [2.70, -2.65, 0], {cor: cores.laranja});
-      api.caption(`O momento total é ${fmt(momento)} kg·m/s antes e depois. Na faixa inferior, o trecho laranja `
+      rotulo('Antes', [-2.86, -1.37, 0], {cor: cores.cinza, tipo: 'titulo'});
+      rotulo('Depois', [-2.86, -2.14, 0], {cor: cores.verde, tipo: 'titulo'});
+      rotulo(`${fmt(Ki)} J`, [2.84, -1.41, 0], {cor: cores.cinza, tipo: 'valor'});
+      rotulo(`${fmt(Kf)} J`, [2.84, -2.12, 0], {cor: cores.verde, tipo: 'valor'});
+      rotulo(`Convertida ${fmt(convertida)} J`, [1.94, -2.98, 0], {cor: cores.laranja, tipo: 'destaque'});
+      api.caption(`Com e = ${fmt(e)}, o momento total é ${fmt(momento)} kg·m/s antes e depois. Na faixa inferior, o trecho laranja `
         + 'mostra a parcela da energia cinética inicial que se converte em outras formas. '
         + 'Os quatro vetores de velocidade compartilham a mesma escala do ensaio. Pista, corpos e tempo de exibição fora de escala.');
     }})

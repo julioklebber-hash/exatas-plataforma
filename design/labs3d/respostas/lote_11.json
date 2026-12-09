@@ -1,0 +1,175 @@
+[
+ {
+  "id": "t_163",
+  "titulo3d": "Ondas: conceitos e equação fundamental",
+  "oQueObservar": [
+   "A curva ciano congela o perfil da onda no instante selecionado. O ponto amarelo à esquerda mostra y em x = 0.",
+   "A cota verde une posições de duas cristas sucessivas. A cota laranja vai do equilíbrio à altura de uma crista.",
+   "Na faixa azul, o perfil avança para a direita. A bolinha amarela da faixa azul permanece na mesma posição horizontal.",
+   "Compare a velocidade de fase em destaque com o período e com o espaçamento entre as cristas."
+  ],
+  "experimentos": [
+   {"ajuste": {"A": 1, "lambda": 2, "freq": 1, "t": 0.25}, "observe": "O ponto em x = 0 marca −1 m. A velocidade de fase é 2 m/s e o período é 1 s.", "porque": "Em um quarto de período, a fase em x = 0 passa de zero para −π/2. Nesse instante, o ponto está no vale."},
+   {"ajuste": {"A": 2, "lambda": 2, "freq": 1, "t": 0.25}, "observe": "A cota de amplitude dobra em relação ao ajuste anterior e o ponto em x = 0 chega a −2 m. A velocidade segue em 2 m/s.", "porque": "A amplitude multiplica o deslocamento. A velocidade de fase depende de λ e f."},
+   {"ajuste": {"A": 1, "lambda": 1, "freq": 2, "t": 0}, "observe": "As cristas ficam duas vezes mais próximas que no primeiro ajuste. São λ = 1 m, T = 0,5 s e v = 2 m/s.", "porque": "Reduzir λ à metade e dobrar f mantém o produto λf. Cada ponto passa por um ciclo em metade do tempo."}
+  ],
+  "aprofundamento": [
+   {"titulo": "Como seguir uma crista sem seguir uma partícula", "texto": "A coordenada de uma crista pode ser obtida impondo que a fase 2π(x/λ − ft) seja π/2 mais um múltiplo inteiro de 2π. Ao comparar dois instantes com o mesmo múltiplo, obtém-se Δx = λfΔt. Esse procedimento segue uma fase específica do perfil. Já para seguir um ponto da corda, fixe x na equação e calcule y em instantes sucessivos. A velocidade desse ponto muda de sinal ao passar pelos extremos e tem módulo máximo ao atravessar o equilíbrio. A crista pode avançar com rapidez constante mesmo enquanto cada ponto alterna entre subir e descer."},
+   {"titulo": "O que se mede com dois sensores", "texto": "Dois sensores separados por uma distância conhecida podem registrar a passagem de um pulso numa corda. Dividir a distância pelo atraso entre os picos dá a rapidez do pulso quando a forma é preservada. Com uma senoide isolada, a mesma fase reaparece a cada período, de modo que comparar apenas os valores instantâneos pode deixar ambíguo qual crista chegou primeiro. Um pulso curto reduz essa ambiguidade e ainda permite testar se o meio dispersa. Em um meio dispersivo, diferentes componentes de frequência podem ter velocidades de fase diferentes, e o pulso pode se alargar enquanto avança."}
+  ],
+  "errosComuns": [
+   {"erro": "Medir λ da crista até o vale seguinte.", "correcao": "A cota verde vai de crista a crista. Da crista ao vale vizinho decorre meia oscilação espacial, que ocupa λ/2."},
+   {"erro": "Imaginar que a bolinha viaja junto com a crista.", "correcao": "Na faixa azul, a bolinha sobe e desce sobre sua guia vertical enquanto a fase avança no sentido da seta."}
+  ],
+  "noMundoReal": [
+   "Uma câmera pode medir o espaçamento entre cristas em uma cuba de ondas. Com a frequência do vibrador, pode-se estimar a velocidade de fase.",
+   "Em uma antena de rádio, o comprimento de onda orienta a escolha das dimensões do elemento receptor."
+  ],
+  "perguntas": [
+   {"pergunta": "Qual par pode indicar um comprimento de onda no perfil congelado?", "opcoes": ["Uma crista e o vale vizinho", "Dois vales consecutivos", "O equilíbrio e uma crista", "Dois cruzamentos consecutivos do equilíbrio"], "correta": 1, "explicacao": "Vales consecutivos têm a mesma fase. Os cruzamentos consecutivos do equilíbrio têm inclinações opostas e ficam a λ/2."},
+   {"pergunta": "Para f = 2 Hz, quanto tempo o ponto em x = 0 leva para repetir um ciclo?", "opcoes": ["0,25 s", "1 s", "2 s", "0,5 s"], "correta": 3, "explicacao": "O período é o inverso da frequência. Dois ciclos por segundo dão meio segundo por ciclo."},
+   {"pergunta": "Se λ se mantém e apenas f dobra, o que ocorre com a velocidade de fase no modelo?", "opcoes": ["Dobra", "Cai à metade", "Fica igual", "Torna-se nula"], "correta": 0, "explicacao": "Variações de f com λ fixo alteram v na mesma proporção porque v = λf."}
+  ],
+  "escala": "O perfil cobre 10 m no eixo horizontal e usa outra escala no eixo vertical. A faixa animada roda cinco vezes mais devagar que o tempo físico.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "16.2–16.3"}]
+ },
+ {
+  "id": "t_164",
+  "titulo3d": "Reflexão, refração, difração e interferência",
+  "oQueObservar": [
+   "No painel de interferência, a curva verde é a soma da ciano com a roxa tracejada, posição por posição.",
+   "No painel de difração, a curva laranja indica intensidade relativa e os traços amarelos indicam as direções do primeiro mínimo.",
+   "Observe o sinal do pulso quando retorna da extremidade. As setas marcam os sentidos de ida e volta.",
+   "Na refração, as frentes roxas ficam mais próximas. A seta roxa se aproxima da normal tracejada ao cruzar a interface."
+  ],
+  "experimentos": [
+   {"ajuste": {"phase": 180, "A": 2, "ratio": 2, "reflection": "fixed"}, "observe": "A soma verde fica sobre a linha de equilíbrio, com amplitude zero. O primeiro mínimo da fenda fica a 30° e o pulso retorna invertido.", "porque": "A defasagem de 180° faz os deslocamentos se cancelarem ponto a ponto. Na ponta fixa, os pulsos incidente e refletido também se cancelam na extremidade."},
+   {"ajuste": {"phase": 0, "A": 2, "ratio": 4, "reflection": "free"}, "observe": "A amplitude da soma sobe para 4 unidades. O primeiro mínimo fica a cerca de 14,5° e o pulso retorna com o sinal preservado.", "porque": "Ondas em fase somam suas amplitudes. A abertura mais larga reduz λ/a, e a extremidade livre permite deslocamento vertical."},
+   {"ajuste": {"phase": 90, "A": 1, "ratio": 0.5, "reflection": "fixed"}, "observe": "A amplitude da soma é cerca de 1,41 unidade. O lobo central fica mais espalhado e os traços de primeiro mínimo desaparecem.", "porque": "Com a/λ = 0,5, a equação do mínimo exigiria sen θ = 2. Nenhum ângulo real satisfaz essa condição."}
+  ],
+  "aprofundamento": [
+   {"titulo": "O que cancela a onda em um mínimo da fenda", "texto": "Imagine dividir a abertura em duas metades e comparar cada ponto da primeira com um ponto da segunda afastado por a/2. Para um observador distante numa direção θ, a diferença de caminho entre as contribuições de cada par é aproximadamente (a/2) sen θ. Quando essa diferença vale λ/2, cada par contribui com deslocamentos opostos e a soma ideal desaparece. A primeira direção com esse cancelamento satisfaz a sen θ = λ. Ao reduzir a frente de onda transmitida a uma faixa muito estreita, as diferenças de percurso entre pontos da fenda ficam pequenas, o que dificulta o cancelamento completo."},
+   {"titulo": "O que atravessa a interface durante a refração", "texto": "Em uma interface parada, os pontos de um lado e do outro têm de responder ao mesmo ritmo temporal. Se a onda transmitida oscilasse em outra frequência, as máximas de um lado logo deixariam de acompanhar as do outro na região de contato. A velocidade de fase depende do novo meio, e o comprimento de onda se reajusta para manter v = λf. Na incidência oblíqua, os pontos da interface também precisam manter o mesmo espaçamento entre fases ao longo da fronteira. A junção dessas condições explica a mudança de direção e permite prever a aproximação da normal quando a velocidade diminui."}
+  ],
+  "errosComuns": [
+   {"erro": "Supor que aumentar a abertura aumenta o ângulo de difração.", "correcao": "Aumente a/λ. O primeiro mínimo se aproxima do eixo central e o lobo se estreita."},
+   {"erro": "Interpretar a inversão na ponta fixa como mudança de velocidade.", "correcao": "A animação mostra a inversão do deslocamento e a mudança de sentido do movimento do pulso no mesmo meio. O módulo da velocidade continua igual."},
+   {"erro": "Confundir frentes mais próximas em refração com frequência maior.", "correcao": "O painel representa a frequência conservada. As frentes mais próximas indicam comprimento de onda menor no meio mais lento."}
+  ],
+  "noMundoReal": [
+   "Uma caixa de som pode ser ouvida ao redor de uma porta entreaberta. A difração tende a espalhar mais as componentes graves, de maior comprimento de onda.",
+   "Em fones com cancelamento ativo, um sinal calculado para chegar em oposição de fase reduz parte do ruído próximo ao ouvido."
+  ],
+  "perguntas": [
+   {"pergunta": "Quando a soma de duas ondas de mesma amplitude chega a 2A?", "opcoes": ["Com 180° de defasagem", "Com 90° de defasagem", "Com 0° de defasagem", "Com qualquer defasagem"], "correta": 2, "explicacao": "Com 0°, cristas coincidem com cristas e vales com vales. A amplitude da soma é o dobro."},
+   {"pergunta": "O que acontece com o deslocamento da extremidade durante a reflexão em uma ponta fixa?", "opcoes": ["Permanece zero", "Atinge o dobro da amplitude", "Fica sempre positivo", "Acompanha o valor máximo do pulso"], "correta": 0, "explicacao": "A fixação impede o deslocamento. As contribuições incidente e refletida se cancelam ali."},
+   {"pergunta": "Ao passar a um meio em que se propaga mais lentamente, o que ocorre com λ para a mesma frequência?", "opcoes": ["Aumenta", "Diminui", "Fica igual", "Depende apenas da amplitude"], "correta": 1, "explicacao": "A frequência se conserva na interface. Assim, λ = v/f diminui com a velocidade."}
+  ],
+  "escala": "Os quatro painéis usam escalas próprias. O desenho comprime os ângulos da difração e representa intensidade relativa pela extensão radial da curva. A refração usa um exemplo fixo.",
+  "referencias": [
+   {"obra": "OpenStax University Physics Volume 1", "secao": "16.5 Interference of Waves"},
+   {"obra": "OpenStax University Physics Volume 3", "secao": "1.3 Refraction e 4.1 Single-Slit Diffraction"}
+  ]
+ },
+ {
+  "id": "t_165",
+  "titulo3d": "Ondas sonoras e qualidade do som",
+  "oQueObservar": [
+   "Conte quantos ciclos da fundamental cabem na janela de 10 ms. Frequências maiores ocupam mais ciclos nessa janela.",
+   "No espectro, a barra ciano marca a fundamental e a roxa marca a contribuição relativa em 2f.",
+   "Mude o nível em dB e acompanhe o marcador laranja e o valor de I. O perfil normalizado mantém a forma e a escala."
+  ],
+  "experimentos": [
+   {"ajuste": {"freq": 400, "level": 60, "harm": 0}, "observe": "O gráfico mostra quatro ciclos senoidais em 10 ms. A componente de 800 Hz tem amplitude zero e I = 10⁻⁶ W/m².", "porque": "Sem segundo harmônico, o sinal contém só a fundamental. Sessenta decibéis correspondem a um milhão de vezes a intensidade de referência."},
+   {"ajuste": {"freq": 400, "level": 60, "harm": 0.8}, "observe": "A barra roxa de 800 Hz alcança 80% da altura da barra ciano. O perfil muda de forma e I continua em 10⁻⁶ W/m².", "porque": "O segundo harmônico altera a forma de cada ciclo. O laboratório calcula I apenas do controle de nível."},
+   {"ajuste": {"freq": 800, "level": 70, "harm": 0.8}, "observe": "A janela passa a conter oito ciclos da fundamental. As barras ficam em 800 Hz e 1.600 Hz, e I sobe para 10⁻⁵ W/m².", "porque": "Ao dobrar f, o segundo harmônico também dobra em frequência. O acréscimo de 10 dB multiplica a intensidade física por dez."}
+  ],
+  "aprofundamento": [
+   {"titulo": "O que o ouvido usa para distinguir fontes", "texto": "Duas fontes que produzem a mesma nota podem gerar proporções diferentes de harmônicos. Isso já altera o perfil do sinal em cada período, como o gráfico ilustra ao somar f e 2f. Em sons reais, o ouvido também aproveita a evolução temporal. O ataque de uma corda dedilhada traz um conjunto de componentes que podem decair com ritmos diferentes. Uma nota soprada pode começar com ruído de ar e sustentar seus harmônicos enquanto o músico mantém o fluxo. Em um exercício, manter a frequência fundamental e o nível iguais ainda permite reconhecer diferenças na composição espectral e no ataque."},
+   {"titulo": "Somar intensidades exige uma conversão", "texto": "Duas fontes independentes que chegam a um ponto com a mesma intensidade podem dobrar a intensidade média total, porque as contribuições de interferência variam e tendem a se cancelar na média temporal. O nível resultante sobe por 10 log₁₀ 2, cerca de 3 dB. Para somar níveis diferentes, converta cada nível para intensidade, some essas intensidades e volte à escala logarítmica. Um problema com duas fontes coerentes exige outra informação. A diferença de fase no ponto determina se há reforço ou cancelamento, então a soma direta das intensidades individuais pode falhar para uma posição específica."}
+  ],
+  "errosComuns": [
+   {"erro": "Confundir som agudo com som intenso.", "correcao": "Aumentar a fundamental aproxima os ciclos no gráfico. Aumentar o nível move o marcador laranja e eleva I."},
+   {"erro": "Ler a altura da curva normalizada em pascals.", "correcao": "O eixo vertical representa o sinal relativo. O resultado em W/m² vem do nível de intensidade e de I₀."}
+  ],
+  "noMundoReal": [
+   "Um técnico de áudio usa um analisador de espectro para encontrar um harmônico ou ruído que se destaca em uma gravação.",
+   "Um mapa de ruído urbano pode comparar níveis medidos perto de uma avenida com os níveis medidos dentro de uma escola."
+  ],
+  "perguntas": [
+   {"pergunta": "Qual ajuste pode mudar o timbre mantendo a frequência fundamental e o nível?", "opcoes": ["Elevar a frequência", "Elevar os decibéis", "Aumentar a amplitude relativa em 2f", "Alongar a janela vertical do gráfico"], "correta": 2, "explicacao": "Alterar a contribuição em 2f modifica a composição espectral mantendo a fundamental."},
+   {"pergunta": "Qual fator multiplica I quando o nível passa de 60 para 80 dB?", "opcoes": ["2", "10", "20", "100"], "correta": 3, "explicacao": "Vinte decibéis equivalem ao fator 10² = 100."},
+   {"pergunta": "Qual período tem a fundamental de 400 Hz?", "opcoes": ["2,5 ms", "4 ms", "10 ms", "0,4 ms"], "correta": 0, "explicacao": "O inverso de 400 Hz é 0,0025 s, ou 2,5 ms. Quatro períodos cabem em 10 ms."}
+  ],
+  "escala": "O eixo de tempo é dado em milissegundos. O sinal e as amplitudes do espectro usam unidades relativas, e o medidor tem graduação linear em decibéis.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "17.1 Sound Waves, 17.3 Sound Intensity e 17.5 Sources of Musical Sound"}]
+ },
+ {
+  "id": "t_166",
+  "titulo3d": "Efeito Doppler",
+  "oQueObservar": [
+   "Cada frente nasce na posição que a fonte ciano ocupava no instante da emissão e cresce a partir dali.",
+   "Compare os espaços entre frentes à direita e à esquerda da fonte quando sua velocidade muda de sinal.",
+   "A seta roxa acompanha o observador. O anel amarelo destaca a chegada de uma frente.",
+   "Leia f′ junto da frequência emitida f. As medidas de λ mostram o que acontece com o espaçamento no referencial do ar."
+  ],
+  "experimentos": [
+   {"ajuste": {"freq": 500, "vs": 50, "vo": 0}, "observe": "À frente, λ = 0,586 m. Atrás, λ = 0,786 m. O observador parado recebe cerca de 585,32 Hz.", "porque": "A fonte avança entre as emissões e reduz o espaçamento entre as frentes que seguem rumo ao observador."},
+   {"ajuste": {"freq": 500, "vs": 0, "vo": 50}, "observe": "O padrão tem espaçamento igual dos dois lados, λ = 0,686 m. O observador em aproximação recebe cerca de 572,89 Hz.", "porque": "A fonte parada preserva o espaçamento. O próprio observador se move ao encontro das frentes e aumenta a taxa de cruzamentos."},
+   {"ajuste": {"freq": 500, "vs": -50, "vo": 0}, "observe": "À frente, no lado do observador, λ aumenta para 0,786 m. O observador recebe cerca de 436,39 Hz.", "porque": "Ao se afastar, a fonte emite cada nova frente de uma posição mais distante do observador. Com maior distância entre frentes, o intervalo entre chegadas aumenta."}
+  ],
+  "aprofundamento": [
+   {"titulo": "Por que trocar quem se move dá outro resultado", "texto": "Entre duas emissões consecutivas, uma frente sonora anda v/f no ar em repouso. Se a fonte se aproxima com rapidez vₛ, o ponto de partida da frente seguinte avança vₛ/f. O espaçamento no sentido do observador passa, portanto, a (v − vₛ)/f. Quando apenas o observador se aproxima, a fonte permanece no mesmo lugar entre emissões e as frentes continuam igualmente espaçadas. É a rapidez com que as frentes passam pelo observador que sobe para v + vₒ. Para velocidades pequenas diante da velocidade do som, os dois efeitos podem dar resultados próximos, embora as expressões exatas sejam distintas."},
+   {"titulo": "Por que a sirene real faz uma transição na passagem", "texto": "A fórmula do painel considera movimentos ao longo de uma reta e toma constantes as componentes de velocidade que aproximam fonte e observador. Uma ambulância pode passar em uma faixa ao lado de uma pessoa, de modo que o segmento ligando os dois muda de direção continuamente. Antes da passagem, a velocidade tem uma componente na direção da pessoa. Perto do ponto de menor distância, a velocidade fica quase perpendicular a essa direção e o deslocamento de frequência diminui. Depois, a componente passa a indicar afastamento. Em uma análise mais precisa, usa-se a posição da fonte no instante em que o som recebido foi emitido."}
+  ],
+  "errosComuns": [
+   {"erro": "Atribuir toda mudança de f′ a uma mudança em λ.", "correcao": "Mude apenas vₒ. O desenho mantém o espaçamento das frentes no ar e altera a taxa com que o observador as encontra."},
+   {"erro": "Usar sinal positivo para um observador que corre para longe da fonte.", "correcao": "No arranjo da cena, esse observador aponta para a direita e tem vₒ negativo. Ele atravessa menos frentes por segundo."}
+  ],
+  "noMundoReal": [
+   "Uma pessoa na calçada percebe a frequência da sirene cair quando o veículo passa de aproximação para afastamento.",
+   "No ultrassom Doppler, o deslocamento de frequência da onda espalhada por células do sangue permite estimar a componente da velocidade do fluxo ao longo do feixe."
+  ],
+  "perguntas": [
+   {"pergunta": "Como ficam as frentes quando a fonte avança para a direita?", "opcoes": ["Igualmente espaçadas em todo o desenho", "Mais próximas à direita", "Mais próximas à esquerda", "Paradas à direita"], "correta": 1, "explicacao": "Cada nova frente começa mais à direita que a anterior, reduzindo a distância entre elas desse lado."},
+   {"pergunta": "Com a fonte parada, qual mudança aumenta f′?", "opcoes": ["Mover o observador para longe", "Diminuir f", "Mover o observador em direção à fonte", "Deixar fonte e observador parados"], "correta": 2, "explicacao": "Ao ir ao encontro das frentes, o observador aumenta o número de cruzamentos por segundo."},
+   {"pergunta": "Se fonte e observador se deslocarem para a direita à mesma rapidez, o que ocorre com f′ no modelo?", "opcoes": ["Fica igual a f", "Dobra", "Cai à metade", "Vai a zero"], "correta": 0, "explicacao": "Neste caso vₒ = −vₛ, e tanto o numerador quanto o denominador de (v + vₒ)/(v − vₛ) valem v − vₛ."}
+  ],
+  "escala": "A distância e o tempo de exibição são ajustados para manter várias frentes no quadro. O espaçamento ao longo do eixo preserva a razão entre os comprimentos de onda do mesmo ajuste.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "17.7"}]
+ },
+ {
+  "id": "t_167",
+  "titulo3d": "Cordas vibrantes e tubos sonoros",
+  "oQueObservar": [
+   "O sistema de cima muda de comprimento com L. Na corda os pontos se movem transversalmente e no tubo o ar oscila ao longo do eixo.",
+   "No painel inferior, as curvas tracejadas marcam as duas posições extremas do perfil durante um ciclo.",
+   "Bolinhas amarelas marcam nós de deslocamento. As roxas indicam os extremos da oscilação nos ventres.",
+   "Compare o número do modo escolhido com o harmônico mostrado quando o tubo tem uma ponta fechada."
+  ],
+  "experimentos": [
+   {"ajuste": {"kind": "string", "L": 1, "mode": 2, "v": 340}, "observe": "A corda mostra dois ventres e um nó central, além dos nós nas pontas. λ = 1 m e f = 340 Hz.", "porque": "O segundo modo da corda encaixa dois meios comprimentos de onda entre as fixações."},
+   {"ajuste": {"kind": "open", "L": 2, "mode": 1, "v": 340}, "observe": "Há um ventre em cada abertura e um nó no centro. O tubo fica com o dobro do comprimento da corda do primeiro ajuste. λ = 4 m e f = 85 Hz.", "porque": "No modo fundamental do tubo aberto nas duas pontas, L vale λ/2. Nas duas aberturas o deslocamento do ar é máximo."},
+   {"ajuste": {"kind": "closed", "L": 1, "mode": 3, "v": 340}, "observe": "A ponta esquerda tem nó e a direita tem ventre. O terceiro modo é o quinto harmônico, com λ = 0,8 m e f = 425 Hz.", "porque": "Entre o nó e o ventre das pontas cabem cinco quartos de comprimento de onda neste modo."}
+  ],
+  "aprofundamento": [
+   {"titulo": "O mesmo tubo visto com um sensor de pressão", "texto": "Durante a oscilação, o ar se comprime onde partículas vizinhas se aproximam e se rarefaz onde elas se separam. A variação de pressão depende dessa diferença de deslocamento entre vizinhos, que se relaciona com a inclinação espacial da curva modal. Por isso os nós de deslocamento correspondem a ventres de pressão no modelo ideal. Perto de uma abertura ampla, a pressão interna acompanha aproximadamente a pressão ambiente, mantendo ali um nó de pressão. Em uma ponta fechada, o ar junto à parede fica impedido de se deslocar ao longo do tubo. A leitura de um microfone pequeno pode, assim, revelar máximos em posições que o gráfico de deslocamento chama de nós."},
+   {"titulo": "Por que um tubo real pode soar mais grave que a previsão", "texto": "No modelo ideal, o ventre de deslocamento de uma extremidade aberta fica exatamente no plano da borda. Em um tubo real, o ar imediatamente externo também participa do movimento. Esse acoplamento costuma deslocar o ventre efetivo um pouco para fora, de modo que o comprimento acústico é maior que o medido com uma régua. A correção depende da abertura e da geometria ao redor. Para a mesma velocidade do som, aumentar o comprimento efetivo reduz a frequência prevista. O efeito relativo tende a ser mais perceptível em tubos curtos e largos, nos quais a correção representa parcela maior do comprimento."}
+  ],
+  "errosComuns": [
+   {"erro": "Identificar o terceiro modo aberto-fechado como o terceiro harmônico.", "correcao": "O rótulo mostra o quinto harmônico porque o sistema percorre a sequência 1, 3, 5."},
+   {"erro": "Tratar o ventre na abertura como um ventre de pressão.", "correcao": "O painel indica deslocamento do ar. Na abertura ideal, a pressão oscilante tem um nó justamente onde o deslocamento tem um ventre."}
+  ],
+  "noMundoReal": [
+   "Ao apertar uma corda de violão contra um traste, o músico encurta o segmento vibrante e aumenta sua frequência fundamental.",
+   "Um canudo com uma ponta temporariamente vedada funciona como uma coluna de ar aberta-fechada e pode produzir uma nota ao soprar sobre a abertura."
+  ],
+  "perguntas": [
+   {"pergunta": "Que fração de λ cabe no comprimento de um tubo aberto-fechado no modo fundamental?", "opcoes": ["λ/2", "λ", "3λ/4", "λ/4"], "correta": 3, "explicacao": "A distância entre um nó e o ventre vizinho é λ/4. Essa é a menor forma que atende às duas extremidades."},
+   {"pergunta": "Como muda a frequência da corda se L dobrar, com v e modo fixos?", "opcoes": ["Cai à metade", "Dobra", "Cai para um quarto", "Permanece igual"], "correta": 0, "explicacao": "O comprimento de onda do mesmo modo dobra e f = v/λ cai à metade."},
+   {"pergunta": "Qual condição de deslocamento aparece na abertura de um tubo ideal?", "opcoes": ["Nó para todos os modos", "Ventre de deslocamento", "Nó nas frequências ímpares e ventre nas pares", "Deslocamento igual ao do ponto central"], "correta": 1, "explicacao": "A ponta aberta é um ventre de deslocamento e se aproxima de um nó de variação de pressão."}
+  ],
+  "escala": "O comprimento da corda ou do tubo é proporcional a L. O gráfico inferior ocupa uma largura fixa para comparar as formas modais. Deslocamentos, espessuras e tempo de exibição estão fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "16.6 e 17.5"}]
+ }
+]

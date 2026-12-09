@@ -19,9 +19,9 @@
 
   S.t_138 = {
     title: 'Gravitação e leis de Kepler',
-    distance: 17,
+    distance: 13.9,
     yaw: -0.12,
-    pitch: 1.02,
+    pitch: 0.88,
     spin: false,
     build: api => ({
       update(p, r) {
@@ -33,6 +33,7 @@
         const foco = [a * e, 0, 0];
         const centro = [0, 0, 0];
         const {b} = fis.orbita({a, e, at: foco, corpo: false, cor: cores.roxo});
+        api.frame(Math.max(13.9, 3.45 * (b + 1.35)));
         const ponto = E => [a * Math.cos(E), 0, b * Math.sin(E)];
         const posicaoNoTempo = m => ponto(anomaliaExcentrica(m, e));
 
@@ -52,12 +53,15 @@
         api.line([[-a, 0, 0], [a, 0, 0]], cores.cinza, {dashed: true, opacity: 0.58});
         api.ball(centro, 0.055, cores.cinza, {seg: 12});
         fis.planeta(foco, 0.13 + 0.15 * Math.cbrt(+p.M / 10), cores.amarelo);
-        rotulo(`M = ${fmt(+p.M)} × 10²⁴ kg`, [foco[0], 1.45, -0.5], {cor: cores.amarelo});
+        rotulo('Órbita', [-2.23, 2.04, -b - 1.27], {tipo: 'titulo'});
+        rotulo('Foco', [Math.min(foco[0], 0.74) - 0.35, 1.11, 0.20], {cor: cores.amarelo, tipo: 'valor'});
         geral.medida([0, 0, b + 0.26], [a, 0, b + 0.26],
           `a = ${fmt(+p.a)} × 10⁶ m`, {cor: cores.cinza, normal: [0, 0, 1]});
-        rotulo(e === 0 ? 'θ = 0°' : 'Periastro', [a + 0.15, 0.24, -0.35], {cor: cores.laranja});
-        rotulo(e === 0 ? 'θ = 180°' : 'Apoastro', [-a - 0.15, 0.24, -0.35], {cor: cores.verde});
-        rotulo('Cada setor corresponde a T/16', [0, 0, -b - 0.56], {cor: cores.cinza});
+        rotulo(e === 0 ? 'θ = 0°' : 'Periastro', [a + 0.10, 0, -b - 0.11], {cor: cores.laranja, tipo: 'valor'});
+        rotulo(e === 0 ? 'θ = 180°' : 'Apoastro', [-a + 0.27, 0, 1.11], {cor: cores.verde, tipo: 'valor'});
+        rotulo(`T = ${fmt(periodo)} h`, [-1.70, 0, b + 0.72], {cor: cores.roxo, tipo: 'destaque'});
+        rotulo(`dA/dt = ${fmt(taxaArea / 1e9, 3)} × 10⁹ m²/s`, [-0.45, 0.16, -b - 1.50],
+          {cor: cores.ciano, tipo: 'destaque'});
 
         const raio = distancia / +p.a * a;
         const radial = [Math.cos(theta), 0, Math.sin(theta)];
@@ -79,7 +83,8 @@
         const satelite = fis.planeta(selecao, 0.135, cores.azul);
         anima(t => satelite.position.set(...posicaoNoTempo(mediaInicial + VOLTA * t / segundosNaCena)));
 
-        api.caption(`No anel ciano (θ = ${fmt(+p.theta)}°, e = ${fmt(e)}), r = ${fmt(distancia)} × 10⁶ m. `
+        api.caption(`O corpo no foco tem massa M = ${fmt(+p.M)} × 10²⁴ kg. `
+          + `No anel ciano (θ = ${fmt(+p.theta)}°, e = ${fmt(e)}), r = ${fmt(distancia)} × 10⁶ m. `
           + `A seta ciano mostra v = ${fmt(rapidez)} km/s e a vermelha mostra a força de ${fmt(forca)} N em direção ao foco. `
           + `T = ${fmt(periodo)} h e a área varrida por segundo é ${fmt(taxaArea / 1e9, 3)} × 10⁹ m²/s. `
           + 'Tamanhos dos corpos, ampliação das distâncias, vetores e tempo de exibição fora de escala.');
@@ -89,9 +94,9 @@
 
   S.t_139 = {
     title: 'Alavanca em equilíbrio e torques',
-    distance: 14.5,
-    yaw: -0.24,
-    pitch: 0.28,
+    distance: 12.3,
+    yaw: -0.12,
+    pitch: 0.16,
     spin: false,
     build: api => ({
       update(p, r) {
@@ -118,7 +123,7 @@
           api.ball([x, 0, frente], 0.075, cor, {seg: 12});
           api.line([[x, 0.04, frente], [x, 0.46, frente]], cor, {dashed: true, dash: 0.09, gap: 0.05});
           geral.medida([0, 0.46, frente], [x, 0.46, frente], null, {cor, tique: 0.09});
-          rotulo(`d${indice} = ${fmt(d)} m`, [Math.sign(x) * Math.max(1.14, Math.abs(x) / 2), 0.82, frente], {cor});
+          rotulo(`d${indice} = ${fmt(d)} m`, [Math.sign(x) * Math.max(1.65, Math.abs(x) / 2), 0.83, frente], {cor, tipo: 'valor'});
         }
 
         // Escala comum e comprimida para manter legíveis forças de até 4.200 N.
@@ -126,13 +131,17 @@
         const desenharCarga = (x, F, nome, cor) => {
           const ponta = -0.06 - comprimento(F);
           if (F > 0) geral.seta([x, -0.06, frente], [x, ponta, frente], cor, {raio: 0.043});
-          rotulo(`${nome} = ${fmt(F)} N`, [x + Math.sign(x) * 0.65, ponta - 0.36, frente], {cor});
+          const lado = Math.sign(x);
+          rotulo(`${nome} = ${fmt(F)} N`, [lado * 2.75, -3.42, frente],
+            {cor, tipo: lado > 0 ? 'destaque' : 'valor'});
         };
         desenharCarga(x1, forcaEsquerda, 'F₁', cores.laranja);
         desenharCarga(x2, forcaDireita, 'F₂', cores.ciano);
         const topo = 0.13 + comprimento(reacao);
         if (reacao > 0) geral.seta([0, 0.13, frente], [0, topo, frente], cores.verde, {raio: 0.043});
-        rotulo(`R = ${fmt(reacao)} N`, [0, Math.max(1.42, topo + 0.33), frente], {cor: cores.verde});
+        rotulo(`R = ${fmt(reacao)} N`, [0, Math.max(1.67, topo + 0.40), frente], {cor: cores.verde});
+        rotulo('Alavanca', [-2.65, 2.60, 0], {tipo: 'titulo'});
+        rotulo(`|τ₁| = |τ₂| = ${fmt(torque)} N·m`, [0, -2.47, 0], {cor: cores.amarelo, tipo: 'destaque'});
 
         if (torque > 0) {
           const raio = 0.46 + 0.78 * Math.sqrt(torque / 400);
