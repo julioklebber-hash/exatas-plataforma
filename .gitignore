@@ -22,3 +22,7 @@ __pycache__/
 
 # Configuração local do app Claude
 .claude/settings.local.json
+
+# Pacotes de refino (gerados por pacote_refino.mjs) e respostas de refino ainda não promovidas
+design/labs3d/refino/
+design/labs3d/respostas/refino/

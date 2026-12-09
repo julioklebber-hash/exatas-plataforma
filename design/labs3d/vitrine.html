@@ -88,9 +88,11 @@ document.getElementById('prox').onclick = () => mostrar((+sel.value + 1) % itens
 const lote = new URLSearchParams(location.search).get('lote');
 if (lote) {
   const n = String(lote).padStart(2, '0');
+  // vitrine.html?lote=04&refino=1 mostra a versão refinada (respostas/refino/), para comparar com a aprovada.
+  const arquivo = new URLSearchParams(location.search).has('refino') ? `respostas/refino/lote_${n}.js` : `respostas/lote_${n}.js`;
   fetch('catalogo_labs3d.json').then(r => r.json()).then(cat => {
     const s = document.createElement('script');
-    s.src = `respostas/lote_${n}.js?v=${Date.now()}`;
+    s.src = `${arquivo}?v=${Date.now()}`;
     s.onload = () => {
       itens.length = 0;
       for (const t of cat) if (window.EXATAS_SCENES3D[t.id]) {
@@ -99,7 +101,7 @@ if (lote) {
       }
       montarLista();
     };
-    s.onerror = () => {info.textContent = `Não achei respostas/lote_${n}.js`;};
+    s.onerror = () => {info.textContent = `Não achei ${arquivo}`;};
     document.body.appendChild(s);
   });
 } else montarLista();
