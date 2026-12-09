@@ -1,0 +1,494 @@
+[
+ {
+  "id": "t_168",
+  "titulo3d": "Carga elétrica e Lei de Coulomb",
+  "oQueObservar": [
+   "A esfera vermelha indica carga positiva, a azul indica carga negativa e a cinza indica corpo neutro. O raio acompanha o módulo da carga.",
+   "As duas setas amarelas aplicadas nas esferas representam o par ação-reação e sempre têm o mesmo comprimento, apontando uma para a outra na atração ou para fora na repulsão.",
+   "As linhas ciano mostram a geometria do campo gerado pelas cargas no espaço ao redor.",
+   "A cota inferior mede a separação r entre os centros, e o gráfico mostra a queda proporcional a 1/r² com o ponto amarelo no ajuste atual."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"q1": 2, "q2": -3, "r": 0.5},
+    "observe": "As cargas têm sinais opostos e as setas amarelas apontam uma para a outra. O módulo da força vale cerca de 0,216 N, com interação atrativa.",
+    "porque": "Cargas de sinais contrários se atraem ao longo da reta que une seus centros, com forças de igual intensidade sobre ambas."
+   },
+   {
+    "ajuste": {"q1": 2, "q2": -3, "r": 1},
+    "observe": "A separação r dobra para 1 m e o ponto amarelo desce acentuadamente na curva. O módulo da força cai para cerca de 0,054 N, um quarto do valor anterior.",
+    "porque": "Pela lei de Coulomb, a força é inversamente proporcional ao quadrado da distância; multiplicar r por dois divide o módulo da força por quatro."
+   },
+   {
+    "ajuste": {"q1": 2, "q2": 3, "r": 0.5},
+    "observe": "As duas esferas ficam vermelhas e as setas amarelas passam a apontar para fora. O módulo permanece em cerca de 0,216 N, agora com interação repulsiva.",
+    "porque": "Inverter apenas o sinal de q₂ preserva o produto |q₁q₂| e o módulo da força, mas troca atração por repulsão."
+   },
+   {
+    "ajuste": {"q1": 0, "q2": -3, "r": 0.5},
+    "observe": "A esfera esquerda fica cinza, as setas amarelas desaparecem e o módulo da força cai para 0 N (sem força neste modelo).",
+    "porque": "O modelo considera cargas puntiformes ideais sem indução eletrostática; se uma das cargas é nula, o produto q₁q₂ zera a força de Coulomb."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Reciprocidade eletrostática e acelerações diferentes",
+    "texto": "A lei de Coulomb obedece à terceira lei de Newton: mesmo quando uma carga vale 5 μC e a outra vale 0,5 μC, as duas forças têm exatamente o mesmo módulo e sentidos opostos, pois dependem do produto |q₁q₂|. Na cena, isso aparece nas duas setas amarelas sempre de igual comprimento. O que pode diferir drasticamente entre os corpos é a aceleração produzida, já que a aceleração depende da razão F/m. Em um átomo de hidrogênio, por exemplo, o próton e o elétron trocam forças eletrostáticas de igual módulo, mas a massa do próton é quase duas mil vezes maior, fazendo o elétron apresentar aceleração muito superior."
+   },
+   {
+    "titulo": "Limites do modelo puntiforme e efeito do meio",
+    "texto": "A expressão F = k|q₁q₂|/r² aplica-se rigorosamente a cargas puntiformes em repouso no vácuo, ou a distribuições esféricas homogêneas quando medidas entre seus centros fora das esferas. Se dois condutores reais forem aproximados demais, ocorre redistribuição de cargas por indução eletrostática, deslocando o centro efetivo de carga e alterando a força em relação ao cálculo pontual. Até um corpo neutro real pode ser atraído por um corpo eletrizado devido a essa polarização local, efeito ausente no modelo puntiforme. Além disso, mergulhar as cargas em um dielétrico homogêneo de permissividade relativa εᵣ reduz a força efetiva pelo fator εᵣ."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que a carga de maior módulo exerce uma força maior sobre a menor.",
+    "correcao": "Ajuste q₁ = 5 μC e q₂ = −0,5 μC e compare as duas setas amarelas: elas mantêm comprimentos idênticos por formarem um par ação-reação."
+   },
+   {
+    "erro": "Reduzir a força apenas à metade quando a distância dobra.",
+    "correcao": "Passe r de 0,5 m para 1 m e acompanhe o gráfico: a força cai de 0,216 N para 0,054 N, ou seja, um quarto do valor inicial."
+   },
+   {
+    "erro": "Usar o sinal negativo das cargas para dizer que a força atrativa tem módulo negativo.",
+    "correcao": "O módulo |F| é sempre não negativo; os sinais de q₁ e q₂ determinam apenas se o sentido da força é de atração ou repulsão."
+   }
+  ],
+  "noMundoReal": [
+   "Na pintura eletrostática industrial, gotículas de tinta recebem carga elétrica oposta à da peça metálica, sendo atraídas de modo uniforme e reduzindo desperdício.",
+   "Em filtros eletrostáticos de chaminés, partículas de fuligem são eletrizadas e atraídas por placas coletoras antes de chegarem à atmosfera."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Mantendo q₁ e q₂ fixas e triplicando a separação r entre elas, o módulo da força elétrica fica:",
+    "opcoes": ["Três vezes menor.", "Nove vezes menor.", "Três vezes maior.", "Nove vezes maior."],
+    "correta": 1,
+    "explicacao": "Como |F| é proporcional a 1/r², multiplicar r por 3 divide a força por 3² = 9."
+   },
+   {
+    "pergunta": "Duas cargas pontuais q₁ = +4 μC e q₂ = −1 μC interagem no vácuo. Como se comparam as forças que cada uma sente?",
+    "opcoes": ["A força em q₂ é quatro vezes maior.", "A força em q₁ é quatro vezes maior.", "Ambas sentem forças de mesmo módulo e sentidos opostos.", "Ambas sentem forças no mesmo sentido."],
+    "correta": 2,
+    "explicacao": "As forças eletrostáticas entre duas cargas formam um par ação-reação, portanto possuem mesmo módulo, mesma direção e sentidos opostos."
+   },
+   {
+    "pergunta": "Ao dobrar q₁, dobrar q₂ e dobrar simultaneamente a distância r, o que ocorre com o módulo da força?",
+    "opcoes": ["Permanece igual.", "Dobra.", "Quadruplica.", "Cai pela metade."],
+    "correta": 0,
+    "explicacao": "O numerador |q₁q₂| multiplica-se por 4 e o denominador r² também se multiplica por 4, mantendo a razão inalterada."
+   }
+  ],
+  "escala": "A separação visual cresce linearmente com r a partir de uma folga mínima para evitar sobreposição. Os raios das esferas e os comprimentos das setas de força estão fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "5.3–5.4"}]
+ },
+ {
+  "id": "t_169",
+  "titulo3d": "Campo elétrico por superposição",
+  "oQueObservar": [
+   "O anel amarelo marca o ponto de observação P entre as duas cargas-fonte, deslocando-se conforme a porcentagem escolhida.",
+   "Na vertical do ponto P aparecem três vetores: a contribuição da carga esquerda em laranja (E₁), a da carga direita em roxo (E₂) e a soma vetorial em amarelo (E_x).",
+   "As linhas ciano ao fundo mostram o padrão espacial do campo criado pelo par de cargas.",
+   "O gráfico inferior exibe o perfil de E_x entre 10% e 90% da distância d, destacando onde o campo muda de sinal ou se anula."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"q1": 2, "q2": 2, "d": 2, "frac": 50},
+    "observe": "No ponto médio (x = 1 m), E₁ vale cerca de +17,98 kN/C para a direita e E₂ vale cerca de −17,98 kN/C para a esquerda. A seta resultante desaparece e E_x = 0 N/C.",
+    "porque": "Cargas iguais e de mesmo sinal geram, no ponto médio, campos de módulos idênticos e sentidos opostos que se anulam."
+   },
+   {
+    "ajuste": {"q1": 2, "q2": -2, "d": 2, "frac": 50},
+    "observe": "As setas laranja e roxa apontam ambas para a direita, valendo cerca de +17,98 kN/C cada. O campo resultante dobra para cerca de +35,95 kN/C.",
+    "porque": "A carga positiva à esquerda gera campo para fora (direita) e a negativa à direita gera campo para dentro (também direita), somando suas intensidades."
+   },
+   {
+    "ajuste": {"q1": 4, "q2": 1, "d": 3, "frac": 65},
+    "observe": "Em x = 1,95 m, E₁ vale cerca de +9,45 kN/C e E₂ vale cerca de −8,15 kN/C, resultando em E_x ≈ +1,30 kN/C, muito perto do cruzamento com zero no gráfico.",
+    "porque": "Como q₁ é quatro vezes maior que q₂, o ponto de campo nulo desloca-se para mais perto da carga menor, exatamente em x = 2 m (cerca de 66,7%)."
+   },
+   {
+    "ajuste": {"q1": 2, "q2": 2, "d": 4, "frac": 50},
+    "observe": "As cargas afastam-se ao dobro da distância (d = 4 m). Cada contribuição cai para cerca de 4,49 kN/C em módulo, mas o campo resultante continua em 0 N/C.",
+    "porque": "Dobrar a distância até o ponto médio divide cada campo individual por quatro, porém a simetria mantém o cancelamento exato."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Onde localizar o ponto de campo nulo entre duas cargas",
+    "texto": "Para duas cargas puntiformes de mesmo sinal, as contribuições entre elas apontam em sentidos opostos e sempre existe um ponto interno onde o campo se anula. Igualando os módulos k|q₁|/x² = k|q₂|/(d − x)², chega-se à relação x/(d − x) = √(|q₁|/|q₂|). Esse ponto fica sempre mais próximo da carga de menor módulo, pois a distância menor compensa a carga menor. Já quando as cargas têm sinais opostos, os campos entre elas apontam no mesmo sentido e nunca se cancelam nesse trecho; o eventual ponto de campo nulo só aparece do lado externo, próximo à carga de menor módulo, exceto quando |q₁| = |q₂|, caso em que não há ponto nulo finito."
+   },
+   {
+    "titulo": "Campo nulo não significa potencial nulo",
+    "texto": "Um contraste clássico de vestibular aparece logo no ajuste padrão desta cena: com q₁ = +2 μC e q₂ = +2 μC no ponto médio, o campo elétrico resultante é exatamente zero porque os vetores têm sentidos opostos. No entanto, o potencial elétrico é uma grandeza escalar dada pela soma algébrica kq₁/x + kq₂/(d − x). Como ambas as parcelas são positivas, o potencial no ponto médio é alto e positivo, nunca zero. O inverso ocorre no dipolo simétrico (q₁ = +2 μC e q₂ = −2 μC): no ponto médio o potencial escalar anula-se exatamente, mas o campo elétrico resultante é intenso e aponta da carga positiva para a negativa."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Somar diretamente os módulos de E₁ e E₂ sem analisar os sentidos no ponto P.",
+    "correcao": "Compare as setas laranja e roxa em P: quando apontam em sentidos opostos, seus módulos se subtraem; quando apontam no mesmo sentido, somam-se."
+   },
+   {
+    "erro": "Supor que o campo elétrico em um ponto depende da carga de prova colocada ali.",
+    "correcao": "O campo depende apenas das cargas-fonte e da posição P; a carga de prova apenas revela a força F = qE que sofreria naquele ponto."
+   },
+   {
+    "erro": "Achar que onde o campo elétrico é zero o potencial elétrico também é zero.",
+    "correcao": "Com duas cargas positivas iguais no ponto médio, os vetores de campo se cancelam, mas as contribuições escalares de potencial se somam."
+   }
+  ],
+  "noMundoReal": [
+   "Sensores de campo elétrico atmosférico monitoram a intensificação do campo sob nuvens de tempestade para emitir alertas preventivos de raios.",
+   "Em aceleradores de partículas e tubos de feixe, arranjos de eletrodos moldam a superposição de campos elétricos para focalizar e desviar íons com precisão."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Entre duas cargas q₁ = +2 μC e q₂ = −2 μC, qual é o sentido do campo resultante em qualquer ponto do segmento que as une?",
+    "opcoes": ["Sempre para a esquerda.", "Sempre para a direita.", "Nulo no ponto médio.", "Aponta para cima na metade do caminho."],
+    "correta": 1,
+    "explicacao": "A carga positiva à esquerda gera campo para a direita e a negativa à direita também puxa o campo para a direita, reforçando-se em todo o trecho."
+   },
+   {
+    "pergunta": "Se colocarmos uma carga de prova negativa em um ponto onde o campo resultante aponta para a direita, a força elétrica sobre ela aponta:",
+    "opcoes": ["Para a direita.", "Para cima.", "Para a esquerda.", "É nula."],
+    "correta": 2,
+    "explicacao": "Como F⃗ = qE⃗, uma carga q < 0 sofre força em sentido oposto ao do vetor campo elétrico."
+   },
+   {
+    "pergunta": "Para q₁ = +4 μC e q₂ = +1 μC separadas por d = 3 m, a que distância de q₁ o campo entre elas se anula?",
+    "opcoes": ["1,0 m", "1,5 m", "2,0 m", "2,5 m"],
+    "correta": 2,
+    "explicacao": "A condição 4/x² = 1/(3 − x)² dá 2/x = 1/(3 − x), levando a x = 2,0 m."
+   }
+  ],
+  "escala": "A separação visual entre as cargas é diretamente proporcional a d e a posição do ponto P respeita exatamente a fração escolhida. Os raios das esferas e os comprimentos dos vetores estão fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "5.5–5.6"}]
+ },
+ {
+  "id": "t_170",
+  "titulo3d": "Potencial elétrico e trabalho da força",
+  "oQueObservar": [
+   "Os planos verticais representam superfícies equipotenciais de A (esquerda) até B (direita), coloridas do vermelho (potencial positivo) ao cinza (0 V) e ao azul (negativo).",
+   "As setas ciano indicam o campo elétrico uniforme, que aponta sempre do potencial mais alto para o mais baixo.",
+   "A esfera animada representa a carga de prova q deslocando-se de A para B, carregando a seta amarela da força elétrica qE aplicada sobre ela.",
+   "O gráfico inferior mostra a energia potencial U(x) = qV(x) ao longo do percurso, enquanto os destaques informam W_el e ΔU."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"VA": 80, "VB": 20, "q": 2},
+    "observe": "O campo ciano e a força amarela apontam para a direita, acompanhando o deslocamento de A para B. Obtém-se ΔV = −60 V, W_el = 120 μJ e ΔU = −120 μJ.",
+    "porque": "A carga positiva move-se espontaneamente no sentido do campo, para um potencial menor; a força elétrica realiza trabalho motor positivo e a energia potencial diminui."
+   },
+   {
+    "ajuste": {"VA": 80, "VB": 20, "q": -2},
+    "observe": "O campo ciano continua para a direita, mas a força amarela na carga azul inverte para a esquerda. Mantendo ΔV = −60 V, agora W_el = −120 μJ e ΔU = +120 μJ.",
+    "porque": "Para carga negativa, a força qE opõe-se ao campo; levá-la para um potencial menor exige agir contra a força elétrica, gerando trabalho elétrico negativo e ganho de energia potencial."
+   },
+   {
+    "ajuste": {"VA": 20, "VB": 80, "q": 2},
+    "observe": "O campo ciano e a força amarela na carga positiva apontam para a esquerda, contra o percurso A → B. Agora ΔV = +60 V, W_el = −120 μJ e ΔU = +120 μJ.",
+    "porque": "Deslocar uma carga positiva para um potencial maior contraria o campo elétrico; a energia potencial cresce e o trabalho da força elétrica é negativo."
+   },
+   {
+    "ajuste": {"VA": 50, "VB": 50, "q": 4},
+    "observe": "Todos os planos ficam com a mesma cor, o campo ciano e a força somem, e a linha do gráfico fica horizontal. ΔV = 0 V, W_el = 0 μJ e ΔU = 0 μJ.",
+    "porque": "Sem diferença de potencial entre A e B, a energia potencial não varia e o trabalho da força elétrica é nulo."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Campo conservativo e independência da trajetória",
+    "texto": "A força eletrostática é conservativa, o que significa que o trabalho realizado por ela ao mover uma carga de A até B depende apenas dos potenciais nos extremos, W_el = q(V_A − V_B), e jamais da forma do caminho escolhido. Seja em linha reta, em zigue-zague ou dando voltas antes de chegar a B, o resultado líquido é rigorosamente o mesmo. Como consequência direta, ao percorrer qualquer trajetória fechada retornando ao ponto inicial A, tem-se V_B = V_A e o trabalho total da força elétrica é nulo. Essa propriedade fundamenta também a lei das malhas em circuitos elétricos estacionários."
+   },
+   {
+    "titulo": "Relação entre trabalho elétrico, energia cinética e agente externo",
+    "texto": "Quando apenas a força elétrica atua sobre a carga de prova, o teorema trabalho-energia cinética garante que ΔK = W_el = −ΔU, conservando a energia mecânica total K + U. Assim, uma carga positiva abandonada em repouso acelera rumo a potenciais menores, enquanto um elétron acelera rumo a potenciais maiores. Em muitos problemas, porém, um agente externo move a carga quase estaticamente, sem variação de energia cinética. Nesse caso, o trabalho do agente externo é exatamente oposto ao da força elétrica, ou seja, W_ext = +ΔU = q(V_B − V_A). Distinguir qual força está sendo perguntada evita erros frequentes de sinal."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Confundir potencial elétrico (V) com energia potencial elétrica (U).",
+    "correcao": "O potencial em volts pertence aos planos e independe de q; já a energia potencial U = qV no gráfico muda de módulo e sinal quando você altera q."
+   },
+   {
+    "erro": "Afirmar que toda carga tende a ir para o menor potencial elétrico.",
+    "correcao": "Coloque q negativo com V_A > V_B e observe a seta amarela: a carga negativa sofre força apontando para o maior potencial."
+   },
+   {
+    "erro": "Trocar o sinal de W_el usando q(V_B − V_A) em vez de q(V_A − V_B).",
+    "correcao": "A variação de energia potencial é ΔU = q(V_B − V_A), e o trabalho da força elétrica é o oposto: W_el = −ΔU = q(V_A − V_B)."
+   }
+  ],
+  "noMundoReal": [
+   "Em um tubo de raios X, elétrons são acelerados por uma grande diferença de potencial entre o cátodo e o ânodo, convertendo energia potencial elétrica em energia cinética.",
+   "Em baterias automotivas ou de celulares, a diferença de potencial entre os terminais determina a energia elétrica fornecida por coulomb de carga que atravessa o circuito."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Uma carga negativa é deslocada de um ponto A (20 V) até um ponto B (80 V). Qual é o sinal do trabalho da força elétrica?",
+    "opcoes": ["Negativo, pois V aumentou.", "Positivo, pois a força elétrica ajuda o deslocamento para potenciais maiores.", "Nulo, pois o campo é uniforme.", "Depende do comprimento da trajetória."],
+    "correta": 1,
+    "explicacao": "W_el = q(V_A − V_B). Como q < 0 e (V_A − V_B) = −60 V < 0, o produto é positivo."
+   },
+   {
+    "pergunta": "Qual direção e sentido tem o campo elétrico uniforme entre os planos A e B quando V_A = −40 V e V_B = +60 V?",
+    "opcoes": ["De A para B (para a direita).", "De B para A (para a esquerda).", "Nulo, pois V_A é negativo.", "Perpendicular ao eixo AB."],
+    "correta": 1,
+    "explicacao": "O campo elétrico aponta sempre do maior potencial (+60 V em B) para o menor potencial (−40 V em A)."
+   },
+   {
+    "pergunta": "Se a variação da energia potencial elétrica de uma carga num deslocamento foi ΔU = −150 μJ, quanto valeu o trabalho da força elétrica?",
+    "opcoes": ["−150 μJ", "0 μJ", "+75 μJ", "+150 μJ"],
+    "correta": 3,
+    "explicacao": "Pela relação W_el = −ΔU, uma redução de 150 μJ na energia potencial corresponde a +150 μJ de trabalho elétrico."
+   }
+  ],
+  "escala": "A inclinação da linha amarela reflete a diferença relativa entre V_A e V_B, e o gráfico representa U(x) em μJ. A distância física entre os planos, o tamanho da carga e o tempo da animação estão fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "7.1–7.3"}]
+ },
+ {
+  "id": "t_171",
+  "titulo3d": "Capacitor de placas paralelas",
+  "oQueObservar": [
+   "As placas paralelas mudam de tamanho conforme a área A e se afastam ou aproximam conforme a separação d.",
+   "As esferas vermelhas e azuis nas faces internas representam a carga armazenada Q, e as setas ciano mostram o campo elétrico uniforme entre as placas.",
+   "Quando εᵣ passa de 1, um bloco dielétrico roxo preenche o espaço entre as placas com pequenos dipolos polarizados.",
+   "À direita, os medidores verticais comparam a carga Q (verde) e a energia armazenada E (amarelo), enquanto a fonte na base fixa a tensão U."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"A": 50, "d": 0.5, "U": 20, "er": 1},
+    "observe": "No vácuo (εᵣ = 1), o capacitor apresenta C ≈ 0,089 nF, carga Q ≈ 1,77 nC e energia armazenada E ≈ 0,018 μJ.",
+    "porque": "A capacitância vem diretamente da geometria ε₀A/d; com a fonte mantendo 20 V, Q = CU e E = CU²/2."
+   },
+   {
+    "ajuste": {"A": 50, "d": 1, "U": 20, "er": 1},
+    "observe": "As placas se afastam ao dobro da distância. A capacitância cai pela metade para cerca de 0,044 nF, a carga cai para 0,89 nC e a energia para 0,009 μJ.",
+    "porque": "Como C = ε₀εᵣA/d é inversamente proporcional a d, dobrar a separação sob tensão constante divide C, Q e E por dois."
+   },
+   {
+    "ajuste": {"A": 100, "d": 0.5, "U": 20, "er": 4},
+    "observe": "As placas ficam maiores e o bloco dielétrico roxo surge com dipolos alinhados. C sobe oito vezes para cerca de 0,708 nF, Q vai a 14,17 nC e E sobe para 0,142 μJ.",
+    "porque": "Dobrar a área multiplica C por dois e inserir um dielétrico com εᵣ = 4 multiplica por quatro, resultando em aumento de oito vezes em C, Q e E."
+   },
+   {
+    "ajuste": {"A": 50, "d": 0.5, "U": 60, "er": 1},
+    "observe": "A capacitância continua exatamente em 0,089 nF, a carga triplica para cerca de 5,31 nC e a energia salta nove vezes para cerca de 0,159 μJ.",
+    "porque": "A capacitância não depende da tensão aplicada; triplicar U triplica Q = CU, mas multiplica E = CU²/2 por 3² = 9."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Como o dielétrico aumenta a capacitância",
+    "texto": "Ao inserir um material isolante entre as placas carregadas, suas moléculas polarizam-se sob ação do campo externo, orientando cargas negativas em direção à placa positiva e cargas positivas em direção à placa negativa. Essa polarização cria um campo interno oposto ao original. Quando o capacitor está ligado a uma bateria que fixa a tensão U, o campo resultante E = U/d precisa permanecer o mesmo; para compensar o campo oposto do dielétrico, a fonte envia mais carga livre às placas. Assim, para a mesma diferença de potencial U, armazena-se uma carga εᵣ vezes maior, elevando a capacitância para C = ε₀εᵣA/d."
+   },
+   {
+    "titulo": "Capacitor conectado à fonte versus capacitor isolado",
+    "texto": "Um ponto crucial em questões de vestibular é verificar se o capacitor permanece ligado à bateria ou se foi desconectado antes de alterar A, d ou εᵣ. Na cena, a fonte permanece conectada, mantendo U constante: ao dobrar d, a capacitância cai à metade e a energia E = CU²/2 também cai à metade, pois parte da carga retorna à fonte. Se o capacitor estivesse isolado, a carga Q ficaria constante; então dobrar d dobraria a tensão V = Q/C e dobraria a energia armazenada E = Q²/(2C), graças ao trabalho mecânico externo necessário para afastar placas que se atraem."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que aumentar a tensão U aumenta a capacitância C do capacitor.",
+    "correcao": "Altere apenas U de 20 V para 60 V: a carga e a energia sobem, mas o destaque de C permanece inalterado porque C depende apenas de A, d e εᵣ."
+   },
+   {
+    "erro": "Supor que a energia armazenada dobra quando a tensão dobra.",
+    "correcao": "Como E = CU²/2 é quadrática em U, dobrar a tensão quadruplica a energia e triplicar a tensão multiplica a energia por nove."
+   },
+   {
+    "erro": "Somar as cargas das duas placas como 2Q para definir a carga do capacitor.",
+    "correcao": "A carga total do conjunto é nula (+Q e −Q); convenciona-se como carga do capacitor o módulo Q presente em uma das placas."
+   }
+  ],
+  "noMundoReal": [
+   "No flash de câmeras fotográficas, um capacitor carrega-se lentamente a partir da bateria e descarrega a energia acumulada em milissegundos para produzir um clarão intenso.",
+   "Em desfibriladores cardíacos, capacitores armazenam centenas de joules e liberam um pulso elétrico controlado para restabelecer o ritmo do coração."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Um capacitor de placas paralelas ligado a uma fonte de tensão constante tem sua área dobrada e sua separação reduzida à metade. Sua capacitância:",
+    "opcoes": ["Permanece igual.", "Dobra.", "Quadruplica.", "Cai à metade."],
+    "correta": 2,
+    "explicacao": "Em C = ε₀εᵣA/d, dobrar A multiplica C por 2 e dividir d por 2 multiplica novamente por 2, totalizando fator 4."
+   },
+   {
+    "pergunta": "Qual grandeza do capacitor NÃO se altera quando apenas a tensão U da fonte aumenta?",
+    "opcoes": ["Capacitância C.", "Carga Q em cada placa.", "Energia armazenada E.", "Intensidade do campo elétrico entre as placas."],
+    "correta": 0,
+    "explicacao": "No modelo ideal, C depende apenas da geometria (A e d) e do meio isolante (εᵣ)."
+   },
+   {
+    "pergunta": "Mantendo A, d e εᵣ fixos, se a tensão aplicada U dobrar, a energia armazenada E:",
+    "opcoes": ["Dobra.", "Quadruplica.", "Cai pela metade.", "Permanece constante."],
+    "correta": 1,
+    "explicacao": "Pela relação E = CU²/2, dobrar U eleva a energia por 2² = 4."
+   }
+  ],
+  "escala": "A área das placas varia em proporção direta a A e a distância entre elas acompanha d. As barras verticais usam escala logarítmica para manter legibilidade em toda a faixa; os dipolos são ilustrativos.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "8.1–8.4"}]
+ },
+ {
+  "id": "t_172",
+  "titulo3d": "Corrente elétrica e Leis de Ohm",
+  "oQueObservar": [
+   "O cilindro semitransparente representa o fio condutor: seu comprimento acompanha L e a área da seção circular acompanha A.",
+   "Compare a densidade de obstáculos da rede cristalina no interior do fio ao trocar entre cobre (baixa resistividade) e nicromo (alta resistividade).",
+   "As bolinhas ciano mostram elétrons livres derivando para a esquerda, enquanto a seta amarela e o fluxo externo indicam o sentido convencional da corrente (de + para −).",
+   "O gráfico inferior exibe a reta ôhmica I(U) = U/R, cuja inclinação muda quando você altera L, A ou o material."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"U": 12, "L": 20, "A": 0.5, "mat": "copper"},
+    "observe": "O fio de cobre tem resistência R = 0,672 Ω. Sob 12 V, a corrente ideal vale cerca de 17,86 A e a potência dissipada chega a cerca de 214,3 W.",
+    "porque": "A baixa resistividade do cobre (1,68 × 10⁻⁸ Ω·m) resulta em pequena resistência elétrica e corrente elevada para essa tensão."
+   },
+   {
+    "ajuste": {"U": 12, "L": 40, "A": 0.5, "mat": "copper"},
+    "observe": "O cilindro dobra de comprimento visual e a inclinação da reta cai à metade. R dobra para 1,344 Ω, I cai para cerca de 8,93 A e P cai para cerca de 107,1 W.",
+    "porque": "Pela segunda lei de Ohm (R = ρL/A), dobrar o comprimento dobra a resistência; com U fixo, corrente e potência caem à metade."
+   },
+   {
+    "ajuste": {"U": 12, "L": 20, "A": 1, "mat": "copper"},
+    "observe": "O fio engrossa mantendo o mesmo comprimento. A resistência cai à metade para 0,336 Ω, a corrente dobra para cerca de 35,71 A e a potência sobe para cerca de 428,6 W.",
+    "porque": "Dobrar a área transversal oferece o dobro de seção para passagem de carga, dividindo a resistência por dois e dobrando a corrente sob tensão fixa."
+   },
+   {
+    "ajuste": {"U": 12, "L": 20, "A": 0.5, "mat": "nichrome"},
+    "observe": "O cilindro muda para tom metálico cinza com rede interna muito mais densa. R salta para 44 Ω, a corrente despenca para cerca de 0,27 A e a potência fica em cerca de 3,27 W.",
+    "porque": "A resistividade do nicromo (1,10 × 10⁻⁶ Ω·m) é cerca de 65 vezes maior que a do cobre, elevando a resistência na mesma proporção."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Sentido convencional, velocidade de deriva e sinal elétrico",
+    "texto": "Em condutores metálicos, os portadores móveis são elétrons de carga negativa, que derivam do terminal negativo para o positivo com velocidades médias muito baixas, frequentemente da ordem de frações de milímetro por segundo. Mesmo assim, uma lâmpada acende quase instantaneamente ao fecharmos o interruptor porque o campo elétrico se estabelece ao longo do fio a uma fração expressiva da velocidade da luz, pondo em movimento simultâneo os elétrons já presentes em todo o condutor. Por razões históricas, adota-se o sentido convencional da corrente como o do fluxo de cargas positivas (de + para −), o que preserva todos os cálculos de circuitos."
+   },
+   {
+    "titulo": "Resistência ôhmica versus efeito da temperatura",
+    "texto": "Um resistor é chamado ôhmico quando sua resistência R permanece constante ao variar a tensão U, gerando uma reta passando pela origem no gráfico I × U, como ilustrado na cena. Essa constância pressupõe temperatura fixa. Em situações reais, a dissipação de energia por efeito Joule (P = U²/R = RI²) aquece o condutor, aumentando a agitação térmica dos íons da rede cristalina. Nos metais, isso eleva a frequência de colisões dos elétrons e faz a resistividade crescer com a temperatura, curvando o gráfico I × U — comportamento típico do filamento incandescente de uma lâmpada."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Confundir resistividade (ρ) com resistência elétrica (R).",
+    "correcao": "Altere L ou A mantendo o material cobre: a resistência R muda, mas a resistividade ρ continua exatamente a mesma porque é propriedade do material."
+   },
+   {
+    "erro": "Achar que dobrar o diâmetro de um fio cilíndrico apenas divide a resistência por dois.",
+    "correcao": "A área circular cresce com o quadrado do diâmetro (A = πd²/4); portanto, dobrar o diâmetro quadruplica a área A e divide R por quatro."
+   },
+   {
+    "erro": "Supor que a corrente elétrica se consome ao longo de um fio homogêneo.",
+    "correcao": "Em regime estacionário, o número de cargas que atravessa cada seção por segundo é o mesmo do início ao fim do condutor; o que se dissipa é energia."
+   }
+  ],
+  "noMundoReal": [
+   "Fios de cobre de maior bitola (área A maior) são usados na fiação de chuveiros elétricos para reduzir a resistência e evitar superaquecimento.",
+   "Ligas de nicromo são empregadas nas resistências de torradeiras e secadores de cabelo justamente por combinarem alta resistividade e resistência à oxidação em altas temperaturas."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Um fio de cobre tem resistência R. Outro fio de cobre com o dobro do comprimento e o dobro da área transversal terá resistência:",
+    "opcoes": ["R/2", "R", "2R", "4R"],
+    "correta": 1,
+    "explicacao": "Em R = ρL/A, dobrar L e dobrar A simultaneamente cancela o fator 2 no numerador e no denominador."
+   },
+   {
+    "pergunta": "Em um gráfico I × U de um resistor ôhmico mantido a temperatura constante, a curva obtida é:",
+    "opcoes": ["Uma parábola passando pela origem.", "Uma hipérbole decrescente.", "Uma reta passando pela origem com inclinação 1/R.", "Uma reta horizontal constante."],
+    "correta": 2,
+    "explicacao": "Pela primeira lei de Ohm, I = (1/R)·U; logo I é diretamente proporcional a U com coeficiente angular 1/R."
+   },
+   {
+    "pergunta": "Mantendo tensão, comprimento e área iguais, trocar cobre por nicromo faz a corrente elétrica:",
+    "opcoes": ["Diminuir drasticamente, pois a resistividade do nicromo é muito maior.", "Aumentar, pois o nicromo aquece mais.", "Permanecer igual, pois a tensão não mudou.", "Ir a zero, pois o nicromo é isolante."],
+    "correta": 0,
+    "explicacao": "O nicromo tem resistividade cerca de 65 vezes maior que o cobre, elevando R e reduzindo I = U/R na mesma razão."
+   }
+  ],
+  "escala": "O comprimento do cilindro acompanha L e sua área transversal é proporcional a A. A representação microscópica dos íons e elétrons, bem como suas velocidades, é ilustrativa e está fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "9.1–9.4"}]
+ },
+ {
+  "id": "t_173",
+  "titulo3d": "Associação de resistores",
+  "oQueObservar": [
+   "O comprimento de cada bloco resistor acompanha seu valor em ohms, com R₁ em laranja e R₂ em roxo.",
+   "Em série, há um único percurso sem bifurcação e as cargas fluem no mesmo ritmo pelos dois resistores.",
+   "Em paralelo, os nós ciano dividem o fluxo em dois ramos: as cargas movem-se mais depressa no ramo de menor resistência.",
+   "À direita, as três barras verticais comparam R₁, R₂ e R_eq na mesma escala, evidenciando quando R_eq soma ou fica menor que ambos."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"mode": "series", "R1": 10, "R2": 20, "U": 12},
+    "observe": "O circuito forma uma única malha. A barra ciano de R_eq alcança 30 Ω (soma de 10 e 20 Ω), I_total = I₁ = 0,4 A e a tensão em R₁ é U₁ = 4 V (sobrando 8 V em R₂).",
+    "porque": "Em série, a corrente é a mesma nos dois resistores e a tensão da fonte divide-se proporcionalmente às resistências."
+   },
+   {
+    "ajuste": {"mode": "parallel", "R1": 10, "R2": 20, "U": 12},
+    "observe": "Surgem os nós ciano com dois ramos. A barra de R_eq cai para cerca de 6,67 Ω (menor que 10 Ω), I_total sobe para 1,8 A, U₁ = 12 V e I₁ = 1,2 A (contra 0,6 A em R₂).",
+    "porque": "Em paralelo, ambos os resistores recebem os 12 V inteiros; abrir dois caminhos reduz a resistência equivalente e a maior parcela da corrente passa pelo menor resistor."
+   },
+   {
+    "ajuste": {"mode": "parallel", "R1": 20, "R2": 20, "U": 12},
+    "observe": "Os dois resistores ficam com tamanhos iguais e fluxo idêntico nos dois ramos. R_eq vale exatamente 10 Ω (metade de cada um), I_total = 1,2 A e I₁ = 0,6 A.",
+    "porque": "Dois resistores idênticos R em paralelo oferecem dois caminhos equivalentes, resultando em R_eq = R/2 e divisão igual da corrente."
+   },
+   {
+    "ajuste": {"mode": "series", "R1": 10, "R2": 30, "U": 20},
+    "observe": "Com R₂ maior, R_eq sobe para 40 Ω, a corrente comum vale 0,5 A e a queda de tensão em R₁ é 5 V (um quarto dos 20 V da fonte).",
+    "porque": "Em série, o divisor de tensão entrega ao resistor R₁ a fração R₁/(R₁ + R₂) da tensão total, neste caso 10/40 = 1/4 de 20 V."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Por que a resistência equivalente em paralelo é sempre menor que a menor",
+    "texto": "É mais intuitivo compreender a associação em paralelo pensando em condutância G = 1/R, que mede a facilidade com que a corrente atravessa um caminho. Ligar um segundo resistor R₂ entre os mesmos dois nós não atrapalha o percurso já existente em R₁; ao contrário, acrescenta uma nova via para a passagem de carga sob a mesma tensão U. Por isso, as condutâncias se somam: G_eq = G₁ + G₂. Como G_eq é estritamente maior que tanto G₁ quanto G₂, seu inverso R_eq = 1/G_eq tem de ser estritamente menor que a menor resistência individual."
+   },
+   {
+    "titulo": "Divisor de tensão em série e divisor de corrente em paralelo",
+    "texto": "Na associação em série, a corrente é comum, de modo que a queda de tensão em cada elemento é diretamente proporcional à sua resistência: U₁ = U·R₁/(R₁ + R₂). Assim, o maior resistor fica com a maior parcela da tensão e também dissipa mais potência (P = RI²). Já em paralelo, a tensão U é comum aos dois ramos, invertendo a proporção: I₁ = I_total·R₂/(R₁ + R₂). Nesse caso, o resistor de menor resistência recebe a maior corrente e dissipa maior potência (P = U²/R). Identificar qual grandeza é comum evita trocar essas relações em problemas de circuitos."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que em paralelo a corrente se divide sempre em partes iguais entre os ramos.",
+    "correcao": "Compare I₁ = 1,2 A e I₂ = 0,6 A com R₁ = 10 Ω e R₂ = 20 Ω em paralelo: a corrente é inversamente proporcional à resistência de cada ramo."
+   },
+   {
+    "erro": "Acreditar que adicionar mais um resistor em paralelo aumenta a resistência total do circuito.",
+    "correcao": "Observe a barra ciano de R_eq no modo paralelo: ela fica sempre abaixo das barras de R₁ e R₂, pois o novo ramo cria mais um caminho para a corrente."
+   },
+   {
+    "erro": "Dizer que em série o segundo resistor recebe menos corrente que o primeiro.",
+    "correcao": "No modo série não há nós de derivação; todas as cargas que passam por R₁ precisam atravessar R₂, mantendo I₁ = I₂ = I_total."
+   }
+  ],
+  "noMundoReal": [
+   "As tomadas de uma residência são ligadas em paralelo para que todos os aparelhos recebam a mesma tensão da rede e funcionem de modo independente.",
+   "Um fusível ou disjuntor é ligado em série com o circuito protegido para que toda a corrente passe por ele, interrompendo o fornecimento em caso de sobrecarga."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Dois resistores de 6 Ω e 12 Ω são ligados em paralelo a uma fonte ideal de 12 V. Qual é a resistência equivalente?",
+    "opcoes": ["18 Ω", "9 Ω", "4 Ω", "3 Ω"],
+    "correta": 2,
+    "explicacao": "Em paralelo, R_eq = (6 × 12)/(6 + 12) = 72/18 = 4 Ω, valor menor que 6 Ω."
+   },
+   {
+    "pergunta": "Em uma associação em série com R₁ = 10 Ω e R₂ = 30 Ω ligada a 20 V, qual resistor dissipa maior potência?",
+    "opcoes": ["R₂, pois ambos têm a mesma corrente e P = RI².", "R₁, pois tem menor resistência.", "Ambos dissipam a mesma potência.", "Nenhum dissipa potência com fonte ideal."],
+    "correta": 0,
+    "explicacao": "Com corrente igual nos dois resistores (0,5 A), a potência P = RI² é diretamente proporcional à resistência, sendo maior em R₂."
+   },
+   {
+    "pergunta": "Se dois resistores positivos diferentes estiverem ligados em paralelo, qual grandeza é obrigatoriamente igual nos dois?",
+    "opcoes": ["A corrente elétrica.", "A diferença de potencial (tensão).", "A potência dissipada.", "A resistência elétrica."],
+    "correta": 1,
+    "explicacao": "Resistores em paralelo têm seus terminais conectados aos mesmos dois nós, portanto compartilham a mesma tensão."
+   }
+  ],
+  "escala": "O comprimento dos blocos resistores e as alturas das três barras verticais são proporcionais às resistências em ohms. As dimensões dos fios e a velocidade das cargas animadas são ilustrativas.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "10.2–10.3"}]
+ }
+]
