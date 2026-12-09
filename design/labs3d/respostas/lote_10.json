@@ -1,0 +1,263 @@
+[
+  {
+    "id": "t_157",
+    "titulo3d": "Sombra e penumbra",
+    "oQueObservar": [
+      "A fonte amarela, o obstáculo opaco e a tela circular estão alinhados pelo centro.",
+      "Os raios laranja tangenciam o obstáculo e atingem a borda externa da região de penumbra.",
+      "Antes de se cruzarem, os raios amarelos delimitam a sombra completa. Na tela, o disco escuro mostra essa região.",
+      "Na faixa roxa, o obstáculo bloqueia apenas parte da fonte. As cotas d e L medem os dois trechos do eixo."
+    ],
+    "experimentos": [
+      {
+        "ajuste": {"obj": 3, "src": 0, "d": 50, "L": 50},
+        "observe": "A fonte vira um ponto. O disco escuro tem raio de 6 cm e a penumbra mede 0 cm.",
+        "porque": "Cada ponto da tela tem uma única linha de visada até a fonte. O obstáculo intercepta essa linha ou deixa a luz chegar."
+      },
+      {
+        "ajuste": {"obj": 3, "src": 2, "d": 50, "L": 50},
+        "observe": "O raio escuro cai para 4 cm, o externo chega a 8 cm e a penumbra ocupa 4 cm na direção radial.",
+        "porque": "Neste ajuste, L/d = 1. A extensão da fonte desloca os dois limites por 2 cm, em direções opostas em relação ao raio de 6 cm da sombra pontual."
+      },
+      {
+        "ajuste": {"obj": 3, "src": 2, "d": 50, "L": 100},
+        "observe": "O raio escuro passa a 5 cm, o limite externo se desloca a 13 cm e a faixa de penumbra mede 8 cm.",
+        "porque": "Afastar a tela amplia a projeção do obstáculo e aumenta a separação entre os limites produzidos pelas bordas da fonte."
+      },
+      {
+        "ajuste": {"obj": 1, "src": 5, "d": 20, "L": 60},
+        "observe": "Os raios amarelos se cruzam antes da tela. O raio da sombra completa é 0 cm e a região parcialmente iluminada vai do centro até 19 cm.",
+        "porque": "A fonte é maior que o obstáculo. Depois da ponta da sombra completa, até um observador sobre o eixo consegue ver parte da fonte."
+      }
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "A distância até a ponta da sombra",
+        "texto": "Quando a fonte é maior que o obstáculo, os raios que tangenciam os dois discos pelo mesmo lado se aproximam do eixo depois de passar pelo obstáculo. A distância da ponta da sombra ao obstáculo pode ser obtida por semelhança de triângulos. Ela vale d vezes o raio do obstáculo dividido pela diferença entre os raios da fonte e do obstáculo. Posicionar a tela nessa distância faz o raio da sombra completa chegar a zero. Se a fonte e o obstáculo tiverem raios iguais, esses raios seguem paralelos entre si e a sombra completa mantém o raio do obstáculo."
+      },
+      {
+        "titulo": "A penumbra vista de dentro",
+        "texto": "Imagine um pequeno sensor de luz percorrendo um raio da tela, do centro para a borda. Na sombra completa, o sensor ficaria totalmente escondido da fonte. Quando alcançasse a penumbra, passaria a receber luz de apenas uma parte do disco luminoso. A fração visível da fonte, vista pelo sensor, cresceria até que o disco inteiro pudesse ser visto. A faixa roxa identifica essa classe de iluminação na cena. Para prever o brilho em cada ponto, também seria preciso considerar a área visível, a distribuição de brilho da fonte e os ângulos sob os quais sua luz chega à tela."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Tomar o raio externo como a espessura da penumbra.", "correcao": "A espessura radial é a diferença entre os raios externo e interno."},
+      {"erro": "Supor que toda sombra contém um núcleo totalmente escuro.", "correcao": "Se os limites amarelos se cruzam antes da tela, até o centro recebe luz de parte da fonte."}
+    ],
+    "noMundoReal": [
+      "Uma luminária com difusor grande produz contornos de sombra mais suaves sobre uma mesa que uma pequena fonte à mesma distância.",
+      "Num eclipse solar parcial, o observador na penumbra da Lua vê apenas parte do disco solar encoberta."
+    ],
+    "perguntas": [
+      {"pergunta": "Qual ponto da tela recebe luz de apenas parte da fonte?", "opcoes": ["Um ponto da região roxa.", "Um ponto da sombra completa.", "Um ponto fora do limite externo.", "Qualquer ponto da tela."], "correta": 0, "explicacao": "A faixa roxa representa a penumbra, onde somente parte do disco luminoso fica encoberta."},
+      {"pergunta": "Com fonte pontual, o que ocorre ao afastar a tela do obstáculo?", "opcoes": ["O raio da sombra diminui.", "A sombra se amplia e mantém a borda nítida.", "A penumbra passa a ocupar toda a tela.", "O raio da sombra fica igual ao do obstáculo."], "correta": 1, "explicacao": "Os raios tangentes partem do mesmo ponto e ficam mais separados à medida que avançam."},
+      {"pergunta": "Com a fonte do mesmo tamanho que o obstáculo, o que ocorre com o raio da sombra completa ao aumentar L?", "opcoes": ["Dobra.", "Cai a zero.", "Permanece igual ao raio do obstáculo.", "Vira o raio externo da penumbra."], "correta": 2, "explicacao": "Os termos proporcionais a L/d se cancelam no cálculo do limite interno."}
+    ],
+    "escala": "Os raios dos discos têm uma escala comum em cada ajuste e as distâncias axiais usam outra. O tamanho mínimo do suporte da tela e o marcador de fonte pontual são ilustrativos.",
+    "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "25.1"}]
+  },
+  {
+    "id": "t_158",
+    "titulo3d": "Reflexão e imagem no espelho plano",
+    "oQueObservar": [
+      "O raio laranja chega ao espelho e o ciano retorna. Os arcos são medidos a partir da normal tracejada.",
+      "As duas setas no alto representam o objeto e sua imagem virtual. A linha que as liga é perpendicular ao espelho.",
+      "Mova o objeto e compare as distâncias de cada seta ao plano refletor.",
+      "Varie o ângulo do raio de teste mantendo o objeto fixo. A posição da imagem permanece."
+    ],
+    "experimentos": [
+      {"ajuste": {"distance": 3, "theta": 35}, "observe": "A reflexão mede 35°. A imagem fica a p′ = −3 m do espelho e a separação entre as setas é 6 m.", "porque": "A reflexão preserva o ângulo com a normal. A simetria especular coloca objeto e imagem à mesma distância do plano."},
+      {"ajuste": {"distance": 6, "theta": 35}, "observe": "A imagem vai a p′ = −6 m e a separação chega a 12 m. O ângulo refletido segue em 35°.", "porque": "Ao dobrar a distância do objeto, a posição simétrica se afasta na mesma proporção. A direção do raio de teste é um ajuste independente."},
+      {"ajuste": {"distance": 3, "theta": 0}, "observe": "O raio retorna sobre a trajetória incidente, com ângulo refletido de 0°. A separação continua igual a 6 m.", "porque": "Na incidência normal, a componente da direção perpendicular ao espelho troca de sentido, fazendo a luz voltar pelo mesmo caminho."}
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "De onde parece sair a luz refletida",
+        "texto": "Escolha um ponto no alto da seta do objeto e imagine dois raios que partem dele e atingem pontos diferentes do espelho. Em cada ponto de incidência, a normal tem a mesma direção, pois o espelho é plano. Aplique a lei da reflexão e prolongue cada raio refletido para trás do espelho. Os prolongamentos passam pelo ponto simétrico ao ponto de partida. Um observador na frente do espelho recebe a luz refletida e vê a imagem nessa direção. Como os raios físicos permanecem na frente do espelho, uma tela posta na posição da imagem virtual não recebe esse feixe."
+      },
+      {
+        "titulo": "Qual é o tamanho mínimo de um espelho de corpo inteiro",
+        "texto": "Para ver os pés num espelho vertical, um raio que sai dos pés precisa atingir o espelho e retornar aos olhos. Trace a linha que une os olhos à imagem virtual dos pés. Como a pessoa e sua imagem ficam a distâncias iguais do espelho, essa linha cruza o plano refletor exatamente à meia altura entre os olhos e os pés. O mesmo raciocínio vale para o topo da cabeça. A diferença entre as alturas desses dois pontos de incidência é a metade da altura da pessoa. O resultado vale mesmo se a pessoa se afastar, desde que continue diante de um espelho vertical e mantenha a altura dos olhos."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Medir a incidência a partir da superfície.", "correcao": "O arco parte da normal. O ângulo com a superfície é complementar ao de incidência."},
+      {"erro": "Interpretar p′ negativo como distância física negativa.", "correcao": "O módulo informa a distância ao espelho. O sinal localiza a imagem atrás do plano refletor."}
+    ],
+    "noMundoReal": [
+      "Um periscópio com dois espelhos planos redireciona a luz de objetos situados acima da posição dos olhos.",
+      "Espelhos planos em provadores permitem ver a roupa sob outro ponto de vista e preservam o tamanho linear da imagem."
+    ],
+    "perguntas": [
+      {"pergunta": "Se o raio incidente faz 20° com a superfície do espelho, quanto mede seu ângulo de reflexão com a normal?", "opcoes": ["20°", "40°", "70°", "90°"], "correta": 2, "explicacao": "A normal é perpendicular à superfície e forma 70° com o raio incidente. A reflexão tem o mesmo ângulo."},
+      {"pergunta": "O objeto avança 1 m em direção ao espelho. Quanto diminui a separação entre objeto e imagem?", "opcoes": ["0 m", "0,5 m", "1 m", "2 m"], "correta": 3, "explicacao": "Objeto e imagem se aproximam do espelho em 1 m cada."},
+      {"pergunta": "O que caracteriza a imagem virtual mostrada atrás do espelho?", "opcoes": ["É o ponto de encontro dos prolongamentos dos raios refletidos.", "É o ponto em que os raios refletidos se cruzam fisicamente.", "É invertida verticalmente.", "Seu tamanho depende do ângulo do raio de teste."], "correta": 0, "explicacao": "As direções dos raios refletidos indicam uma origem aparente atrás do espelho."}
+    ],
+    "escala": "Objeto e imagem usam a mesma escala horizontal. Alturas, espessura do espelho e comprimento do raio de teste são ilustrativos. Os ângulos seguem o ajuste.",
+    "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "25.2 e 25.7"}]
+  },
+  {
+    "id": "t_159",
+    "titulo3d": "Imagens em espelhos esféricos",
+    "oQueObservar": [
+      "A calota mostra a curvatura do espelho. F indica o foco e C indica o centro de curvatura.",
+      "O raio amarelo chega paralelo ao eixo. O ciano chega ao vértice e reflete com o mesmo ângulo em relação ao eixo.",
+      "A seta verde aponta para o encontro dos raios na imagem real ou para o encontro dos prolongamentos na virtual.",
+      "Mova o objeto laranja pelo foco do espelho côncavo e acompanhe a mudança de orientação da imagem."
+    ],
+    "experimentos": [
+      {"ajuste": {"type": "conv", "f": 10, "p": 30}, "observe": "A imagem real aparece invertida entre F e C, a p′ = 15 cm, com A = −0,50.", "porque": "O objeto está além do centro de curvatura. Os raios refletidos convergem na frente do espelho e a altura da imagem é metade da altura do objeto."},
+      {"ajuste": {"type": "conv", "f": 10, "p": 10}, "observe": "A seta verde desaparece. Os raios refletidos de um mesmo ponto saem paralelos e a imagem fica no infinito.", "porque": "Ao igualar p a f, a equação de Gauss dá 1/p′ = 0."},
+      {"ajuste": {"type": "conv", "f": 10, "p": 5}, "observe": "Os prolongamentos se encontram atrás do espelho em p′ = −10 cm. A imagem é direita, com A = 2.", "porque": "O objeto entre o vértice e o foco produz raios refletidos divergentes. A imagem resulta do cruzamento de seus prolongamentos."},
+      {"ajuste": {"type": "div", "f": 10, "p": 30}, "observe": "A imagem virtual fica a p′ = −7,50 cm, entre o vértice e F, com A = 0,25.", "porque": "O foco de um espelho convexo tem sinal negativo. Para um objeto real, a imagem é direita e reduzida."}
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "O que acontece perto do foco",
+        "texto": "Para um espelho côncavo, a equação de Gauss dá p′ = fp/(p − f). Se o objeto se aproxima do foco pelo lado de fora, o denominador é positivo e diminui. A imagem real se afasta rapidamente do espelho. Pelo lado de dentro, o denominador fica negativo, fazendo a imagem virtual aparecer atrás do espelho. Nos dois casos, o módulo da ampliação cresce e pode tirar a imagem da área visível da cena. No foco, a divergência da expressão corresponde a uma direção bem definida dos raios refletidos de cada ponto. Eles seguem paralelos entre si e nenhuma tela a distância finita reúne esse feixe num ponto."
+      },
+      {
+        "titulo": "Por que o centro de curvatura é uma referência útil",
+        "texto": "A normal a um espelho esférico em qualquer ponto é a direção do raio da esfera que passa por esse ponto. Um raio que segue por essa direção reflete sobre a própria trajetória. Isso permite acrescentar mentalmente um terceiro raio à construção da cena. No espelho côncavo, um objeto a uma distância igual ao raio de curvatura tem p = 2f. A equação retorna p′ = 2f e A = −1. Assim, os pés do objeto e da imagem coincidem no eixo, enquanto suas pontas ficam em lados opostos do eixo e à mesma altura em módulo."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Usar f positivo num espelho convexo.", "correcao": "A posição de F atrás do espelho indica distância focal negativa na convenção de Gauss."},
+      {"erro": "Confundir imagem invertida com imagem virtual.", "correcao": "Aqui a imagem real é invertida e se forma na frente do espelho. A virtual é direita e aparece atrás."}
+    ],
+    "noMundoReal": [
+      "Um espelho côncavo de maquiagem amplia a imagem direita quando o rosto está mais perto do que o foco.",
+      "Espelhos convexos em esquinas ou garagens oferecem um campo de visão amplo com imagens reduzidas."
+    ],
+    "perguntas": [
+      {"pergunta": "Onde fica a imagem de um objeto no centro de curvatura de um espelho côncavo?", "opcoes": ["No foco.", "Atrás do espelho.", "No infinito.", "No centro de curvatura."], "correta": 3, "explicacao": "Substituindo p = 2f na equação de Gauss, obtém-se p′ = 2f."},
+      {"pergunta": "Qual traçado permite localizar a imagem atrás de um espelho convexo?", "opcoes": ["A normal isolada.", "Os prolongamentos dos raios refletidos.", "O eixo isolado.", "Os raios físicos que atravessam a calota."], "correta": 1, "explicacao": "Os raios físicos saem divergentes. Seus prolongamentos se encontram no lado da imagem virtual."},
+      {"pergunta": "Com f fixo e p logo acima de f, o que acontece com p′ se p diminui em direção a f?", "opcoes": ["Aumenta rapidamente.", "Cai a zero.", "Torna-se negativo antes de p chegar a f.", "Fica igual a f."], "correta": 0, "explicacao": "O denominador positivo p − f fica cada vez menor na expressão p′ = fp/(p − f)."}
+    ],
+    "escala": "As distâncias axiais na construção gaussiana usam a mesma escala dentro de cada ajuste. Abertura, dimensão da calota e altura do objeto são ilustrativas. Imagens muito distantes ficam além do quadro.",
+    "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "25.7"}]
+  },
+  {
+    "id": "t_160",
+    "titulo3d": "Refração e reflexão total interna",
+    "oQueObservar": [
+      "A linha tracejada é a normal à interface. Os ângulos dos raios são medidos a partir dela.",
+      "O raio laranja chega pelo meio 1. Quando existe transmissão, o raio ciano indica seu sentido no meio 2.",
+      "O raio amarelo no meio 1 representa reflexão total. O raio cinza, quando presente, indica reflexão parcial qualitativamente.",
+      "As marcas nas réguas mostram como o comprimento de onda de uma mesma frequência diminui quando o índice aumenta."
+    ],
+    "experimentos": [
+      {"ajuste": {"n1": 1, "n2": 1.5, "theta": 30}, "observe": "O raio ciano se aproxima da normal e faz cerca de 19,47° com ela. O Lab indica aproximadamente 2,00 × 10⁸ m/s no meio 2.", "porque": "Pela lei de Snell, o seno do ângulo transmitido vale 1/3. A velocidade no segundo meio é c/1,5."},
+      {"ajuste": {"n1": 1.5, "n2": 1, "theta": 30}, "observe": "O raio ciano se afasta da normal e faz cerca de 48,59° com ela. O ângulo crítico é de aproximadamente 41,81°.", "porque": "O seno do ângulo refratado vale 0,75. A incidência de 30° ainda está abaixo do limite de reflexão total."},
+      {"ajuste": {"n1": 1.5, "n2": 1, "theta": 45}, "observe": "O raio ciano desaparece e o amarelo retorna ao meio 1 a 45° da normal. O crítico continua cerca de 41,81°.", "porque": "A incidência agora supera o crítico. A lei de Snell exigiria um seno maior que 1 para um raio transmitido propagante."},
+      {"ajuste": {"n1": 1, "n2": 2, "theta": 0}, "observe": "O raio transmitido atravessa a interface a 0° da normal. No meio 2, a velocidade é 149.896.229 m/s e o espaçamento das marcas é metade do que se vê no meio 1.", "porque": "Com incidência normal, Snell dá ângulo refratado nulo. O índice dobro reduz velocidade e comprimento de onda à metade, com frequência fixa."}
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "O ângulo crítico como caso-limite de Snell",
+        "texto": "Para uma passagem de índice maior a menor, aumente a inclinação do raio incidente aos poucos. O raio transmitido se afasta cada vez mais da normal e se aproxima da direção da interface. O limite é alcançado quando seu ângulo chega a 90°. Nesse ponto, o seno vale 1 e Snell se reduz a sen θc = n₂/n₁. Essa conta depende dos dois meios, enquanto o ajuste de incidência decide se a luz chega ao limite. Acima dele, a óptica geométrica descreve apenas um raio refletido no meio incidente. Em uma descrição ondulatória, ainda pode existir um campo que diminui rapidamente no segundo meio."
+      },
+      {
+        "titulo": "O que é que muda na passagem de meio",
+        "texto": "Numa interface parada, o campo de ambos os lados deve oscilar com a frequência estabelecida pela mesma fonte. Como o índice de refração determina a velocidade de fase, a relação v = λf faz o comprimento de onda menor no meio mais refringente. As réguas da cena representam essa diferença mesmo quando o raio incide na direção normal e mantém a direção. Em meios dispersivos, o índice também depende da frequência. Assim, duas cores que entram num prisma com a mesma incidência podem sair em direções diferentes. Para cada cor, a própria frequência permanece ao cruzar as faces do prisma."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Comparar o ângulo refratado ao ângulo crítico para decidir se houve reflexão total.", "correcao": "Compare o ângulo de incidência no meio de maior índice com o crítico desse par de meios."},
+      {"erro": "Concluir que a luz transmite toda a energia sempre que aparece um raio ciano.", "correcao": "Pode haver reflexão parcial simultânea. A cena desenha a direção dos raios e indica a reflexão parcial sem calcular sua intensidade."}
+    ],
+    "noMundoReal": [
+      "Numa fibra óptica, a diferença de índice entre o núcleo e a casca permite guiar luz por reflexão total interna.",
+      "Um objeto submerso visto obliquamente parece estar deslocado porque a luz muda de direção ao sair da água para o ar."
+    ],
+    "perguntas": [
+      {"pergunta": "O que ocorre na incidência exatamente igual ao ângulo crítico?", "opcoes": ["O raio transmitido segue na direção da interface.", "O ângulo refratado é zero.", "O raio transmitido volta pelo caminho de entrada.", "A frequência da luz muda."], "correta": 0, "explicacao": "A solução-limite de Snell tem seno da refração igual a 1 e ângulo de 90° com a normal."},
+      {"pergunta": "Em incidência oblíqua com transmissão, o raio refratado se aproxima da normal quando", "opcoes": ["n₂ é menor que n₁.", "n₂ é igual a n₁.", "n₂ é maior que n₁.", "θ₁ é igual a 90° em todos os casos."], "correta": 2, "explicacao": "Com n₂ maior, Snell exige um seno menor para o ângulo refratado."},
+      {"pergunta": "A luz entra num meio com o dobro do índice. O que ocorre com sua frequência?", "opcoes": ["Dobra.", "Cai à metade.", "Depende do ângulo de incidência.", "Permanece a mesma."], "correta": 3, "explicacao": "A frequência fica constante na interface estacionária. Velocidade e comprimento de onda caem à metade."}
+    ],
+    "escala": "Os ângulos seguem a geometria do Lab. Os comprimentos dos raios e as dimensões dos meios são ilustrativos. As réguas guardam a proporção inversa entre índice e comprimento de onda.",
+    "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "25.3–25.4"}]
+  },
+  {
+    "id": "t_161",
+    "titulo3d": "Imagens em lentes esféricas",
+    "oQueObservar": [
+      "F e F′ ficam em lados opostos da lente. F′ é o foco associado à saída de um feixe incidente paralelo.",
+      "O raio amarelo parte paralelo ao eixo. O ciano atravessa o centro óptico sem desvio no modelo delgado.",
+      "Na imagem real, a ponta verde coincide com o cruzamento dos raios transmitidos.",
+      "Na imagem virtual, procure o cruzamento dos segmentos tracejados do lado do objeto."
+    ],
+    "experimentos": [
+      {"ajuste": {"type": "conv", "f": 10, "p": 20}, "observe": "A imagem fica do outro lado da lente em p′ = 20 cm. Ela é invertida e de mesmo tamanho, com A = −1 e V = 10 di.", "porque": "A posição do objeto a 2f produz uma imagem a 2f por simetria na equação de Gauss."},
+      {"ajuste": {"type": "conv", "f": 10, "p": 10}, "observe": "Os raios transmitidos saem paralelos e a imagem passa ao infinito. A vergência permanece em 10 di.", "porque": "Com o objeto no foco a equação dá 1/p′ = 0. A vergência depende apenas de f."},
+      {"ajuste": {"type": "conv", "f": 10, "p": 5}, "observe": "A imagem fica do lado do objeto em p′ = −10 cm, direita e com A = 2. A vergência é 10 di.", "porque": "O objeto entre o foco e a lente dá um feixe emergente divergente. Seus prolongamentos localizam a imagem virtual."},
+      {"ajuste": {"type": "div", "f": 20, "p": 20}, "observe": "A imagem é virtual, com p′ = −10 cm e A = 0,50. A vergência cai a −5 di.", "porque": "O foco da lente divergente é negativo. Para objeto real, os prolongamentos dos raios saem de um ponto aparente entre o objeto e a lente."}
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "A troca de posição entre objeto e tela",
+        "texto": "Uma lente convergente pode focalizar na tela uma imagem de um objeto colocado além do foco. Fixe a separação entre objeto e tela e desloque a lente ao longo do eixo. Quando essa separação é maior que quatro vezes a focal, há duas posições que satisfazem a equação de Gauss. A troca entre elas permuta p e p′, pois 1/p + 1/p′ é simétrica. Uma posição produz uma imagem maior e a outra produz uma menor, com ampliações recíprocas em módulo. No limite em que a separação é 4f, as duas posições coincidem e a imagem invertida fica do mesmo tamanho que o objeto."
+      },
+      {
+        "titulo": "Da distância focal à vergência",
+        "texto": "A unidade dioptria equivale a um inverso de metro. Uma lente com f = 20 cm tem f = 0,20 m, portanto sua vergência é +5 di se ela for convergente. Uma lente divergente com o mesmo módulo tem −5 di. Lentes delgadas justapostas no ar podem ter suas vergências somadas, o que é uma forma prática de prever a focal equivalente. A distância focal em centímetros, nessa conta, deve ser convertida antes da inversão. Se houver separação apreciável entre lentes, a primeira produz uma imagem que precisa servir de objeto para a segunda, levando em conta a posição de cada uma."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Achar que uma lente convergente produz sempre imagem real.", "correcao": "Desloque o objeto para dentro do foco. Os raios saem divergentes e só os prolongamentos se cruzam."},
+      {"erro": "Calcular a vergência invertendo a focal em centímetros.", "correcao": "Para obter dioptrias, use a distância focal em metros com o sinal determinado pelo tipo de lente."}
+    ],
+    "noMundoReal": [
+      "Uma câmera ajusta seu sistema de lentes para formar no sensor uma imagem real de objetos a distâncias diferentes.",
+      "Um projetor usa uma lente convergente para ampliar na tela a imagem real de um objeto colocado pouco além do foco."
+    ],
+    "perguntas": [
+      {"pergunta": "Qual raio sai sem desvio na aproximação de lente delgada?", "opcoes": ["Qualquer raio paralelo ao eixo.", "O que passa pelo centro óptico.", "Qualquer raio que toque a borda.", "O que entra perpendicular ao eixo."], "correta": 1, "explicacao": "A construção ideal de lente delgada mantém a direção do raio central."},
+      {"pergunta": "Uma lente divergente tem vergência de −4 di. Qual é a focal com sinal?", "opcoes": ["−25 cm", "+25 cm", "−4 cm", "+4 m"], "correta": 0, "explicacao": "Inverter −4 m⁻¹ dá −0,25 m, que corresponde a −25 cm."},
+      {"pergunta": "Em qual ajuste uma lente convergente isolada permite projetar uma imagem real?", "opcoes": ["p = 0.", "p = f.", "0 < p < f.", "p > f."], "correta": 3, "explicacao": "Para p maior que f, a equação de Gauss dá p′ positivo e os raios transmitidos convergem."}
+    ],
+    "escala": "As posições axiais no diagrama gaussiano usam uma escala comum por ajuste. A espessura e a altura do objeto são ilustrativas. A altura da imagem desenhada segue a ampliação linear.",
+    "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "25.6"}]
+  },
+  {
+    "id": "t_162",
+    "titulo3d": "Correção da miopia e lupa",
+    "oQueObservar": [
+      "No painel superior, raios de um objeto distante chegam paralelos à lente divergente. Os prolongamentos laranja apontam para o ponto remoto.",
+      "O olho focaliza os raios amarelos sobre a retina. O foco roxo, mais próximo do cristalino, indica o caso sem correção.",
+      "No painel inferior, o objeto laranja se desloca junto com o foco da lupa. Raios de um mesmo ponto saem paralelos.",
+      "O rótulo ciano destaca o modo cujo resultado aparece na legenda. Os dois diagramas respondem aos respectivos controles."
+    ],
+    "experimentos": [
+      {"ajuste": {"mode": "myopia", "R": 100, "f": 5}, "observe": "Os prolongamentos chegam ao ponto remoto de 100 cm. O Lab dá vergência corretiva de −1 di e distância focal de −100 cm.", "porque": "A lente divergente junto ao olho forma a imagem virtual de um objeto muito distante no ponto remoto."},
+      {"ajuste": {"mode": "myopia", "R": 50, "f": 5}, "observe": "O ponto remoto passa a 50 cm, mais perto da lente. A vergência é −2 di e a distância focal é −50 cm.", "porque": "Reduzir R à metade exige dobrar o módulo da vergência corretiva ideal. Os raios divergem mais ao deixar a lente."},
+      {"ajuste": {"mode": "magnifier", "R": 100, "f": 5}, "observe": "O objeto fica no foco a 5 cm. A lupa fornece ampliação angular aproximada de 5× e os raios emergem paralelos.", "porque": "Para olho relaxado, o Lab compara o ângulo com lupa ao ângulo de referência visto a 25 cm. A razão é aproximadamente 25/5."},
+      {"ajuste": {"mode": "magnifier", "R": 100, "f": 10}, "observe": "O objeto recua para o foco a 10 cm. Os raios de cada ponto ainda saem paralelos, e a ampliação angular cai para 2,5×.", "porque": "A ampliação angular no modelo é inversamente proporcional à focal. Dobrar f reduz o aumento à metade."}
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "Por que a distância dos óculos ao olho pode importar",
+        "texto": "A correção ideal do Lab considera a lente praticamente junto ao olho. Imagine agora uma lente a uma pequena distância v à frente do olho. Se o ponto remoto está a R do olho, ele fica a R − v da lente. Para um objeto distante, a focal da lente deve colocar a imagem virtual nesse ponto, a uma distância f = −(R − v) a partir da lente. A diferença entre as duas posições da lente pode ter impacto maior quando R é pequeno. O cálculo ilustra por que uma mudança de montagem altera a geometria do feixe que chega ao olho."
+      },
+      {
+        "titulo": "Aumento angular e a imagem na retina",
+        "texto": "Um objeto pequeno pode ser difícil de distinguir porque ocupa um ângulo pequeno no campo de visão. Ao aproximar o objeto sem instrumento, o ângulo cresce, mas o olho pode chegar ao limite de acomodação. A lupa permite colocar o objeto a uma distância menor e fazer os raios de cada ponto saírem paralelos, condição que o olho relaxado consegue focalizar. Se a altura do objeto é pequena comparada a f, o ângulo com lupa é aproximadamente a altura dividida por f, em radianos. Comparar esse resultado com a visão à distância convencional de 25 cm dá a ampliação angular usada no Lab."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Usar uma lente convergente para corrigir a miopia do modelo.", "correcao": "O olho míope focaliza a luz distante antes da retina. A lente divergente faz o feixe parecer vir do ponto remoto e desloca o foco final até a retina."},
+      {"erro": "Ler o aumento da lupa como razão de alturas de uma imagem projetável.", "correcao": "No ajuste de imagem no infinito, a lupa fornece aumento angular. O olho forma uma imagem na retina depois de receber os raios paralelos."}
+    ],
+    "noMundoReal": [
+      "Óculos de grau para miopia usam a divergência do feixe para melhorar a nitidez de objetos distantes.",
+      "Uma lupa para inspeção permite observar detalhes finos de uma solda, de um selo ou de uma superfície impressa sob ângulo maior."
+    ],
+    "perguntas": [
+      {"pergunta": "Onde focalizaria um feixe vindo de longe no olho míope relaxado do modelo, sem lente corretiva?", "opcoes": ["Na córnea.", "Atrás da retina.", "Antes da retina.", "No ponto remoto à frente do olho."], "correta": 2, "explicacao": "O olho míope mais convergente focaliza os raios de longe antes que cheguem à retina."},
+      {"pergunta": "Qual ajuste da lupa garante que a luz de um ponto do objeto saia em raios paralelos?", "opcoes": ["Objeto no foco.", "Objeto no centro óptico.", "Objeto a duas vezes a focal.", "Lupa divergente com objeto real no foco do lado de entrada."], "correta": 0, "explicacao": "Com uma lupa convergente e p = f, a imagem fica no infinito e o feixe emergente de cada ponto é paralelo."},
+      {"pergunta": "O que ocorre com a vergência corretiva ideal se o ponto remoto se afasta de 50 cm para 100 cm?", "opcoes": ["Passa de −1 di a −2 di.", "Passa de +2 di a +1 di.", "Permanece em −2 di.", "Passa de −2 di a −1 di."], "correta": 3, "explicacao": "A vergência é o inverso negativo da distância do ponto remoto, em metros."}
+    ],
+    "escala": "Os diagramas usam ampliações diferentes para representar distâncias no olho, ponto remoto e focal da lupa. O contorno do olho e a espessura das lentes são esquemáticos.",
+    "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "26.1–26.2 e 26.5"}]
+  }
+]

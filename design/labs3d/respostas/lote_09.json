@@ -1,0 +1,85 @@
+[
+ {
+  "id": "t_156",
+  "titulo3d": "Primeira lei e ciclo de Carnot",
+  "oQueObservar": [
+   "No processo genérico, a seta laranja aponta para o gás. A verde aponta para fora quando o gás realiza trabalho e para dentro quando recebe trabalho.",
+   "A coluna de ΔU sobe a partir do zero quando a energia interna aumenta e desce quando ela diminui.",
+   "Em Carnot, compare o calor que entra pela fonte quente com o trabalho que sai pelo eixo e o calor que segue para a fonte fria.",
+   "O ponto amarelo percorre o ciclo no diagrama T–S. Nas horizontais há troca de calor a temperatura constante. Nas verticais, a entropia fica constante.",
+   "A área sombreada dentro do ciclo em T–S representa o trabalho líquido por ciclo."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"mode": "first", "Q": 200, "W": 400},
+    "observe": "Entram 200 J por calor e saem 400 J por trabalho. A coluna vermelha marca ΔU = −200 J abaixo do zero.",
+    "porque": "O trabalho realizado pelo gás supera o calor que ele recebe. A diferença sai da energia interna do sistema."
+   },
+   {
+    "ajuste": {"mode": "first", "Q": 200, "W": -400},
+    "observe": "O calor recebido continua em 200 J. A seta de trabalho inverte o sentido com W = −400 J e a coluna sobe a partir de zero, com ΔU = 600 J.",
+    "porque": "O sinal negativo indica trabalho realizado sobre o sistema. Entram 400 J por trabalho e 200 J por calor."
+   },
+   {
+    "ajuste": {"mode": "carnot", "Q": 600, "hot": 600, "cold": 300},
+    "observe": "Com as fontes a 600 K e 300 K, o rendimento reversível é 50%. As setas de saída têm comprimentos iguais, com 300 J de trabalho e 300 J de calor rejeitado. O ciclo fecha com ΔU = 0 J.",
+    "porque": "A fonte fria está à metade da temperatura absoluta da quente. No ciclo reversível, ela recebe metade dos 600 J de entrada e a outra metade sai como trabalho."
+   },
+   {
+    "ajuste": {"mode": "carnot", "Q": 600, "hot": 1000, "cold": 300},
+    "observe": "O rendimento sobe para 70%. A seta de trabalho cresce para 420 J e a de calor rejeitado encolhe para 180 J. A variação de energia interna permanece em 0 J por ciclo.",
+    "porque": "Com o mesmo calor de entrada e a mesma temperatura fria, elevar a temperatura quente reduz Tf/Tq. Assim aumenta a parcela do calor que pode virar trabalho."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Quatro etapas no diagrama T–S",
+    "texto": "Comece no canto superior esquerdo do gráfico. Na expansão isotérmica quente, o sistema recebe calor e sua entropia aumenta. Depois ele continua a se expandir, agora isolado termicamente. Como a expansão é reversível, a entropia permanece constante enquanto a temperatura cai. Na compressão isotérmica fria, o sistema rejeita calor e sua entropia diminui pelo mesmo valor que havia aumentado na primeira etapa. Por fim, a compressão adiabática reversível eleva a temperatura e devolve o sistema ao estado inicial. A área do retângulo vale (Tq − Tf)ΔS. Como a energia interna volta ao valor inicial, essa área representa o calor líquido recebido e também o trabalho líquido realizado no ciclo."
+   },
+   {
+    "titulo": "Por que a máquina real fica abaixo do limite",
+    "texto": "Com uma fonte quente a Tq e outra fria a Tf, o reservatório quente perde entropia de magnitude Qq/Tq e o frio ganha Qf/Tf, com Qq e Qf positivos. A substância de trabalho volta ao início do ciclo, portanto sua variação de entropia no ciclo completo é zero. Para a operação reversível, a perda de uma fonte iguala o ganho da outra. Atrito e transferências de calor com diferenças finitas de temperatura geram entropia. Para as mesmas temperaturas e o mesmo calor recebido, uma máquina irreversível que troca calor apenas com essas duas fontes precisa rejeitar mais calor à fonte fria. Pela primeira lei sobra, então, menos energia para fornecer trabalho."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Interpretar trabalho negativo como energia saindo do gás.",
+    "correcao": "A seta verde aponta para o êmbolo quando W < 0. Com Q fixo, essa entrada de energia aumenta ΔU."
+   },
+   {
+    "erro": "Concluir que, em um ciclo, todo calor recebido vira trabalho porque ΔU = 0.",
+    "correcao": "As saídas verde e azul mostram que o trabalho líquido vale Qq − Qf. A primeira lei fecha o balanço, e a segunda exige rejeição de calor para temperaturas de fonte positivas nesse modelo."
+   },
+   {
+    "erro": "Calcular o rendimento com as temperaturas em graus Celsius.",
+    "correcao": "Leia as temperaturas em kelvin nas fontes. A fórmula usa a razão Tf/Tq entre temperaturas absolutas."
+   }
+  ],
+  "noMundoReal": [
+   "Em uma usina a vapor, a caldeira fornece calor e o condensador transfere parte dele para a água de resfriamento. A temperatura dessa água influencia o limite de rendimento.",
+   "Na etapa de compressão de um compressor de ar, o motor realiza trabalho sobre o gás. Se a etapa é suficientemente rápida para que a troca de calor seja pequena, a energia interna do ar aumenta."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "No processo genérico, o gás recebe 200 J de calor e perde 150 J de energia interna. Qual é o trabalho W?",
+    "opcoes": ["−350 J", "50 J", "350 J", "−50 J"],
+    "correta": 2,
+    "explicacao": "Pela primeira lei, W = Q − ΔU = 200 − (−150) = 350 J. O gás realiza trabalho."
+   },
+   {
+    "pergunta": "O que permanece constante nos trechos verticais do ciclo reversível no diagrama exibido?",
+    "opcoes": ["A entropia", "A energia interna", "O volume", "A temperatura"],
+    "correta": 0,
+    "explicacao": "Os trechos verticais mantêm a coordenada S. Nessas etapas, o sistema passa por uma transformação adiabática reversível."
+   },
+   {
+    "pergunta": "Se o calor recebido por ciclo dobrar com ambas as temperaturas mantidas, o que acontece no modelo de Carnot?",
+    "opcoes": ["O rendimento e o trabalho dobram.", "O rendimento permanece igual e o trabalho dobra.", "O rendimento dobra e o trabalho fica igual.", "O rendimento cai à metade e o calor rejeitado fica igual."],
+    "correta": 1,
+    "explicacao": "O rendimento depende da razão Tf/Tq, que ficou constante. Como o trabalho é o produto do calor recebido pelo rendimento, ele dobra."
+   }
+  ],
+  "escala": "O cilindro, as fontes, a agitação das partículas e o tempo de percurso estão fora de escala. As setas usam uma mesma escala de comprimento por joule. Os eixos do diagrama T–S se ajustam às grandezas de cada ciclo.",
+  "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "15.1, 15.3–15.4"}]
+ }
+]
