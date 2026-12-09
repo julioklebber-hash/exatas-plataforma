@@ -1,0 +1,218 @@
+[
+  {
+    "id": "t_146",
+    "titulo3d": "Densidade e pressão",
+    "oQueObservar": [
+      "No cubo à esquerda, os pontos representam porções iguais de massa. Aumentar o volume espalha os pontos pelo cubo maior.",
+      "À direita, a seta vermelha representa a carga vertical transmitida ao suporte.",
+      "A sapata laranja marca a área de contato. Faça essa área variar com a massa fixa e compare a leitura de pressão."
+    ],
+    "experimentos": [
+      {
+        "ajuste": {"mass": 10, "V": 5, "A": 100},
+        "observe": "A densidade marca 2.000 kg/m³ e a pressão na sapata vale 9,81 kPa.",
+        "porque": "Divida 10 kg por 0,005 m³ para achar a densidade e 98,1 N por 0,01 m² para achar a pressão."
+      },
+      {
+        "ajuste": {"mass": 10, "V": 10, "A": 100},
+        "observe": "O cubo cresce. A densidade cai para 1.000 kg/m³ e a pressão fica em 9,81 kPa.",
+        "porque": "A mesma massa ocupa o dobro do volume. A força sobre o apoio e a área de contato continuam iguais."
+      },
+      {
+        "ajuste": {"mass": 10, "V": 5, "A": 200},
+        "observe": "A sapata alarga e a pressão cai para 4,905 kPa. A densidade vale 2.000 kg/m³.",
+        "porque": "A área duplica enquanto a força se mantém. Massa e volume continuam nas mesmas proporções."
+      },
+      {
+        "ajuste": {"mass": 20, "V": 10, "A": 100},
+        "observe": "A densidade vale 2.000 kg/m³ e a pressão sobe para 19,62 kPa.",
+        "porque": "Em relação ao primeiro ajuste, massa e volume dobram juntos. A força dobra sobre a mesma área de contato."
+      }
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "O que muda quando ampliamos um bloco",
+        "texto": "Imagine dois cubos maciços de mesmo material, apoiados diretamente sobre uma face. Quando a aresta dobra, o volume e a massa ficam oito vezes maiores. A densidade conserva seu valor porque massa e volume crescem na mesma proporção. A área da face, por outro lado, só quadruplica. A carga por unidade de área então dobra. Essa comparação exige dimensões vinculadas pela geometria do cubo. No laboratório, a sapata separada permite escolher livremente a área de apoio, inclusive quando o volume da amostra é mantido constante."
+      },
+      {
+        "titulo": "Pressão média e pressão em cada ponto",
+        "texto": "Dividir a força normal total pela área fornece a pressão média. Imagine um pé apoiado no chão. O calcanhar e a parte dianteira do pé podem exercer pressões diferentes, mesmo com o pé todo parado. O equilíbrio fixa a força normal total quando o peso é a única outra força vertical, mas a distribuição depende da deformação do pé, do calçado e do piso. Em uma prova, uma placa rígida com carga centrada costuma representar um contato ideal. Se o enunciado fornecer uma distribuição de pressão, a força total vem da soma das contribuições de cada pequena área."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Usar litros e centímetros quadrados diretamente para obter unidades do SI.", "correcao": "Converta 1 L em 0,001 m³ e 1 cm² em 0,0001 m² antes de calcular kg/m³ ou Pa."},
+      {"erro": "Supor que uma amostra mais densa sempre faz mais pressão.", "correcao": "Mude só o volume do cubo. A densidade muda, enquanto a sapata com a mesma carga mantém a leitura de pressão."}
+    ],
+    "noMundoReal": [
+      "Uma esteira larga distribui a carga de uma máquina sobre uma área maior do terreno, reduzindo a pressão média no solo.",
+      "A densidade obtida pela pesagem de duas amostras de mesmo volume pode ajudar a distinguir metais em uma triagem."
+    ],
+    "perguntas": [
+      {"pergunta": "Com massa e volume fixos, o que ocorre se a área da sapata quadruplicar?", "opcoes": ["A densidade quadruplica.", "A pressão quadruplica.", "A pressão cai para um quarto.", "A pressão cai à metade."], "correta": 2, "explicacao": "A força continua a mesma e a pressão média é inversamente proporcional à área."},
+      {"pergunta": "Qual é o volume em m³ de uma amostra de 5 L?", "opcoes": ["0,005 m³", "0,05 m³", "0,5 m³", "5.000 m³"], "correta": 0, "explicacao": "Cada litro equivale a 10⁻³ m³."},
+      {"pergunta": "O que acontece se a massa e o volume dobrarem com a sapata fixa?", "opcoes": ["As duas grandezas dobram.", "As duas grandezas ficam iguais.", "A densidade dobra e a pressão fica igual.", "A densidade fica igual e a pressão dobra."], "correta": 3, "explicacao": "A razão m/V fica igual. Com a mesma área e o peso dobrado, P/A dobra."}
+    ],
+    "escala": "O cubo e a sapata usam escalas próprias para volume e área. As esferas são marcadores de massa, e o suporte e a seta estão fora de escala.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "14.1"}]
+  },
+  {
+    "id": "t_147",
+    "titulo3d": "Teorema de Stevin e vasos comunicantes",
+    "oQueObservar": [
+      "O líquido ciano preenche a conexão inferior. O líquido laranja fica acima da interface no ramo direito.",
+      "A linha amarela passa pela interface e aponta o nível em que se comparam as pressões dos dois ramos.",
+      "Compare as cotas medidas da linha amarela até as superfícies livres. Elas mudam com a razão entre as densidades."
+    ],
+    "experimentos": [
+      {
+        "ajuste": {"rho1": 1000, "h1": 1, "rho2": 800},
+        "observe": "O ramo laranja chega a 1,25 m. A leitura amarela é 9,81 kPa acima da pressão atmosférica.",
+        "porque": "O líquido laranja precisa de uma coluna mais alta para produzir o mesmo acréscimo de pressão no nível de referência."
+      },
+      {
+        "ajuste": {"rho1": 1000, "h1": 1, "rho2": 1000},
+        "observe": "As duas superfícies ficam a 1 m do nível amarelo. A leitura segue em 9,81 kPa.",
+        "porque": "Densidades iguais e superfícies submetidas à mesma pressão exigem alturas iguais para equilibrar a pressão no nível comum."
+      },
+      {
+        "ajuste": {"rho1": 1200, "h1": 2, "rho2": 600},
+        "observe": "A coluna laranja mede 4 m e a leitura amarela vale 23,544 kPa.",
+        "porque": "Com metade da densidade, a coluna laranja tem o dobro da altura da ciano. O produto ρgh é o mesmo dos dois lados."
+      }
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "Um caminho de pressões",
+        "texto": "Para resolver um problema de vasos comunicantes, comece numa superfície cuja pressão é conhecida e caminhe pelo fluido até o ponto procurado. Ao descer um trecho vertical, some ρg vezes a altura do trecho. Ao subir, subtraia a mesma quantidade. Ao atravessar uma interface plana entre líquidos, use a mesma pressão imediatamente acima e abaixo da interface, desprezando a tensão superficial. Esse procedimento continua funcionando quando um dos ramos está fechado e tem gás comprimido sobre o líquido. Nesse caso, use a pressão do gás como ponto de partida daquele ramo."
+      },
+      {
+        "titulo": "Quando o modelo de duas colunas funciona",
+        "texto": "A figura representa dois líquidos que permanecem separados, com o ciano preenchendo a conexão e o laranja ocupando o trecho acima da interface à direita. Para uma montagem real nessa configuração, o líquido de cima precisa ser menos denso ou ter a mesma densidade com uma interface mantida entre os dois. Se o líquido de cima for mais denso, a estratificação pode se desfazer e o líquido mais denso buscar a parte inferior. Os controles também permitem essa combinação. A igualdade calculada então descreve o balanço formal entre colunas, e a montagem aberta desenhada corresponde a uma idealização."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Comparar alturas a partir de níveis diferentes.", "correcao": "As duas cotas partem do mesmo nível amarelo, que coincide com a interface."},
+      {"erro": "Ler a pressão manométrica como pressão absoluta.", "correcao": "O valor amarelo mede quanto a pressão no nível escolhido excede a pressão do ar. Some a pressão atmosférica para obter a absoluta."}
+    ],
+    "noMundoReal": [
+      "Em um manômetro em U, o desnível do líquido permite obter a diferença entre as pressões aplicadas nos dois ramos.",
+      "Uma mangueira transparente com água permite transferir a mesma referência de nível entre pontos afastados de uma obra."
+    ],
+    "perguntas": [
+      {"pergunta": "Se ρ₁ é duas vezes ρ₂, como se comparam as alturas acima do nível amarelo?", "opcoes": ["h₂ = h₁/2", "h₂ = 2h₁", "h₂ = h₁", "h₂ = 4h₁"], "correta": 1, "explicacao": "A igualdade ρ₁h₁ = ρ₂h₂ exige que a coluna menos densa seja mais alta."},
+      {"pergunta": "Qual é a pressão manométrica na superfície livre de um ramo aberto?", "opcoes": ["Igual à pressão atmosférica.", "Igual ao peso de toda a coluna.", "Sempre igual à do nível amarelo.", "Zero."], "correta": 3, "explicacao": "A pressão absoluta na superfície livre é a do ar. O excesso em relação ao ar é zero."},
+      {"pergunta": "Em qual grandeza a largura do tubo entra diretamente no cálculo de ρgh?", "opcoes": ["Em nenhuma das três grandezas.", "Na profundidade h.", "Na densidade ρ.", "Na aceleração g."], "correta": 0, "explicacao": "Para uma altura fixada, o acréscimo hidrostático depende apenas da densidade, da gravidade e da diferença vertical de nível."}
+    ],
+    "escala": "A escala vertical é comum aos dois ramos em cada ajuste e se adapta às alturas. Larguras e conexão são ilustrativas.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "14.1–14.2"}]
+  },
+  {
+    "id": "t_148",
+    "titulo3d": "Princípio de Pascal",
+    "oQueObservar": [
+      "O tubo inferior mantém os cilindros ligados pelo fluido. Compare as áreas circulares dos pistões.",
+      "As setas laranja e verde indicam a força aplicada na entrada e a força do fluido na saída.",
+      "Os anéis amarelos marcam a posição inicial. Compare a descida à esquerda com a subida à direita.",
+      "A leitura W contabiliza o trabalho transferido no curso ideal."
+    ],
+    "experimentos": [
+      {
+        "ajuste": {"F1": 50, "ratio": 5, "d1": 10},
+        "observe": "O pistão de saída exerce 250 N e sobe 2 cm. O trabalho transferido é 5 J.",
+        "porque": "A área de saída é cinco vezes maior. A mesma variação de pressão multiplica a força por cinco e o mesmo volume reduz o curso à quinta parte."
+      },
+      {
+        "ajuste": {"F1": 50, "ratio": 10, "d1": 10},
+        "observe": "O pistão de saída fica mais largo, exerce 500 N e sobe 1 cm. O trabalho continua em 5 J.",
+        "porque": "A mudança de área troca deslocamento por força, preservando o produto Fd no modelo ideal."
+      },
+      {
+        "ajuste": {"F1": 100, "ratio": 5, "d1": 0},
+        "observe": "Os pistões ficam na posição inicial. A saída indica 500 N, o curso é zero e o trabalho vale 0 J.",
+        "porque": "A prensa pode exercer força sobre uma carga em repouso. O trabalho mecânico exige deslocamento."
+      }
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "A mesma quantidade de fluido atravessa a ligação",
+        "texto": "Para um pistão de seção constante, a área multiplicada pelo deslocamento mede o volume varrido. Se o fluido é incompressível e o cilindro está vedado, o volume removido da entrada aparece na saída. Um pistão com o dobro do diâmetro tem quatro vezes a área. Para receber o mesmo volume, ele precisa se deslocar só um quarto da distância do pistão de entrada. A mesma razão de áreas aparece no cálculo da força em sentido inverso. É essa combinação que permite transferir o mesmo trabalho no aparelho ideal."
+      },
+      {
+        "titulo": "Transmitir um acréscimo de pressão",
+        "texto": "O princípio de Pascal trata da alteração de pressão causada por uma carga aplicada a um fluido confinado. As pressões totais podem continuar diferentes em dois pontos de alturas distintas, conforme o teorema de Stevin. Para calcular a força do fluido em cada pistão, também é preciso levar em conta o que pressiona sua face externa. Neste laboratório o balanço considera a pressão adicional, desprezando efeitos do desnível. Uma prensa real ainda pode perder parte do trabalho de entrada por atrito, vazamentos ou deformações e exigir reposição de fluido no circuito."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Multiplicar a força pela razão dos diâmetros.", "correcao": "O pistão maior tem raio proporcional à raiz quadrada da razão de áreas. É a razão de áreas que multiplica a força."},
+      {"erro": "Supor que há trabalho sempre que existe força.", "correcao": "Com curso zero, a seta de força pode permanecer visível, mas a leitura do trabalho é zero."}
+    ],
+    "noMundoReal": [
+      "Um macaco hidráulico ergue um automóvel aos poucos, acumulando volume no cilindro de saída em sucessivos cursos da bomba.",
+      "Em um freio hidráulico, a pressão aplicada pelo cilindro-mestre chega aos pistões que empurram as pastilhas contra o disco."
+    ],
+    "perguntas": [
+      {"pergunta": "Se A₂ = 4A₁ e o pistão de entrada desce 12 cm, quanto sobe o de saída?", "opcoes": ["48 cm", "12 cm", "6 cm", "3 cm"], "correta": 3, "explicacao": "Volumes iguais dão A₁ × 12 = A₂ × d₂, então d₂ = 3 cm."},
+      {"pergunta": "Se os dois pistões têm a mesma área, como se comparam os módulos das forças adicionais?", "opcoes": ["A da saída é maior.", "São iguais.", "A da entrada é maior.", "A da saída é sempre zero."], "correta": 1, "explicacao": "O acréscimo de pressão é igual e atua em áreas iguais."},
+      {"pergunta": "Qual grandeza se iguala na entrada e na saída ao longo de um curso ideal?", "opcoes": ["O trabalho transferido.", "O deslocamento em todas as razões de área.", "A força em todas as razões de área.", "A soma força mais deslocamento."], "correta": 0, "explicacao": "O ganho em força é acompanhado de redução proporcional no deslocamento. Os produtos F₁d₁ e F₂d₂ são iguais."}
+    ],
+    "escala": "As razões de áreas e deslocamentos são preservadas. As dimensões gerais e a duração do curso são ilustrativas, e o comprimento das setas usa uma escala comprimida.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "14.3"}]
+  },
+  {
+    "id": "t_149",
+    "titulo3d": "Princípio de Arquimedes (empuxo)",
+    "oQueObservar": [
+      "A linha ciano marca a superfície do fluido. Ajuste a imersão para mudar a parte do cubo que fica abaixo dela.",
+      "O prisma ciano à direita reproduz o volume deslocado. O contorno mostra o volume total do cubo.",
+      "A seta verde representa o empuxo para cima. A vermelha representa o peso para baixo.",
+      "O ajuste fixa a posição do cubo. Leia na legenda a tendência que as forças produzem nessa posição."
+    ],
+    "experimentos": [
+      {
+        "ajuste": {"rho": 800, "V": 3, "sub": 80, "fluid": 1000},
+        "observe": "O volume deslocado é 2,4 L. Empuxo e peso valem 23,544 N e a resultante vertical é 0 N.",
+        "porque": "A massa do fluido deslocado iguala a massa do cubo. Nesta posição é possível flutuar em equilíbrio."
+      },
+      {
+        "ajuste": {"rho": 800, "V": 3, "sub": 100, "fluid": 1000},
+        "observe": "O prisma deslocado preenche todo o contorno. O empuxo vale 29,43 N e a resultante vale 5,886 N para cima.",
+        "porque": "Todo o cubo desloca fluido. O peso continua o mesmo e o empuxo fica maior do que ele."
+      },
+      {
+        "ajuste": {"rho": 800, "V": 3, "sub": 100, "fluid": 600},
+        "observe": "O volume deslocado segue em 3 L. O empuxo cai para 17,658 N e a resultante vale 5,886 N para baixo.",
+        "porque": "O mesmo volume de fluido tem menos massa neste ajuste. Seu peso deixa de compensar o do cubo."
+      },
+      {
+        "ajuste": {"rho": 800, "V": 3, "sub": 0, "fluid": 1000},
+        "observe": "O prisma fica vazio e a seta verde some. O peso continua em 23,544 N.",
+        "porque": "Com volume submerso zero, o empuxo do líquido é zero. O modelo despreza o empuxo do ar."
+      }
+    ],
+    "aprofundamento": [
+      {
+        "titulo": "De onde vem o empuxo em um cubo",
+        "texto": "Num cubo totalmente imerso com faces horizontais, a face inferior fica mais profunda do que a superior. A pressão na face inferior empurra para cima. A pressão na superior empurra para baixo e tem módulo menor. As contribuições horizontais das faces opostas se cancelam. A diferença de pressão entre as duas faces horizontais vale ρ do fluido vezes g vezes a altura do cubo. Multiplicar essa diferença pela área da face dá ρgV, o peso de um volume de fluido igual ao ocupado pelo cubo."
+      },
+      {
+        "titulo": "Como a imersão corrige um pequeno desvio",
+        "texto": "Imagine o cubo em equilíbrio parcial e empurre-o ligeiramente para baixo, mantendo as faces horizontais. Seu peso continua igual. O volume submerso aumenta em uma quantidade que vale a área da seção do cubo multiplicada pela descida. Assim o empuxo cresce e, quando você solta o cubo, sobra uma força inicial para cima. Se você erguer o cubo um pouco e soltá-lo, sobra força para baixo. Essa resposta restauradora ajuda a entender oscilações verticais de flutuadores. O movimento real também depende da água posta em movimento e da dissipação por arrasto."
+      }
+    ],
+    "errosComuns": [
+      {"erro": "Calcular o empuxo com o volume total mesmo em imersão parcial.", "correcao": "Use o volume do prisma ciano, que varia com a imersão e só ocupa todo o contorno a 100%."},
+      {"erro": "Interpretar a posição escolhida como uma posição de equilíbrio livre.", "correcao": "Leia E − P. Quando o resultado difere de zero, o cubo aceleraria ao ser solto, considerando apenas essas duas forças."}
+    ],
+    "noMundoReal": [
+      "Um navio carregado afunda um pouco mais para deslocar água suficiente para equilibrar o peso adicional.",
+      "Um densímetro afunda mais em líquidos menos densos. A profundidade em que a haste cruza a superfície permite ler a densidade."
+    ],
+    "perguntas": [
+      {"pergunta": "Um cubo de densidade 800 kg/m³ flutua em líquido de 1.000 kg/m³. Qual porcentagem do volume fica imersa?", "opcoes": ["20%", "50%", "80%", "100%"], "correta": 2, "explicacao": "No equilíbrio vertical, ρ do fluido vezes V submerso iguala ρ do corpo vezes V total. A fração é 800/1.000."},
+      {"pergunta": "Se o volume submerso dobrar sem mudar o cubo ou o fluido, o que acontece com as forças?", "opcoes": ["O empuxo dobra e o peso fica igual.", "Empuxo e peso dobram.", "O peso dobra e o empuxo fica igual.", "As duas forças diminuem à metade."], "correta": 0, "explicacao": "O volume submerso multiplica o empuxo. O peso depende da massa total do corpo."},
+      {"pergunta": "Um cubo já totalmente imerso desce mais fundo em um líquido uniforme sem tocar o recipiente. O que ocorre com o empuxo?", "opcoes": ["Cresce com a pressão absoluta.", "Cai porque a superfície fica mais longe.", "Desaparece.", "Fica igual."], "correta": 3, "explicacao": "A diferença de pressão entre o fundo e o topo permanece igual, assim como a densidade do fluido e o volume deslocado."}
+    ],
+    "escala": "A amostra e o prisma deslocado usam a mesma escala de volume. O recipiente e os vetores estão fora de escala. As setas são desenhadas ligeiramente afastadas do eixo central para facilitar a leitura.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "14.4"}]
+  }
+]
