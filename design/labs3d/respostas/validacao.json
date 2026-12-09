@@ -1,71 +1,29 @@
 {
- "quando": "2026-12-09T04:12:41.683Z",
+ "quando": "2026-12-09T04:19:00.253Z",
  "lotes": {
-  "04": {
+  "05": {
    "aprovado": true,
    "erros": 0,
    "cenas": {
-    "t_132": {
+    "t_138": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 16
+    },
+    "t_139": {
      "erros": [],
      "avisos": [],
      "estados": 13,
-     "objetosMax": 35
-    },
-    "t_133": {
-     "erros": [],
-     "avisos": [],
-     "estados": 12,
-     "objetosMax": 34
-    },
-    "t_134": {
-     "erros": [],
-     "avisos": [],
-     "estados": 13,
-     "objetosMax": 45
-    },
-    "t_135": {
-     "erros": [],
-     "avisos": [
-      "o controle \"ratio\" não muda nada na cena"
-     ],
-     "estados": 15,
-     "objetosMax": 27
-    },
-    "t_136": {
-     "erros": [],
-     "avisos": [],
-     "estados": 10,
-     "objetosMax": 32
-    },
-    "t_137": {
-     "erros": [],
-     "avisos": [],
-     "estados": 13,
-     "objetosMax": 20
+     "objetosMax": 25
     }
    },
    "apoio": {
-    "t_132": {
+    "t_138": {
      "erros": [],
      "avisos": []
     },
-    "t_133": {
-     "erros": [],
-     "avisos": []
-    },
-    "t_134": {
-     "erros": [],
-     "avisos": []
-    },
-    "t_135": {
-     "erros": [],
-     "avisos": []
-    },
-    "t_136": {
-     "erros": [],
-     "avisos": []
-    },
-    "t_137": {
+    "t_139": {
      "erros": [],
      "avisos": []
     }

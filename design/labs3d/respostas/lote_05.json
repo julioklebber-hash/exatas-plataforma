@@ -1,0 +1,149 @@
+[
+ {
+  "id": "t_138",
+  "titulo3d": "Gravitação e leis de Kepler",
+  "oQueObservar": [
+   "A esfera amarela marca o foco ocupado pela massa central. O ponto cinza marca o centro geométrico da órbita.",
+   "O satélite azul parte do ponto escolhido pelo controle de ângulo. O anel ciano fica nesse ponto para você examinar os vetores.",
+   "No anel ciano, a velocidade é tangente à órbita e a força gravitacional aponta para o foco. O traço radial indica a distância usada no cálculo da força.",
+   "Compare os setores laranja e verde. Cada um corresponde à mesma fração do período, embora o satélite percorra arcos de comprimentos diferentes na órbita elíptica.",
+   "A cota a mede do centro da elipse até uma ponta do eixo maior. Use-a para distinguir o semieixo maior da distância instantânea ao foco."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"M": 5.97, "a": 10, "ecc": 0.3, "theta": 0},
+    "observe": "O anel marca o periastro. A distância ao foco é 7 × 10⁶ m, a rapidez é 8,60 km/s e a força vale 4.065,87 N.",
+    "porque": "No periastro, r = a(1 − e). É onde o satélite está mais perto do foco e onde a força gravitacional e a rapidez atingem seus valores máximos nessa órbita."
+   },
+   {
+    "ajuste": {"M": 5.97, "a": 10, "ecc": 0.3, "theta": 180},
+    "observe": "O anel marca o apoastro. A distância ao foco sobe para 13 × 10⁶ m, a rapidez cai para 4,63 km/s e a força cai para 1.178,86 N. O período segue em cerca de 2,76 h.",
+    "porque": "No apoastro, r = a(1 + e). A alteração do ângulo apenas seleciona outro ponto da mesma órbita, com os mesmos a, M e período."
+   },
+   {
+    "ajuste": {"M": 5.97, "a": 10, "ecc": 0, "theta": 90},
+    "observe": "A trajetória vira um círculo com a massa amarela no centro. A distância é 10 × 10⁶ m, a rapidez é 6,31 km/s e o período ainda é de cerca de 2,76 h.",
+    "porque": "Com e = 0, a distância ao foco é constante. Como a força é radial e a velocidade é tangente ao círculo, a força muda a direção da velocidade e mantém seu módulo."
+   },
+   {
+    "ajuste": {"M": 5.97, "a": 40, "ecc": 0.3, "theta": 60},
+    "observe": "A cota passa para 40 × 10⁶ m e o período sobe para cerca de 22,12 h. A 60°, a distância ao foco é cerca de 31,65 × 10⁶ m e a rapidez é 3,90 km/s.",
+    "porque": "Comparado com a órbita de a = 10 × 10⁶ m em torno da mesma massa, quadruplicar a multiplica T por 4 elevado a 3/2, ou seja, por oito."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Por que girar o controle de ângulo não equivale a avançar o relógio",
+    "texto": "A força da gravidade aponta para o foco. Como a linha de ação passa pelo foco, o torque da força em relação a esse ponto é zero e o momento angular se conserva. Para um intervalo curto, a área varrida é aproximadamente metade do quadrado da distância ao foco multiplicado pelo ângulo percorrido em radianos. Por isso, quando a distância diminui, o ângulo percorrido no mesmo tempo cresce. Na cena, o setor perto do periastro se abre mais em torno do foco para compensar o raio menor. Um problema que divide a elipse em ângulos iguais precisa considerar durações diferentes para esses trechos."
+   },
+   {
+    "titulo": "Órbitas diferentes com a mesma energia",
+    "texto": "No modelo do laboratório, a energia mecânica por quilograma do satélite vale −GM/(2a). Duas órbitas com o mesmo semieixo maior ao redor do mesmo astro têm a mesma energia por quilograma e o mesmo período, mesmo que uma seja circular e a outra bem alongada. A diferença está no momento angular: a órbita mais alongada tem menor momento angular por unidade de massa para o mesmo a. Ela também permite posições mais próximas do foco. Nessas posições, a energia potencial gravitacional é mais negativa e a energia cinética é maior, mantendo constante a soma das duas ao longo da trajetória."
+   }
+  ],
+  "errosComuns": [
+   {"erro": "Colocar a massa central no centro da elipse.", "correcao": "Com excentricidade positiva, a esfera amarela ocupa um foco deslocado em relação ao ponto cinza. Os dois coincidem na órbita circular."},
+   {"erro": "Apontar a velocidade para o foco.", "correcao": "No ponto selecionado, a seta ciano segue a tangente da trajetória. A seta vermelha aponta para o foco e representa a força."},
+   {"erro": "Usar a distância instantânea ao foco para calcular o período.", "correcao": "Ao mudar apenas o ângulo, a cota a e o período permanecem iguais, embora a distância ao foco varie na elipse."}
+  ],
+  "noMundoReal": [
+   "O planejamento de uma transferência entre órbitas circulares pode usar uma elipse intermediária. Seu semieixo maior permite estimar o tempo entre a partida e a chegada, igual a meio período.",
+   "Um cometa em órbita muito alongada passa pela vizinhança do Sol com alta rapidez e leva muito mais tempo para cruzar os trechos distantes."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Os setores laranja e verde representam a mesma fração do período. O que as áreas desses setores devem satisfazer?",
+    "opcoes": ["A do periastro deve ser maior.", "As duas áreas devem ser iguais.", "A do apoastro deve ser maior.", "A igualdade só ocorre se a órbita for circular."],
+    "correta": 1,
+    "explicacao": "Pela segunda lei de Kepler, o segmento que liga o satélite ao foco varre áreas iguais em intervalos iguais."
+   },
+   {
+    "pergunta": "Se o semieixo maior e a excentricidade forem mantidos e a massa central quadruplicar, o que acontece com o período?",
+    "opcoes": ["Dobra.", "Quadruplica.", "Permanece igual.", "Cai à metade."],
+    "correta": 3,
+    "explicacao": "Com a fixo, T é inversamente proporcional à raiz quadrada da massa central."
+   },
+   {
+    "pergunta": "Na órbita elíptica, como se comparam os vetores força e velocidade exatamente no periastro?",
+    "opcoes": ["São perpendiculares.", "Apontam no mesmo sentido.", "Apontam em sentidos opostos.", "A força é nula nesse ponto."],
+    "correta": 0,
+    "explicacao": "A força aponta para o foco ao longo do eixo maior. No periastro, a tangente à elipse é perpendicular a esse eixo."
+   }
+  ],
+  "escala": "A forma da trajetória e a posição do foco preservam as proporções da elipse. A escala visual de distâncias varia entre ajustes, os tamanhos dos corpos e os comprimentos dos vetores são ilustrativos, e o tempo de exibição está fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "13.4–13.5"}]
+ },
+ {
+  "id": "t_139",
+  "titulo3d": "Alavanca em equilíbrio e torques",
+  "oQueObservar": [
+   "As cargas laranja e ciano apontam para baixo. A reação verde do apoio aponta para cima.",
+   "Meça cada braço na horizontal, do pino à linha de ação da carga. Essa direção é perpendicular às forças verticais.",
+   "Compare os arcos laranja e ciano em torno do eixo. Seus raios iguais representam torques de mesmo módulo, e as pontas mostram sentidos opostos.",
+   "A força da direita é recalculada a cada ajuste para equilibrar a rotação. A reação do apoio se ajusta ao total das cargas."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"F": 80, "d1": 1, "d2": 0.5},
+    "observe": "A força direita vale 160 N, o torque de cada lado vale 80 N·m e a reação vertical vale 240 N.",
+    "porque": "O braço direito mede metade do esquerdo, então a força direita precisa ser duas vezes maior. A reação do apoio compensa a soma das duas forças descendentes."
+   },
+   {
+    "ajuste": {"F": 80, "d1": 1, "d2": 1},
+    "observe": "As duas cargas valem 80 N e ficam à mesma distância do apoio. Cada torque segue em 80 N·m, e a reação cai para 160 N.",
+    "porque": "Com braços iguais, forças descendentes de mesmo módulo em lados opostos produzem torques opostos de mesmo módulo."
+   },
+   {
+    "ajuste": {"F": 80, "d1": 2, "d2": 0.5},
+    "observe": "O ponto esquerdo se afasta do apoio. A força direita sobe para 320 N, o torque de cada lado sobe para 160 N·m e a reação vai a 400 N.",
+    "porque": "Com a força esquerda fixa, dobrar seu braço dobra seu torque. Para equilibrá-lo com o mesmo braço direito, a força direita também precisa dobrar."
+   },
+   {
+    "ajuste": {"F": 0, "d1": 1, "d2": 0.5},
+    "observe": "As setas de força e os arcos de torque somem. A força direita, a reação vertical e os dois torques valem zero.",
+    "porque": "A barra ideal não tem peso. Sem força à esquerda, basta zerar a força da direita para anular tanto a resultante quanto o torque total."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Escolher outro ponto para calcular os torques",
+    "texto": "Na cena, escolher o pino como referência facilita a conta porque a reação passa pelo eixo e tem braço zero. Imagine calcular os torques em relação ao ponto de aplicação da força esquerda. Agora é essa força que tem braço zero, enquanto a reação passa a ter braço d₁ e a força direita tem braço d₁ + d₂. Com os sentidos de rotação levados em conta, a condição vira R d₁ = F₂(d₁ + d₂). Substituir R por F₁ + F₂ devolve a equação do laboratório. Quando a resultante é zero, a soma dos torques independe da referência escolhida."
+   },
+   {
+    "titulo": "O que muda se a barra tiver peso",
+    "texto": "Em campo gravitacional praticamente uniforme, podemos representar o peso de uma barra por uma força vertical aplicada no seu centro de massa. Se esse centro ficar sobre o pino, o peso terá braço zero, então o balanço de torques entre as duas cargas fica igual ao da cena. A reação vertical, porém, precisará sustentar também o peso da barra. Se o centro de massa estiver à direita do apoio, o peso da barra contribuirá para o torque no mesmo sentido da carga direita. Nesse caso, para manter o equilíbrio com o braço esquerdo fixo, será preciso ajustar a distribuição das forças."
+   }
+  ],
+  "errosComuns": [
+   {"erro": "Exigir forças iguais nos dois lados para equilibrar a alavanca.", "correcao": "Quando os braços diferem, cargas de módulos diferentes podem produzir torques iguais em módulo. Compare os comprimentos das setas e os raios dos arcos."},
+   {"erro": "Somar os módulos dos dois torques como se tivessem o mesmo sentido.", "correcao": "As duas cargas apontam para baixo, mas agem em lados opostos do pino. Os arcos mostram sentidos opostos de rotação."},
+   {"erro": "Ignorar a reação do apoio porque seu torque é zero.", "correcao": "A reação tem braço zero em relação ao pino, mas sua força para cima é necessária para anular a resultante vertical sempre que há carga."}
+  ],
+  "noMundoReal": [
+   "Numa balança de braço desigual, uma massa conhecida pode ser deslocada até que seu torque equilibre o torque do objeto pesado.",
+   "Numa gangorra, uma pessoa mais pesada pode sentar mais perto do apoio para equilibrar uma pessoa mais leve sentada mais longe."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Com força esquerda e braço esquerdo fixos, o que acontece com a força direita se o braço direito dobrar?",
+    "opcoes": ["Dobra.", "Quadruplica.", "Cai à metade.", "Continua igual."],
+    "correta": 2,
+    "explicacao": "O produto F₂d₂ deve manter o valor do torque esquerdo. Dobrar d₂ exige dividir F₂ por dois."
+   },
+   {
+    "pergunta": "Por que a reação do apoio tem torque nulo em relação ao pino?",
+    "opcoes": ["Porque sua linha de ação passa pelo eixo.", "Porque é a menor força da cena.", "Porque aponta para cima.", "Porque os dois braços da alavanca são iguais."],
+    "correta": 0,
+    "explicacao": "A distância perpendicular entre o eixo e a linha de ação da reação é zero."
+   },
+   {
+    "pergunta": "Se os torques das cargas já se anulam e a barra tem massa desprezível, qual condição garante o equilíbrio de translação?",
+    "opcoes": ["R = F₁ − F₂, para cima.", "R = F₁ + F₂, para baixo.", "R = 0.", "R = F₁ + F₂, para cima."],
+    "correta": 3,
+    "explicacao": "A reação vertical para cima deve compensar a soma das duas forças que apontam para baixo."
+   }
+  ],
+  "escala": "Os dois braços usam a mesma escala de comprimento. As espessuras da barra e do apoio, os comprimentos das setas e os raios dos arcos de torque estão fora de escala.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "12.1–12.2"}]
+ }
+]
