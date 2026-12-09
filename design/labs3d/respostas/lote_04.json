@@ -1,0 +1,471 @@
+[
+ {
+  "id": "t_132",
+  "titulo3d": "Leis de Newton: resultante, inércia e ação-reação",
+  "oQueObservar": [
+   "No carrinho roxo, a seta azul aponta para a direita e a vermelha aponta para a esquerda. Ambas representam forças sobre o carrinho.",
+   "Acima do carrinho, a seta laranja mostra a força resultante e a verde mostra a aceleração.",
+   "Os pontos ao lado do trilho representam posições em intervalos iguais de tempo. Compare os espaçamentos com forças equilibradas e desequilibradas.",
+   "No painel ao fundo, as setas de ação e reação partem de blocos diferentes."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"fd": 40, "fe": 40, "mass": 5},
+    "observe": "As duas forças continuam visíveis, as setas da resultante e da aceleração somem e as marcas do trilho ficam igualmente espaçadas.",
+    "porque": "A soma das forças no carrinho é zero. A animação ilustra a primeira lei com um carrinho que já estava em movimento e mantém a velocidade."
+   },
+   {
+    "ajuste": {"fd": 60, "fe": 20, "mass": 5},
+    "observe": "A resultante vale +40 N e a aceleração vale +8 m/s². As duas setas apontam para a direita.",
+    "porque": "Com a direita como sentido positivo, a força resultante é 60 − 20 = 40 N. Dividir por 5 kg dá a aceleração."
+   },
+   {
+    "ajuste": {"fd": 60, "fe": 20, "mass": 10},
+    "observe": "Compare com o ajuste anterior. A resultante continua em +40 N e a aceleração cai para +4 m/s².",
+    "porque": "Sob a mesma resultante, dobrar a massa reduz a aceleração à metade."
+   },
+   {
+    "ajuste": {"fd": 20, "fe": 60, "mass": 10},
+    "observe": "As setas da resultante e da aceleração se invertem no carrinho. As setas entre os dois blocos do painel continuam opostas.",
+    "porque": "A inversão das forças aplicadas dá ΣF = −40 N e a = −4 m/s². O painel ilustra uma interação entre outros dois corpos."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "O que o sinal da aceleração informa",
+    "texto": "Imagine que o carrinho chega ao trecho visível com velocidade de 6 m/s para a direita. Uma aceleração constante de 2 m/s² para a esquerda reduz essa velocidade em 2 m/s a cada segundo. Após três segundos, ele para por um instante e, se a força resultante persistir, começa a ganhar rapidez para a esquerda. A aceleração tem o mesmo sentido durante toda a sequência. Os pontos do trilho representam uma partida no sentido da resultante, com espaçamentos crescentes. Para prever o movimento de um carrinho que já chega em movimento, aplique v = v₀ + at com os sinais definidos pelo eixo."
+   },
+   {
+    "titulo": "A fronteira do sistema muda o diagrama",
+    "texto": "Imagine dois carrinhos encostados em um trilho ideal. Uma mão empurra o primeiro, que transmite parte da força ao segundo pelo contato. Ao estudar somente o segundo carrinho, inclua a força que o primeiro exerce sobre ele. Ao tratar os dois como um sistema, as forças entre eles são internas e se cancelam na soma, pois formam o par mostrado no painel. Para achar a aceleração conjunta, divida a força horizontal da mão pela massa total. Em seguida, analise o segundo carrinho sozinho. A força de contato sobre ele vale a sua massa vezes a aceleração comum."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Supor que forças equilibradas obrigam o carrinho a parar.",
+    "correcao": "Com as forças iguais, o carrinho animado percorre distâncias iguais em tempos iguais. Se estivesse inicialmente parado, continuaria em repouso."
+   },
+   {
+    "erro": "Tratar as duas forças horizontais do carrinho como um par de ação e reação.",
+    "correcao": "As forças do trilho consideradas na soma horizontal atuam no mesmo carrinho. No painel ao fundo, cada seta do par pertence a um bloco diferente."
+   }
+  ],
+  "noMundoReal": [
+   "Uma empilhadeira submetida à mesma força resultante ganha velocidade mais devagar com uma carga pesada do que vazia.",
+   "Um patinador que empurra outro recebe uma força oposta e ambos se afastam. O patinador de menor massa tem maior aceleração durante o contato."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "As duas forças valem 35 N e o carrinho já segue para a direita. Como ele se move no trilho ideal?",
+    "opcoes": ["Freia até parar.", "Segue com velocidade constante.", "Ganha rapidez para a direita.", "Inverte o sentido imediatamente."],
+    "correta": 1,
+    "explicacao": "A soma das forças é zero. Com aceleração nula, o carrinho conserva sua velocidade inicial."
+   },
+   {
+    "pergunta": "As forças valem 25 N para a direita e 45 N para a esquerda. Qual é a aceleração de um carrinho de 10 kg?",
+    "opcoes": ["2 m/s² para a direita.", "7 m/s² para a esquerda.", "7 m/s² para a direita.", "2 m/s² para a esquerda."],
+    "correta": 3,
+    "explicacao": "A resultante é −20 N no eixo positivo para a direita. Dividindo por 10 kg, obtemos −2 m/s²."
+   },
+   {
+    "pergunta": "No painel ao fundo, se A exerce uma força sobre B, qual força completa o par?",
+    "opcoes": ["A força de B sobre A.", "A resultante das forças sobre B.", "Outra força de A sobre B.", "O peso de A."],
+    "correta": 0,
+    "explicacao": "A mesma interação dá origem a duas forças de igual módulo e sentidos opostos, uma sobre cada bloco."
+   }
+  ],
+  "escala": "Tamanho dos corpos, distâncias e ritmo da animação ilustrativos. Use os rótulos para comparar módulos, pois as setas têm limites visuais e a seta de aceleração usa escala logarítmica.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "5.2–5.5"}]
+ },
+ {
+  "id": "t_133",
+  "titulo3d": "Peso, normal e tração com aceleração vertical",
+  "oQueObservar": [
+   "A seta vermelha aponta para baixo em ambos os modos e representa a força gravitacional sobre o bloco.",
+   "A seta verde indica a sustentação. Na cabine, a plataforma empurra o bloco. No outro modo, o fio puxa o bloco.",
+   "Compare as duas colunas pelas etiquetas em newtons e procure o valor da resultante logo abaixo.",
+   "A seta ciana ao lado do conjunto indica a aceleração vertical. O sinal positivo corresponde ao sentido para cima."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"support": "normal", "mass": 20, "a": 0},
+    "observe": "As colunas de peso e normal mostram 196,2 N, e a resultante é zero.",
+    "porque": "A plataforma exerce sobre o bloco uma força de mesmo módulo e sentido oposto ao peso quando a aceleração vertical é zero."
+   },
+   {
+    "ajuste": {"support": "normal", "mass": 20, "a": 3},
+    "observe": "A seta ciana aponta para cima e a coluna da normal marca 256,2 N. O peso permanece em 196,2 N.",
+    "porque": "A segunda lei dá N − P = m·a = 60 N para cima. A variação ocorre na força de contato."
+   },
+   {
+    "ajuste": {"support": "normal", "mass": 20, "a": -3},
+    "observe": "A seta ciana aponta para baixo e a coluna da normal marca 136,2 N. O peso permanece em 196,2 N.",
+    "porque": "Com a = −3 m/s², a plataforma precisa exercer 60 N a menos que o peso para produzir a aceleração escolhida."
+   },
+   {
+    "ajuste": {"support": "rope", "mass": 20, "a": -3},
+    "observe": "O bloco passa a ficar suspenso pelo fio, e a coluna verde agora indica T = 136,2 N.",
+    "porque": "A tração substitui a normal no diagrama do bloco. Para a mesma massa e aceleração, o valor da sustentação permanece igual."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "O que uma balança mede no elevador",
+    "texto": "Uma balança de plataforma mede a força que a pessoa exerce sobre ela. Pela terceira lei, essa força tem o mesmo módulo da normal que a plataforma exerce sobre a pessoa. O instrumento pode dividir a força por um valor de g e exibir o resultado em quilogramas. Para uma pessoa de 60 kg, com aceleração de 2 m/s² para cima, a força vale 708,6 N e o mostrador indica cerca de 72 kg se usar g = 9,81 m/s². Isso também ocorre durante uma descida em que o elevador freia, pois nesse trecho a aceleração aponta para cima."
+   },
+   {
+    "titulo": "Limite do contato e do fio esticado",
+    "texto": "A expressão m(g + a) vale enquanto a plataforma mantém contato com o bloco ou o fio permanece esticado. Fora da faixa dos controles, imagine que o apoio acelere para baixo com módulo maior que g. Para acompanhar o apoio, o bloco precisaria receber uma força de sustentação para baixo. Uma plataforma por baixo só pode empurrar o bloco para cima e um fio acima só pode puxá-lo para cima. Assim, o bloco perde contato ou o fio afrouxa e, sob ação exclusiva da gravidade, o bloco cai com aceleração de módulo g. Na situação limite a = −g, a força de sustentação chega a zero."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que a normal diminui sempre que a cabine está descendo.",
+    "correcao": "Compare os valores para a positivo e negativo. A normal diminui com aceleração para baixo. Se a cabine desce e freia, a aceleração aponta para cima e a normal aumenta."
+   },
+   {
+    "erro": "Identificar peso e normal como ação e reação.",
+    "correcao": "As duas setas atuam no bloco. O par da normal é a força que o bloco exerce sobre a plataforma. O par do peso é a atração gravitacional do bloco sobre a Terra."
+   }
+  ],
+  "noMundoReal": [
+   "Uma balança instalada em um elevador indica valores distintos durante a partida, o trecho de velocidade constante e a frenagem.",
+   "O cabo de um guindaste sofre tração maior quando a carga acelera para cima do que quando ela sobe a velocidade constante."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Com a massa fixa, qual grandeza tem o mesmo valor nos dois modos para qualquer aceleração selecionada?",
+    "opcoes": ["A altura da plataforma.", "O comprimento do trecho de fio.", "O módulo do peso.", "O módulo da resultante, mesmo mudando a aceleração."],
+    "correta": 2,
+    "explicacao": "O peso vale m·g e aponta para baixo. A aceleração e o tipo de sustentação podem mudar sem alterar a massa ou a gravidade."
+   },
+   {
+    "pergunta": "Um bloco suspenso pelo fio sobe enquanto perde rapidez. Como a tração se compara ao peso?",
+    "opcoes": ["A tração é menor que o peso.", "A tração é maior que o peso.", "A tração é igual ao peso.", "A tração aponta para baixo."],
+    "correta": 0,
+    "explicacao": "Ao subir perdendo rapidez, o bloco acelera para baixo. Logo, a força para baixo, o peso, é maior que a tração para cima."
+   },
+   {
+    "pergunta": "Na cabine, um bloco de 10 kg acelera a 2 m/s² para cima. Qual é a normal com g = 9,81 m/s²?",
+    "opcoes": ["20,0 N.", "78,1 N.", "98,1 N.", "118,1 N."],
+    "correta": 3,
+    "explicacao": "A normal é a soma do peso de 98,1 N com a resultante de 20,0 N para cima."
+   }
+  ],
+  "escala": "Geometria e movimento ilustrativos. Setas e colunas são redimensionadas a cada ajuste e têm tamanhos mínimos de exibição. Compare as forças pelos valores em newtons.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "5.4–5.7"}]
+ },
+ {
+  "id": "t_134",
+  "titulo3d": "Atrito estático e cinético: curva f_at × F",
+  "oQueObservar": [
+   "No trilho, compare a seta azul da força aplicada com a seta de atrito que aponta para o lado oposto.",
+   "No gráfico, o eixo horizontal mostra a força aplicada e o vertical mostra o módulo do atrito.",
+   "Acompanhe o ponto colorido. O trecho amarelo cresce até o limite estático e o vermelho representa o atrito durante o deslizamento.",
+   "A lupa ao fundo ilustra o contato entre as superfícies. Os zigue-zagues representam asperezas ampliadas."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"F": 10, "mass": 5, "mu": 0.5},
+    "observe": "O ponto fica no trecho amarelo. O atrito vale 10 N, abaixo do limite de aproximadamente 24,5 N, e o bloco permanece no regime estático.",
+    "porque": "O atrito estático assume o valor requerido para equilibrar a força aplicada enquanto o limite do contato permite."
+   },
+   {
+    "ajuste": {"F": 24, "mass": 5, "mu": 0.5},
+    "observe": "O ponto se aproxima do topo do trecho amarelo. O atrito sobe para 24 N e a aceleração continua nula.",
+    "porque": "A força ainda fica abaixo de μₛN, que vale 24,525 N neste ajuste."
+   },
+   {
+    "ajuste": {"F": 25, "mass": 5, "mu": 0.5},
+    "observe": "O ponto salta para o trecho vermelho, o atrito cai para cerca de 19,6 N e o bloco desliza para a direita.",
+    "porque": "A força aplicada supera o limite estático. Durante o deslizamento, o modelo usa μₖ = 0,8·μₛ e passa a calcular o atrito por μₖN."
+   },
+   {
+    "ajuste": {"F": 25, "mass": 10, "mu": 0.5},
+    "observe": "Com a força de 25 N do ajuste anterior, o ponto retorna ao trecho amarelo e o bloco, inicialmente em repouso, pode continuar parado.",
+    "porque": "Dobrar a massa dobra a normal no piso horizontal e eleva o limite estático para cerca de 49,1 N."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "A história do bloco perto do limiar",
+    "texto": "O gráfico representa ensaios em que o bloco começa em repouso. Com massa de 5 kg e μₛ = 0,50, uma força aplicada de 22 N pode ser equilibrada pelo atrito estático. Faça agora um ensaio diferente. Comece com 25 N para iniciar o deslizamento e, enquanto o bloco ainda se move para a direita, reduza a força para 22 N. O atrito cinético vale 19,62 N e a resultante ainda aponta para a direita. A mesma força de 22 N é compatível com repouso ou com deslizamento acelerado, dependendo do estado inicial. Para decidir qual fórmula usar, verifique primeiro se as superfícies já deslizam entre si."
+   },
+   {
+    "titulo": "Uma força inclinada muda o limite de atrito",
+    "texto": "Imagine trocar a força horizontal da cena por uma corda que puxa o bloco para a direita e para cima. Mantendo o contato e a aceleração vertical nula, a componente vertical da tração reduz a normal para N = mg − T·sen θ. Apenas a componente horizontal T·cos θ precisa ser equilibrada pelo atrito. A condição de repouso passa a ser T·cos θ ≤ μₛ(mg − T·sen θ). Se a força for aplicada para baixo, como ao empurrar uma caixa com os braços inclinados, a componente vertical aumenta a normal e o limite estático aumenta. O procedimento é calcular a normal antes de testar o regime de atrito."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Usar μₛN como valor do atrito estático em qualquer situação.",
+    "correcao": "No trecho amarelo, o atrito cresce junto com a força aplicada. μₛN indica somente o ponto mais alto que esse trecho pode atingir."
+   },
+   {
+    "erro": "Achar que o atrito cinético aumenta na mesma proporção que a força aplicada.",
+    "correcao": "Com massa e coeficientes fixos, o trecho vermelho é horizontal. O aumento de F eleva a resultante e a aceleração."
+   }
+  ],
+  "noMundoReal": [
+   "Ao empurrar uma caixa sobre o piso, pode ser preciso aplicar mais força para fazê-la sair do lugar do que para mantê-la deslizando com rapidez constante.",
+   "Ao acelerar sem patinar, um carro recebe do chão uma força de atrito estático para a frente nas rodas motrizes."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Um bloco inicialmente em repouso recebe uma força horizontal de 12 N e o limite estático vale 20 N. Qual é o módulo do atrito?",
+    "opcoes": ["0 N.", "8 N.", "12 N.", "20 N."],
+    "correta": 2,
+    "explicacao": "A força aplicada está dentro do limite. O atrito equilibra os 12 N e a resultante horizontal é zero."
+   },
+   {
+    "pergunta": "Por que o ponto do gráfico desce quando o bloco passa do limiar para o deslizamento?",
+    "opcoes": ["A força normal desaparece.", "A força aplicada troca de sentido.", "A normal passa a valer duas vezes o peso.", "O coeficiente cinético do modelo é menor que o estático."],
+    "correta": 3,
+    "explicacao": "A normal permanece igual ao peso. Ao mudar de regime, o atrito passa do máximo μₛN para μₖN = 0,8·μₛN."
+   },
+   {
+    "pergunta": "Com o bloco já deslizando para a direita, qual força aplicada mantém sua rapidez constante no piso idealizado?",
+    "opcoes": ["Uma força para a direita de módulo μₖN.", "Uma força para a direita de módulo 2·μₖN.", "Uma força para a esquerda de módulo μₖN.", "A força nula."],
+    "correta": 0,
+    "explicacao": "Para zerar a aceleração, a força para a direita deve equilibrar o atrito cinético para a esquerda."
+   }
+  ],
+  "escala": "Asperezas ampliadas e fora de escala. Bloco, vetores e tempos de animação ilustrativos. Os eixos do gráfico se ajustam aos valores do ensaio.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "6.2"}]
+ },
+ {
+  "id": "t_135",
+  "titulo3d": "Plano inclinado e Máquina de Atwood",
+  "oQueObservar": [
+   "Na rampa, o peso aponta na vertical. Uma de suas componentes acompanha a rampa e a outra aponta contra a superfície.",
+   "Compare a normal, perpendicular ao plano, com o atrito cinético, que aponta rampa acima enquanto o bloco desce.",
+   "Na máquina de Atwood, o fio passa pela polia e liga dois blocos suspensos, com m₁ à esquerda e m₂ à direita.",
+   "Em cada bloco suspenso, a seta vermelha indica o peso e a verde indica a tração. As setas laranjas mostram as acelerações quando as massas são diferentes."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"mode": "incline", "theta": 30, "mu": 0.2},
+    "observe": "O bloco ganha rapidez na descida. O rótulo mostra aceleração de aproximadamente +3,21 m/s².",
+    "porque": "A componente do peso para baixo da rampa é maior que o atrito cinético para cima. A resultante ao longo do plano aponta para a descida."
+   },
+   {
+    "ajuste": {"mode": "incline", "theta": 20, "mu": 0.5},
+    "observe": "O bloco ainda desce na animação, agora perdendo rapidez. A aceleração é de aproximadamente −1,25 m/s².",
+    "porque": "O modo rampa representa um bloco que já desliza para baixo. Como o atrito cinético supera a componente do peso ao longo do plano, a aceleração aponta rampa acima."
+   },
+   {
+    "ajuste": {"mode": "atwood", "ratio": 2},
+    "observe": "O bloco da direita desce e o da esquerda sobe. A aceleração indicada é +3,27 m/s².",
+    "porque": "O peso de m₂ supera o de m₁. O sinal positivo corresponde à descida de m₂ e o fio impõe o mesmo módulo de aceleração aos dois blocos."
+   },
+   {
+    "ajuste": {"mode": "atwood", "ratio": 0.5},
+    "observe": "O bloco da esquerda desce e o da direita sobe. O rótulo passa a indicar −3,27 m/s².",
+    "porque": "A massa da esquerda agora é o dobro da massa da direita. Inverter a razão de massas troca o sinal de (m₂ − m₁)/(m₁ + m₂) e conserva seu módulo."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Soltar da rampa ou lançar rampa abaixo",
+    "texto": "Para prever o que acontece ao soltar um bloco em repouso, compare mg·sen θ com o limite estático μₛmg·cos θ. O bloco pode permanecer parado se tan θ ≤ μₛ. No modo rampa, o bloco já desliza para baixo e o controle μ representa o coeficiente cinético. Se sen θ − μ·cos θ for negativo, ele perde rapidez durante a descida. Ao chegar a velocidade zero, é preciso voltar ao teste de atrito estático. Se o bloco for lançado rampa acima, o atrito cinético aponta para baixo e se soma à componente do peso ao longo do plano."
+   },
+   {
+    "titulo": "Da aceleração à tração na máquina de Atwood",
+    "texto": "Escolha como sentidos positivos a descida de m₂ e a subida de m₁. Para a polia ideal e o fio leve e inextensível, escreva m₂g − T = m₂a e T − m₁g = m₁a. Ao somar as equações, a tração desaparece e sobra a diferença de pesos dividida pela massa total. Para recuperar T, use a equação de um dos blocos. Com m₂ maior que m₁, o resultado fica acima do peso de m₁ e abaixo do peso de m₂. Ao dobrar as duas massas, a aceleração se conserva e a tração dobra, pois a força que acelera o conjunto e sua massa total dobram juntas."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Usar N = mg na rampa inclinada.",
+    "correcao": "A seta da normal equilibra apenas a componente perpendicular do peso, de módulo mg·cos θ. A componente paralela atua ao longo da rampa."
+   },
+   {
+    "erro": "Achar que o bloco mais pesado tem maior módulo de aceleração na máquina de Atwood.",
+    "correcao": "O fio inextensível exige que um lado encurte tanto quanto o outro se alonga. Velocidades e acelerações têm módulos iguais em sentidos opostos na vertical."
+   }
+  ],
+  "noMundoReal": [
+   "A inclinação de uma rampa de descarga determina quanto do peso de uma caixa contribui para fazê-la deslizar.",
+   "Um contrapeso de elevador compensa parte do peso da cabine. O motor fornece o esforço necessário para controlar a aceleração do conjunto e vencer as resistências."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Qual é a aceleração de um bloco que desce uma rampa de 30° com μ = 0?",
+    "opcoes": ["g, para baixo ao longo da rampa.", "g/2, para baixo ao longo da rampa.", "g/2, para cima ao longo da rampa.", "Zero, pois a normal equilibra todo o peso."],
+    "correta": 1,
+    "explicacao": "Sem atrito, a força ao longo do plano vale mg·sen 30° = mg/2. A aceleração é g/2."
+   },
+   {
+    "pergunta": "O que se observa ao selecionar massas iguais na máquina de Atwood e considerar que elas partem do repouso?",
+    "opcoes": ["O bloco da direita desce com aceleração g.", "O bloco da esquerda desce com aceleração g.", "Os dois ficam em repouso com tração igual ao peso de cada um.", "Os dois ficam em repouso com tração igual à soma dos pesos."],
+    "correta": 2,
+    "explicacao": "A diferença de pesos é zero e a aceleração é nula. Em cada bloco, a tração equilibra o próprio peso."
+   },
+   {
+    "pergunta": "Na cena da rampa, o bloco está deslizando para baixo e a aceleração tem sinal negativo. O que acontece durante a descida?",
+    "opcoes": ["A rapidez diminui.", "A rapidez aumenta.", "A rapidez permanece constante.", "A velocidade se inverte assim que a aceleração fica negativa."],
+    "correta": 0,
+    "explicacao": "A velocidade aponta para baixo da rampa e a aceleração aponta para cima. A rapidez diminui até que outra condição de movimento seja atingida."
+   }
+  ],
+  "escala": "Dimensões dos blocos, percurso e tempo ilustrativos. Na rampa, os vetores de força usam mg como referência. Na polia, a escala dos vetores se ajusta às massas e a tração é indicada em múltiplos de m₁g.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "5.7 e 6.1–6.2"}]
+ },
+ {
+  "id": "t_136",
+  "titulo3d": "Lei de Hooke: força restauradora e energia elástica",
+  "oQueObservar": [
+   "A marca verde no trilho localiza x = 0, onde a mola tem comprimento natural.",
+   "A seta ciana indica o deslocamento em relação à marca. A seta laranja representa a força da mola e aponta de volta para o equilíbrio.",
+   "No painel da força, o ponto amarelo percorre uma reta descendente, que cruza a origem.",
+   "No painel de energia, o ponto verde percorre uma parábola simétrica em relação a x = 0.",
+   "A esfera verde junto ao trilho ilustra a oscilação após soltar o bloco fora do equilíbrio, quando a animação está ativa."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"K": 100, "x": 0},
+    "observe": "O bloco está na marca de equilíbrio, a seta de força some e os dois pontos dos gráficos ficam na origem.",
+    "porque": "Com a mola no comprimento natural, F = −kx e U = kx²/2 valem zero."
+   },
+   {
+    "ajuste": {"K": 100, "x": 0.2},
+    "observe": "A mola se alonga, a seta laranja aponta para a esquerda e os rótulos mostram F = −20 N e U = 2 J.",
+    "porque": "A deformação é positiva no eixo do trilho. A força restauradora tem sinal negativo e a energia é proporcional a x²."
+   },
+   {
+    "ajuste": {"K": 100, "x": -0.2},
+    "observe": "A mola fica comprimida e a seta laranja se inverte. O rótulo indica F = +20 N e o ponto da energia permanece na altura correspondente a 2 J.",
+    "porque": "Inverter x troca o sinal da força. O quadrado da deformação continua igual."
+   },
+   {
+    "ajuste": {"K": 100, "x": 0.4},
+    "observe": "Comparado com o alongamento de 0,20 m, o módulo da força sobe de 20 N para 40 N e a energia sobe de 2 J para 8 J.",
+    "porque": "Ao dobrar o alongamento com k fixo, a força dobra e a energia quadruplica."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Da área no gráfico ao trabalho da mola",
+    "texto": "O triângulo destacado no gráfico da força tem base |x| e altura k|x|. Sua área geométrica é kx²/2 e dá o aumento da energia potencial ao deformar a mola a partir da posição natural. Para calcular o trabalho da própria mola durante essa deformação, leve em conta o sentido do deslocamento. Ao alongar, o deslocamento aponta para a direita e a mola puxa para a esquerda. Ao comprimir, os dois sentidos se invertem e continuam opostos. Nos dois casos, o trabalho da mola durante a deformação vale −kx²/2. No retorno até x = 0, a mola realiza trabalho positivo sobre o bloco."
+   },
+   {
+    "titulo": "O que muda ao soltar o bloco",
+    "texto": "Soltar o bloco do repouso em x = A estabelece uma energia mecânica inicial kA²/2. Durante o movimento ideal, sem atrito, parte da energia potencial se converte em energia cinética. Ao cruzar x = 0, a força elástica é momentaneamente zero, mas a rapidez atinge seu máximo. O bloco prossegue até x = −A, onde para por um instante e inverte o movimento. O período é T = 2π√(m/k), de modo que uma mola mais rígida encurta o período para a mesma massa. Em uma mola real, essa descrição exige deformações na faixa em que a força varia linearmente com x."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Achar que comprimir a mola dá energia potencial negativa.",
+    "correcao": "O gráfico de energia tem a mesma altura em x e −x. Com zero de energia no comprimento natural, U = kx²/2 é positiva em qualquer deformação diferente de zero."
+   },
+   {
+    "erro": "Interpretar a área destacada como trabalho positivo da força elástica ao deformar a mola.",
+    "correcao": "A região destacada mostra a área geométrica, igual à energia armazenada. Durante a deformação a força elástica se opõe ao deslocamento, então seu trabalho é negativo."
+   }
+  ],
+  "noMundoReal": [
+   "Um dinamômetro de mola usa o alongamento para indicar a força aplicada dentro da faixa em que vale a lei de Hooke.",
+   "Em um banco de ensaio de suspensão, mede-se quanto a mola comprime sob cargas conhecidas para estimar sua rigidez em N/m."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Com k = 200 N/m e x = −0,10 m, qual é a força elástica no eixo positivo para a direita?",
+    "opcoes": ["−20 N.", "+20 N.", "−2 N.", "+2 N."],
+    "correta": 1,
+    "explicacao": "F = −kx = −200·(−0,10) = +20 N. A mola comprimida empurra o bloco para a direita."
+   },
+   {
+    "pergunta": "Ao dobrar k mantendo a mesma deformação x diferente de zero, como mudam o módulo da força e a energia?",
+    "opcoes": ["A força dobra e a energia quadruplica.", "A força quadruplica e a energia dobra.", "A força dobra e a energia permanece constante.", "A força e a energia dobram."],
+    "correta": 3,
+    "explicacao": "Para x fixo, tanto |F| = k|x| quanto U = kx²/2 são proporcionais a k."
+   },
+   {
+    "pergunta": "Na oscilação ideal após soltar o bloco, onde sua rapidez é máxima?",
+    "opcoes": ["Ao passar por x = 0.", "Apenas no ponto de maior compressão.", "Apenas no ponto de maior alongamento.", "Nos dois extremos da trajetória."],
+    "correta": 0,
+    "explicacao": "Em x = 0, a energia potencial elástica atinge o mínimo e a energia cinética atinge o máximo."
+   }
+  ],
+  "escala": "Dimensões da mola e do bloco ilustrativas. A seta de força usa escala logarítmica e os gráficos têm escalas verticais adaptativas. O ritmo da oscilação é ilustrativo.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "7.1, 8.1 e 15.1"}]
+ },
+ {
+  "id": "t_137",
+  "titulo3d": "Resultante centrípeta em trajetória circular",
+  "oQueObservar": [
+   "A esfera percorre a circunferência azul ligada ao centro por um fio horizontal.",
+   "A seta ciana da velocidade é tangente à circunferência. A marca amarela indica o ângulo reto entre a tangente e a direção radial.",
+   "As setas vermelha, de força resultante, e laranja, de aceleração, apontam para o centro.",
+   "Na vertical, o peso e a normal se equilibram. Use os rótulos ao lado da coluna para comparar F_c e a_c entre ajustes."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"mass": 10, "v": 5, "r": 5},
+    "observe": "A seta da velocidade fica perpendicular à direção do fio. A coluna indica F_c = 50 N e o rótulo de aceleração indica a_c = 5 m/s².",
+    "porque": "A tração horizontal muda a direção da velocidade, mantendo sua rapidez. O módulo da aceleração é v²/r e o da resultante é m·v²/r."
+   },
+   {
+    "ajuste": {"mass": 10, "v": 10, "r": 5},
+    "observe": "Ao dobrar a rapidez, os rótulos passam de 50 N e 5 m/s² para 200 N e 20 m/s².",
+    "porque": "Com massa e raio fixos, dobrar v multiplica por quatro tanto a aceleração quanto a força centrípeta."
+   },
+   {
+    "ajuste": {"mass": 10, "v": 10, "r": 10},
+    "observe": "A circunferência fica maior. Para a mesma rapidez de 10 m/s, os rótulos caem para 100 N e 10 m/s².",
+    "porque": "Dobrar o raio à mesma rapidez reduz pela metade o módulo da aceleração centrípeta. A força também cai à metade quando a massa é fixa."
+   },
+   {
+    "ajuste": {"mass": 20, "v": 10, "r": 10},
+    "observe": "O raio, a rapidez e a aceleração indicada permanecem iguais aos do ajuste anterior, e a coluna passa a marcar 200 N.",
+    "porque": "A aceleração centrípeta depende de v e r. Para que o dobro da massa tenha a mesma aceleração, a resultante precisa dobrar."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "A força radial muda a direção da velocidade",
+    "texto": "Em um pequeno intervalo de tempo, a esfera percorre um arco e o vetor velocidade gira de um pequeno ângulo Δθ. O módulo da variação vetorial é aproximadamente v·Δθ, mesmo quando a rapidez permanece constante. Dividindo pelo intervalo de tempo e usando Δθ/Δt = v/r, obtemos a_c = v²/r no limite de intervalos muito curtos. A força radial é perpendicular ao deslocamento instantâneo e, por isso, sua potência é zero. Em um movimento circular com rapidez variável, a componente radial continua sendo m·v²/r, enquanto a componente tangencial da força é que produz a variação da rapidez."
+   },
+   {
+    "titulo": "O limite de uma curva plana",
+    "texto": "Em uma curva horizontal, o atrito estático lateral entre pneus e pista pode desempenhar o papel que o fio exerce na cena. Se essa for a única força horizontal relevante, seu valor necessário é m·v²/r, e o máximo disponível no modelo simples é μₛmg. Igualar esses valores dá uma rapidez limite v = √(μₛgr). Se o raio dobra e as condições de contato se mantêm, a rapidez limite cresce por um fator √2. Se o piso molhado reduz μₛ, a rapidez limite cai. A massa se cancela nessa aproximação porque ela aumenta na mesma proporção a força exigida e o limite de atrito."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Somar a força centrípeta à tração no diagrama.",
+    "correcao": "Na cena, a tração do fio fornece toda a resultante radial. A seta centrípeta representa o efeito dessa tração na soma das forças."
+   },
+   {
+    "erro": "Achar que a esfera sairia radialmente para fora se o fio rompesse.",
+    "correcao": "A seta ciana mostra a direção instantânea do movimento. Sem tração e sem outra força horizontal, a esfera segue em linha reta pela tangente."
+   }
+  ],
+  "noMundoReal": [
+   "Em uma centrífuga de laboratório, o rotor transmite aos tubos a força que os mantém em trajetória circular.",
+   "Em uma órbita circular ideal, a gravidade terrestre fornece a resultante centrípeta que muda continuamente a direção da velocidade de um satélite."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Para onde a esfera segue logo após o rompimento do fio, se peso e normal continuam equilibrados e o atrito é desprezível?",
+    "opcoes": ["Para o centro da circunferência.", "Ao longo da tangente no ponto do rompimento.", "Radialmente para fora.", "Pela mesma circunferência."],
+    "correta": 1,
+    "explicacao": "Ao perder a tração, a esfera fica com resultante horizontal nula e conserva a velocidade tangencial do instante do rompimento."
+   },
+   {
+    "pergunta": "Com v = 0 no simulador, quais são os valores de F_c e a_c?",
+    "opcoes": ["F_c = mg e a_c = g.", "F_c = 0 e a_c = g.", "F_c = 0 e a_c = 0.", "F_c = mg e a_c = 0."],
+    "correta": 2,
+    "explicacao": "Como v²/r é zero, tanto a aceleração radial quanto a força radial necessária são nulas."
+   },
+   {
+    "pergunta": "Se a rapidez dobra e o raio é reduzido pela metade, como muda F_c para a mesma massa?",
+    "opcoes": ["É multiplicada por quatro.", "É multiplicada por dois.", "Permanece igual.", "É multiplicada por oito."],
+    "correta": 3,
+    "explicacao": "Dobrar v multiplica v² por quatro. Reduzir r à metade multiplica 1/r por dois. O produto aumenta por um fator oito."
+   }
+  ],
+  "escala": "Raio desenhado, tamanho da esfera e ritmo da órbita ilustrativos. A coluna e as setas de força e aceleração radiais usam escala logarítmica. Leia os valores nos rótulos para comparações quantitativas.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "4.4 e 6.3"}]
+ }
+]
