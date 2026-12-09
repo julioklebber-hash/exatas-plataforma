@@ -51,3 +51,15 @@ Todos os 321 labs têm desenho próprio. Ao todo são 181 desenhos 2D novos e 36
 - **Defeitos achados nas cenas atuais:** t_209, t_210 e t_213 (NaN/erro: leem parâmetros que o lab não tem mais) e t_262 (421 objetos). Serão refeitas nos lotes.
 - **Contrato atualizado** (seção 2.1, kits) e lotes regenerados com ele.
 - **Nova organização:** agentes de IA (GPT e outros) criam as cenas seguindo `design/labs3d/INSTRUCOES_AGENTES.md`, em branch/PR; o Claude revisa e orienta. Agentes não escrevem no Supabase.
+
+### Labs 3D: rodada do Codex (09/12/2026) — PAUSADA a pedido do dono
+- **Pasta do projeto:** `Documentos\Exatas_Plataforma\pkg_homolog` (Git local, branch `main`; só a sessão principal faz commit).
+- **Lotes prontos e aprovados:** 01–11 (01–03 Gemini; 04–11 Codex). Faltam **12 a 43**.
+- **Como retomar:** `node design/labs3d/tarefa_codex.mjs N | codex exec -s workspace-write -` gera e envia a tarefa do lote N
+  (com as lições das revisões). Revisão: `validar_cenas.mjs --lotes N --detalhes`, conferência dos números contra o lab,
+  questões e vitrine (`design/labs3d/vitrine.html?lote=NN`, servidor `py -m http.server 8766 --directory <pasta>`).
+- **Rótulos 3D com hierarquia** (título, valor, nota, destaque) e fonte proporcional ao palco: `src/lab_scenes.css` + `kit.rotulo(o.tipo)`.
+- **Refino pelo ChatGPT:** `pacote_refino.mjs` gera `design/labs3d/refino/refino_lote_NN.md`; a resposta vai para
+  `respostas/refino/` (salvar_resposta.ps1 N -Refino) e só substitui o aprovado depois de revisão (vitrine `?refino=1`).
+- **Agentes:** Codex = cenas 3D (pausado); Gemini/ChatGPT = estudo de design dos projetos GitHub (sessão própria).
+  Projetos AGPL/GPL: só ideias, nada de código (plataforma é fechada). Código só de licença MIT/BSD/Apache.
