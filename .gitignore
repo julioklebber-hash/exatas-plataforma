@@ -29,3 +29,7 @@ design/labs3d/respostas/refino/
 
 # Provas oficiais baixadas para importar questões (fora do Git)
 questoes/fontes/
+
+# Skills de terceiros (UI/UX Pro Max, MIT) instaladas localmente
+.claude/skills/
+.agents/skills/

@@ -56,8 +56,11 @@ Faça a **Parte A** inteira, rode build + testes, depois a **Parte B**. Entregue
 ## Pode mexer em
 `src/*.css`, o novo `src/tema_exatas.css`, `src/novo_painel.js`, o novo `src/gamificacao.js`, `src/estudo_plus.js` (só a parte
 visual dos cartões), `src/build.py` (só para incluir os arquivos novos e o `<h1>` de Preferências via `once`) e testes
-**novos** ou checks **acrescentados** em `tests/check_novo_painel.js`. Não altere asserções existentes; se um teste antigo
-quebrar por mudança de texto/estrutura, pare e descreva no fim da conversa.
+**novos** ou checks **acrescentados** em `tests/check_novo_painel.js`. **Autorizado pelo dono:** adaptar testes existentes que quebrarem
+por mudança **intencional** de texto, título, classe CSS ou disposição do redesenho. Regras: atualize a asserção para o
+novo texto/estrutura (não apague o check; se o elemento sumiu, teste o que o substituiu); **nunca** afrouxe checks de
+comportamento (salvar/carregar estado, respostas, plano, XP, navegação, acessibilidade, contagem de `<script>`); liste no
+`design/agentes/design/TESTES_ADAPTADOS.md` cada asserção alterada: arquivo:linha, antes → depois e o motivo.
 
 ## Antes de entregar
 1. Build + todos os testes + plano (`AGENTS.md`, seção Comandos). Tudo passando.

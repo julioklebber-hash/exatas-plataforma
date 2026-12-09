@@ -2,7 +2,7 @@
   "status": "passed",
   "date": "2026-12-07",
   "scope": "Actual shipped frontend handlers in deterministic Node DOM with controlled Auth, async agent envelopes and server quota/trigger counters. No real browser, server, live Auth, workspace agent or paid provider call.",
-  "htmlSha256": "2f5e1048409c5c88dc6f0be7c51a0ecfc78f875b2e0a2b654659c06623698fae",
+  "htmlSha256": "7c945081674e46878dda074b6c9c924526558d7e6bc6cf11ad0e569ef9145406",
   "files": {
     "src/tutor_client.js": "c931d63d274f3eaa0790357f221a329c814acb1b2be91d92559ee8db1dedddec",
     "src/tutor_ui.js": "a83d82a75907b47b64b393e17134a5f9f7a98d178ac3fdcbd2405b2b33a21229",

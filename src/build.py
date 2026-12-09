@@ -49,7 +49,7 @@ once('</head>','<style id="lab-scenes-design">\n'+(SRC/'lab_scenes.css').read_te
 once('</head>','<style id="app-shell-design">\n'+(SRC/'app_shell.css').read_text(encoding='utf-8')+'\n</style>\n</head>')
 engine_end=s.index('</script>',s.index('<script id="labs-engine">'))+len('</script>')
 scene_modules=['vendor_three.js','lab_scene_engine.js','lab_scene_kit.js','lab_scene_kits3d.js']+sorted(p.name for p in SRC.glob('lab_scenes_*.js'))+['lab_scene_attach.js']
-modules=['compiled_content.js','editorial_corrections.js','questions_core.js','study_route_core.js','tutor_plan_core.js','np_plan_bridge.js','np_art.js','activity_insights.js','labs_expansion.js',*scene_modules,'questions_ui.js','compiled_theory.js','theory_core.js','theory_ui.js','tutor_client.js','tutor_ui.js','app_shell.js']
+modules=['compiled_content.js','editorial_corrections.js','questions_core.js','study_route_core.js','tutor_plan_core.js','np_plan_bridge.js','np_art.js','activity_insights.js','gamificacao.js','labs_expansion.js',*scene_modules,'questions_ui.js','compiled_theory.js','theory_core.js','theory_ui.js','tutor_client.js','tutor_ui.js','app_shell.js']
 inject='\n<script id="questions-and-curriculum">\n'+'\n'.join((SRC/name).read_text() for name in modules)+'\n</script>\n'
 s=s[:engine_end]+inject+s[engine_end:]
 
@@ -243,6 +243,10 @@ once('</head>','<style id="novo-painel-design">\n'+dock_css+'\n'+novo_css+'\n</s
 # Estudo+ decora depois que Labs e Questões montam (as montagens vêm depois de bindTabEvents).
 once("      if (activeTab === 'Questões') window.ExatasQuestionUI.mount(document.getElementById('questionsRoot'), questionsBridge);","      if (activeTab === 'Questões') window.ExatasQuestionUI.mount(document.getElementById('questionsRoot'), questionsBridge);\n      bindEstudoPlus();")
 once('</head>','<style id="estudo-plus-design">\n'+(SRC/'estudo_plus.css').read_text(encoding='utf-8')+'\n</style>\n</head>')
+# Fundação visual (Fase 2): tema claro como padrão, <h1> em Preferências e tema_exatas.css por último.
+once("    savedTheme ||= 'dark';", "    savedTheme ||= 'light';")
+once('        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">\n          <!-- Parâmetros Gerais -->', '        <header class="ex-page-head"><div><h1>Preferências</h1><p>Ajuste sua carga horária, pesos por disciplina e metas de revisão.</p></div></header>\n        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">\n          <!-- Parâmetros Gerais -->')
+once('</head>','<style id="tema-exatas-design">\n'+(SRC/'tema_exatas.css').read_text(encoding='utf-8')+'\n</style>\n</head>')
 
 content=json.loads((ROOT/'review/content_build.json').read_text())
 assert content['draft']==DRAFT

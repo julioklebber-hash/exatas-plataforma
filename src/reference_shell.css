@@ -1,57 +1,30 @@
 /* Exatas + Labs — reference-inspired application shell.
    Append after the existing styles. No navigation or study-state changes. */
+/* Pontes simples para a paleta central de src/tema_exatas.css */
 :root {
-  --lx-bg: #f5f7fb;
-  --lx-nav: #ffffff;
-  --lx-panel: #ffffff;
-  --lx-raised: #edf1f6;
-  --lx-line: #dde3eb;
-  --lx-text: #131820;
-  --lx-muted: #626b79;
-  --lx-faint: #667181;
-  --lx-accent: #6d28d9;
-  --lx-accent-ink: #ffffff;
-  --lx-hover: #eee6fb;
-  --lx-shadow: 0 8px 28px #27304d08, 0 2px 7px #27304d04;
-  --ref-blue: #0866e9;
-  --ref-green: #0a7a34;
-  --ref-blue-wash: #e5efff;
-  --ref-purple-wash: #eee4ff;
+  --ref-blue: var(--lx-accent);
+  --ref-green: var(--c-ok);
+  --ref-blue-wash: var(--lx-hover);
+  --ref-purple-wash: var(--c-tutor-wash);
   --ref-header-height: 80px;
   --p: var(--lx-accent);
-  --p2: #5b21b6;
-  --soft: #eee6fb;
+  --p2: var(--lx-accent);
+  --soft: var(--lx-hover);
   --ink: var(--lx-text);
   --muted: var(--lx-muted);
   --bg: var(--lx-bg);
-  --lx-control-scheme: light;
-  color-scheme: light;
 }
 html.dark {
-  --lx-bg: #0b1020;
-  --lx-nav: #141d30;
-  --lx-panel: #141d30;
-  --lx-raised: #1d2940;
-  --lx-line: #2d3d59;
-  --lx-text: #edf2ff;
-  --lx-muted: #a5b3ca;
-  --lx-faint: #92a4c0;
-  --lx-accent: #c4a6ff;
-  --lx-accent-ink: #201138;
-  --lx-hover: #30234b;
-  --lx-shadow: 0 8px 30px #00000021;
-  --ref-blue: #82b5ff;
-  --ref-green: #84e3b1;
-  --ref-blue-wash: #152846;
-  --ref-purple-wash: #2b1d44;
+  --ref-blue: var(--lx-accent);
+  --ref-green: var(--c-ok);
+  --ref-blue-wash: var(--lx-hover);
+  --ref-purple-wash: var(--c-tutor-wash);
   --p: var(--lx-accent);
-  --p2: #d6c0ff;
-  --soft: #30234b;
+  --p2: var(--lx-accent);
+  --soft: var(--lx-hover);
   --ink: var(--lx-text);
   --muted: var(--lx-muted);
   --bg: var(--lx-bg);
-  --lx-control-scheme: dark;
-  color-scheme: dark;
 }
 html { scroll-padding-top: calc(var(--ref-header-height) + 80px); }
 body {

@@ -67,7 +67,7 @@
 .tp-day-col li.is-done{opacity:.55;text-decoration:line-through}
 
 .tp-chat>header label{display:grid;gap:7px;font-size:10px;color:var(--lx-muted);min-width:240px;max-width:420px;flex:1}
-#tutorChatRoot{--v-ink:var(--lx-text);--v-muted:var(--lx-muted);--v-line:var(--lx-line);--v-accent:var(--lx-accent);--v-orange:#b95a25;--v-green:#16785f;--v-surface:var(--lx-bg);--v-soft:var(--lx-raised);--v-paper:var(--lx-panel);--v-tint:color-mix(in srgb,var(--lx-accent) 12%,var(--lx-panel));color:var(--v-ink);font-size:14px;line-height:1.65}
+#tutorChatRoot{--v-ink:var(--lx-text);--v-muted:var(--lx-muted);--v-line:var(--lx-line);--v-accent:var(--lx-accent);--v-orange:var(--c-fis);--v-green:var(--c-ok);--v-surface:var(--lx-bg);--v-soft:var(--lx-raised);--v-paper:var(--lx-panel);--v-tint:color-mix(in srgb,var(--lx-accent) 12%,var(--lx-panel));color:var(--v-ink);font-size:14px;line-height:1.65}
 #tutorChatRoot .tu-heading{display:none}
 
 .tp-page :is(button,select,input,summary):focus-visible{outline:2px solid var(--lx-accent);outline-offset:3px}

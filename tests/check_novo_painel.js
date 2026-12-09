@@ -121,6 +121,45 @@ function boot(storage){
     assert.ok(!/[Ee]xportar|[Ii]mportar/.test(h.q('#npDock')?.textContent||''));
   });
 
+  await check('Gamificação: XP, níveis, ofensiva, conquistas, missões e mapa de progresso no Painel',async()=>{
+    const h=boot();
+    const G=h.ctx.window.ExatasGamificacao;
+    assert.ok(G,'ExatasGamificacao disponível');
+    assert.equal(G.levelOf(0),1);
+    assert.equal(G.levelOf(249),1);
+    assert.equal(G.levelOf(250),2);
+    assert.equal(G.levelOf(500),3);
+    const norm=G.normalize({xp:-50,ofensiva:3,recorde:1,ultimoDia:'invalido',conquistas:['primeira_questao','fake']});
+    assert.equal(norm.xp,0);assert.equal(norm.nivel,1);assert.equal(norm.recorde,3);assert.equal(norm.ultimoDia,'');
+    assert.deepEqual([...norm.conquistas],['primeira_questao']);
+
+    const simState={
+      questions:{records:{q1:{attempts:1,correct:true,lastAnsweredAt:'2026-12-09T12:00:00Z'},q2:{attempts:1,correct:false,lastAnsweredAt:'2026-12-09T12:05:00Z'}},sessions:[{exam:true,finishedAt:'2026-12-09T12:10:00Z'}]},
+      labs:{records:{t_1:{completed:true,completedAt:'2026-12-09T12:15:00Z'}}},
+      estudoPlus:{cards:{t_1:{reps:2,last:'2026-12-09',due:'2026-12-12'}}},
+      studyLog:[{date:'2026-12-09',hours:0.5}],
+      tutorPlan:{done:{}},
+      config:{horasSemana:10}
+    };
+    const res=G.collectStats(simState,{today:'2026-12-09',monday:'2026-12-07'});
+    // 1 certa (10) + 1 feita errada (3) + 1 lab (30) + 2 revisões (10) + 3 missões do dia completas (lab, foco, revisão = 60) = 113 XP
+    assert.equal(res.gamificacao.xp,113);
+    assert.equal(res.gamificacao.nivel,1);
+    assert.ok(res.gamificacao.conquistas.includes('primeira_questao'));
+    assert.ok(res.gamificacao.conquistas.includes('primeiro_simulado'));
+
+    h.ctx.window.__goTab('Painel');
+    assert.ok(h.q('.ex-status-strip'),'faixa de status escura no topo');
+    assert.ok(h.q('.ex-missions'),'bloco de missões');
+    assert.equal(h.qa('.ex-mission').length,4,'4 missões visíveis');
+    h.fire(h.q('[data-ex-mission-tab="semana"]'));
+    assert.equal(h.q('[data-ex-mission-tab="semana"]').getAttribute('aria-pressed'),'true');
+    assert.ok(h.q('.ex-kpi-grid .ex-acc-ring'),'anel de acertos nos indicadores');
+    assert.equal(h.qa('.ex-progress-map .ex-subj-card').length,4,'4 disciplinas no mapa de progresso');
+    h.ctx.window.__goTab('Configurações');
+    assert.ok(h.q('#appMain h1'),'Preferências possui h1');
+  });
+
   const passed=checks.filter(c=>c.status==='passed').length;
   console.log(JSON.stringify({status:passed===checks.length?'passed':'failed',passed,total:checks.length}));
   if(passed!==checks.length)process.exitCode=1;

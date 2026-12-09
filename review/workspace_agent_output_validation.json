@@ -137,8 +137,8 @@
   },
   "atomicity": "Handler invokes lab_agent_complete_request and trusts its already_saved receipt. Concurrent callback behavior uses an atomic fixture. The size regression executes the real RPCs on one PGlite connection; it does not test multi-connection PostgreSQL concurrency. SQL locking/RLS have a separate database suite.",
   "sqlBoundaryRegression": {
-    "lookupBytesBeforeDelivery": 251625,
-    "rowBytesAfterDelivery": 277751,
+    "lookupBytesBeforeDelivery": 251627,
+    "rowBytesAfterDelivery": 277754,
     "engine": "PostgreSQL 19.0 (PGlite 0.6.2) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
     "migrationFiles": {
       "supabase/migrations/20261207101906_labs_theory_tutor.sql": "fe9e2ede36f53f092ba885149f0a3cf4bfb60ef8a9a6c2fb898de7a6963f08ae",

@@ -47,9 +47,9 @@ async function check(name,run){
 (async()=>{
   await check('A new learner sees a neutral, truthful home without enrolment or invented activity',async()=>{
     const h=boot(),s=await h.export();
-    // The approved new panel (08/12/2026) opens in the dark theme by default.
-    assert(h.document.documentElement.classList.contains('dark'));
-    assert.equal(h.document.documentElement.classList.contains('light'),false);
+    // Redesign 09/12/2026 (decisão do dono): sem preferência salva, abre no tema claro.
+    assert(h.document.documentElement.classList.contains('light'));
+    assert.equal(h.document.documentElement.classList.contains('dark'),false);
     assert.equal(h.map.has(KEY),false);
     assert.equal(s.topics.length,321);assert.equal(h.ctx.EXATAS_QUESTIONS.length,1047);
     assert(s.topics.every(t=>t.status==='Não iniciado'&&Number(t.horasEstudadas)===0&&Number(t.exercicios)===0));
@@ -126,11 +126,11 @@ async function check(name,run){
 
   await check('Theme changes use the header control and retain a saved dark or light preference',async()=>{
     const h=boot(),initial=await h.export();
-    h.fire(h.$('btnToggleTheme'));assert(h.document.documentElement.classList.contains('light'));assert.equal(h.map.get(THEME),'light');
-    const light=boot(new Map(h.map));assert(light.document.documentElement.classList.contains('light'));
-    light.fire(light.$('btnToggleTheme'));assert(light.document.documentElement.classList.contains('dark'));assert.equal(light.map.get(THEME),'dark');
-    const dark=boot(new Map(light.map));assert(dark.document.documentElement.classList.contains('dark'));
-    assert.deepEqual(learning(await light.export()),learning(initial));
+    h.fire(h.$('btnToggleTheme'));assert(h.document.documentElement.classList.contains('dark'));assert.equal(h.map.get(THEME),'dark');
+    const dark=boot(new Map(h.map));assert(dark.document.documentElement.classList.contains('dark'));
+    dark.fire(dark.$('btnToggleTheme'));assert(dark.document.documentElement.classList.contains('light'));assert.equal(dark.map.get(THEME),'light');
+    const light=boot(new Map(dark.map));assert(light.document.documentElement.classList.contains('light'));
+    assert.deepEqual(learning(await dark.export()),learning(initial));
     return {savedDarkPreserved:true,savedLightPreserved:true,learningUnchanged:true};
   });
 

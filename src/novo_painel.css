@@ -1,41 +1,15 @@
-/* Novo painel (protótipo v2 aprovado em 08/12/2026), integrado à plataforma.
-   1. A paleta nova vale para a plataforma inteira: as variáveis --lx-* (casca,
-      páginas) e --v-* (labs, desenhos 2D, cenas 3D, tutor) passam a usá-la.
-      Escuro é o padrão; o claro é a alternativa do botão de tema.
-   2. Os componentes do painel usam o prefixo np- e variáveis --np-*. */
-:root, html.light {
-  --lx-bg: #f2f5fb; --lx-nav: #ffffff; --lx-panel: #ffffff; --lx-raised: #eef2f9; --lx-line: #dbe2ee;
-  --lx-text: #121a2c; --lx-muted: #56627a; --lx-faint: #64708a;
-  --lx-accent: #1f5fe0; --lx-accent-ink: #ffffff; --lx-hover: #e6eeff;
-  --lx-shadow: 0 1px 2px rgba(18, 26, 44, .05), 0 16px 32px -24px rgba(18, 26, 44, .35);
-  --ref-blue: #1f5fe0; --ref-blue-wash: #e6eeff; --ref-purple-wash: #efe8fd;
-  --p2: #1849b0; --soft: #e6eeff;
-  --np-primary: #1f5fe0; --np-primary-ink: #ffffff;
-  --np-tutor: #6d28d9; --np-tutor-strong: #6d28d9; --np-tutor-wash: #efe8fd; --np-tutor-ink: #4c1d95;
-  --np-marker: #ffe24d; --np-done: #0f8a5a; --np-done-wash: #def3ea; --np-hot: #ea580c; --np-late: #b45309;
-  --np-grid: rgba(40, 80, 140, .08);
-  --np-math: #7c5ce6; --np-phys: #d9822b; --np-chem: #1a9ac9; --np-bio: #1f9d63;
-}
-html.dark {
-  --lx-bg: #0b1120; --lx-nav: #131b2e; --lx-panel: #131b2e; --lx-raised: #1a2540; --lx-line: #263354;
-  --lx-text: #e8eefc; --lx-muted: #9aa7c4; --lx-faint: #8391b2;
-  --lx-accent: #6b9bff; --lx-accent-ink: #07101f; --lx-hover: #1d2a47;
-  --lx-shadow: 0 1px 0 rgba(255, 255, 255, .03) inset, 0 20px 40px -28px rgba(0, 0, 0, .8);
-  --ref-blue: #6b9bff; --ref-blue-wash: #14254a; --ref-purple-wash: #2a2050;
-  --p2: #9dbcff; --soft: #1d2a47;
-  --np-primary: #6b9bff; --np-primary-ink: #07101f;
-  --np-tutor: #a78bfa; --np-tutor-strong: #8b5cf6; --np-tutor-wash: rgba(139, 92, 246, .16); --np-tutor-ink: #e4dcff;
-  --np-marker: #ffd84d; --np-done: #34d399; --np-done-wash: rgba(52, 211, 153, .14); --np-hot: #fb923c; --np-late: #fbbf24;
-  --np-grid: rgba(120, 150, 210, .09);
-  --np-math: #a78bfa; --np-phys: #fbae5c; --np-chem: #5cc8f0; --np-bio: #5fdc9e;
-}
+/* Novo painel: pontes simples para src/tema_exatas.css (fonte única de verdade).
+   Os componentes do painel usam o prefixo np- e variáveis --np-*. */
 :root {
   --np-bg: var(--lx-bg); --np-surface: var(--lx-panel); --np-surface-2: var(--lx-raised); --np-line: var(--lx-line);
-  --np-text: var(--lx-text); --np-muted: var(--lx-muted); --np-faint: var(--lx-faint); --np-shadow: var(--lx-shadow);
-  --np-display: "Bahnschrift", "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --np-text: var(--lx-text); --np-muted: var(--lx-muted); --np-faint: var(--lx-faint); --np-shadow: var(--sh-card);
+  --np-primary: var(--lx-accent); --np-primary-ink: var(--lx-accent-ink);
+  --np-tutor: var(--c-tutor); --np-tutor-strong: var(--c-tutor-strong); --np-tutor-wash: var(--c-tutor-wash); --np-tutor-ink: var(--c-tutor-ink);
+  --np-marker: var(--c-gold); --np-done: var(--c-ok); --np-done-wash: var(--c-ok-wash); --np-hot: var(--c-fis); --np-late: var(--c-warn);
+  --np-math: var(--c-mat); --np-phys: var(--c-fis); --np-chem: var(--c-qui); --np-bio: var(--c-bio);
+  --np-display: var(--font-display);
 }
-/* Labs, desenhos e tutor: o acento azul substitui o roxo; laranja e verde seguem a paleta. */
-html.light #labsRoot .v-lab, html.dark #labsRoot .v-lab, #tutorChatRoot, #npDockBody { --v-accent: var(--lx-accent); --v-tint: color-mix(in srgb, var(--lx-accent) 12%, var(--lx-panel)); --v-paper: var(--lx-bg); }
+#npDockBody { --v-accent: var(--lx-accent); --v-tint: color-mix(in srgb, var(--lx-accent) 12%, var(--lx-panel)); --v-paper: var(--lx-bg); }
 html.light #labsRoot .v-lab, html.light #tutorChatRoot, html.light #npDockBody { --v-orange: #c2410c; --v-green: #0f8a5a; }
 html.dark #labsRoot .v-lab, html.dark #tutorChatRoot, html.dark #npDockBody { --v-orange: #fbae5c; --v-green: #5fdc9e; }
 /* Biologia mantém o seu verde-azulado nos labs, nos dois temas. */

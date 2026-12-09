@@ -2,8 +2,8 @@
    Load after the existing platform, Questions and study-experience styles.
    This file does not alter diagrams, scientific colours or native input behaviour. */
 #appMain {
-  --study-header-bg: radial-gradient(ellipse at 0% 100%, color-mix(in srgb, var(--lx-accent) 15%, transparent), transparent 62%), radial-gradient(ellipse at 100% 0%, color-mix(in srgb, #2583ed 11%, transparent), transparent 62%), var(--lx-bg);
-  --study-card-shadow: 0 8px 26px color-mix(in srgb, var(--lx-text) 5%, transparent);
+  --study-header-bg: var(--lx-panel);
+  --study-card-shadow: var(--sh-card);
 }
 
 /* Clear page introductions, with no promotional panels or signup controls. */

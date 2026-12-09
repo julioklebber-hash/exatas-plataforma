@@ -72,7 +72,7 @@
         body = `<p class="ep-sub">Ainda não há um ponto salvo. Comece pelo próximo passo do plano:</p><h3>${escapeHtml(next.title)}</h3>
           <div class="ep-actions"><button type="button" class="np-btn small" data-np-open="${escapeHtml(next.key)}">Começar →</button></div>`;
       } else return '';
-      return `<section class="np-card ep-card ep-resume" aria-labelledby="epResumeTitle"><h2 class="np-card-title" id="epResumeTitle">Continue de onde parou</h2>${body}</section>`;
+      return `<section class="np-card ep-card ep-resume ex-resume-featured" aria-labelledby="epResumeTitle"><h2 class="np-card-title" id="epResumeTitle">Continue de onde parou</h2>${body}</section>`;
     }
     // Sem plano ainda: mostra retomada e revisão só se já houver algo para retomar ou revisar.
     function epEarlyRow() {
