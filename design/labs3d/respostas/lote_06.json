@@ -1,0 +1,194 @@
+[
+ {
+  "id": "t_140",
+  "titulo3d": "Trabalho de uma força",
+  "oQueObservar": [
+   "A cota ciano mede o deslocamento entre as marcas do trilho. A linha ciano acima do bloco indica o sentido positivo.",
+   "A seta laranja é a força, e o arco amarelo mostra o ângulo dela com o deslocamento.",
+   "Siga a projeção tracejada da ponta laranja até a seta verde. A seta verde indica a componente da força ao longo do trilho.",
+   "Compare o sentido da seta verde com a direção inicial do trilho para prever o sinal do trabalho."
+  ],
+  "experimentos": [
+   {"ajuste": {"F": 20, "d": 5, "theta": 60}, "observe": "A projeção verde vale 10 N no sentido do deslocamento. O trabalho é 50 J.", "porque": "O cosseno de 60° vale 0,5. A componente paralela é metade da força aplicada."},
+   {"ajuste": {"F": 20, "d": 5, "theta": 90}, "observe": "A seta laranja fica perpendicular ao trilho e a seta verde some. A componente paralela e o trabalho valem zero.", "porque": "Uma força perpendicular tem projeção nula no sentido em que o ponto de aplicação se desloca."},
+   {"ajuste": {"F": 20, "d": 5, "theta": 120}, "observe": "A seta verde aponta contra o deslocamento. A componente vale −10 N e o trabalho vale −50 J.", "porque": "O cosseno de 120° é −0,5. A componente paralela troca de sinal em relação ao ensaio de 60°."},
+   {"ajuste": {"F": 20, "d": 0, "theta": 0}, "observe": "A componente paralela vale 20 N, mas o bloco permanece na marca inicial e o trabalho é 0 J.", "porque": "Mesmo com a força alinhada ao trilho, a transferência de energia por esse trabalho exige deslocamento do ponto de aplicação."}
+  ],
+  "aprofundamento": [
+   {"titulo": "A área que soma trabalhos positivos e negativos", "texto": "Troque mentalmente a força constante por uma força cuja componente paralela começa em zero, aumenta de modo uniforme até 20 N após 2 m e cai de modo uniforme até −20 N aos 4 m. No gráfico dessa componente em função da posição, o primeiro trecho forma um triângulo de área positiva igual a 20 J. No segundo trecho, as duas áreas triangulares têm sinais opostos e se cancelam. O trabalho total vale 20 J. O cálculo conserva a contribuição de cada pedaço do percurso, algo que se perde quando se multiplica o valor final da força pela distância toda."},
+   {"titulo": "Trabalho de uma força e trabalho resultante", "texto": "No trilho, o trabalho mostrado pertence apenas à força laranja. Imagine uma segunda força com componente paralela igual e oposta à componente verde. O trabalho de cada uma pode ser diferente de zero, mas sua soma é nula. Se as demais forças também tiverem trabalho nulo, a energia cinética final será igual à inicial. Em uma pista curva, uma força que permaneça perpendicular à velocidade pode produzir aceleração e mudar a direção do movimento sem mudar a rapidez. A igualdade entre o trabalho resultante e a variação da energia cinética, por si só, nada diz sobre a direção final da velocidade."}
+  ],
+  "errosComuns": [
+   {"erro": "Usar o módulo Fd para qualquer ângulo.", "correcao": "A seta verde mostra a componente que entra na conta, inclusive quando ela aponta para o lado negativo."},
+   {"erro": "Concluir que qualquer força com trabalho nulo tem módulo zero.", "correcao": "Ajuste 90° e veja que a seta laranja permanece mesmo quando a projeção verde desaparece."}
+  ],
+  "noMundoReal": ["Ao puxar uma caixa pelo piso com uma corda inclinada, é a projeção horizontal da tração que faz trabalho sobre a caixa nesse deslocamento.", "Numa volta ideal de satélite em órbita circular, a força gravitacional é radial e faz trabalho nulo, pois a velocidade é sempre tangente."],
+  "perguntas": [
+   {"pergunta": "Qual ajuste produz o trabalho mais negativo para F e d positivos mantidos fixos?", "opcoes": ["0°", "60°", "90°", "180°"], "correta": 3, "explicacao": "A 180°, a força tem toda a sua magnitude projetada no sentido oposto. O trabalho vale −Fd."},
+   {"pergunta": "Se apenas o deslocamento dobrar a partir de 2 m, mantendo F = 20 N e θ = 60°, o que ocorre com o trabalho?", "opcoes": ["Dobra.", "Quadruplica.", "Cai à metade.", "Permanece igual."], "correta": 0, "explicacao": "A componente paralela fica fixa em 10 N. O trabalho é diretamente proporcional ao deslocamento."},
+   {"pergunta": "Com θ = 120° e d positivo, qual leitura é compatível com a cena?", "opcoes": ["A componente verde é perpendicular ao trilho.", "A componente verde aponta contra o deslocamento.", "O trabalho é sempre nulo.", "A força inteira aponta a 180°."], "correta": 1, "explicacao": "O ângulo é obtuso e seu cosseno é negativo, então a projeção ao longo do trilho aponta no sentido contrário ao deslocamento."}
+  ],
+  "escala": "A cota do deslocamento varia linearmente. As duas setas de força têm uma escala comum, independente da cota. Corpo e tempo de exibição são ilustrativos.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "7.1–7.3"}]
+ },
+ {
+  "id": "t_141",
+  "titulo3d": "Energia cinética e potencial",
+  "oQueObservar": [
+   "A bancada esquerda mostra a rapidez com uma seta ciano e o movimento ao longo do trilho.",
+   "A cota verde vai do nível de referência ao nível escolhido para calcular a energia gravitacional.",
+   "Na direita, a mola é comprimida a partir do comprimento natural, marcado pelo traço cinza.",
+   "As três colunas usam a mesma escala dentro de cada ajuste. Compare as alturas para decidir qual parcela domina."
+  ],
+  "experimentos": [
+   {"ajuste": {"mass": 2, "v": 4, "height": 3, "x": 0.2}, "observe": "A coluna verde é a mais alta. As parcelas cinética, gravitacional e elástica valem 16 J, 58,86 J e 2 J, somando 76,86 J.", "porque": "Cada bancada representa um termo do balanço. O total soma as três energias da configuração."},
+   {"ajuste": {"mass": 2, "v": 8, "height": 3, "x": 0.2}, "observe": "A seta de velocidade cresce. A energia cinética vai a 64 J, ultrapassa os 58,86 J da parcela gravitacional e o total vai a 124,86 J.", "porque": "Dobrar a rapidez multiplica K por quatro. A massa, a altura e a deformação continuam com os mesmos valores."},
+   {"ajuste": {"mass": 2, "v": 0, "height": 0, "x": 0.4}, "observe": "A bancada esquerda fica em repouso e o bloco verde está no nível zero. Só a coluna elástica fica preenchida, com 8 J.", "porque": "Com v e h nulos, apenas a mola comprimida contribui. A expressão 100x²/2 dá 8 J para x = 0,4 m."},
+   {"ajuste": {"mass": 4, "v": 4, "height": 3, "x": 0.2}, "observe": "As parcelas cinética e gravitacional são 32 J e 117,72 J. A parcela da mola segue em 2 J e o total é 151,72 J.", "porque": "Dobrar m com v e h fixos dobra tanto K quanto U gravitacional. A energia da mola é determinada pela deformação e pela constante elástica."}
+  ],
+  "aprofundamento": [
+   {"titulo": "Mudar a referência muda os valores absolutos", "texto": "O laboratório toma o chão como referência de energia gravitacional zero. Para um corpo de 2 kg a 3 m do chão, a parcela gravitacional vale 58,86 J. Se você marcar o zero a 5 m do chão, a mesma posição terá altura relativa de −2 m e energia de −39,24 J. Agora compare a chegada ao chão: com a nova referência, ali a energia vale −98,10 J. Nos dois casos, o corpo perde os mesmos 58,86 J de energia potencial ao descer. Uma mudança de referência soma uma constante à energia de todos os estados e deixa intacta a diferença medida entre eles."},
+   {"titulo": "O que o quadrado esconde e o que revela", "texto": "Com k fixo, deformações de mesmo módulo em lados opostos do comprimento natural armazenam a mesma energia. As forças elásticas, porém, apontam em sentidos diferentes: a mola comprimida empurra para alongar e a esticada puxa para encurtar. A relação aparece no gráfico de U elástica em função da deformação com sinal. A curva é uma parábola simétrica, e o sinal da força é o oposto da inclinação dessa curva. Também há simetria no gráfico da energia cinética em função da velocidade com sinal. No trilho, massas iguais correndo para lados contrários com a mesma rapidez teriam a mesma energia cinética e momentos opostos."}
+  ],
+  "errosComuns": [
+   {"erro": "Calcular a energia elástica com o comprimento inteiro da mola.", "correcao": "A cota roxa parte do comprimento natural. Ela mostra apenas o módulo da deformação usado no cálculo."},
+   {"erro": "Atribuir toda a energia do sistema à rapidez do corpo.", "correcao": "Mesmo com v = 0, as colunas verde e roxa podem se manter preenchidas, dependendo da altura e da deformação."}
+  ],
+  "noMundoReal": ["O projeto de um elevador dimensiona a energia gravitacional associada à diferença de altura entre os andares.", "Um amortecedor com mola armazena energia elástica quando a roda encontra uma saliência e comprime a suspensão."],
+  "perguntas": [
+   {"pergunta": "O que muda nas energias se apenas a altura passar de 2 m a 4 m?", "opcoes": ["Todas dobram.", "Só a energia gravitacional dobra.", "Só a energia cinética dobra.", "A energia gravitacional quadruplica."], "correta": 1, "explicacao": "Em campo uniforme, a parcela gravitacional é proporcional à altura acima do nível escolhido."},
+   {"pergunta": "Que mudança em x quadruplica a energia elástica ao partir de x = 0,2 m?", "opcoes": ["Passar a 0,4 m.", "Passar a 0,8 m.", "Passar a 0,1 m.", "Voltar a 0 m."], "correta": 0, "explicacao": "Energia elástica depende de x². A deformação deve dobrar para a energia quadruplicar."},
+   {"pergunta": "Em que condição a energia total da cena é nula?", "opcoes": ["Basta zerar v.", "Basta manter h e x iguais numericamente.", "É preciso zerar v, h e x.", "Basta elevar a massa."], "correta": 2, "explicacao": "Com a referência e os intervalos do laboratório, as três parcelas são não negativas. A soma só zera quando todas zeram."}
+  ],
+  "escala": "Nas bancadas, altura, velocidade e deformação usam escalas diferentes. Os medidores são lineares com um limite comum em cada ajuste. Tamanhos e tempo de exibição são ilustrativos.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "7.2 e 8.1–8.2"}]
+ },
+ {
+  "id": "t_142",
+  "titulo3d": "Conservação da energia mecânica",
+  "oQueObservar": [
+   "O anel amarelo marca a altura de partida. O ciano fica no nível final selecionado.",
+   "O bloco parte do repouso. Ele acelera até a marca ciano, onde a cena indica a rapidez calculada.",
+   "As colunas mostram a energia potencial restante, a cinética e a convertida em outras formas no nível ciano.",
+   "A altura cheia de qualquer coluna corresponde à energia inicial. Imagine empilhar as três parcelas para conferir o balanço."
+  ],
+  "experimentos": [
+   {"ajuste": {"h0": 10, "fraction": 50, "diss": 0, "mass": 2}, "observe": "Na marca de 5 m, a rapidez é cerca de 9,90 m/s. As colunas potencial e cinética medem 98,10 J cada, e a energia mecânica vale 196,20 J.", "porque": "A metade liberada da energia potencial aparece inteira como energia cinética. A outra metade continua armazenada na interação gravitacional."},
+   {"ajuste": {"h0": 10, "fraction": 50, "diss": 40, "mass": 2}, "observe": "Na mesma marca de 5 m, a rapidez cai para cerca de 7,67 m/s. São 39,24 J dissipados, 58,86 J cinéticos e 156,96 J mecânicos.", "porque": "Os 40% são aplicados aos 98,10 J que a descida liberou. A parcela gravitacional restante segue em 98,10 J."},
+   {"ajuste": {"h0": 10, "fraction": 0, "diss": 40, "mass": 2}, "observe": "A marca ciano coincide com o nível zero. A rapidez é cerca de 10,85 m/s, a energia mecânica é 117,72 J e a coluna dissipada marca 78,48 J.", "porque": "O corpo liberou toda a energia potencial inicial. Os 60% que ficaram como energia mecânica são inteiramente cinéticos nesse nível."},
+   {"ajuste": {"h0": 10, "fraction": 100, "diss": 80, "mass": 2}, "observe": "Os dois anéis ficam no mesmo nível. Com rapidez de 0 m/s, a energia mecânica vale 196,20 J e a dissipada vale 0 J.", "porque": "O parâmetro de dissipação atua sobre a energia liberada na queda. Se o corpo ainda está no ponto de partida, a base dessa fração vale zero."}
+  ],
+  "aprofundamento": [
+   {"titulo": "Mesma rapidez com energias diferentes", "texto": "Escolha a mesma altura inicial, a mesma fração de altura restante e a mesma fração dissipada para dois blocos de massas diferentes. O bloco mais massivo perde mais energia potencial porque a perda é proporcional à massa. Sua energia cinética final também é maior na mesma proporção, já que a fração convertida é a mesma. Ao substituir K por mv²/2, a massa se cancela e os blocos chegam com a mesma rapidez. Em um experimento com resistência do ar, a fração dissipada pode variar de acordo com massa, forma e velocidade. A conclusão de igual rapidez depende da hipótese usada para as perdas."},
+   {"titulo": "Percursos diferentes entre dois níveis", "texto": "Em um trilho curvo liso e numa queda vertical, a diferença de altura pode ser idêntica. Partindo do repouso e desprezando perdas, os corpos chegam ao mesmo nível com a mesma rapidez, embora a direção das velocidades e o tempo de percurso possam diferir. A força normal de um trilho fixo ideal é perpendicular ao deslocamento instantâneo, então ela guia o movimento sem contribuir para o balanço de trabalho. Com atrito no trilho, a energia dissipada pode depender do comprimento e da força normal ao longo do percurso. A porcentagem do laboratório agrega a dissipação em um parâmetro e permite comparar estados sem conhecer esses detalhes."}
+  ],
+  "errosComuns": [
+   {"erro": "Aplicar a porcentagem dissipada à energia potencial inicial em qualquer ponto.", "correcao": "Com a marca ciano no anel amarelo, a coluna laranja está vazia com qualquer ajuste de dissipação."},
+   {"erro": "Interpretar a coluna laranja como energia que deixou de existir.", "correcao": "Inclua essa coluna ao somar as parcelas. O total continua igual à energia inicial."}
+  ],
+  "noMundoReal": ["Num carrinho de montanha-russa, a altura de partida ajuda a prever a rapidez em trechos baixos, com redução quando há perdas.", "Numa instalação hidrelétrica, a queda fornece energia à água, mas parte é convertida em aquecimento e turbulência ao longo da tubulação."],
+  "perguntas": [
+   {"pergunta": "Para a mesma altura de partida e uma altura final menor, onde atua a porcentagem de dissipação?", "opcoes": ["Na massa do bloco.", "Na energia potencial que resta.", "Na energia potencial liberada.", "Na rapidez final em m/s."], "correta": 2, "explicacao": "O modelo multiplica a fração dissipada por mg(h₀ − h)."},
+   {"pergunta": "Sem dissipação e com metade da altura restante, como se comparam K e U?", "opcoes": ["Cada uma vale metade da energia inicial.", "K vale toda a energia inicial.", "U vale o dobro de K.", "As duas valem zero."], "correta": 0, "explicacao": "Metade da energia gravitacional foi liberada e se transformou em cinética. A outra metade continua potencial."},
+   {"pergunta": "Para uma descida a partir do repouso, o que permanece constante ao variar a marca ciano com dissipação ativa?", "opcoes": ["A energia cinética.", "A soma de potencial, cinética e dissipada.", "A energia mecânica sozinha.", "A velocidade."], "correta": 1, "explicacao": "A energia mecânica diminui pela mesma quantidade registrada como dissipada. A soma das três parcelas permanece igual à energia inicial."}
+  ],
+  "escala": "As alturas de partida e chegada usam a mesma escala linear. As colunas usam como referência a energia inicial de cada ensaio. Corpo e tempo de exibição são ilustrativos.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "8.2–8.3"}]
+ },
+ {
+  "id": "t_143",
+  "titulo3d": "Potência e rendimento",
+  "oQueObservar": [
+   "A linha azul conduz a energia recebida pela máquina. As saídas verde e laranja representam a parte útil e a dissipada.",
+   "A faixa divide a energia de entrada em dois trechos cujos comprimentos indicam suas frações.",
+   "O arco amarelo do mostrador representa o intervalo escolhido em uma escala de 60 s por volta.",
+   "Compare a indicação de potência útil quando as saídas ficam iguais e apenas o tempo muda."
+  ],
+  "experimentos": [
+   {"ajuste": {"E": 1000, "eta": 75, "t": 10}, "observe": "A saída verde vale 750 J e ocupa três quartos da faixa. A laranja vale 250 J. A potência útil é 75 W.", "porque": "A máquina destina 75% da energia à função útil e os 25% restantes a outras formas. A potência útil divide os 750 J pelos 10 s."},
+   {"ajuste": {"E": 1000, "eta": 75, "t": 5}, "observe": "O arco do mostrador fica menor. As saídas continuam em 750 J e 250 J, enquanto a potência útil sobe para 150 W.", "porque": "A mesma energia útil é transferida na metade do tempo. Por isso, a taxa média útil dobra."},
+   {"ajuste": {"E": 1500, "eta": 50, "t": 10}, "observe": "A faixa se divide em duas partes iguais de 750 J. A potência útil é 75 W, igual à do primeiro ensaio.", "porque": "Uma entrada maior com rendimento menor pode manter a energia útil. Com a mesma duração, mantém também a potência útil."},
+   {"ajuste": {"E": 1000, "eta": 0, "t": 10}, "observe": "A saída verde fica sem fluxo e a faixa é toda laranja. A potência útil é 0 W e são dissipados 1.000 J.", "porque": "A energia fornecida foi toda destinada a formas sem utilidade para a finalidade escolhida. Assim, a taxa de entrega útil vale zero."}
+  ],
+  "aprofundamento": [
+   {"titulo": "Uma potência média pode esconder picos", "texto": "Uma máquina pode entregar 750 J em 10 s trabalhando sempre a 75 W. Ela também pode entregar essa energia em apenas 5 s a 150 W e ficar ociosa nos outros 5 s. Os dois ciclos têm a mesma potência média de 75 W quando observados por 10 s. Se o objetivo for selecionar um motor ou dimensionar uma fonte elétrica, é preciso conhecer também os picos. A energia acumulada corresponde à área sob a curva de potência em função do tempo, de modo que curvas com formas diferentes podem ter a mesma área e exigir capacidades instantâneas diferentes."},
+   {"titulo": "Quando duas máquinas trabalham em série", "texto": "Imagine que a saída útil da primeira máquina seja a única entrada da segunda. Com rendimentos de 80% e 75%, respectivamente, uma entrada de 1.000 J entrega 800 J à segunda máquina e produz 600 J úteis ao fim das duas etapas. O rendimento global é 60%, resultado de multiplicar as frações 0,80 e 0,75. A segunda etapa perde 25% de 800 J, enquanto a primeira perde 20% de 1.000 J. Assim, as perdas de cada etapa precisam ser referidas à energia que efetivamente entra nela. Se parte do calor de uma etapa for reaproveitada, ela deve aparecer no balanço conforme a finalidade do conjunto."}
+  ],
+  "errosComuns": [
+   {"erro": "Ler rendimento de 75% como 75 W em qualquer ensaio.", "correcao": "Compare os dois primeiros ajustes. O trecho verde conserva a mesma fração, enquanto a potência útil muda quando a duração é reduzida."},
+   {"erro": "Comparar a rapidez com que duas máquinas trabalham usando só o rendimento.", "correcao": "A legenda calcula a potência útil com os joules efetivamente entregues e os segundos gastos."}
+  ],
+  "noMundoReal": ["Um guincho que eleva a mesma carga à mesma altura em menos tempo precisa entregar maior potência útil média.", "Numa bomba, o aumento da energia da água é útil para o bombeamento. Aquecimento e vibrações podem representar parcelas dissipadas para essa finalidade."],
+  "perguntas": [
+   {"pergunta": "Qual é a potência útil se a máquina entrega 900 J úteis em 15 s?", "opcoes": ["15 W", "60 W", "900 W", "13.500 W"], "correta": 1, "explicacao": "Divida a energia útil por 15 s. O resultado é 60 J/s, ou 60 W."},
+   {"pergunta": "Se o rendimento vai de 50% a 100% com entrada e tempo fixos, como varia a potência útil?", "opcoes": ["Fica constante.", "Cai à metade.", "Dobra.", "Quadruplica."], "correta": 2, "explicacao": "A saída útil passa da metade da entrada para a entrada inteira. A duração fixa mantém o mesmo divisor na conta da potência."},
+   {"pergunta": "O trecho laranja indica 300 J de uma entrada de 1.200 J. Qual é o rendimento?", "opcoes": ["75%", "30%", "25%", "100%"], "correta": 0, "explicacao": "Restam 900 J úteis. A razão 900/1.200 é 0,75, ou 75%."}
+  ],
+  "escala": "Dentro da faixa, os comprimentos verde e laranja são proporcionais às frações de energia. O arco tem escala linear de 60 s por volta. O comprimento total da faixa, as partículas e a velocidade de exibição são ilustrativos.",
+  "referencias": [{"obra": "OpenStax College Physics 2e", "secao": "7.6–7.7"}]
+ },
+ {
+  "id": "t_144",
+  "titulo3d": "Impulso e quantidade de movimento",
+  "oQueObservar": [
+   "No gráfico, a altura com sinal representa a força média e a largura do retângulo representa a duração.",
+   "A área acima do eixo do tempo é positiva. Abaixo do eixo, ela representa impulso negativo.",
+   "As três setas partem de marcas centrais. Compare os sentidos do momento inicial, do impulso e do momento final.",
+   "A leitura sob as setas indica como a velocidade muda para a massa selecionada."
+  ],
+  "experimentos": [
+   {"ajuste": {"F": 20, "t": 0.5, "mass": 5, "v0": 2}, "observe": "O retângulo fica acima do eixo. O impulso é 10 N·s, o momento final é 20 kg·m/s e a velocidade final é 4 m/s.", "porque": "O corpo já começa com 10 kg·m/s. Somar 10 N·s no mesmo sentido dobra seu momento."},
+   {"ajuste": {"F": 10, "t": 1, "mass": 5, "v0": 2}, "observe": "O retângulo fica duas vezes mais largo e metade da altura do primeiro. O impulso fica em 10 N·s, o momento final em 20 kg·m/s e a velocidade final em 4 m/s.", "porque": "Metade da força média durante o dobro do tempo mantém a área orientada. O estado inicial também é o mesmo."},
+   {"ajuste": {"F": -40, "t": 0.5, "mass": 5, "v0": 2}, "observe": "O retângulo fica abaixo do eixo. O impulso é −20 N·s, o momento final é −10 kg·m/s e a velocidade final é −2 m/s.", "porque": "O módulo do impulso supera o momento inicial e seu sentido é oposto. A soma passa a apontar para a esquerda."},
+   {"ajuste": {"F": 100, "t": 0, "mass": 5, "v0": 2}, "observe": "O gráfico tem largura útil zero. O impulso é 0 N·s, o momento final é 10 kg·m/s e a velocidade final é 2 m/s.", "porque": "No modelo, força média finita precisa de duração positiva para produzir impulso. Um intervalo nulo deixa o momento igual ao inicial."}
+  ],
+  "aprofundamento": [
+   {"titulo": "O retângulo equivalente e o pico de um impacto", "texto": "Uma força real de contato pode crescer a partir de zero, chegar a um pico e voltar a zero. Se o gráfico for triangular, a força média no intervalo vale metade do pico. Um impacto com 0,2 s de duração e pico de 100 N teria impulso de 10 N·s. O retângulo equivalente teria a mesma largura e altura de 50 N. Para achar a velocidade final, basta conhecer essa área e o estado inicial. Para avaliar se um componente suporta o impacto, porém, o pico também pode importar. Dois perfis com a mesma área podem produzir o mesmo efeito no momento e cargas máximas bem diferentes."},
+   {"titulo": "Parar, inverter e ter a mesma rapidez", "texto": "Parta de um momento positivo p₀. Um impulso exatamente igual a −p₀ para o corpo. Um impulso de −2p₀ leva a um momento final de −p₀, preservando o módulo do momento, mas invertendo a direção. Como a massa é fixa, a rapidez e a energia cinética são iguais nos estados inicial e final desse segundo caso. O impulso, porém, é diferente de zero. A cena permite distinguir uma comparação escalar de energias de uma soma vetorial de momentos. Ao resolver uma questão de retorno ou ricochete, escreva o sinal de cada velocidade antes de calcular a diferença entre os momentos."}
+  ],
+  "errosComuns": [
+   {"erro": "Tomar o impulso como o momento final em qualquer situação.", "correcao": "Compare a primeira e a última seta. Para obter o momento final, some ao momento inicial a seta do impulso, respeitando seu sentido."},
+   {"erro": "Tratar o sinal negativo como indicação de repouso.", "correcao": "Seta para a esquerda representa componente negativa. O repouso aparece quando a seta do momento tem comprimento zero."}
+  ],
+  "noMundoReal": ["Ao receber uma bola, recuar as mãos aumenta o intervalo durante o qual ela para e pode reduzir a força média para o mesmo impulso.", "Ao medir uma batida em um sensor de força, a área sob o pico ao longo do tempo permite calcular a variação de momento."],
+  "perguntas": [
+   {"pergunta": "Um corpo parte com momento de +10 kg·m/s. Qual impulso o coloca em repouso?", "opcoes": ["0 N·s", "+10 N·s", "−10 N·s", "−20 N·s"], "correta": 2, "explicacao": "O momento final desejado é zero. A diferença 0 − 10 dá −10 N·s."},
+   {"pergunta": "Mantendo o impulso e tomando v inicial igual a zero, o que ocorre com v final quando se dobra a massa?", "opcoes": ["Dobra.", "Cai à metade.", "Permanece igual.", "Inverte o sentido."], "correta": 1, "explicacao": "Com o mesmo impulso, o momento final permanece igual. Dividi-lo por uma massa duas vezes maior reduz a velocidade à metade."},
+   {"pergunta": "Como obter o mesmo impulso de uma força média de 20 N atuando por 1 s?", "opcoes": ["20 N durante 2 s.", "5 N durante 2 s.", "−10 N durante 2 s.", "10 N durante 2 s."], "correta": 3, "explicacao": "O par de 10 N e 2 s tem o mesmo produto de 20 N·s e mantém o sinal positivo."}
+  ],
+  "escala": "Os eixos do gráfico têm faixas fixas para força e tempo. As setas vetoriais usam uma escala linear comum que se ajusta ao ensaio. O tamanho do bloco é ilustrativo.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "9.2–9.3"}]
+ },
+ {
+  "id": "t_145",
+  "titulo3d": "Colisões elásticas e inelásticas",
+  "oQueObservar": [
+   "O corpo ciano se aproxima do laranja, que parte do repouso. A linha amarela marca o contato.",
+   "As setas na primeira fileira mostram as velocidades iniciais. As da segunda mostram as finais, com o sentido negativo voltado para a esquerda.",
+   "Na faixa inferior, o verde mostra a energia cinética final e o laranja mostra a energia convertida em outras formas.",
+   "Ao variar a restituição, compare a separação dos corpos após o choque com o valor do momento total da legenda."
+  ],
+  "experimentos": [
+   {"ajuste": {"m1": 2, "m2": 3, "v": 6, "e": 1}, "observe": "O corpo ciano retorna a −1,20 m/s e o laranja segue a 4,80 m/s. O momento total vale 12 kg·m/s e a energia cinética permanece em 36 J.", "porque": "A velocidade relativa de afastamento tem o mesmo módulo que a de aproximação. Nessa colisão elástica isolada, tanto a energia cinética quanto o momento total se conservam."},
+   {"ajuste": {"m1": 2, "m2": 3, "v": 6, "e": 0.5}, "observe": "Os corpos saem no mesmo sentido, a 0,60 m/s e 3,60 m/s. A energia cinética final vale 19,80 J, com 16,20 J convertidos. O momento total continua em 12 kg·m/s.", "porque": "O laranja se afasta do ciano com rapidez relativa de 3 m/s, metade da rapidez de aproximação. Ainda vale a conservação do momento total."},
+   {"ajuste": {"m1": 2, "m2": 3, "v": 6, "e": 0}, "observe": "Os corpos seguem juntos a 2,40 m/s. A energia cinética final é 14,40 J, a convertida é 21,60 J e o momento total é 12 kg·m/s.", "porque": "A velocidade relativa final é zero e a massa combinada é 5 kg. Dividir o momento total pela massa combinada fornece a velocidade comum."},
+   {"ajuste": {"m1": 2, "m2": 2, "v": 6, "e": 1}, "observe": "Depois do choque, o ciano para e o laranja segue a 6 m/s. A energia cinética final vale 36 J e o momento total vale 12 kg·m/s.", "porque": "Em um choque elástico frontal de massas iguais, os corpos trocam velocidades. O repouso inicial de um se torna o repouso final do outro."}
+  ],
+  "aprofundamento": [
+   {"titulo": "A parte da energia ligada ao movimento relativo", "texto": "No exemplo de 2 kg e 3 kg com velocidade inicial de 6 m/s para o primeiro corpo, o centro de massa se move sempre a 2,4 m/s porque o momento total é 12 kg·m/s. O movimento conjunto de 5 kg nessa velocidade corresponde a 14,4 J. Os outros 21,6 J iniciais estão associados ao movimento relativo. Quando e é zero, desaparece toda essa parcela relativa. Quando e é 0,5, o quadrado da rapidez relativa final vale um quarto do quadrado inicial, então 5,4 J da parcela relativa são preservados. Somá-los aos 14,4 J do centro de massa dá os 19,8 J finais mostrados na cena."},
+   {"titulo": "Quando o primeiro corpo volta para trás", "texto": "A primeira velocidade final tem o sinal de m₁ − e m₂, pois a velocidade inicial do corpo ciano é positiva. Quando essa diferença zera, o ciano para e o laranja leva o momento total. Quando a diferença é negativa, o ciano ricocheteia. No ensaio de 2 kg contra 3 kg, a fronteira fica em e = 2/3, entre os ajustes 0,6 e 0,7. Assim, é possível observar uma inversão mesmo com uma colisão inelástica. Também é possível que os dois saiam para a direita e ainda se afastem, desde que o corpo da frente se mova mais depressa."}
+  ],
+  "errosComuns": [
+   {"erro": "Achar que uma colisão isolada conserva sempre a energia cinética.", "correcao": "Ao baixar e, a faixa laranja cresce enquanto o momento total permanece fixo para as mesmas massas e velocidade inicial."},
+   {"erro": "Interpretar e como a razão direta entre as velocidades finais dos dois corpos.", "correcao": "Use a diferença entre as velocidades finais para obter a rapidez de separação. Compare-a à rapidez de aproximação, que na cena é a velocidade inicial do ciano."}
+  ],
+  "noMundoReal": ["Uma colisão frontal entre esferas de um pêndulo de Newton permite observar a transferência de movimento aproximadamente elástica.", "Carrinhos de laboratório com fechos aderentes podem se unir após a batida, permitindo medir a velocidade comum com um sensor."],
+  "perguntas": [
+   {"pergunta": "Os dois corpos têm velocidade final igual e permanecem encostados. Qual é e neste modelo?", "opcoes": ["1", "0", "0,5", "Depende da massa total."], "correta": 1, "explicacao": "A rapidez de separação vale zero e havia aproximação antes do choque. A razão de restituição é zero."},
+   {"pergunta": "Mantendo as massas e a velocidade inicial, o que acontece com o momento total se e diminuir?", "opcoes": ["Diminui junto com a energia cinética.", "Aumenta.", "Permanece igual.", "Zera quando e = 0."], "correta": 2, "explicacao": "Sem impulso externo, o momento total é determinado pelos momentos iniciais e se conserva para qualquer e do laboratório."},
+   {"pergunta": "Com e = 1 e alvo mais massivo que o corpo incidente, qual é o sentido final do corpo incidente?", "opcoes": ["Para a esquerda.", "Para a direita com a rapidez inicial.", "Para a direita com rapidez maior.", "Fica parado em todos os casos."], "correta": 0, "explicacao": "Para e = 1, o numerador da velocidade final do incidente é proporcional a m₁ − m₂. A diferença é negativa para um alvo mais massivo."}
+  ],
+  "escala": "As setas de velocidade têm escala linear comum em cada ajuste. As faixas comparam as parcelas com a energia cinética inicial do ensaio. Corpos, pista e tempo de exibição são ilustrativos.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 1", "secao": "9.3–9.4"}]
+ }
+]
