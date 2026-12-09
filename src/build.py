@@ -65,7 +65,7 @@ once('<div class="lx-topic-actions"><button','<div class="lx-topic-actions">${wi
 # Replace the old one-off Labs counter with the common, idempotent bridge.
 start=s.index("    if(!state.labAttempts||typeof state.labAttempts!=='object'")
 end=s.index('    // Inicialização',start)
-s=s[:start]+(SRC/'platform_questions_bridge.js').read_text()+'\n\n'+(SRC/'study_experience.js').read_text()+'\n\n'+(SRC/'reference_home.js').read_text()+'\n\n'+(SRC/'tutor_home.js').read_text(encoding='utf-8')+'\n\n'+(SRC/'novo_painel.js').read_text(encoding='utf-8')+'\n\n'+s[end:]
+s=s[:start]+(SRC/'platform_questions_bridge.js').read_text()+'\n\n'+(SRC/'study_experience.js').read_text()+'\n\n'+(SRC/'reference_home.js').read_text()+'\n\n'+(SRC/'tutor_home.js').read_text(encoding='utf-8')+'\n\n'+(SRC/'novo_painel.js').read_text(encoding='utf-8')+'\n\n'+(SRC/'estudo_plus.js').read_text(encoding='utf-8')+'\n\n'+s[end:]
 once('          state = parsed;\n          window.ExatasLabs.catalog();','          state = parsed;\n          initializeQuestionState();\n          window.ExatasQuestionUI.prepareTopic(\'\');\n          window.ExatasLabs.catalog();')
 once("state = { config: cloneDeep(DEFAULT_CONFIG), topics: buildInitialTopics(), studyLog: [], simulados: [], labs: {version:2,records:{}} };","state = { config: cloneDeep(DEFAULT_CONFIG), topics: buildInitialTopics(), studyLog: [], simulados: [], labs: {version:2,records:{}} };\n              initializeQuestionState();\n              window.ExatasQuestionUI.prepareTopic('');")
 once("          if (!parsed.config || !Array.isArray(parsed.topics)) throw new Error('Formato inválido');", """          if (!parsed || typeof parsed.config !== 'object' || !parsed.config || Array.isArray(parsed.config) || !Array.isArray(parsed.topics)) throw new Error('Formato inválido');
@@ -240,6 +240,9 @@ novo_css=(SRC/'novo_painel.css').read_text(encoding='utf-8')
 tutor_home_css=(SRC/'tutor_home.css').read_text(encoding='utf-8')
 dock_css=(chat_css+'\n'+'\n'.join(l for l in tutor_home_css.splitlines() if '#tutorChatRoot' in l)).replace('#tutorChatRoot','#npDockBody')
 once('</head>','<style id="novo-painel-design">\n'+dock_css+'\n'+novo_css+'\n</style>\n</head>')
+# Estudo+ decora depois que Labs e Questões montam (as montagens vêm depois de bindTabEvents).
+once("      if (activeTab === 'Questões') window.ExatasQuestionUI.mount(document.getElementById('questionsRoot'), questionsBridge);","      if (activeTab === 'Questões') window.ExatasQuestionUI.mount(document.getElementById('questionsRoot'), questionsBridge);\n      bindEstudoPlus();")
+once('</head>','<style id="estudo-plus-design">\n'+(SRC/'estudo_plus.css').read_text(encoding='utf-8')+'\n</style>\n</head>')
 
 content=json.loads((ROOT/'review/content_build.json').read_text())
 assert content['draft']==DRAFT

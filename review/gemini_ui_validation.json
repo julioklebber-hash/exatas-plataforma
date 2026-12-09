@@ -2,7 +2,7 @@
   "status": "passed",
   "date": "2026-12-08",
   "scope": "Current tutor frontend sources in the delivered shell, using deterministic Node DOM with mocked Auth and synchronous Edge responses. No real browser, live Auth, live provider or paid request.",
-  "htmlSha256": "387ae05e892b62062e5fac91f58a6a833254e4d0372fb67f684570a54eba7462",
+  "htmlSha256": "d80afa1881e38463802c411218aedcd6956a19a23a27f6498baf33ac63613e9f",
   "tutorSourcesMatchHtml": true,
   "files": {
     "src/tutor_client.js": "c931d63d274f3eaa0790357f221a329c814acb1b2be91d92559ee8db1dedddec",

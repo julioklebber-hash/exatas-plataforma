@@ -6,13 +6,14 @@
   let session=null;
   const bullets=a=>'<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
   const section=(id,title,body)=>`<section class="th-section" id="th-section-${esc(id)}" tabindex="-1" data-theory-section="${esc(id)}"><header><h3>${esc(title)}</h3><button type="button" class="th-read" data-theory-read="${esc(id)}" aria-pressed="false">Marcar como lido</button></header>${body}</section>`;
+  const tocOf=l=>[{id:'introducao',title:'Comece pela ideia'},...l.sections.map(s=>({id:s.id,title:s.title})),{id:'relacoes',title:'Conceitos e relações'},{id:'exemplo',title:'Exemplo comentado'},{id:'sintese',title:'Síntese'},{id:'fontes',title:'Fontes e cobertura'}];
   function markup(topicId){
     const l=core.get(topicId);if(!l)return '<p>A teoria deste assunto não foi encontrada.</p>';
-    const toc=[{id:'introducao',title:'Comece pela ideia'},...l.sections.map(s=>({id:s.id,title:s.title})),{id:'relacoes',title:'Conceitos e relações'},{id:'exemplo',title:'Exemplo comentado'},{id:'sintese',title:'Síntese'},{id:'fontes',title:'Fontes e cobertura'}];
+    const toc=tocOf(l);
     const e=l.workedExample;
     return `<div id="theoryRoot" class="th-workspace" data-topic-id="${esc(topicId)}">
       <header class="th-heading"><p class="th-eyebrow">BIBLIOTECA TEÓRICA · ${esc(l.subject)}</p><h2>${esc(l.title)}</h2><p>Estude o conceito, acompanhe o raciocínio e volte às partes que precisar.</p><div class="th-meta"><span>${l.readingMinutes} min de leitura · estimativa</span><span id="thProgress" role="status">Nenhuma seção marcada</span></div></header>
-      <div class="th-layout"><aside class="th-sidebar"><nav aria-label="Índice da teoria"><strong>Nesta aula</strong>${toc.map((s,i)=>`<button type="button" data-theory-jump="${esc(s.id)}"><span>${String(i+1).padStart(2,'0')}</span>${esc(s.title)}</button>`).join('')}</nav><div class="th-sidebar-tip"><span aria-hidden="true">✦</span><p>Uma dúvida no caminho?</p><button type="button" id="thOpenTutor">Consultar o material e o tutor →</button></div></aside>
+      <div class="th-layout"><aside class="th-sidebar"><nav aria-label="Índice da teoria"><button type="button" class="th-toc-toggle" id="thTocToggle" aria-expanded="true" aria-controls="thTocList"><strong>Nesta aula</strong><span aria-hidden="true">▾</span></button><div id="thTocList" class="th-toc-list">${toc.map((s,i)=>`<button type="button" data-theory-jump="${esc(s.id)}"><span>${String(i+1).padStart(2,'0')}</span>${esc(s.title)}</button>`).join('')}</div></nav><div class="th-sidebar-tip"><span aria-hidden="true">✦</span><p>Uma dúvida no caminho?</p><button type="button" id="thOpenTutor">Consultar o material e o tutor →</button></div></aside>
       <div class="th-article">
       ${section('introducao','Comece pela ideia',`<p class="th-lead">${esc(l.lead)}</p><div class="th-objectives"><strong>Ao estudar esta aula</strong>${bullets(l.objectives)}</div>${l.prerequisites.length?`<div class="th-related"><strong>Antes, vale conhecer</strong>${l.prerequisites.map(id=>`<button type="button" data-theory-topic="${esc(id)}">${esc(core.topic(id)?.topico||id)} ↗</button>`).join('')}</div>`:''}`)}
       ${l.sections.map(s=>section(s.id,s.title,s.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join(''))).join('')}
@@ -33,10 +34,12 @@
   }
   function save(){if(session)session.bridge.saveRecord(session.topicId,{theory:core.normalizeRecord(session.record,session.topicId)});}
   function detach(){flush();session=null;}
-  function jump(id){
+  // internal: índice ou Anterior/Próximo. Um salto externo (citação do tutor, busca) pode oferecer "voltar".
+  function jump(id,internal){
     if(!session)return;
     const el=session.root.querySelector('#th-section-'+id);if(!el)return;
     session.record.sectionId=id;save();
+    if(typeof window.__epTheoryJump==='function')window.__epTheoryJump(session.topicId,id,!!internal);
     el.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});el.focus({preventScroll:true});sync();
   }
   function sync(){
@@ -57,7 +60,14 @@
     root.querySelector('#thNote').value=session.record.note;
     root.querySelector('#thSaveNote').onclick=()=>{flush();root.querySelector('#thNoteStatus').textContent=bridge.storageAvailable()?'Anotação salva neste navegador.':'Sem armazenamento disponível. Exporte seu backup para guardar a anotação.';};
     root.querySelector('#thNote').onblur=flush;
-    root.querySelectorAll('[data-theory-jump]').forEach(b=>b.onclick=()=>jump(b.dataset.theoryJump));
+    root.querySelectorAll('[data-theory-jump]').forEach(b=>b.onclick=()=>jump(b.dataset.theoryJump,true));
+    // Anterior/Próximo ao fim de cada seção, com o título do destino.
+    const toc=tocOf(core.get(topicId));
+    toc.forEach((s,i)=>{const el=root.querySelector('#th-section-'+s.id),prev=toc[i-1],next=toc[i+1];if(!el||el.querySelector('.th-pager'))return;
+      el.insertAdjacentHTML('beforeend',`<nav class="th-pager" aria-label="Navegar entre as seções">${prev?`<button type="button" class="th-prev" data-theory-step="${esc(prev.id)}"><small>← Anterior</small><span>${esc(prev.title)}</span></button>`:'<span></span>'}${next?`<button type="button" class="th-next" data-theory-step="${esc(next.id)}"><small>Próxima →</small><span>${esc(next.title)}</span></button>`:''}</nav>`);});
+    root.querySelectorAll('[data-theory-step]').forEach(b=>b.onclick=()=>jump(b.dataset.theoryStep,true));
+    const toggle=root.querySelector('#thTocToggle');
+    if(toggle)toggle.onclick=()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));root.querySelector('#thTocList').hidden=!open;};
     root.querySelectorAll('[data-theory-read]').forEach(b=>b.onclick=()=>{const id=b.dataset.theoryRead,r=session.record;r.readSections=r.readSections.includes(id)?r.readSections.filter(x=>x!==id):[...r.readSections,id];save();sync();});
     root.querySelectorAll('[data-theory-topic]').forEach(b=>b.onclick=()=>window.__openTheory(b.dataset.theoryTopic));
     root.querySelector('#thExperiment').onclick=()=>window.Labs30.changeTab('experiment');

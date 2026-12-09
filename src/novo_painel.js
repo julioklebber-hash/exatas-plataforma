@@ -250,7 +250,7 @@
             : '<button type="button" class="np-btn tutor" data-np-action="dock">Conversar com o tutor</button>'}
           <button type="button" class="np-btn quiet" data-np-action="tutor-form">Ajustar o plano</button>
           ${tasks.length ? `<span class="np-plan-total">${done.length} de ${tasks.length} feitas, ${npFmtMin(total)} no total</span>` : ''}
-        </div></article>`;
+        </div>${epFitBar(pack)}</article>`;
     }
     function npCyclesCard(cycles) {
       return `<section class="np-card"><h2 class="np-card-title">Seu estudo em 5 ciclos<button type="button" class="np-link" data-np-tab="trilha">Ver trilha</button></h2>
@@ -309,8 +309,8 @@
         : st.xpWeek >= np.xpGoal ? 'Meta da semana batida. O que vier agora é bônus.' : `Faltam ${np.xpGoal - st.xpWeek} XP para a meta da semana.`;
       const tabs = `<div class="np-seg" role="group" aria-label="Período">${[['hoje', 'Hoje'], ['semana', 'Semana'], ['trilha', 'Trilha']].map(([id, l]) => `<button type="button" data-np-tab="${id}" aria-pressed="${np.tab === id}">${l}</button>`).join('')}</div>`;
       const body = np.tab === 'semana' ? npWeek(st, np, pack) : np.tab === 'trilha' ? npTrail(cycles, pack)
-        : !pack ? `<div class="np-row np-first">${npPlanCard(np, pack)}${npCyclesCard(cycles)}</div>${npDays(st)}${npMetrics(st, np, pack)}`
-        : `${npDays(st)}${npMetrics(st, np, pack)}<div class="np-row">${npPlanCard(np, pack)}${npCyclesCard(cycles)}</div>`;
+        : !pack ? `${epEarlyRow()}<div class="np-row np-first">${npPlanCard(np, pack)}${npCyclesCard(cycles)}</div>${npDays(st)}${npMetrics(st, np, pack)}`
+        : `<div class="np-row ep-row">${epResumeCard(pack)}${epReviewCard()}</div>${npDays(st)}${npMetrics(st, np, pack)}<div class="np-row">${npPlanCard(np, pack)}${npCyclesCard(cycles)}</div>`;
       return `<div class="np-page"><header class="np-head"><div><h1>${hello}.</h1><p>${escapeHtml(sub)}</p></div><div class="np-head-side">${tabs}</div></header>${body}
         <details class="np-more"><summary>Visão geral, histórico e ritmo de estudo ${lxIcon('chevron')}</summary>${renderPainel(data)}</details></div>`;
     }

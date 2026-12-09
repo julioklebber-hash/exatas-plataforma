@@ -2,7 +2,7 @@
   "status": "passed",
   "date": "2026-12-08",
   "scope": "Current team magic-link frontend with deterministic DOM and mocked Supabase Auth and Edge responses; no live login, email or provider request.",
-  "htmlSha256": "387ae05e892b62062e5fac91f58a6a833254e4d0372fb67f684570a54eba7462",
+  "htmlSha256": "d80afa1881e38463802c411218aedcd6956a19a23a27f6498baf33ac63613e9f",
   "tutorSourcesMatchHtml": true,
   "files": {
     "src/tutor_auth_callback.js": "cc177caba484faed08ebcfd6cdad0662e8c49cd54d3cfe7e3fe3c9e7feeedb6e",

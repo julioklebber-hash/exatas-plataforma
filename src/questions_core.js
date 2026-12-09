@@ -62,7 +62,7 @@ window.ExatasQuestionCore = (() => {
       const attempts=whole(r.attempts);
       records[id]={attempts,correctAttempts:Math.min(attempts,whole(r.correctAttempts)),firstCorrect:attempts&&typeof r.firstCorrect==='boolean'?r.firstCorrect:null,lastCorrect:attempts&&typeof r.lastCorrect==='boolean'?r.lastCorrect:null,lastAnswer,lastAt:iso(r.lastAt),lastDay:dateOK(r.lastDay)?r.lastDay:dayAt(r.lastAt),nextReview:attempts&&dateOK(r.nextReview)?r.nextReview:'',intervalDays:whole(r.intervalDays,90),streak:whole(r.streak,100),favorite:r.favorite===true,flagged:r.flagged===true,notes:clean(r.notes,12000),credited:attempts>0&&r.credited===true,solutionSeen:r.solutionSeen===true,lastOrigin:clean(r.lastOrigin,30),lastEvent:clean(r.lastEvent,150),history:(Array.isArray(r.history)?r.history:[]).filter(h=>h&&typeof h.correct==='boolean'&&iso(h.at)).slice(-20).map(h=>({at:iso(h.at),correct:h.correct,assisted:h.assisted===true,origin:clean(h.origin,30)}))};
     }
-    const sessions=(Array.isArray(s.sessions)?s.sessions:[]).filter(x=>x&&typeof x.id==='string').slice(-100).map(x=>{const total=whole(x.total,100),answered=Math.min(total,whole(x.answered,100));return {id:clean(x.id,100),startedAt:iso(x.startedAt),finishedAt:iso(x.finishedAt),mode:clean(x.mode,40),total,answered,correct:Math.min(answered,whole(x.correct,100))};});
+    const sessions=(Array.isArray(s.sessions)?s.sessions:[]).filter(x=>x&&typeof x.id==='string').slice(-100).map(x=>{const total=whole(x.total,100),answered=Math.min(total,whole(x.answered,100));return {id:clean(x.id,100),startedAt:iso(x.startedAt),finishedAt:iso(x.finishedAt),mode:clean(x.mode,40),total,answered,correct:Math.min(answered,whole(x.correct,100)),...(x.exam===true?{exam:true}:{})};});
     let active=null;
     if(s.active&&Array.isArray(s.active.ids)){
       const ids=[...new Set(s.active.ids.filter(id=>allowed.has(id)))].slice(0,100), responses={};
@@ -71,7 +71,7 @@ window.ExatasQuestionCore = (() => {
         const answer=answerOf(r.answer),lastAnswer=answerOf(r.lastAnswer??r.answer);
         responses[id]={correct:r.correct,assisted:r.assisted===true,answer,lastAnswer,lastCorrect:typeof r.lastCorrect==='boolean'?r.lastCorrect:r.correct,lastAssisted:r.lastAssisted===true};
       }
-      if(ids.length)active={id:clean(s.active.id,100)||'restored',ids,index:Math.min(whole(s.active.index),ids.length-1),responses,startedAt:iso(s.active.startedAt),mode:clean(s.active.mode,40)||'Treino'};
+      if(ids.length)active={id:clean(s.active.id,100)||'restored',ids,index:Math.min(whole(s.active.index),ids.length-1),responses,startedAt:iso(s.active.startedAt),mode:clean(s.active.mode,40)||'Treino',...(s.active.exam===true?{exam:true}:{})};
     }
     return {version:1,records,custom,sessions,active};
   }
