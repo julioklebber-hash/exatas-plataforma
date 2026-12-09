@@ -15,7 +15,7 @@ Faça a **Parte A** inteira, rode build + testes, depois a **Parte B**. Entregue
 - Sem frases de efeito nos títulos, sem etiquetas pequenas em MAIÚSCULAS em cima de tudo, sem mascote, sem foto do aluno,
   sem ranking. Nada copiado de outros sites (imagens, ícones, textos).
 
-## Parte A — Fundação (as 5 mudanças da auditoria)
+## Parte A — Fundação (as 5 mudanças da auditoria + menu no topo)
 1. **Uma fonte única de verdade:** crie `src/tema_exatas.css` com a paleta (claro e escuro), as cores de disciplina e as
    escalas da auditoria (6 tamanhos de fonte `--fs-*`, espaçamentos `--sp-*`, raios `--r-sm/md/lg/pill`, sombras
    `--sh-card/float`). Inclua-o no `src/build.py` **depois** dos outros CSS. Nos outros arquivos, troque as redefinições
@@ -31,6 +31,14 @@ Faça a **Parte A** inteira, rode build + testes, depois a **Parte B**. Entregue
    O primeiro conteúdo útil (tarefas, assuntos, questões) tem de aparecer na primeira tela em 1280×800.
 5. **Componentes únicos:** botões (primário, secundário, fantasma, desabilitado: altura 40 px, raio 12 px), chips (raio 8 px),
    cartões (raio 18 px) e cartões de indicador (número grande + rótulo embaixo, mesmo padrão em todas as telas).
+6. **Menu superior horizontal (decidido pelo dono, sem etapa de aprovação):** no computador, o menu lateral vira uma barra
+   no topo com ícone + nome (Visão geral, Plano, Tutor IA, Matemática, Física, Química, Biologia, Labs, Questões, Simulados,
+   Roteiro); Preferências, tema, cronômetro e Modo foco ficam à direita, com o seletor Foco. Itens que não couberem vão para
+   um menu "Mais". A aba ativa fica sublinhada na cor de destaque. O conteúdo passa a usar a largura toda.
+   No celular continua a barra inferior com 5 destinos (item 3).
+   **Mantenha os mesmos botões, ids, `data-*` e a mesma ordem de navegação** (os testes usam isso): mude a disposição pelo CSS
+   e, se precisar de marcação nova, só pelo `src/build.py` com `once(...)`. Se um teste antigo depender do menu lateral, pare
+   e descreva no fim da conversa.
 
 ## Parte B — Painel novo (aba Visão geral › Hoje)
 - **Faixa de status** escura no topo: **Nível** com barra de XP · **Ofensiva** (dias seguidos, com recorde) · **Conquistas**
