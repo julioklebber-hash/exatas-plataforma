@@ -1,0 +1,211 @@
+[
+  {
+    "id": "t_150",
+    "titulo3d": "Temperatura e escalas termométricas",
+    "oQueObservar": [
+      "Cada coluna mostra o mesmo estado térmico em uma escala diferente.",
+      "A linha ciano une as alturas iniciais. A linha laranja une as alturas após o aquecimento.",
+      "Os traços de graduação avançam em passos de vinte unidades em cada escala. Compare o espaçamento físico desses traços.",
+      "Leia os pares de valores abaixo das colunas e compare suas diferenças com a separação entre as linhas."
+    ],
+    "experimentos": [
+      {"ajuste": {"T": 25, "delta": 10}, "observe": "A leitura em kelvin vai de 298,15 K a 308,15 K. Em Fahrenheit, ela parte de 77 °F e sobe 18 °F.", "porque": "O acréscimo de 10 °C tem o mesmo valor numérico em kelvin. Em Fahrenheit, a graduação multiplica esse intervalo por 1,8."},
+      {"ajuste": {"T": -40, "delta": 0}, "observe": "As linhas ficam na mesma altura. As leituras iniciais são −40 °C, −40 °F e 233,15 K.", "porque": "As expressões para Celsius e Fahrenheit dão o mesmo número nesse ponto, apesar dos diferentes zeros e tamanhos de unidade."},
+      {"ajuste": {"T": 0, "delta": 100}, "observe": "O intervalo vai de 273,15 K a 373,15 K. Em Fahrenheit, a leitura inicia em 32 °F e aumenta 180 °F.", "porque": "O zero Celsius tem outra posição nas duas escalas. Ao subtrair a leitura inicial da final, o deslocamento da origem se cancela."}
+    ],
+    "aprofundamento": [
+      {"titulo": "Calibração por dois pontos", "texto": "Um sensor pode transformar uma propriedade mensurável, como a resistência elétrica de um fio, em uma leitura de temperatura. Se o comportamento for aproximadamente linear na faixa de interesse, duas temperaturas de referência permitem ajustar uma reta. O coeficiente angular dá a sensibilidade do sensor e o termo constante fixa a leitura associada ao zero escolhido. Um terceiro ponto pode servir para testar a aproximação. Se ele se afastar muito da reta, o aparelho precisará de outra curva de calibração. Esse princípio explica por que a regularidade das marcas no visor depende da resposta do sensor e da forma como as leituras são convertidas."},
+      {"titulo": "Razões de temperaturas na lei dos gases", "texto": "Em um gás ideal mantido a volume constante, a pressão absoluta é proporcional à temperatura absoluta. Assim, ao passar de 20 °C para 40 °C, a pressão é multiplicada pela razão 313,15/293,15, que corresponde a um aumento de cerca de 7%. O número lido em Celsius dobrou porque a origem dessa escala foi escolhida em outro ponto. Na cena, compare a separação entre as marcas com as leituras escritas abaixo dos termômetros. A separação traduz a diferença entre os estados. A razão, por sua vez, depende da origem e só representa a lei física quando calculada em kelvin."}
+    ],
+    "errosComuns": [
+      {"erro": "Somar 273,15 a uma variação em Celsius.", "correcao": "Subtraia as duas leituras em kelvin. O deslocamento aparece em ambas e se cancela."},
+      {"erro": "Usar Δ°F = Δ°C + 32.", "correcao": "O 32 fixa a origem na conversão de uma leitura. A diferença entre as duas linhas em Fahrenheit vale 1,8 vezes o intervalo em Celsius."}
+    ],
+    "noMundoReal": [
+      "Termostatos de incubadoras convertem a leitura elétrica de um sensor em temperatura após calibração.",
+      "Uma receita ajustada de 350 °F para um forno em Celsius pede cerca de 177 °C. Um acréscimo de 18 °F no mesmo forno equivale a 10 °C."
+    ],
+    "perguntas": [
+      {"pergunta": "Se a temperatura inicial subir com o aquecimento fixo em 10 °C, o que ocorre com a separação das linhas?", "opcoes": ["Aumenta nas três escalas.", "Só aumenta em Fahrenheit.", "Permanece igual nas três escalas.", "Só diminui em kelvin."], "correta": 2, "explicacao": "As duas alturas sobem juntas. O intervalo continua valendo 10 °C, 10 K ou 18 °F."},
+      {"pergunta": "Qual leitura em kelvin corresponde a 0 °C?", "opcoes": ["273,15 K", "0 K", "32 K", "100 K"], "correta": 0, "explicacao": "A leitura absoluta é obtida somando 273,15 ao valor em Celsius."},
+      {"pergunta": "Um aquecimento de 18 °F corresponde a qual variação em kelvin?", "opcoes": ["18 K", "32 K", "50 K", "10 K"], "correta": 3, "explicacao": "Divida 18 por 1,8 para obter o intervalo em Celsius. O intervalo em kelvin tem o mesmo valor numérico."}
+    ],
+    "escala": "As alturas representam temperaturas por uma relação linear comum. Os tamanhos físicos dos termômetros estão fora de escala.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "1.2"}]
+  },
+  {
+    "id": "t_151",
+    "titulo3d": "Dilatação térmica de um cubo",
+    "oQueObservar": [
+      "O contorno cinza sobre o cubo final indica o tamanho que ele tinha antes da mudança de temperatura.",
+      "A malha amarela acompanha a área de uma face enquanto as três arestas do cubo mudam na mesma proporção.",
+      "As leituras sob o cubo final mostram as mudanças de aresta, de área de uma face e de volume.",
+      "Alterne o material para comparar a diferença entre o cubo e o contorno sem mudar a temperatura."
+    ],
+    "experimentos": [
+      {"ajuste": {"L": 1, "dT": 50, "material": "steel"}, "observe": "A aresta aumenta 0,6 mm. A área de uma face cresce cerca de 12 cm² e o volume cresce cerca de 1.800 cm³.", "porque": "Cada aresta aumenta pela mesma fração αΔT. A área depende de duas arestas e o volume depende de três."},
+      {"ajuste": {"L": 1, "dT": 50, "material": "aluminum"}, "observe": "O cubo avança mais além do contorno inicial que o de aço. Os aumentos são 1,15 mm, aproximadamente 23 cm² e aproximadamente 3.450 cm³.", "porque": "Para o mesmo tamanho e a mesma variação de temperatura, o coeficiente linear maior do alumínio amplia as três variações."},
+      {"ajuste": {"L": 1, "dT": -50, "material": "glass"}, "observe": "O cubo se retrai para dentro do contorno. A aresta diminui 0,45 mm, a área diminui aproximadamente 9 cm² e o volume diminui aproximadamente 1.350 cm³.", "porque": "O resfriamento torna ΔT negativo. Com α positivo, as variações calculadas também ficam negativas."},
+      {"ajuste": {"L": 2, "dT": 50, "material": "steel"}, "observe": "Com a aresta inicial de 2 m, os aumentos passam a 1,2 mm, aproximadamente 48 cm² e aproximadamente 14.400 cm³.", "porque": "Ao dobrar a aresta inicial, dobramos L₀, quadruplicamos A₀ e multiplicamos V₀ por oito. As respectivas variações absolutas seguem esses fatores."}
+    ],
+    "aprofundamento": [
+      {"titulo": "De onde vêm os fatores dois e três", "texto": "Chame de e a pequena fração αΔT. A aresta final vale L₀(1 + e). A área de uma face é multiplicada por (1 + e)², cuja expansão contém o termo linear 2e e o termo quadrático e². Para o volume, o fator é (1 + e)³, com termos adicionais 3e² e e³ além de 3e. Na faixa do laboratório, o módulo de e fica abaixo de cinco milésimos, o que permite descartar os termos de ordem superior nos resultados. Assim, os fatores dois e três vêm do número de dimensões que variam juntas, sob a hipótese de expansão isotrópica."},
+      {"titulo": "Aquecimento com restrição mecânica", "texto": "Os cubos da cena podem mudar de tamanho livremente. Imagine uma barra do mesmo material, presa entre paredes rígidas e submetida a aquecimento uniforme. O comprimento total permanece fixo porque as paredes exercem forças de compressão. No regime elástico linear, a deformação mecânica associada à compressão tem o mesmo módulo que a dilatação livre e sentido oposto. Multiplicar αΔT pelo módulo de Young estima o módulo da tensão quando a restrição é uniaxial e completa. Essa hipótese ajuda a interpretar juntas de dilatação. Uma folga permite parte do deslocamento antes que a estrutura passe a se comprimir contra os apoios."}
+    ],
+    "errosComuns": [
+      {"erro": "Usar o mesmo coeficiente para a variação relativa de aresta, área e volume.", "correcao": "Em primeira ordem, o fator é α para a aresta, 2α para uma face e 3α para o volume."},
+      {"erro": "Usar a temperatura final no lugar de ΔT.", "correcao": "A dilatação compara os dois estados. Para determinar seu sentido e valor, calcule a temperatura final menos a inicial."}
+    ],
+    "noMundoReal": [
+      "Uma junta de ponte dá espaço para que o tabuleiro varie de comprimento com a temperatura.",
+      "Uma lâmina bimetálica de termostato se curva porque os dois metais ligados tendem a alongamentos diferentes."
+    ],
+    "perguntas": [
+      {"pergunta": "Se o cubo pode se dilatar livremente, o que ocorre com a área de uma face ao resfriá-lo?", "opcoes": ["Diminui.", "Aumenta.", "Permanece constante.", "Depende da orientação da face."], "correta": 0, "explicacao": "O coeficiente é positivo para os materiais do Lab, então as duas dimensões da face diminuem."},
+      {"pergunta": "Com a mesma aresta inicial e o mesmo aquecimento, qual material do Lab tem maior dilatação volumétrica?", "opcoes": ["Vidro", "Alumínio", "Aço", "Os três empatam"], "correta": 1, "explicacao": "O alumínio tem o maior α dos três materiais, logo tem o maior coeficiente volumétrico aproximado, 3α."},
+      {"pergunta": "Para uma expansão linear relativa de 0,1%, qual é a expansão volumétrica relativa em primeira ordem?", "opcoes": ["0,1%", "0,01%", "1%", "0,3%"], "correta": 3, "explicacao": "As três dimensões contribuem igualmente para a variação relativa do volume em primeira ordem."}
+    ],
+    "escala": "Os tamanhos dos cubos estão fora de escala. A deformação relativa é ampliada 90 vezes, mantendo o sinal e a igualdade das variações relativas das três arestas.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "1.3"}]
+  },
+  {
+    "id": "t_152",
+    "titulo3d": "Calor sensível e calor latente",
+    "oQueObservar": [
+      "No modo de aquecimento, a amostra permanece líquida e a cor representa o aumento de temperatura.",
+      "No modo de fusão, o gelo encolhe e a quantidade de água líquida aumenta.",
+      "O ponto amarelo indica o calor absorvido. A grandeza do eixo horizontal muda quando você troca de processo.",
+      "Compare as escalas verticais do gráfico ao alterar a massa da amostra."
+    ],
+    "experimentos": [
+      {"ajuste": {"mode": "water", "mass": 1, "amount": 50}, "observe": "A água continua líquida, com ΔT = 50 °C. O calor absorvido é 209 kJ.", "porque": "O calor específico usado para a água líquida é 4,18 kJ/(kg·K). Multiplique-o pela massa e pelo intervalo térmico."},
+      {"ajuste": {"mode": "water", "mass": 2, "amount": 50}, "observe": "A amostra maior tem a mesma cor do ensaio anterior. O calor absorvido sobe para 418 kJ.", "porque": "As duas massas sofrem o mesmo aquecimento. Dobrar a quantidade de água dobra a energia necessária."},
+      {"ajuste": {"mode": "ice", "mass": 1, "amount": 50}, "observe": "Gelo e água coexistem a 0 °C. Com metade da massa fundida, o calor absorvido é 167 kJ.", "porque": "Multiplique 334 kJ/kg pela massa que efetivamente derreteu. Durante a fusão à pressão fixa, a temperatura permanece constante."},
+      {"ajuste": {"mode": "ice", "mass": 1, "amount": 100}, "observe": "O gelo desaparece. Ao atingir 100% de fusão a 0 °C, o sistema absorveu 334 kJ.", "porque": "No fim da transição, toda a massa contribui para o termo mL. Um aquecimento posterior da água exigiria um termo adicional de calor sensível."}
+    ],
+    "aprofundamento": [
+      {"titulo": "Quanto gelo a água consegue derreter", "texto": "Considere 1 kg de água inicialmente a 20 °C em um recipiente isolado, junto com 1 kg de gelo a 0 °C. Se a água chega a 0 °C, ela libera cerca de 83,6 kJ. A fusão de todo o gelo exigiria 334 kJ, então a mistura para no patamar de fusão. Dividir a energia disponível pelo calor latente dá cerca de 0,25 kg de gelo fundido. Em exercícios de equilíbrio térmico, essa comparação deve vir antes do cálculo de uma eventual temperatura final acima de 0 °C. Recipientes com capacidade térmica apreciável também entram na soma algébrica das trocas."},
+      {"titulo": "O que a inclinação do gráfico mede", "texto": "No modo de aquecimento, a inclinação numérica do gráfico de calor em função de ΔT vale mc e tem unidade de energia por kelvin. Ela mede a capacidade térmica da amostra inteira. No modo de fusão, a inclinação vale mL/100 quando o eixo horizontal vai de zero a cem, e sua unidade é energia por ponto percentual fundido. Em ambos os modos, a reta nasce na origem, pois o modelo conta a energia a partir do estado inicial. Compare as unidades antes de comparar inclinações. Além disso, a escala vertical do painel se reajusta com a massa, então vale ler os números dos eixos antes de avaliar o aspecto visual da reta."}
+    ],
+    "errosComuns": [
+      {"erro": "Aplicar mcΔT à fusão e concluir que o calor vale zero.", "correcao": "A fusão ocorre a 0 °C no Lab e exige m fundida vezes L, como mostra o gráfico de calor pela fração fundida."},
+      {"erro": "Interpretar o ajuste 50 como a mesma grandeza nos dois modos.", "correcao": "O eixo horizontal alterna entre um intervalo de temperatura em graus Celsius e uma fração fundida em porcentagem."}
+    ],
+    "noMundoReal": [
+      "O gelo em uma caixa térmica absorve energia ao fundir e ajuda a manter a mistura próxima de 0 °C enquanto as duas fases coexistem.",
+      "Um aquecedor precisa fornecer mais energia a um reservatório cheio do que a um meio cheio para elevar os dois pelo mesmo intervalo térmico."
+    ],
+    "perguntas": [
+      {"pergunta": "No modo água, qual é o efeito de dobrar a massa com ΔT fixo?", "opcoes": ["Q cai pela metade.", "Q dobra.", "Q permanece igual.", "Q quadruplica."], "correta": 1, "explicacao": "A expressão Q = mcΔT é linear em m para c e ΔT fixos."},
+      {"pergunta": "Durante a fusão no Lab, qual grandeza aumenta à medida que a amostra ganha calor?", "opcoes": ["A massa total.", "A temperatura.", "A massa líquida.", "A pressão do ambiente."], "correta": 2, "explicacao": "A massa de gelo diminui e a de água líquida aumenta, com temperatura e pressão constantes."},
+      {"pergunta": "Qual energia funde 25% de uma amostra de 2 kg de gelo a 0 °C?", "opcoes": ["83,5 kJ", "668 kJ", "334 kJ", "167 kJ"], "correta": 3, "explicacao": "Um quarto de 2 kg corresponde a 0,5 kg. O produto por 334 kJ/kg dá 167 kJ."}
+    ],
+    "escala": "O recipiente, a coluna líquida e o pedaço de gelo são representações fora de escala física. As coordenadas do gráfico seguem o cálculo do Lab.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "1.4–1.5"}]
+  },
+  {
+    "id": "t_153",
+    "titulo3d": "Curva de aquecimento da água",
+    "oQueObservar": [
+      "O ponto amarelo localiza a amostra na curva de temperatura pelo calor acumulado.",
+      "No trecho roxo, o gelo encolhe enquanto a temperatura permanece em 0 °C.",
+      "O trecho laranja acompanha o aquecimento da água depois que o gelo termina de fundir.",
+      "No patamar de ebulição, aparecem bolhas e partículas de vapor acima da água."
+    ],
+    "experimentos": [
+      {"ajuste": {"mass": 1, "Q": 210}, "observe": "O ponto fica no patamar de 0 °C. Gelo e água coexistem com cerca de 50,30% da massa fundida.", "porque": "Os primeiros 42 kJ aquecem o gelo até 0 °C. Os 168 kJ restantes avançam a fusão, cuja energia total para essa massa seria 334 kJ."},
+      {"ajuste": {"mass": 1, "Q": 400}, "observe": "O gelo já desapareceu. O ponto está no trecho da água líquida a cerca de 5,74 °C.", "porque": "Até o fim da fusão foram usados 376 kJ. Os 24 kJ seguintes aquecem a água líquida segundo seu calor específico."},
+      {"ajuste": {"mass": 1, "Q": 1000}, "observe": "O ponto está em 100 °C. Há água líquida e vapor, com cerca de 9,13% da massa vaporizada.", "porque": "A amostra chega à ebulição após 794 kJ. Divida os 206 kJ restantes por 2.256 kJ para encontrar a fração vaporizada."},
+      {"ajuste": {"mass": 2, "Q": 400}, "observe": "Com os mesmos 400 kJ do segundo ensaio, a mistura ainda está a 0 °C, com cerca de 47,31% da massa fundida.", "porque": "Duplicar a massa duplica a energia de cada etapa. Dos 400 kJ, 84 kJ aquecem o gelo e os demais 316 kJ correspondem a uma parte dos 668 kJ de fusão."}
+    ],
+    "aprofundamento": [
+      {"titulo": "O gráfico por quilograma", "texto": "Neste laboratório, mudar a massa desloca horizontalmente todos os limites do gráfico. Cada etapa tem um custo de energia proporcional à massa, desde aquecer o gelo até evaporar a água. Se você substituir o calor Q do eixo horizontal pela grandeza q = Q/m, as curvas de todas as massas coincidirão. Os limites passam a ser 42, 376 e 794 kJ/kg para o início da fusão, o fim da fusão e o início da ebulição. Essa mudança de variável simplifica problemas com massas diferentes. Ela também ajuda a perceber que o patamar de vaporização completo, que custa mais 2.256 kJ/kg, fica além dos ajustes disponíveis neste Lab."},
+      {"titulo": "Curva por calor e curva por tempo", "texto": "Um gráfico por tempo pode se parecer com a curva do laboratório quando a potência líquida que chega à amostra é constante. A energia acumulada então cresce de forma linear com o tempo. Para a água líquida, dobrar essa potência faz a temperatura subir duas vezes mais rápido, mantidas a massa e as demais condições. O mesmo aumento de potência encurta pela metade o tempo do patamar de fusão, pois a energia total necessária à fusão continua sendo mL. Em um experimento real, o recipiente e as perdas térmicas podem variar com a temperatura. Nessa situação, tempos iguais podem corresponder a quantidades diferentes de calor efetivamente absorvido pela amostra."}
+    ],
+    "errosComuns": [
+      {"erro": "Interpretar o patamar horizontal como interrupção do aquecimento.", "correcao": "Ao mover o ponto para a direita no patamar, você fornece mais calor e transforma mais massa sem variar a temperatura."},
+      {"erro": "Usar todo o calor acumulado para calcular a fração vaporizada.", "correcao": "Desconte as etapas de aquecimento do gelo, fusão e aquecimento da água que aparecem antes do patamar de ebulição."}
+    ],
+    "noMundoReal": [
+      "A pressão maior em uma panela de pressão eleva a temperatura de ebulição da água e altera a posição do patamar no gráfico.",
+      "Ao destilar água, o fornecimento de energia sustenta a produção de vapor. O condensador retira energia para recuperá-lo como líquido."
+    ],
+    "perguntas": [
+      {"pergunta": "O que muda no primeiro patamar enquanto Q cresce?", "opcoes": ["A temperatura do gelo e da água.", "A fração da massa que já se fundiu.", "A massa total de H₂O.", "A pressão imposta de 1 atm."], "correta": 1, "explicacao": "Durante a fusão, a transferência de energia converte gelo em água sob temperatura e pressão constantes."},
+      {"pergunta": "No gráfico com Q em kJ, o que acontece com a extensão do patamar de fusão ao dobrar a massa?", "opcoes": ["Fica igual.", "Cai à metade.", "Fica quatro vezes maior.", "Dobra."], "correta": 3, "explicacao": "A extensão representa a energia total de fusão mL, diretamente proporcional à massa."},
+      {"pergunta": "Por que o trecho inicial é mais inclinado que o trecho de aquecimento da água líquida?", "opcoes": ["O calor específico do gelo no Lab é menor.", "O calor específico do gelo no Lab é maior.", "O gelo recebe mais calor por unidade no eixo horizontal.", "A massa aumenta quando o gelo derrete."], "correta": 0, "explicacao": "Em cada fase homogênea, a inclinação dT/dQ é 1/(mc). Na massa fixa, o calor específico menor do gelo produz inclinação maior."}
+    ],
+    "escala": "O béquer, o gelo, as bolhas e as partículas de vapor estão fora de escala. A curva usa calor acumulado e temperaturas calculadas a 1 atm.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "1.5"}]
+  },
+  {
+    "id": "t_154",
+    "titulo3d": "Condução e radiação térmica",
+    "oQueObservar": [
+      "Na condução, as faixas de cor mostram a queda de temperatura através da placa.",
+      "Na radiação, a trilha laranja sai da superfície e a trilha ciano representa a contribuição recebida do ambiente.",
+      "A seta amarela indica a transferência líquida. Ela desaparece quando as temperaturas se igualam.",
+      "A área altera o tamanho das faces. A barra roxa acompanha o ajuste de condutividade ou emissividade."
+    ],
+    "experimentos": [
+      {"ajuste": {"mode": "conduction", "T": 80, "A": 0.5, "material": 50}, "observe": "A seta aponta para a face fria. A potência líquida é 30.000 W e a condutividade é 50 W/(m·K).", "porque": "O gradiente térmico vale 60 K divididos por 0,05 m. O produto desse gradiente por k e pela área dá a taxa de transferência."},
+      {"ajuste": {"mode": "conduction", "T": 80, "A": 1, "material": 50}, "observe": "A placa tem faces maiores e a leitura passa a 60.000 W, com as mesmas temperaturas de face.", "porque": "Com gradiente e condutividade fixos, dobrar a área duplica a potência total que atravessa a placa."},
+      {"ajuste": {"mode": "radiation", "T": 80, "A": 0.5, "material": 50}, "observe": "As duas trilhas indicam trocas em sentidos opostos. Com emissividade 0,5, a potência líquida é aproximadamente 115,80 W.", "porque": "A emissão da superfície a 353,15 K supera a contribuição absorvida do ambiente a 293,15 K. O modelo usa a diferença entre as quartas potências em kelvin."},
+      {"ajuste": {"mode": "radiation", "T": 20, "A": 0.5, "material": 50}, "observe": "As duas trilhas continuam presentes, mas a seta amarela desaparece e a potência líquida vale 0 W.", "porque": "A superfície emite e absorve à mesma taxa quando sua temperatura coincide com a do ambiente."}
+    ],
+    "aprofundamento": [
+      {"titulo": "Uma parede com mais de um material", "texto": "Imagine duas camadas de mesma área empilhadas entre as faces quente e fria. Em regime estacionário e desprezando perdas laterais, a mesma potência atravessa as duas. Cada camada apresenta uma queda de temperatura igual ao produto dessa potência pela sua resistência térmica L/(kA). É possível então somar as resistências e dividir a diferença total de temperatura pela soma para achar a potência. A camada mais resistiva concentra a maior queda de temperatura. Na cena, a placa homogênea tem gradiente uniforme. Uma versão com camadas teria mudanças de inclinação do perfil de temperatura nas interfaces, mantendo a temperatura contínua se o contato entre materiais fosse perfeito."},
+      {"titulo": "Quando a radiação parece uma lei linear", "texto": "A diferença T⁴ − Tₐ⁴ pode ser escrita como (T − Tₐ)(T + Tₐ)(T² + Tₐ²), usando temperaturas absolutas. Quando a diferença de temperatura é pequena em relação a Tₐ, os dois últimos fatores variam pouco e o produto se aproxima de 4Tₐ³. Nesse limite, dobrar a diferença térmica aproximadamente dobra a troca líquida. Para diferenças grandes, a proporcionalidade deixa de valer. A aproximação é útil ao estimar trocas entre superfícies quase à temperatura ambiente ou ao somar efeitos de radiação e convecção em um balanço. O coeficiente da aproximação depende da temperatura do entorno e da emissividade da superfície."}
+    ],
+    "errosComuns": [
+      {"erro": "Elevar a diferença em graus Celsius à quarta potência.", "correcao": "Eleve separadamente as duas temperaturas absolutas à quarta potência e subtraia os resultados."},
+      {"erro": "Concluir que a superfície deixa de emitir quando a seta líquida some.", "correcao": "As trilhas continuam em sentidos opostos. A emissão e a absorção se compensam no equilíbrio térmico."}
+    ],
+    "noMundoReal": [
+      "Um revestimento isolante aumenta a resistência térmica da parede e reduz a potência conduzida entre o interior e o exterior.",
+      "Uma manta refletiva de baixa emissividade reduz a troca radiativa com as superfícies ao redor quando há um vão entre elas."
+    ],
+    "perguntas": [
+      {"pergunta": "Se a espessura da placa pudesse dobrar mantendo os outros parâmetros, como mudaria a potência conduzida?", "opcoes": ["Cairia à metade.", "Dobraria.", "Ficaria igual.", "Quadruplicaria."], "correta": 0, "explicacao": "A mesma diferença de temperatura em uma espessura dupla gera metade do gradiente."},
+      {"pergunta": "Com a superfície a 20 °C e o ambiente também a 20 °C, o que ocorre com a radiação?", "opcoes": ["Só o ambiente emite.", "Só a superfície emite.", "Emissão e absorção se equilibram.", "A superfície emite o dobro do que absorve."], "correta": 2, "explicacao": "As temperaturas absolutas são iguais. A diferença entre as quartas potências é zero."},
+      {"pergunta": "Qual processo exige transporte de energia pelo movimento macroscópico de um fluido?", "opcoes": ["Condução", "Convecção", "Radiação", "Dilatação linear"], "correta": 1, "explicacao": "Correntes no fluido levam energia de uma região a outra. Os dois modos da cena calculam condução e radiação."}
+    ],
+    "escala": "A espessura da placa, a distância entre as superfícies, as trilhas e o comprimento da seta estão fora de escala. A seta indica o sentido da troca líquida e o rótulo informa sua potência.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "1.6"}]
+  },
+  {
+    "id": "t_155",
+    "titulo3d": "Transformações de um gás ideal",
+    "oQueObservar": [
+      "O êmbolo mais alto representa o estado de maior volume quando existe diferença entre os dois estados.",
+      "As duas câmaras têm a mesma quantidade de partículas desenhadas. A agitação acompanha a temperatura absoluta.",
+      "O anel ciano e o ponto amarelo localizam os estados inicial e final no gráfico de pressão por volume.",
+      "A região sombreada entre a curva e o eixo de volume representa o módulo do trabalho. A cor é verde na expansão e laranja na compressão."
+    ],
+    "experimentos": [
+      {"ajuste": {"mode": "isotherm", "T1": 300, "V1": 10, "ratio": 1.5}, "observe": "O volume final é 15 L e a temperatura segue em 300 K. A pressão final cai para cerca de 166,29 kPa e o trabalho do gás é cerca de 1.011,37 J.", "porque": "Na expansão isotérmica, a pressão varia como o inverso do volume. O trabalho é a integral positiva dessa pressão entre os volumes inicial e final."},
+      {"ajuste": {"mode": "isobar", "T1": 300, "V1": 10, "ratio": 1.5}, "observe": "A curva fica horizontal. O gás termina em 15 L, 450 K e cerca de 249,43 kPa, realizando aproximadamente 1.247,17 J de trabalho.", "porque": "A pressão se mantém igual à inicial. O volume cresce na mesma proporção que a temperatura em kelvin, e o trabalho é a pressão vezes ΔV."},
+      {"ajuste": {"mode": "isochor", "T1": 300, "V1": 10, "ratio": 1.5}, "observe": "Os êmbolos ficam na mesma altura, com volume final de 10 L. A temperatura sobe para 450 K, a pressão final chega a cerca de 374,15 kPa e o trabalho vale 0 J.", "porque": "O fator atua na temperatura absoluta e, com o volume fixo, a pressão cresce na mesma proporção. Como o êmbolo permanece na posição, o trabalho de expansão é zero."},
+      {"ajuste": {"mode": "isotherm", "T1": 300, "V1": 10, "ratio": 0.5}, "observe": "O êmbolo final fica mais baixo. O volume final é 5 L, a temperatura fica em 300 K, a pressão final chega a cerca de 498,87 kPa e o trabalho do gás é cerca de −1.728,94 J.", "porque": "O volume cai pela metade e a pressão dobra a temperatura fixa. O gás é comprimido e realiza trabalho negativo segundo a convenção do Lab."}
+    ],
+    "aprofundamento": [
+      {"titulo": "O sinal da área sob o caminho", "texto": "Em um diagrama pressão por volume, o trabalho do gás em uma transformação quase estática é obtido integrando p em relação a V. A área geométrica é positiva, mas a integral tem sinal porque os limites acompanham o sentido do processo. Na compressão, o ponto final fica à esquerda do inicial e o trabalho do gás é negativo. Na isocórica, os pontos ficam na mesma vertical e o trabalho é zero. Também vale conferir as unidades dos eixos. Um produto de 1 kPa por 1 L corresponde a 1 J, pois os fatores mil da pressão e do volume se cancelam."},
+      {"titulo": "A mesma expansão com dois caminhos", "texto": "Parta do estado inicial marcado pelo anel e compare a expansão isotérmica e a isobárica para um mesmo volume final maior. Na isobárica, a pressão permanece no valor inicial. Na isotérmica, a pressão cai continuamente à medida que o gás ocupa mais espaço. Por isso, ao longo desse intervalo de volumes, a curva isotérmica fica abaixo da isobárica e produz menos trabalho. Os estados finais têm o mesmo volume, mas pressões e temperaturas diferentes. Mesmo quando dois caminhos são construídos para ligar exatamente os mesmos estados, o trabalho pode ser diferente se as pressões intermediárias forem diferentes. A variação da energia interna, por sua vez, depende apenas dos estados."}
+    ],
+    "errosComuns": [
+      {"erro": "Multiplicar a temperatura em Celsius pelo fator de variação.", "correcao": "A equação do gás ideal usa temperatura absoluta. O painel indica as duas temperaturas em kelvin."},
+      {"erro": "Usar p final vezes ΔV para todo processo.", "correcao": "No trecho isotérmico, a pressão muda enquanto o êmbolo se desloca. Use a área sob a curva, que dá nRT ln(V₂/V₁)."}
+    ],
+    "noMundoReal": [
+      "Uma seringa vedada comprimida lentamente em contato térmico com o ambiente pode se aproximar de uma compressão isotérmica.",
+      "Um reservatório rígido e fechado se aproxima de um processo isocórico quando o gás interno aquece e a pressão sobe."
+    ],
+    "perguntas": [
+      {"pergunta": "Em qual modo o fator pode aumentar a agitação mantendo a altura do êmbolo?", "opcoes": ["Isotérmica", "Isocórica", "Isobárica", "Em todos os modos"], "correta": 1, "explicacao": "No modo isocórico, o volume permanece fixo e o fator altera a temperatura absoluta."},
+      {"pergunta": "Qual caminho horizontal no gráfico p × V caracteriza a expansão mostrada?", "opcoes": ["A isotérmica.", "A isocórica.", "A isobárica.", "Qualquer expansão com trabalho positivo."], "correta": 2, "explicacao": "O caminho é horizontal quando a pressão permanece constante ao longo da variação de volume."},
+      {"pergunta": "Mantida a temperatura, o que ocorre com a pressão e com o trabalho do gás se V₂ < V₁?", "opcoes": ["A pressão cai e o trabalho é positivo.", "A pressão sobe e o trabalho é positivo.", "A pressão cai e o trabalho é negativo.", "A pressão sobe e o trabalho é negativo."], "correta": 3, "explicacao": "A relação inversa entre pressão e volume eleva a pressão. A compressão tem dV negativo e, portanto, trabalho do gás negativo."}
+    ],
+    "escala": "A diferença de altura dos êmbolos acompanha a diferença de volume, com altura mínima ampliada para visualização. Quantidade, tamanho e movimento das partículas estão fora de escala física.",
+    "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "2.1–2.2 e 3.2"}]
+  }
+]

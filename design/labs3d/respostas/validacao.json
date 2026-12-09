@@ -1,49 +1,69 @@
 {
- "quando": "2026-12-09T04:44:49.545Z",
+ "quando": "2026-12-09T05:02:56.944Z",
  "lotes": {
-  "07": {
+  "08": {
    "aprovado": true,
    "erros": 0,
    "cenas": {
-    "t_146": {
+    "t_150": {
+     "erros": [],
+     "avisos": [],
+     "estados": 10,
+     "objetosMax": 23
+    },
+    "t_151": {
      "erros": [],
      "avisos": [],
      "estados": 13,
-     "objetosMax": 15
+     "objetosMax": 9
     },
-    "t_147": {
+    "t_152": {
      "erros": [],
      "avisos": [],
-     "estados": 13,
-     "objetosMax": 19
+     "estados": 12,
+     "objetosMax": 11
     },
-    "t_148": {
+    "t_153": {
      "erros": [],
      "avisos": [],
-     "estados": 13,
-     "objetosMax": 24
+     "estados": 10,
+     "objetosMax": 21
     },
-    "t_149": {
+    "t_154": {
+     "erros": [],
+     "avisos": [],
+     "estados": 15,
+     "objetosMax": 16
+    },
+    "t_155": {
      "erros": [],
      "avisos": [],
      "estados": 16,
-     "objetosMax": 20
+     "objetosMax": 26
     }
    },
    "apoio": {
-    "t_146": {
+    "t_150": {
      "erros": [],
      "avisos": []
     },
-    "t_147": {
+    "t_151": {
      "erros": [],
      "avisos": []
     },
-    "t_148": {
+    "t_152": {
      "erros": [],
      "avisos": []
     },
-    "t_149": {
+    "t_153": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_154": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_155": {
      "erros": [],
      "avisos": []
     }
