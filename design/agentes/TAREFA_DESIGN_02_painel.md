@@ -1,34 +1,57 @@
-# Tarefa Design 02 — Painel novo (tela-modelo) — COMEÇAR SÓ DEPOIS DA APROVAÇÃO DA AUDITORIA
+# Tarefa Design 02 — Fundação visual + Painel novo
 
-Agente: **Antigravity · "Design"**. Leia antes `AGENTS.md`, `design/agentes/PLANO_FASE2.md` e a sua `design/agentes/design/AUDITORIA_01.md`.
+Agente: **Antigravity · "Design"**. Leia antes `AGENTS.md`, `design/agentes/PLANO_FASE2.md` e a sua
+`design/agentes/design/AUDITORIA_01.md` (os prints estão em `design/agentes/design/prints/`).
 
-## Objetivo
-Refazer a aba **Visão geral (Painel › Hoje)** como a tela-modelo do novo visual. Depois que o dono aprovar, o mesmo padrão
-vai para o resto da plataforma.
+Faça a **Parte A** inteira, rode build + testes, depois a **Parte B**. Entregue as duas juntas.
 
-## Direção visual (decidida pelo dono)
-- Base **clara e limpa** (o tema escuro continua existindo, com as mesmas regras).
-- **Faixa de status** no topo do Painel, escura, com: **Nível** e barra de XP · **Ofensiva** (dias seguidos) com recorde ·
-  **Conquistas** (últimas medalhas). **Sem foto do aluno e sem ranking.**
-- **Cartões de indicador** com fundo pastel da cor da disciplina e **número grande colorido** (ex.: "88% de acerto",
-  "312 questões", "8 de 21 Labs").
-- **Missões do dia** (abas Hoje / Semana): questões, Labs, tempo de foco e revisão de conceitos, cada uma com a meta e o XP.
-  Vêm do plano do tutor que já existe (`src/novo_painel.js`) e do Estudo+ (`src/estudo_plus.js`).
-- **Continuar estudando** (cartão em destaque com degradê) e **Mapa de progresso** (cartões coloridos por ciclo).
-- Cores fixas por disciplina, sempre as mesmas: defina-as como variáveis CSS novas.
-- Textos diretos, sem frases de efeito; sem etiquetas em maiúsculas em cima de tudo.
-- Nada copiado de outros sites: nem imagens, nem ícones, nem textos.
+## Direção visual (decidida pelo dono — vale mais que a proposta da auditoria onde houver conflito)
+- **Tema claro é o padrão** (fundo claro e limpo, cartões brancos). O tema escuro continua disponível pelo botão do topo,
+  com as mesmas regras e o mesmo contraste.
+- Visual de app de estudos gamificado: faixa de status escura no Painel, cartões com fundo pastel da cor da disciplina e
+  número grande colorido, gráficos simples, destaque do "continuar estudando".
+- **Cores fixas por disciplina** (as mesmas em toda a plataforma): Matemática azul, Física laranja, Química roxo,
+  Biologia verde. Defina como variáveis (`--c-mat`, `--c-fis`, `--c-qui`, `--c-bio`, cada uma com versão `-wash` pastel).
+- Sem frases de efeito nos títulos, sem etiquetas pequenas em MAIÚSCULAS em cima de tudo, sem mascote, sem foto do aluno,
+  sem ranking. Nada copiado de outros sites (imagens, ícones, textos).
 
-## Regras de XP e ofensiva (estado local, nada de banco)
-- Guardar em `state.gamificacao` (`xp`, `nivel`, `ofensiva`, `recorde`, `ultimoDia`, `conquistas`), normalizado na leitura.
-- XP: questão certa 10 · questão feita 3 · Lab concluído 30 · revisão de conceito 5 · missão do dia completa 20.
-  Nível = 1 + piso(xp / 250). Ofensiva conta dias seguidos com pelo menos 1 atividade.
-- Conquistas iniciais (5): primeira questão, 7 dias seguidos, 10 Labs, 100 questões, primeiro simulado.
+## Parte A — Fundação (as 5 mudanças da auditoria)
+1. **Uma fonte única de verdade:** crie `src/tema_exatas.css` com a paleta (claro e escuro), as cores de disciplina e as
+   escalas da auditoria (6 tamanhos de fonte `--fs-*`, espaçamentos `--sp-*`, raios `--r-sm/md/lg/pill`, sombras
+   `--sh-card/float`). Inclua-o no `src/build.py` **depois** dos outros CSS. Nos outros arquivos, troque as redefinições
+   de `--lx-*`, `--np-*`, `--ref-*`, `--th-*`, `--lab-*`, `--auto-*` por pontes simples para essas variáveis (sem mudar nomes de
+   classes nem a estrutura do HTML).
+2. **Contraste:** texto escuro `#1a1405` no botão amarelo Modo foco nos dois temas; `.x3d-hint` legível no tema claro
+   (`src/lab_scenes.css`); `Limpar seleção` do Roteiro; `Conferir resposta` desabilitado; nenhum texto abaixo de 12 px.
+3. **Celular:** o botão do Tutor fica **acima** da barra inferior (`bottom: calc(var(--app-bottom) + 12px)`); a barra inferior
+   mostra 5 destinos (Hoje, Matérias, Labs, Questões, Mais) sem texto cortado; alvos de toque com **mínimo 40 px**
+   (Foco, chips de horas, `+`/`−`, controles do Lab, checkboxes).
+4. **Cabeçalho de página compacto e único** (título + subtítulo curto + até 2 ações): troque os heros grandes/duplicados de
+   Física, Questões, Plano semanal, Laboratórios, Roteiro e Simulados; Preferências ganha `<h1>`.
+   O primeiro conteúdo útil (tarefas, assuntos, questões) tem de aparecer na primeira tela em 1280×800.
+5. **Componentes únicos:** botões (primário, secundário, fantasma, desabilitado: altura 40 px, raio 12 px), chips (raio 8 px),
+   cartões (raio 18 px) e cartões de indicador (número grande + rótulo embaixo, mesmo padrão em todas as telas).
+
+## Parte B — Painel novo (aba Visão geral › Hoje)
+- **Faixa de status** escura no topo: **Nível** com barra de XP · **Ofensiva** (dias seguidos, com recorde) · **Conquistas**
+  (últimas medalhas). Sem foto e sem ranking.
+- **Continuar estudando** (cartão de destaque com degradê) usando o "Continue de onde parou" do Estudo+.
+- **Missões** com abas Hoje / Semana: questões, Labs, tempo de foco e revisão de conceitos, cada uma com meta e XP.
+  Vêm do plano do tutor (`src/novo_painel.js`) e do Estudo+ (`src/estudo_plus.js`).
+- **Cartões de indicador** (taxa de acerto, questões feitas, Labs concluídos, revisões) e **anel de acertos**.
+- **Mapa de progresso**: cartões coloridos por disciplina/ciclo com o avanço.
+- Estado em `state.gamificacao` (`xp`, `nivel`, `ofensiva`, `recorde`, `ultimoDia`, `conquistas`), normalizado na leitura,
+  só local (nada de banco). XP: questão certa 10 · questão feita 3 · Lab concluído 30 · revisão de conceito 5 · missão do dia
+  completa 20. Nível = 1 + piso(xp / 250). Ofensiva = dias seguidos com pelo menos 1 atividade.
+  Conquistas iniciais: primeira questão, 7 dias seguidos, 10 Labs, 100 questões, primeiro simulado.
 
 ## Pode mexer em
-`src/novo_painel.js`, `src/novo_painel.css`, um arquivo novo `src/gamificacao.js` (+ a linha que o inclui em `src/build.py`)
-e `tests/check_novo_painel.js` (só para **acrescentar** checks da faixa, missões e XP).
+`src/*.css`, o novo `src/tema_exatas.css`, `src/novo_painel.js`, o novo `src/gamificacao.js`, `src/estudo_plus.js` (só a parte
+visual dos cartões), `src/build.py` (só para incluir os arquivos novos e o `<h1>` de Preferências via `once`) e testes
+**novos** ou checks **acrescentados** em `tests/check_novo_painel.js`. Não altere asserções existentes; se um teste antigo
+quebrar por mudança de texto/estrutura, pare e descreva no fim da conversa.
 
 ## Antes de entregar
-Build + todos os testes (`AGENTS.md`, regra 4.2), e prints do Painel novo em `design/agentes/design/prints/painel_v2_*.png`
-(claro, escuro e celular).
+1. Build + todos os testes + plano (`AGENTS.md`, seção Comandos). Tudo passando.
+2. Prints novos em `design/agentes/design/prints/v2/` das mesmas telas da auditoria (claro, escuro e celular).
+3. No fim da conversa: arquivos alterados, o que foi feito de cada item (A1–A5, B) e o resultado dos testes.
