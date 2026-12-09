@@ -21,7 +21,7 @@ Nada de copiar imagens, ícones, textos ou marca. Código próprio.
 | 7 | Materiais | Listas de exercícios por disciplina, geradas do nosso banco. | Design |
 | 8 | Desempenho do simulado | Total, acertos, erros, por disciplina com barras. Sem ranking. | Design |
 | 9 | Ícones 3D dos assuntos | Renderizados pelo nosso motor 3D. | Claude |
-| 10 | Questões de vestibular | ENEM primeiro (atos oficiais do INEP). Outras bancas só depois de consulta jurídica. | Questões |
+| 10 | Questões de vestibular | ENEM (TAREFA_QUESTOES_01) e vestibulares tradicionais, 1ª fase: FUVEST, UNICAMP, UNESP… (TAREFA_QUESTOES_02). Fonte sempre citada, sem logotipos, resolução própria, retirada se a banca pedir. Recomendado: advogado antes do lançamento comercial. | Questões |
 
 ## Ordem
 1. Revisar a auditoria (TAREFA_DESIGN_01) e o lote 12.
