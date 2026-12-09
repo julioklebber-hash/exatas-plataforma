@@ -75,11 +75,10 @@ Ao terminar, rode também os testes: `node tests/check_lab_scenes.js` e
 
 ## 6. Como trabalhar no repositório
 
-- Trabalhe num **branch próprio** (ex.: `labs3d/lote-05`) e abra um **Pull Request**.
-  Nunca faça commit direto no `main`.
-- Um lote por PR (ou poucos lotes por PR), com a saída do validador na descrição.
+- Não crie branch nem faça commit: o revisor (Claude) confere a entrega e faz o commit.
+- Um lote por vez. Ao terminar, informe a saída do validador.
 - Mexa só em `design/labs3d/respostas/`. Se achar um defeito num kit ou no motor,
-  **não corrija**: descreva no PR para o revisor decidir.
+  **não corrija**: descreva no resumo para o revisor decidir.
 - Não altere `Exatas_Labs_Questoes_Integradas.html` nem `src/` (a integração é feita
   depois da revisão).
 
@@ -96,4 +95,4 @@ Ao terminar, rode também os testes: `node tests/check_lab_scenes.js` e
 1. Ler `CONTRATO_3D.md` e ver 3 cenas aprovadas em `respostas/lote_01.js` como modelo.
 2. Fazer `respostas/lote_04.json`.
 3. Seguir do lote 05 ao 43, validando cada um antes do próximo.
-4. Ao fim de cada lote: validador aprovado, testes verdes, PR aberto com o resumo.
+4. Ao fim de cada lote: validador aprovado, testes verdes e um resumo para o revisor.
