@@ -23,6 +23,7 @@ const LICOES = [
   'Setas de força ficam APLICADAS no corpo (acompanham o corpo quando ele se move), com tamanho bem visível; rótulos ficam junto do objeto que descrevem, não soltos no ar.',
   'Gráficos: os eixos cobrem toda a faixa dos dados (inclusive valores negativos) com folga; trechos importantes (patamares, mudanças de inclinação) ficam bem visíveis, nunca colados na borda.',
   'Grandeza geométrica controlada pelo lab (volume, comprimento, altura, raio) muda o tamanho do objeto na proporção certa: 15 L tem que parecer maior que 10 L.',
+  'Hierarquia visual dos rótulos (CONTRATO 2.1, kit.rotulo o.tipo): títulos nas partes da cena e dos gráficos, valores com número em destaque, notas para o secundário, e marque com tipo "destaque" o resultado principal do lab (1 ou 2 por cena). Poucos rótulos, bem posicionados, legíveis no celular.',
   'Confira a cena de verdade: abra a vitrine (design/labs3d/vitrine.html?lote=NN, servidor local) ou, se não puder, descreva no resumo como verificou o enquadramento.',
 ];
 

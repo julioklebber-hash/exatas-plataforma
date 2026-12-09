@@ -2462,14 +2462,18 @@ html.dark .ref-study-card { box-shadow: 0 18px 50px #00000025; }
 #labsRoot .x3d-stage.is-dragging{cursor:grabbing}
 #labsRoot .x3d-stage:focus-visible{outline:2px solid var(--v-accent);outline-offset:-2px}
 #labsRoot .x3d-stage canvas{display:block;width:100%;height:100%}
-#labsRoot .x3d-labels{position:absolute;inset:0;pointer-events:none}
-#labsRoot .x3d-label{position:absolute;left:0;top:0;white-space:nowrap;font:600 12px/1.2 system-ui,sans-serif;color:var(--x3d-label,#fff);padding:3px 7px;border-radius:6px;background:rgba(10,16,32,.62);transition:opacity .15s}
-#labsRoot .x3d-label.x3d-small{font-size:10px;font-weight:500;padding:2px 5px}
+#labsRoot .x3d-labels{position:absolute;inset:0;pointer-events:none;container-type:size}
+/* Rótulos com hierarquia (título > valor > nota) e fonte proporcional ao tamanho do palco (cqi). */
+#labsRoot .x3d-label{position:absolute;left:0;top:0;white-space:nowrap;font:650 12.5px/1.25 system-ui,sans-serif;font-size:clamp(11.5px,1.5cqi,17px);font-variant-numeric:tabular-nums;letter-spacing:.01em;color:var(--x3d-label,#fff);padding:.3em .62em;border-radius:.55em;background:rgba(8,13,28,.74);box-shadow:0 1px 4px rgba(0,0,0,.35);text-shadow:0 1px 1px rgba(0,0,0,.45);transition:opacity .15s}
+#labsRoot .x3d-label.x3d-small{font-size:11px;font-size:clamp(10.5px,1.32cqi,15px);font-weight:550;padding:.22em .5em;background:rgba(8,13,28,.58);box-shadow:none;color:color-mix(in srgb,var(--x3d-label,#fff) 88%,#9fb0d0)}
+#labsRoot .x3d-label.x3d-valor{font-size:13px;font-size:clamp(12px,1.65cqi,19px);font-weight:700;border:1px solid color-mix(in srgb,var(--x3d-label,#fff) 42%,transparent)}
+#labsRoot .x3d-label.x3d-titulo{font-size:14px;font-size:clamp(13px,1.95cqi,23px);font-weight:760;letter-spacing:.015em;padding:.32em .75em;background:rgba(8,13,28,.84);border-bottom:2px solid color-mix(in srgb,var(--x3d-label,#7aa2ff) 70%,transparent)}
+#labsRoot .x3d-label.x3d-destaque{box-shadow:0 0 0 1px color-mix(in srgb,var(--x3d-label,#fff) 60%,transparent),0 0 14px color-mix(in srgb,var(--x3d-label,#fff) 35%,transparent)}
 #labsRoot .x3d-zoom{position:absolute;right:10px;top:10px;display:grid;gap:6px}
 #labsRoot .x3d-zoom button{width:34px;height:34px;border-radius:9px;border:1px solid rgba(255,255,255,.25);background:rgba(10,16,32,.55);color:#fff;font-size:16px;cursor:pointer}
 #labsRoot .x3d-zoom button:focus-visible,#labsRoot .x3d-toggle button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 #labsRoot .x3d-hint{position:absolute;left:12px;bottom:10px;margin:0;font-size:11px;color:rgba(255,255,255,.75);pointer-events:none}
-#labsRoot .x3d-caption{margin:0;padding:12px 14px;font-size:13px;line-height:1.6;color:var(--v-ink);border-top:1px solid var(--v-line);background:var(--v-surface)}
+#labsRoot .x3d-caption{margin:0;padding:12px 16px;font-size:13.5px;line-height:1.65;color:var(--v-ink);border-top:1px solid var(--v-line);background:var(--v-surface)}
 #labsRoot .x3d-caption:empty{display:none}
 #labsRoot .x3d-extra:empty{display:none}
 #labsRoot .x3d-extra{padding:0 0 6px}
@@ -10761,7 +10765,11 @@ window.ExatasKits3D = (() => {
       if (o.escala != null) g.scale.setScalar(clamp(o.escala, 0.01, 100));
       return g;
     }
-    const rot = (texto, p, o = {}) => api.label(String(texto), p3(p), {cls: o.grande ? undefined : 'x3d-small', color: o.cor, parent: o.parent});
+    // Hierarquia dos rótulos: o.tipo = 'titulo' | 'valor' | 'nota' | 'destaque'.
+    // Sem tipo: grande → título; texto com número ou '=' → valor; o resto → nota.
+    const CLASSE_ROT = {titulo: 'x3d-titulo', valor: 'x3d-valor', nota: 'x3d-small', destaque: 'x3d-valor x3d-destaque'};
+    const tipoRot = (texto, o) => CLASSE_ROT[o.tipo] ? o.tipo : o.grande ? 'titulo' : /[0-9=≈<>]/.test(texto) ? 'valor' : 'nota';
+    const rot = (texto, p, o = {}) => {const t = String(texto); return api.label(t, p3(p), {cls: CLASSE_ROT[tipoRot(t, o)], color: o.cor, parent: o.parent});};
 
     // Várias cópias da mesma geometria num objeto só (conta como 1 dos 400).
     function instancias(geo, cor, itens, o = {}) {

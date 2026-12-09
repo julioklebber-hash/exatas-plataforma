@@ -85,7 +85,11 @@ window.ExatasKits3D = (() => {
       if (o.escala != null) g.scale.setScalar(clamp(o.escala, 0.01, 100));
       return g;
     }
-    const rot = (texto, p, o = {}) => api.label(String(texto), p3(p), {cls: o.grande ? undefined : 'x3d-small', color: o.cor, parent: o.parent});
+    // Hierarquia dos rótulos: o.tipo = 'titulo' | 'valor' | 'nota' | 'destaque'.
+    // Sem tipo: grande → título; texto com número ou '=' → valor; o resto → nota.
+    const CLASSE_ROT = {titulo: 'x3d-titulo', valor: 'x3d-valor', nota: 'x3d-small', destaque: 'x3d-valor x3d-destaque'};
+    const tipoRot = (texto, o) => CLASSE_ROT[o.tipo] ? o.tipo : o.grande ? 'titulo' : /[0-9=≈<>]/.test(texto) ? 'valor' : 'nota';
+    const rot = (texto, p, o = {}) => {const t = String(texto); return api.label(t, p3(p), {cls: CLASSE_ROT[tipoRot(t, o)], color: o.cor, parent: o.parent});};
 
     // Várias cópias da mesma geometria num objeto só (conta como 1 dos 400).
     function instancias(geo, cor, itens, o = {}) {

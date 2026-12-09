@@ -101,6 +101,7 @@ Regras gerais dos kits:
   - `kit.v` (soma e operações de vetor em arrays);
   - `kit.aleatorio(semente)` (aleatório que repete igual a cada desenho);
   - `kit.rotulo(texto, p, o)`.
+  - **Hierarquia visual dos rótulos** (a fonte cresce com o tamanho do palco): `o.tipo` = `'titulo'` (nome de uma parte da cena ou de um gráfico), `'valor'` (grandeza com número: “F = 20 N”), `'nota'` (informação secundária: unidade de eixo, marca de régua) ou `'destaque'` (o resultado principal do lab, no máximo 1 ou 2 por cena). Sem `o.tipo`: `grande: true` vira título, texto com número ou “=” vira valor e o resto vira nota. Com `api.label` direto, use `cls: 'x3d-titulo' | 'x3d-valor' | 'x3d-small' | 'x3d-valor x3d-destaque'`.
 
 **`kit.geral`** (qualquer matéria)
 
