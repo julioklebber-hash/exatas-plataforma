@@ -1,0 +1,248 @@
+[
+ {
+  "id": "t_174",
+  "titulo3d": "Geradores, receptores e circuitos",
+  "oQueObservar": [
+   "À esquerda, a caixa tracejada reúne a fonte ideal de força eletromotriz ε_g e o bloco roxo da resistência interna total r.",
+   "No ramo superior, o bloco laranja representa o resistor externo R, com comprimento proporcional à resistência e seta amarela indicando a corrente elétrica.",
+   "À direita, o motor elétrico representa o receptor de força contraeletromotriz ε′: seu rotor gira em ritmo crescente com a corrente I.",
+   "As três barras verticais à direita comparam, na mesma escala, a potência fornecida pelo gerador (verde), a convertida pelo receptor (ciano) e a dissipada nos resistores (vermelha)."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"Eg": 12, "Er": 3, "R": 5, "ri": 1},
+    "observe": "O circuito conduz I = 1,5 A e o rotor gira em ritmo moderado. O gerador fornece 18 W: 4,5 W são convertidos pelo motor e 13,5 W são dissipados em R + r.",
+    "porque": "A tensão líquida que impulsiona as cargas vale ε_g − ε′ = 9 V sobre uma resistência total de 6 Ω, garantindo 1,5 A e conservação exata da potência."
+   },
+   {
+    "ajuste": {"Eg": 12, "Er": 0, "R": 5, "ri": 1},
+    "observe": "O receptor zera a barra ciano (0 W) e seu núcleo fica cinza. A corrente sobe para 2 A, a potência fornecida passa a 24 W e toda ela é dissipada nas resistências.",
+    "porque": "Sem força contraeletromotriz (ε′ = 0 V), nada é convertido em energia útil pelo receptor; toda a tensão de 12 V recai sobre R + r."
+   },
+   {
+    "ajuste": {"Eg": 16, "Er": 0, "R": 2, "ri": 2},
+    "observe": "O bloco laranja encurta para igualar a resistência interna de 2 Ω. A corrente sobe para 4 A e a barra verde atinge 64 W, totalmente igualada pela barra vermelha.",
+    "porque": "Quando R = r e ε′ = 0 V, o gerador transfere potência máxima à carga externa (32 W em R), mas metade da energia convertida pela fonte (outros 32 W) aquece a resistência interna."
+   },
+   {
+    "ajuste": {"Eg": 24, "Er": 4, "R": 18, "ri": 2},
+    "observe": "O resistor externo alonga-se e a corrente cai para 1 A. O gerador fornece 24 W, dos quais 4 W vão para o receptor e 20 W são dissipados nas resistências.",
+    "porque": "Aumentar R eleva a resistência total para 20 Ω, reduzindo a corrente e a queda interna rI; com isso, a tensão disponível na saída da fonte aproxima-se de ε_g."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Rendimento elétrico e transferência máxima de potência",
+    "texto": "Em um gerador real com força eletromotriz ε_g e resistência interna r conectado apenas a um resistor externo R, a potência útil entregue à carga vale P_u = R·I² = R·ε_g²/(R + r)². Derivando em função de R, descobre-se que P_u atinge seu máximo quando R = r, situação em que metade da potência gerada é perdida internamente e o rendimento vale apenas 50%. Já o rendimento do gerador é η = U_g/ε_g = R/(R + r), que cresce continuamente quando R supera r e aproxima-se de 100% em circuitos de corrente muito baixa. Por isso, linhas de transmissão buscam alto rendimento e baixa perda térmica, enquanto equipamentos de áudio priorizam casamento de impedância para transferir potência máxima."
+   },
+   {
+    "titulo": "A mesma bateria como gerador ou como receptor",
+    "texto": "Uma bateria recarregável não tem papel fixo no circuito: ela funciona como gerador ou como receptor dependendo do sentido da corrente elétrica que a atravessa. Quando alimenta uma lâmpada, a corrente convencional sai pelo terminal positivo, e a bateria fornece potência com tensão terminal U_g = ε − r·I menor que sua força eletromotriz. Já quando é ligada a um carregador de tensão superior, a corrente é forçada a entrar pelo terminal positivo: a bateria passa a operar como receptor, convertendo energia elétrica em energia química sob tensão terminal U_r = ε′ + r·I maior que ε′. Na cena, o receptor aparece como um motor com barra ciano positiva indicando energia convertida."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Tratar a força eletromotriz (ε_g) como uma força mecânica medida em newtons.",
+    "correcao": "Apesar do nome histórico, ε_g mede energia por unidade de carga (J/C = V) e combina-se diretamente com tensões elétricas na equação da malha."
+   },
+   {
+    "erro": "Confundir a tensão nos terminais do gerador (U_g) com sua força eletromotriz (ε_g).",
+    "correcao": "Compare os rótulos de ε_g e U_g na cena: sempre que há corrente I > 0 e resistência interna r > 0, a queda interna r·I faz U_g = ε_g − r·I ficar abaixo de ε_g."
+   },
+   {
+    "erro": "Achar que o ponto de máxima potência transferida coincide com o rendimento máximo.",
+    "correcao": "No ajuste R = r sem receptor, a barra vermelha iguala a verde porque metade da energia se dissipa internamente, limitando o rendimento a 50%."
+   }
+  ],
+  "noMundoReal": [
+   "Ao dar partida no motor de um carro, a corrente muito elevada provoca grande queda na resistência interna da bateria, fazendo os faróis enfraquecerem temporariamente.",
+   "Em furadeiras elétricas, se o mandril trava e o rotor para de girar, a força contraeletromotriz ε′ cai a zero, elevando bruscamente a corrente e podendo queimar o enrolamento."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "No circuito da cena, mantendo ε_g, R e r fixos, o que ocorre com a corrente I se a força contraeletromotriz ε′ do motor aumentar?",
+    "opcoes": ["A corrente aumenta proporcionalmente.", "A corrente diminui, pois a tensão líquida (ε_g − ε′) cai.", "A corrente permanece constante.", "A resistência interna r diminui."],
+    "correta": 1,
+    "explicacao": "Pela lei de Pouillet generalizada, I = (ε_g − ε′)/(R + r); aumentar ε′ reduz o numerador e diminui I."
+   },
+   {
+    "pergunta": "Um gerador de ε_g = 12 V e r = 1 Ω alimenta R = 5 Ω sem receptor (ε′ = 0 V). Qual é a tensão U_g entre os terminais do gerador?",
+    "opcoes": ["12 V", "11 V", "10 V", "2 V"],
+    "correta": 2,
+    "explicacao": "A corrente vale I = 12/(5 + 1) = 2 A, logo a tensão terminal é U_g = ε_g − r·I = 12 − 1·2 = 10 V."
+   },
+   {
+    "pergunta": "Qual equação representa corretamente o balanço de potências visível nas três barras da cena?",
+    "opcoes": ["P_ger = P_rec + P_diss", "P_ger = P_rec − P_diss", "P_rec = P_ger + P_diss", "P_diss = P_ger × P_rec"],
+    "correta": 0,
+    "explicacao": "Pela conservação de energia, toda a potência fornecida pelo gerador divide-se entre potência útil convertida no receptor e potência dissipada por efeito Joule."
+   }
+  ],
+  "escala": "Os comprimentos dos blocos resistores acompanham R e r, e as três barras verticais de potência usam a mesma escala linear. A velocidade de rotação do motor e das cargas animadas é ilustrativa.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "10.1–10.3"}]
+ },
+ {
+  "id": "t_175",
+  "titulo3d": "Leis de Kirchhoff",
+  "oQueObservar": [
+   "O circuito forma duas malhas com as fontes V₁ (esquerda) e V₂ (direita), conectadas ao nó central superior (esfera amarela com anel pulsante) e ao fio inferior de referência (0 V).",
+   "Os comprimentos dos blocos laranja (R₁) e roxo (R₂) acompanham suas resistências, enquanto o bloco ciano central representa o resistor fixo de 10 Ω ligado ao terra.",
+   "As setas e cargas animadas verdes mostram corrente entrando no nó; quando uma corrente fica negativa, sua seta e o fluxo ficam vermelhos e invertem o sentido.",
+   "Abaixo, as barras da esquerda comparam os potenciais V₁, V_n e V₂ na mesma escala (0 a 24 V), enquanto as barras da direita comparam os módulos |I₁|, |I₂| e I₃."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"V1": 12, "V2": 6, "R1": 10, "R2": 20},
+    "observe": "O potencial do nó estabiliza em V_n = 6 V, exatamente igual ao de V₂. Assim, I₁ = 0,6 A entra pela esquerda, o ramo direito fica parado com I₂ = 0 A e I₃ = 0,6 A desce pelo resistor de 10 Ω.",
+    "porque": "Quando V₂ iguala V_n, não há diferença de potencial sobre R₂ e a corrente no ramo 2 zera; toda a corrente vinda do ramo 1 escoa para o terra pelo ramo central."
+   },
+   {
+    "ajuste": {"V1": 24, "V2": 4, "R1": 5, "R2": 10},
+    "observe": "O potencial V_n sobe para 13 V, ficando acima de V₂ = 4 V. A seta do ramo 2 fica vermelha e aponta para a direita com I₂ = −0,9 A, enquanto I₁ = 2,2 A e I₃ = 1,3 A.",
+    "porque": "Como V_n > V₂, a corrente flui do nó para a fonte V₂; ainda assim, a lei dos nós vale exatamente: 2,2 + (−0,9) = 1,3 A."
+   },
+   {
+    "ajuste": {"V1": 15, "V2": 15, "R1": 10, "R2": 10},
+    "observe": "Os dois lados ficam simétricos e a linha branca das barras de potencial forma um V equilibrado em V_n = 10 V. Entram I₁ = 0,5 A e I₂ = 0,5 A, saindo I₃ = 1 A.",
+    "porque": "Fontes e resistências idênticas geram contribuições simétricas de corrente que se somam igualmente no nó central."
+   },
+   {
+    "ajuste": {"V1": 0, "V2": 18, "R1": 10, "R2": 5},
+    "observe": "A fonte esquerda vai a 0 V e o nó assume V_n = 9 V. A corrente pelo ramo 1 inverte em vermelho para I₁ = −0,9 A, enquanto entram I₂ = 1,8 A e saem I₃ = 0,9 A.",
+    "porque": "Com V₁ aterrada (0 V), o ramo 1 comporta-se como um segundo caminho de saída em paralelo ao resistor de 10 Ω, dividindo igualmente os 1,8 A vindos do ramo 2."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Análise nodal como consequência direta da conservação de carga",
+    "texto": "Na equação do laboratório, (V₁ − V_n)/R₁ + (V₂ − V_n)/R₂ = V_n/10, cada termo representa a corrente entrando ou saindo do nó central pela lei de Ohm aplicada às diferenças de potencial. Essa formulação une a primeira lei de Kirchhoff (conservação de carga em um nó estacionário) à lei das malhas, pois usar um potencial único V_n relativo ao terra já garante automaticamente que a soma das quedas de tensão em qualquer malha fechada seja nula. Na cena, o perfil branco ligando as barras V₁, V_n e V₂ visualiza essa ideia: a corrente em cada resistor sempre flui do potencial mais alto para o mais baixo, com intensidade proporcional ao desnível dividido pela resistência."
+   },
+   {
+    "titulo": "Quando uma fonte funciona contra o próprio sentido positivo",
+    "texto": "Em circuitos com múltiplas fontes, é comum que uma bateria de menor tensão receba corrente pelo seu terminal positivo em vez de fornecê-la. Isso aparece claramente no ajuste V₁ = 24 V e V₂ = 4 V, no qual V_n = 13 V supera V₂ e produz I₂ = −0,9 A. O sinal negativo não significa erro nem corrente negativa absoluta: indica apenas que o sentido real é contrário ao sentido arbitrado inicialmente na equação (entrando no nó). Nessa situação, a fonte V₂ absorve energia elétrica à taxa V₂·|I₂|, atuando como receptor, enquanto a fonte V₁ fornece energia suficiente para sustentar ambos os caminhos."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Trocar o sinal na equação no meio da conta ao suspeitar que uma corrente será negativa.",
+    "correcao": "Mantenha a convenção escolhida do início ao fim; como mostra a seta vermelha na cena, o sinal negativo no resultado já revela automaticamente o sentido real oposto."
+   },
+   {
+    "erro": "Somar as tensões das fontes diretamente como se estivessem sempre em série.",
+    "correcao": "As fontes estão em ramos distintos conectados em paralelo ao nó central; é o potencial V_n que acopla os dois ramos."
+   },
+   {
+    "erro": "Achar que o nó central acumula carga elétrica quando entram duas correntes.",
+    "correcao": "No regime estacionário, toda carga que entra por segundo sai na mesma taxa, mantendo I₁ + I₂ − I₃ = 0."
+   }
+  ],
+  "noMundoReal": [
+   "Redes de distribuição de energia e microrredes com painéis solares usam análise nodal para calcular correntes em cada ramal quando várias fontes operam simultaneamente.",
+   "Em placas eletrônicas de computadores, divisores e redes resistivas garantem níveis estáveis de tensão de referência entre diferentes estágios do circuito."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "No circuito da cena, se V₁ = 12 V, V₂ = 6 V, R₁ = 10 Ω e R₂ = 20 Ω, por que a corrente I₂ no ramo direito é zero?",
+    "opcoes": ["Porque R₂ é infinita.", "Porque o potencial do nó V_n iguala V₂ = 6 V, anulando a ddp em R₂.", "Porque V₁ bloqueia o resistor central.", "Porque a soma das correntes é maior que zero."],
+    "correta": 1,
+    "explicacao": "Com V_n = 6 V = V₂, a diferença de potencial (V₂ − V_n) sobre R₂ é nula, resultando em I₂ = 0 A."
+   },
+   {
+    "pergunta": "O que significa obter I₂ = −0,9 A na convenção adotada para o nó?",
+    "opcoes": ["Que a corrente está saindo do nó pelo ramo 2, rumo à fonte V₂.", "Que o resistor R₂ está quebrado.", "Que a conservação de carga falhou.", "Que o potencial V_n é negativo."],
+    "correta": 0,
+    "explicacao": "Adotou-se I₂ entrando no nó como positivo; o sinal negativo indica que 0,9 A deixam o nó em direção ao ramo 2."
+   },
+   {
+    "pergunta": "Qual lei física fundamenta a equação das malhas de Kirchhoff em circuitos estacionários?",
+    "opcoes": ["Conservação da quantidade de movimento.", "Conservação de energia.", "Lei da gravitação universal.", "Princípio da incerteza."],
+    "correta": 1,
+    "explicacao": "Como o campo eletrostático é conservativo, o ganho e a perda de energia potencial por carga ao percorrer uma malha fechada somam zero."
+   }
+  ],
+  "escala": "Os comprimentos dos resistores acompanham R₁ e R₂, as barras de potencial usam escala linear de 0 a 24 V e as barras de corrente compartilham a mesma escala em cada ajuste. A velocidade das cargas é ilustrativa.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "10.3"}]
+ },
+ {
+  "id": "t_176",
+  "titulo3d": "Potência elétrica e consumo de energia",
+  "oQueObservar": [
+   "À esquerda, a bobina aquecida mostra a potência elétrica P do aparelho: quanto maior P, mais rápido gira o disco ciano do medidor e mais intenso fica o fluxo de cargas.",
+   "No canto inferior esquerdo, o setor laranja do mostrador representa a fração das 24 horas diárias em que o aparelho permanece ligado.",
+   "No centro, a grade de 30 posições exibe um bloco por dia: a altura das colunas amarelas acompanha o consumo diário (E_dia), e apenas os dias ativos ficam acesos.",
+   "À direita, as três barras verticais mostram a energia total consumida (ciano), o custo hipotético (verde) e a tarifa adotada (rosa)."
+  ],
+  "experimentos": [
+   {
+    "ajuste": {"P": 1000, "hours": 2, "days": 30, "tariff": 1},
+    "observe": "Todas as 30 colunas ficam acesas com consumo diário de 2 kWh/dia. Ao fim do mês, a energia acumulada soma 60 kWh (216 MJ) e o custo hipotético marca R$ 60,00.",
+    "porque": "Com 1 kW ligado por 2 h/dia, consomem-se 2 kWh por dia; em 30 dias, o produto P·t totaliza 60 kWh, custando R$ 60,00 à tarifa de R$ 1,00/kWh."
+   },
+   {
+    "ajuste": {"P": 5000, "hours": 0.5, "days": 30, "tariff": 0.8},
+    "observe": "A bobina aquece em vermelho e o disco gira bem depressa, mas o setor do relógio diário encolhe para apenas meia hora. Cada dia consome 2,5 kWh/dia, somando 75 kWh (270 MJ) e o mesmo custo de R$ 60,00.",
+    "porque": "Embora a potência seja cinco vezes maior (5 kW), o tempo diário é quatro vezes menor (0,5 h); com a tarifa de R$ 0,80/kWh, o gasto mensal iguala os R$ 60,00 do caso anterior."
+   },
+   {
+    "ajuste": {"P": 200, "hours": 10, "days": 30, "tariff": 1},
+    "observe": "O disco gira devagar sob 200 W, mas o setor laranja ocupa quase metade do relógio diário (10 h). As colunas mantêm 2 kWh/dia e o total volta exatamente a 60 kWh (216 MJ) e R$ 60,00.",
+    "porque": "Energia é o produto de potência por tempo: 0,2 kW × 10 h equivale aos mesmos 2 kWh diários de 1 kW × 2 h."
+   },
+   {
+    "ajuste": {"P": 2000, "hours": 3, "days": 15, "tariff": 1.5},
+    "observe": "Apenas metade das colunas (15 dias) sobe para 6 kWh/dia, enquanto a barra rosa da tarifa alcança três quartos da altura. O consumo atinge 90 kWh (324 MJ) e o custo sobe para R$ 135,00.",
+    "porque": "Multiplicar 2 kW por 3 h/dia e por 15 dias gera 90 kWh; aplicando R$ 1,50/kWh obtém-se R$ 135,00."
+   }
+  ],
+  "aprofundamento": [
+   {
+    "titulo": "Diferença física entre watt (potência) e quilowatt-hora (energia)",
+    "texto": "Na conta de luz e nos manuais de eletrodomésticos, confundir potência com energia é um dos equívocos mais comuns. Potência elétrica em watts (W = J/s) expressa a rapidez com que o aparelho converte energia elétrica em térmica, luminosa ou mecânica; na cena, isso controla a velocidade do disco medidor. Já o consumo elétrico é energia total acumulada no tempo (E = P·Δt). Como 1 kW equivale a 1.000 J/s e 1 hora tem 3.600 s, um quilowatt-hora corresponde exatamente a 3,6 milhões de joules (3,6 MJ). Por isso, o consumo é proporcional ao volume total das colunas acesas na grade mensal."
+   },
+   {
+    "titulo": "Aparelhos de alta potência versus uso contínuo prolongado",
+    "texto": "Um chuveiro elétrico de 5.000 W assusta pela potência elevada, mas costuma operar por intervalos curtos ao longo do dia. Em contrapartida, aparelhos de potência bem menor, como geladeiras, roteadores ou lâmpadas antigas ligados por muitas horas diárias, podem igualar ou superar o consumo mensal de cargas potentes. Nos experimentos da cena, 200 W ligados por 10 h/dia produzem exatamente os mesmos 60 kWh mensais que 1.000 W ligados por 2 h/dia. Planejar eficiência energética exige analisar conjuntamente potência nominal, tempo efetivo de operação e tarifa aplicada, além de evitar desperdícios em modo de espera."
+   }
+  ],
+  "errosComuns": [
+   {
+    "erro": "Tratar kWh como unidade de potência ou escrever 'kW/h'.",
+    "correcao": "Quilowatt-hora é produto de potência (kW) por tempo (h), portanto mede energia (1 kWh = 3,6 MJ), nunca energia por hora."
+   },
+   {
+    "erro": "Esquecer de dividir a potência em watts por 1.000 ao calcular kWh.",
+    "correcao": "Multiplique os watts por 10⁻³ antes de multiplicar por horas e dias; 1.000 W equivalem a 1 kW, gerando 60 kWh em 60 horas de uso."
+   },
+   {
+    "erro": "Assumir que o aparelho mais potente sempre gera a maior conta mensal.",
+    "correcao": "Compare os experimentos de 5.000 W por 0,5 h e 200 W por 10 h: o consumo total depende do produto P × horas × dias."
+   }
+  ],
+  "noMundoReal": [
+   "Etiquetas de eficiência energética (como o selo Procel) informam o consumo mensal estimado em kWh para que consumidores comparem geladeiras e condicionadores de ar antes da compra.",
+   "Medidores inteligentes de concessionárias registram o consumo por faixa horária, permitindo identificar picos de demanda e reduzir desperdícios residenciais ou industriais."
+  ],
+  "perguntas": [
+   {
+    "pergunta": "Um aquecedor de 1.500 W permanece ligado 4 horas por dia durante 10 dias. Qual é a energia elétrica consumida?",
+    "opcoes": ["60 kWh", "600 kWh", "6 kWh", "15 kWh"],
+    "correta": 0,
+    "explicacao": "Convertendo 1.500 W = 1,5 kW, tem-se E = 1,5 × 4 × 10 = 60 kWh."
+   },
+   {
+    "pergunta": "A quanto equivale 1 kWh no Sistema Internacional (em joules)?",
+    "opcoes": ["1.000 J", "3.600 J", "3,6 × 10⁶ J", "60.000 J"],
+    "correta": 2,
+    "explicacao": "1 kWh = 1.000 J/s × 3.600 s = 3,6 × 10⁶ J (3,6 MJ)."
+   },
+   {
+    "pergunta": "Comparando um ferro de 1.200 W usado 1 h/dia com uma TV de 150 W usada 8 h/dia durante o mesmo mês, qual consome mais energia?",
+    "opcoes": ["O ferro, por ter maior potência.", "A TV, por ficar mais tempo ligada.", "Consomem exatamente a mesma energia diária e mensal.", "Não é possível comparar sem saber a tarifa."],
+    "correta": 2,
+    "explicacao": "Ambos consomem 1,2 kW × 1 h = 0,15 kW × 8 h = 1,2 kWh por dia."
+   }
+  ],
+  "escala": "O setor do relógio representa exatamente a fração de 24 horas diárias e o número de colunas acesas corresponde aos dias selecionados. As alturas das colunas e das barras de energia e custo usam escala logarítmica para manter legibilidade em toda a faixa; a rotação do disco é ilustrativa.",
+  "referencias": [{"obra": "OpenStax University Physics Volume 2", "secao": "9.5"}]
+ }
+]

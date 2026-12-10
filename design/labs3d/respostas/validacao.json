@@ -1,6 +1,134 @@
 {
- "quando": "2026-12-09T22:41:07.384Z",
+ "quando": "2026-12-10T02:01:51.074Z",
  "lotes": {
+  "10": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_157": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 32
+    },
+    "t_158": {
+     "erros": [],
+     "avisos": [],
+     "estados": 10,
+     "objetosMax": 23
+    },
+    "t_159": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 28
+    },
+    "t_160": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 24
+    },
+    "t_161": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 26
+    },
+    "t_162": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 43
+    }
+   },
+   "apoio": {
+    "t_157": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_158": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_159": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_160": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_161": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_162": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "11": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_163": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 12
+    },
+    "t_164": {
+     "erros": [],
+     "avisos": [],
+     "estados": 15,
+     "objetosMax": 47
+    },
+    "t_165": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 16
+    },
+    "t_166": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 21
+    },
+    "t_167": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 31
+    }
+   },
+   "apoio": {
+    "t_163": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_164": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_165": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_166": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_167": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
   "12": {
    "aprovado": true,
    "erros": 0,
@@ -64,6 +192,476 @@
      "avisos": []
     },
     "t_173": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "13": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_174": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 31
+    },
+    "t_175": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 54
+    },
+    "t_176": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 23
+    }
+   },
+   "apoio": {
+    "t_174": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_175": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_176": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "01": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_122": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 52
+    },
+    "t_123": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 68
+    },
+    "t_124": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 43
+    }
+   },
+   "apoio": {
+    "t_122": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_123": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_124": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "02": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_125": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 39
+    },
+    "t_126": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 37
+    },
+    "t_127": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 28
+    },
+    "t_128": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 17
+    },
+    "t_129": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 30
+    },
+    "t_130": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 18
+    }
+   },
+   "apoio": {
+    "t_125": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_126": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_127": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_128": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_129": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_130": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "03": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_131": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 83
+    }
+   },
+   "apoio": {
+    "t_131": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "04": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_132": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 35
+    },
+    "t_133": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 34
+    },
+    "t_134": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 45
+    },
+    "t_135": {
+     "erros": [],
+     "avisos": [],
+     "estados": 15,
+     "objetosMax": 27
+    },
+    "t_136": {
+     "erros": [],
+     "avisos": [],
+     "estados": 10,
+     "objetosMax": 32
+    },
+    "t_137": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 20
+    }
+   },
+   "apoio": {
+    "t_132": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_133": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_134": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_135": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_136": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_137": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "05": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_138": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 16
+    },
+    "t_139": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 25
+    }
+   },
+   "apoio": {
+    "t_138": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_139": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "06": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_140": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 20
+    },
+    "t_141": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 28
+    },
+    "t_142": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 15
+    },
+    "t_143": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 16
+    },
+    "t_144": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 19
+    },
+    "t_145": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 28
+    }
+   },
+   "apoio": {
+    "t_140": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_141": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_142": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_143": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_144": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_145": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "07": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_146": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 15
+    },
+    "t_147": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 19
+    },
+    "t_148": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 24
+    },
+    "t_149": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 20
+    }
+   },
+   "apoio": {
+    "t_146": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_147": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_148": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_149": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "08": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_150": {
+     "erros": [],
+     "avisos": [],
+     "estados": 10,
+     "objetosMax": 23
+    },
+    "t_151": {
+     "erros": [],
+     "avisos": [],
+     "estados": 13,
+     "objetosMax": 9
+    },
+    "t_152": {
+     "erros": [],
+     "avisos": [],
+     "estados": 12,
+     "objetosMax": 11
+    },
+    "t_153": {
+     "erros": [],
+     "avisos": [],
+     "estados": 10,
+     "objetosMax": 20
+    },
+    "t_154": {
+     "erros": [],
+     "avisos": [],
+     "estados": 15,
+     "objetosMax": 16
+    },
+    "t_155": {
+     "erros": [],
+     "avisos": [],
+     "estados": 16,
+     "objetosMax": 26
+    }
+   },
+   "apoio": {
+    "t_150": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_151": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_152": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_153": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_154": {
+     "erros": [],
+     "avisos": []
+    },
+    "t_155": {
+     "erros": [],
+     "avisos": []
+    }
+   },
+   "gerais": []
+  },
+  "09": {
+   "aprovado": true,
+   "erros": 0,
+   "cenas": {
+    "t_156": {
+     "erros": [],
+     "avisos": [],
+     "estados": 18,
+     "objetosMax": 32
+    }
+   },
+   "apoio": {
+    "t_156": {
      "erros": [],
      "avisos": []
     }

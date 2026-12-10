@@ -48,7 +48,7 @@ once('</head>','<style id="tutor-home-design">\n'+chat_css+'\n'+(SRC/'tutor_home
 once('</head>','<style id="lab-scenes-design">\n'+(SRC/'lab_scenes.css').read_text(encoding='utf-8')+'\n</style>\n</head>')
 once('</head>','<style id="app-shell-design">\n'+(SRC/'app_shell.css').read_text(encoding='utf-8')+'\n</style>\n</head>')
 engine_end=s.index('</script>',s.index('<script id="labs-engine">'))+len('</script>')
-scene_modules=['vendor_three.js','lab_scene_engine.js','lab_scene_kit.js','lab_scene_kits3d.js']+sorted(p.name for p in SRC.glob('lab_scenes_*.js'))+['lab_scene_attach.js']
+scene_modules=['vendor_three.js','lab_scene_visual3d.js','lab_scene_desempenho3d.js','lab_scene_engine.js','lab_scene_kit.js','lab_scene_kits3d.js']+sorted(p.name for p in SRC.glob('lab_scenes_*.js'))+['lab_scene_attach.js']
 modules=['compiled_content.js','editorial_corrections.js','questions_core.js','study_route_core.js','tutor_plan_core.js','np_plan_bridge.js','np_art.js','activity_insights.js','gamificacao.js','labs_expansion.js',*scene_modules,'questions_ui.js','compiled_theory.js','theory_core.js','theory_ui.js','tutor_client.js','tutor_ui.js','app_shell.js']
 inject='\n<script id="questions-and-curriculum">\n'+'\n'.join((SRC/name).read_text() for name in modules)+'\n</script>\n'
 s=s[:engine_end]+inject+s[engine_end:]
