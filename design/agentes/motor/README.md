@@ -14,7 +14,8 @@ A onda seguinte só começa quando o Claude revisar e aprovar a anterior. O 2D v
 | 3 | Motor·Kits | `M4_kits.md` | `src/lab_scene_kits3d.js` |
 | 4 | Motor·QA | `M5_qa.md` (parte "depois") | `design/labs3d/prints_motor/depois/` + relatório |
 
-Regras comuns: Three.js vem de `window.EXATAS_THREE` (r187, `src/vendor_three.js`, gerado: não edite). Disponíveis:
-`MeshPhysicalMaterial`, sombras do `WebGLRenderer`, `HemisphereLight`/`DirectionalLight`. **Não** disponíveis: `PMREMGenerator`,
-`RoomEnvironment`, `EffectComposer`/bloom (se precisar, escreva no fim da conversa: o Claude regenera o pacote).
+Regras comuns: Three.js vem de `window.EXATAS_THREE` (r187, `src/vendor_three.js`, gerado por
+`design/labs3d/gerar_vendor_three.mjs`: não edite). Desde 09/12 o pacote traz `MeshPhysicalMaterial`, `PCFShadowMap` (na r187
+é a sombra suave), `AgXToneMapping`, `NeutralToneMapping`, `PMREMGenerator` e `RoomEnvironment`. **Não** traz
+`EffectComposer`/bloom (se precisar, escreva no fim da conversa). Onda 1 aprovada e ligada no build (09/12).
 O contrato das cenas não muda: as respostas dos lotes 01–12 têm de funcionar sem edição.
