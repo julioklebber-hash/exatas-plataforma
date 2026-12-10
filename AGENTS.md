@@ -12,10 +12,10 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 | **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. **Aguardando:** começa só na Etapa C do `design/agentes/PLANO_FASE2.md`. |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
 | **ChatGPT (chat)** | Consultor de design: opina sobre prints e resumos; não edita arquivos. |
-| **Claude** | Supervisor: escreve as tarefas, revisa, roda os testes, faz os commits e envia ao GitHub. |
+| **Claude** | **Validador**: revisa o que os agentes entregam, roda todos os testes, aprova ou devolve, faz os commits e envia ao GitHub. |
 
-Dois agentes nunca trabalham nos mesmos arquivos ao mesmo tempo. No Antigravity, peça confirmação do usuário antes de
-rodar comandos no terminal; o navegador embutido serve só para abrir o HTML gerado e conferir a tela (sem login, sem
+Dois agentes nunca trabalham nos mesmos arquivos ao mesmo tempo. Pode rodar build, testes e `npm` no terminal sem pedir
+confirmação; o navegador embutido serve só para abrir o HTML gerado e conferir a tela (sem login, sem
 formulários, sem sites externos). Ao terminar, liste no fim da conversa: arquivos alterados, como testou e o resultado.
 
 Faça só o que é do seu papel. Se a tarefa pedida não for do seu papel, pare e avise.
@@ -54,13 +54,25 @@ Faça só o que é do seu papel. Se a tarefa pedida não for do seu papel, pare 
 - Código novo entra pela lista `modules` do `build.py` (ou pela emenda logo após `tutor_home.js`, se precisar de `state`/`renderApp`).
 - `src/np_plan_bridge.js` é cópia idêntica de `design/novo_painel/plan_bridge.js`: mude os dois juntos e rode o teste do plano.
 
+## Liberdade dos agentes (decisão do dono, 10/12/2026)
+
+Para agilizar, os agentes podem fazer **todas as mudanças necessárias na plataforma**, inclusive no motor
+(`src/lab_scene_engine.js`), nos kits (`src/lab_scene_kits3d.js`), no `src/build.py`, nos CSS/JS e nos testes, desde que:
+- o arquivo seja o **arquivo dono** da sua tarefa naquele momento (o coordenador do teamwork divide os arquivos);
+- testes adaptados a mudanças **intencionais** fiquem registrados em `design/agentes/design/TESTES_ADAPTADOS.md`, sem
+  afrouxar checks de comportamento;
+- **pacotes npm** podem ser instalados se tiverem licença MIT, BSD, Apache-2.0 ou ISC (ou fontes OFL), com versão fixa no
+  `package.json`; liste cada um no fim da conversa. Tudo o que a página usa entra **dentro do HTML** (empacotado como
+  `src/vendor_three.js` ou embutido no CSS): a plataforma funciona offline e continua com exatamente 5 `<script>`;
+- build e **todos** os testes passem antes de entregar.
+
 ## Nunca
 
-1. Commitar, fazer merge, criar branch ou enviar ao GitHub: os agentes deixam os arquivos prontos na pasta; o Claude revisa e commita.
-2. Escrever no Supabase/banco, rodar migração/deploy ou mexer em segredo sem aprovação explícita do dono. Use só repositórios aprovados e não rode instaladores de terceiros.
+1. Commitar, fazer merge, criar branch ou enviar ao GitHub: o Claude valida e commita.
+2. Escrever no Supabase/banco, rodar migração/deploy ou mexer em segredo sem aprovação explícita do dono.
 3. Colocar chave/token/segredo em código, commit, log, PR ou prompt.
-4. Instalar dependências, alterar o HTML gerado ou alterar o motor (`src/lab_scene_engine.js`) e os kits (`src/lab_scene_kits3d.js`) fora das microtarefas do motor que os tenham como arquivo dono.
-5. Afrouxar testes para fazê-los passar. Adaptar uma asserção a uma mudança **intencional** pedida na tarefa é permitido, com registro em `design/agentes/design/TESTES_ADAPTADOS.md`.
-6. Em cenas 3D, mexer fora de `design/labs3d/respostas/` (o validador atualiza `respostas/validacao.json`, isso é normal); defeito em kit/motor: descreva, não corrija.
+4. Copiar código, CSS, ícones ou textos de projetos GPL/AGPL ou de outros sites (só ideias); editar à mão arquivos gerados
+   (`Exatas_Labs_Questoes_Integradas.html`, `src/compiled_*.js`, `src/vendor_three.js`).
+5. Afrouxar testes para fazê-los passar, ou apagar dados/progresso do aluno.
 
 Na dúvida, pare e pergunte ao usuário. Todo trabalho é revisado pelo Claude antes de entrar na plataforma.
