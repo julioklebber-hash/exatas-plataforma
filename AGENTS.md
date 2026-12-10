@@ -6,7 +6,7 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 
 | Quem | Faz |
 |---|---|
-| **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 12 a 43. Só mexe em `design/labs3d/respostas/`. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote12.md`. |
+| **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 12 a 43. Só mexe em `design/labs3d/respostas/`. Tarefa atual: `design/agentes/TAREFA_LABS3D_motor.md` (nela o dono autorizou mexer no motor e nos kits 3D); depois o lote 13. |
 | **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez (`design/agentes/TAREFA_DESIGN_NN_*.md`). Só mexe nos arquivos que a tarefa citar. Plano geral: `design/agentes/PLANO_FASE2.md`. |
 | **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. **Aguardando:** começa só na Etapa C do `design/agentes/PLANO_FASE2.md`. |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
@@ -24,7 +24,7 @@ Faça só o que é do seu papel. Se a tarefa pedida não for do seu papel, pare 
 1. Leia `INSTRUCOES_PARA_OUTRA_IA.md` inteiro (fonte canônica de onde pode/não pode mexer).
 2. Para cenas 3D, leia `design/labs3d/INSTRUCOES_AGENTES.md` e `design/labs3d/CONTRATO_3D.md`.
 3. Confirme com o usuário que nenhuma outra IA/sessão edita a pasta ao mesmo tempo.
-4. Rode build e testes antes de mudar, para ter o ponto de partida. Tarefa 3D atual: `design/agentes/TAREFA_LABS3D_lote12.md`.
+4. Rode build e testes antes de mudar, para ter o ponto de partida. Tarefa 3D atual: `design/agentes/TAREFA_LABS3D_motor.md`.
 
 ## Comandos (PowerShell, na raiz `pkg_homolog`)
 
