@@ -34,6 +34,7 @@ Faça só o que é do seu papel. Se a tarefa pedida não for do seu papel, pare 
 ## Antes de começar
 
 1. Leia `INSTRUCOES_PARA_OUTRA_IA.md` inteiro (fonte canônica de onde pode/não pode mexer).
+   **Mexeu em tela, CSS ou visual?** Leia antes `design/agentes/GUIA_DESIGN.md` (obrigatório; o validador devolve o que não seguir).
 2. Para cenas 3D, leia `design/labs3d/INSTRUCOES_AGENTES.md` e `design/labs3d/CONTRATO_3D.md`.
 3. Confirme com o usuário que nenhuma outra IA/sessão edita a pasta ao mesmo tempo.
 4. Rode build e testes antes de mudar, para ter o ponto de partida. Tarefas 3D atuais: `design/agentes/TAREFA_LABS3D_lote13.md` e as do motor em `design/agentes/motor/`.
