@@ -7,7 +7,8 @@ lotes 15–43 já nascem no padrão novo e os lotes 01–14 migram aos poucos. L
 
 Ordem (11/12): **L1 entra já na onda 1 do design** (é tela). L2–L5 mexem no motor e ficam para depois do design.
 
-## L1 — Tela do Lab aberto · **onda 1 do design (11/12), agente "Design·Lab"**
+## L1 — Tela do Lab aberto · **onda 1 do design (11/12), agente "Design·Lab"** · composição da seção 4 de
+`ESPEC_VISUAL_ASTRA.md` ("Lab aberto"), com fidelidade máxima
 Donos: `src/telas/lab_aberto.css` e `src/telas/lab_aberto.js` (novos; a A2 inclui a pasta `src/telas/` no build) e, em
 `src/platform_observatorio_original.html`, **só a seção da página do Lab**. Não mexa no `build.py`: se um `once(...)` dele
 quebrar por causa da sua mudança, descreva a troca no relatório e o agente da A2 aplica. A previsão guiada continua, mas

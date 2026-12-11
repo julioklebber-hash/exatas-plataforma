@@ -3,11 +3,12 @@ Um agente por tela, em paralelo. Cada um é dono **só** de `src/telas/<tela>.cs
 no build pela pasta) e registra a tela com `window.ExatasTelas.registrar(...)` (A2). Use os componentes `.x-*` e os
 ícones da A3; nada de cor, raio ou tamanho fixo fora dos tokens. Os dados vêm das funções que já existem (gamificação,
 progresso, plano, questões, Labs): **leia, não duplique**. Se precisar mudar um arquivo antigo, peça no relatório.
-Base: `AUDITORIA_DESIGN_ASTRA.md` §3 e §5, `REFERENCIA_ASTRA.md` §5, `GUIA_DESIGN.md`. Nada copiado da referência.
+**Régua: `ESPEC_VISUAL_ASTRA.md` §3–§5 — composição, medidas e proporções o mais idênticas possível.** Apoio:
+`AUDITORIA_DESIGN_ASTRA.md`, `REFERENCIA_ASTRA.md` §5, `GUIA_DESIGN.md`. Textos, ícones e ilustrações são nossos.
 
-- **B1 Início** (`inicio`): saudação curta; **orbe central** com a próxima ação real ("Continuar: <assunto>" ou "Montar
-  meu plano" no primeiro uso); chips de ofensiva e meta do dia no topo; no máximo 3 cartões abaixo (missões de hoje,
-  continuar de onde parou, revisão pendente). Sem números zerados em destaque: estado vazio com uma ação.
+- **B1 Início** (`inicio`): igual à espec — acima da dobra **só** a saudação e o **orbe central**, que abre a próxima
+  ação real ("continuar <assunto>" ou "montar meu plano" no primeiro uso). Ofensiva e meta: no pé do trilho (computador)
+  e em chips no topo (celular). Missões e "continuar de onde parou" só abaixo da dobra, no máximo 2 cartões.
 - **B2 Provas** (`provas`): "Criar preparação" (prova-alvo + data → plano até a data) em destaque; "Comece por": seus
   arquivos (em breve, onda 3), currículo (Mat., Fís., Quí., Bio. → módulos → assunto), provas oficiais (ENEM por área agora;
   vestibulares na Etapa C). Detalhe da prova em folha: tópicos numerados, nº de questões, o que inclui, "Começar".

@@ -3,7 +3,8 @@ Leia `AGENTS.md`, `design/agentes/GUIA_DESIGN.md`, `design/agentes/AUDITORIA_DES
 Donos (só arquivos novos): `src/componentes_exatas.css`, `src/icones_exatas.js`, `design/vitrine_componentes.html`,
 `tests/check_componentes.js`, `tests/check_design_metricas.mjs`. **Não mexa** em `tema_exatas.css` (A1), `build.py` (A2)
 nem em telas existentes. Use só as variáveis do tema (`--lx-*`, `--c-*`, `--fs-*`, `--sp-*`, `--r-*`, `--sh-*`); a A1
-muda os valores, os nomes ficam.
+muda os valores, os nomes ficam. **Cada componente copia as medidas de `design/agentes/astra/ESPEC_VISUAL_ASTRA.md`** (alturas de 40/44/48/52 px,
+raios, preenchimentos, tamanhos de texto, orbe 340/132/104 px, barra do tutor 340 × 60).
 
 ## 1. Métricas (faça primeiro)
 `tests/check_design_metricas.mjs` lê `src/*.css` e o HTML gerado e imprime: `!important`, cores fixas fora do arquivo de

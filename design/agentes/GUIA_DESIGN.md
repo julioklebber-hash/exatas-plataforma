@@ -9,15 +9,16 @@ conflito: **dono > este guia > tarefa > sugestões de skill**. O validador (Clau
 - **Público:** estudantes de 15 a 20 anos se preparando para ENEM e vestibulares de Exatas. Não é app infantil nem
   painel corporativo: é um **app de estudos gamificado, sério e caprichado**.
 - **Sensação:** escuro "espacial", organizado, motivador. O aluno abre e sabe em 3 segundos o que fazer hoje.
-- **Referência (desde 10/12/2026): Astra AI** — ver `REFERENCIA_ASTRA.md` e a arquitetura em `PLANO_ASTRA.md`. Siga a
-  estrutura e o clima; nunca copie imagem, ícone, ilustração, texto, marca ou nome de recurso de ninguém.
+- **Referência (desde 10/12/2026): app da Astra AI, com fidelidade máxima (dono, 11/12).** A régua é
+  `astra/ESPEC_VISUAL_ASTRA.md` (medidas, cores, fontes, composição e comportamento medidos no app): reproduza o mais
+  idêntico possível. São nossos e nunca copiados: nome, logo, textos, ícones, ilustrações, a fonte pixel deles e o código.
 
 ## 2. Decisões fixas do dono (não discuta, aplique)
 | Tema | Decisão |
 |---|---|
 | Tema | **Escuro "espacial" é o padrão** (fundo quase preto com estrelas discretas, brilho azul-violeta); claro como opção |
-| Navegação | **Pílula embaixo** (Início, Provas, Aplicativos, Eu) + botão **"+"** + barra **"Pergunte ao tutor"**, no celular e no computador |
-| Fonte | **Plus Jakarta Sans** (OFL), embutida, uma família, pesos variáveis; números `tabular-nums` |
+| Navegação | Computador: **trilho lateral de 80 px**; celular: **pílula embaixo** + **"+"**; nos dois, barra **"Pergunte ao tutor"** fixa embaixo (Início, Provas, Aplicativos, Eu) |
+| Fonte | **Figtree** em tudo, **JetBrains Mono** em rótulos/números, fonte pixel OFL só em destaques (todas OFL, embutidas) |
 | Disciplinas | Matemática **azul**, Física **laranja**, Química **roxo**, Biologia **verde** — sempre as mesmas |
 | Proibido | mascote, foto do aluno (avatar com a inicial pode), ranking/placar entre alunos, videoaulas, emojis como ícone, setas de texto nos botões, números inventados |
 | Material do aluno | **Permitido (10/12):** o aluno envia PDF, fotos, anotações e provas antigas; a plataforma lê e monta o plano |
@@ -106,7 +107,7 @@ a disciplina, controles do Lab com os mesmos componentes do resto (≥ 40 px). O
 - [ ] Sem vidro/blur, sem brilho exagerado, no máximo 2 sombras.
 - [ ] Tudo alinhado na grade; nenhum lado vazio; cartões lado a lado com a mesma altura.
 - [ ] Dados reais ou estado vazio honesto; nenhum número de enfeite.
-- [ ] Fonte Plus Jakarta Sans em tudo (exceto texto corrido da teoria, se aprovado).
+- [ ] Figtree em tudo; JetBrains Mono só em rótulos e números; pixel só na saudação e no destaque do título-herói.
 
 ## 14. Como usar a skill `ui-ux-pro-max` (instalada em `.agents/skills/`)
 Rode no PowerShell, na raiz `pkg_homolog` (no Windows é `py`, não `python3`):

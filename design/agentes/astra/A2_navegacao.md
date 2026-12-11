@@ -4,10 +4,13 @@ Donos: `src/nav_exatas.js` e `src/nav_exatas.css` (novos) e o `src/build.py` (s�
 (`savedTheme ||= 'dark'`) e a inclusão de `src/fontes_exatas.css` (criado pela A1; inclua só se o arquivo existir). Não mexa em `tema_exatas.css` (é da A1): use só as variáveis dele. Leia `AGENTS.md`, `GUIA_DESIGN.md` e
 `PLANO_ASTRA.md` (seção "Arquitetura nova").
 
-1. **Pílula de navegação** fixa embaixo, centralizada, com 4 destinos e ícone + nome: **Início, Provas, Aplicativos, Eu**.
+0. **Medidas e comportamento exatamente como na seção 3 de `design/agentes/astra/ESPEC_VISUAL_ASTRA.md`**: no computador, **trilho
+   lateral de 80 px** (não pílula) com painel de conteúdo de raio 32; no celular, pílula embaixo + "+" de 52 px; nos dois,
+   a barra do tutor fixa embaixo.
+1. **Destinos** (ícone + nome): **Início, Provas, Aplicativos, Eu**.
    Por enquanto cada destino abre a tela atual mais próxima: Início → Visão geral; Provas → Plano semanal; Aplicativos →
    Laboratórios; Eu → Preferências. As outras abas antigas continuam acessíveis pelo menu "+" e por links internos
-   (nada some sem substituto). Ativo destacado; mesmo componente no celular e no computador.
+   (nada some sem substituto). Ativo destacado como na espec (branco no trilho; pílula interna no celular).
 2. **Botão redondo "+"** ao lado da pílula, abrindo uma folha de baixo para cima com grupos (só rótulos e atalhos para o
    que já existe; o que ainda não existe aparece como "Em breve", desabilitado e honesto):
    *Enviar ao tutor* (câmera, fotos, arquivos, questão) · *Plano de estudos* (criar preparação → Plano/Tutor) ·

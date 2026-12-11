@@ -17,7 +17,7 @@ escuro, **uma coisa no centro de cada tela**, o resto escondido atrás do "+" e 
 | Tamanhos de fonte diferentes | 109 | escala de 8 (`--fs-*`) |
 | Raios diferentes | 60 | 4 (`--r-sm/md/lg/pill`) |
 | Sombras diferentes | 40 | 3 |
-| Famílias de fonte | Bahnschrift (2 variáveis), Inter declarada **e nunca carregada** (cai em Segoe UI), monoespaçada | Plus Jakarta Sans + mono do sistema só em rótulos |
+| Famílias de fonte | Bahnschrift (2 variáveis), Inter declarada **e nunca carregada** (cai em Segoe UI), monoespaçada | Figtree + JetBrains Mono só em rótulos |
 | Setas de texto em botões | 9+ (`→ ← ↗ ▾`) | 0 (ícones SVG) |
 | Controles no cabeçalho (computador) | ~16 (10 abas + Mais + busca + foco + cronômetro + tema + modo foco) | pílula com 4 destinos + "+" + barra do tutor |
 

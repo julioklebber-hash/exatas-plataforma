@@ -14,8 +14,8 @@ Continua fora: ranking/placar entre alunos, foto do aluno (avatar com a inicial 
 | **"+"** (botão fixo) | enviar ao tutor (câmera, fotos, arquivos, questão); criar preparação; criar lição (aula guiada, lousa, questionário, flashcards, V/F, lacunas, aula oral); teste-se (simulado escrito); apps | novo |
 | **Barra do tutor** (fixa) | "Pergunte ao tutor" sempre visível acima da navegação | Tutor IA + botão T |
 
-Navegação: **pílula embaixo** (Início, Provas, Aplicativos, Eu) + "+" + barra do tutor, no celular e no computador (no
-computador, conteúdo em coluna central larga). Substitui o menu no topo. **Tema escuro "espacial" é o padrão.**
+Navegação (medidas em `astra/ESPEC_VISUAL_ASTRA.md`): computador com **trilho lateral de 80 px** e coluna de 1064 px;
+celular com **pílula embaixo** + "+"; barra do tutor fixa embaixo nos dois. **Fidelidade máxima ao app da Astra (dono, 11/12).** Substitui o menu no topo. **Tema escuro "espacial" é o padrão.**
 
 ## Foco total no design (dono, 11/12/2026)
 Todos os agentes do Antigravity e o Codex trabalham **só no design** até as metas da `AUDITORIA_DESIGN_ASTRA.md` (§5)
@@ -24,7 +24,7 @@ como está para validação.
 
 ## Ondas (cada item = uma tarefa pequena com arquivo dono; teamwork em paralelo dentro da onda)
 **Onda 1 — fundação** (em paralelo, tarefas em `design/agentes/astra/`)
-- A1 Tema escuro espacial + fonte Plus Jakarta Sans (`A1_tema.md`) · Antigravity "Design·Tema"
+- A1 Tema escuro + fontes Figtree/JetBrains Mono (`A1_tema.md`) · Antigravity "Design·Tema"
 - A2 Navegação nova + integração no `build.py` e pasta `src/telas/` (`A2_navegacao.md`) · Antigravity "Design·Navegação"
 - L1 Tela do Lab aberto, cena primeiro (`L_lab_modelo.md`, só o L1) · Antigravity "Design·Lab"
 - A3 Componentes, ícones e métricas (`A3_componentes.md`) · **Codex**
