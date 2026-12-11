@@ -1,4 +1,5 @@
 # Onda 2 do design — telas novas (começa depois que A1, A2, A3 e L1 forem validados pelo Claude)
+> **Prints de referência:** `design/agentes/astra/prints_referencia/` (ver `LEIA.md` de lá). Entregue com print seu × print da referência lado a lado.
 Um agente por tela, em paralelo. Cada um é dono **só** de `src/telas/<tela>.css` e `src/telas/<tela>.js` (entram sozinhos
 no build pela pasta) e registra a tela com `window.ExatasTelas.registrar(...)` (A2). Use os componentes `.x-*` e os
 ícones da A3; nada de cor, raio ou tamanho fixo fora dos tokens. Os dados vêm das funções que já existem (gamificação,

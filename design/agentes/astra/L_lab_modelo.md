@@ -1,4 +1,5 @@
 # Labs no padrão novo ("Lab-modelo") — decisão do dono, 11/12/2026
+> **Prints de referência:** `design/agentes/astra/prints_referencia/` (ver `LEIA.md` de lá). Entregue com print seu × print da referência lado a lado.
 
 O dono quer os nossos Labs no nível das simulações do Astra (ex.: célula 3D: modelo detalhado, rótulo flutuante, régua de
 escala, painel de atividade ao lado). **A produção de lotes novos fica pausada** até o Lab-modelo ser aprovado; depois os

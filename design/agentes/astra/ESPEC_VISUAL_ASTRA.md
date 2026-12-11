@@ -1,5 +1,9 @@
 # Especificação visual fiel (medida no app da Astra em 11/12/2026) — **a régua de todas as tarefas de design**
 
+**Prints do app (só locais):** `design/agentes/astra/prints_referencia/` — 19 telas do computador e 10 do celular; o
+`LEIA.md` de lá diz qual print usar em cada tarefa. **Compare sua tela com o print lado a lado, na mesma largura**, antes
+de entregar, e inclua os dois no relatório. 
+
 Decisão do dono (11/12): o design deve ficar **o mais idêntico possível** ao app da Astra. Valores abaixo foram medidos
 na tela (estilo calculado), em 1366 × 860 e 375 × 812. Reproduza **layout, medidas, cores, tipografia, espaçamentos e
 comportamento** com fidelidade. Continuam **nossos** (não copie): nome e logo, textos e frases, ícones e ilustrações

@@ -33,3 +33,6 @@ questoes/fontes/
 # Skills de terceiros (UI/UX Pro Max, MIT) instaladas localmente
 .claude/skills/
 .agents/skills/
+
+# Prints de referência do app da Astra: só locais (nunca no GitHub nem no pacote)
+design/agentes/astra/prints_referencia/

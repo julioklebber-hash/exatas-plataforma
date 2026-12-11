@@ -1,4 +1,5 @@
 # A1 — Tema escuro como padrão + fontes · onda 1 · fidelidade máxima à `design/agentes/astra/ESPEC_VISUAL_ASTRA.md`
+> **Prints de referência:** `design/agentes/astra/prints_referencia/` (ver `LEIA.md` de lá). Entregue com print seu × print da referência lado a lado.
 Donos: `src/tema_exatas.css` e `src/fontes_exatas.css` (novo). **Não mexa no `src/build.py`** (é da A2: ela troca o tema
 padrão para escuro e inclui o `fontes_exatas.css`). Leia `AGENTS.md`, `design/agentes/GUIA_DESIGN.md`, `design/agentes/PLANO_ASTRA.md` e `AUDITORIA_DESIGN_ASTRA.md`.
 **Mantenha os nomes das variáveis** (`--lx-*`, `--c-*`, `--fs-*`, `--sp-*`, `--r-*`, `--sh-*`): mude só os valores (outros

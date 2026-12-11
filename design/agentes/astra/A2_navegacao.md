@@ -1,4 +1,5 @@
 # A2 — Navegação nova: pílula, botão "+" e barra do tutor · onda 1
+> **Prints de referência:** `design/agentes/astra/prints_referencia/` (ver `LEIA.md` de lá). Entregue com print seu × print da referência lado a lado.
 Donos: `src/nav_exatas.js` e `src/nav_exatas.css` (novos) e o `src/build.py` (só nesta onda, ninguém mais mexe nele): os
 `once(...)` para ligar os arquivos novos e esconder o menu antigo, a troca do tema padrão para **escuro**
 (`savedTheme ||= 'dark'`) e a inclusão de `src/fontes_exatas.css` (criado pela A1; inclua só se o arquivo existir). Não mexa em `tema_exatas.css` (é da A1): use só as variáveis dele. Leia `AGENTS.md`, `GUIA_DESIGN.md` e

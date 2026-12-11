@@ -1,4 +1,5 @@
 # A3 — Componentes, ícones e métricas de design · onda 1 · **Codex (terminal)**
+> **Prints de referência:** `design/agentes/astra/prints_referencia/` (ver `LEIA.md` de lá). Entregue com print seu × print da referência lado a lado.
 Leia `AGENTS.md`, `design/agentes/GUIA_DESIGN.md`, `design/agentes/AUDITORIA_DESIGN_ASTRA.md` e `PLANO_ASTRA.md`.
 Donos (só arquivos novos): `src/componentes_exatas.css`, `src/icones_exatas.js`, `design/vitrine_componentes.html`,
 `tests/check_componentes.js`, `tests/check_design_metricas.mjs`. **Não mexa** em `tema_exatas.css` (A1), `build.py` (A2)
