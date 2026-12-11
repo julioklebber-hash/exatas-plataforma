@@ -66,6 +66,8 @@ Para agilizar, os agentes podem fazer **todas as mudanças necessárias na plata
 - **pacotes npm** podem ser instalados se tiverem licença MIT, BSD, Apache-2.0 ou ISC (ou fontes OFL), com versão fixa no
   `package.json`; liste cada um no fim da conversa. Tudo o que a página usa entra **dentro do HTML** (empacotado como
   `src/vendor_three.js` ou embutido no CSS): a plataforma funciona offline e continua com exatamente 5 `<script>`;
+- exceção (dono, 11/12/2026): **modelos 3D prontos (GLB)** ficam fora do HTML e carregam ao abrir o Lab, só pelo L5 de
+  `design/agentes/astra/L_lab_modelo.md` (licença CC0 ou CC-BY com crédito; gerados por IA só com aprovação do dono);
 - build e **todos** os testes passem antes de entregar.
 
 ## Nunca

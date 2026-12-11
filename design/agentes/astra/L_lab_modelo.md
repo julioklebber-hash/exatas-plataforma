@@ -37,7 +37,23 @@ Começa **depois** da onda 2 do motor (M3, dono de `lab_scene_engine.js`) e da A
 Prints antes/depois (computador e celular), as duas cenas nos 3 modos, validador de todos os lotes aprovados, todos os
 testes passando, relatório do que ainda fica abaixo da referência (especialmente o realismo orgânico da célula).
 
-## Decisão pendente do dono (o Claude pergunta): modelos 3D detalhados
-Formas orgânicas (célula, órgãos, corpo humano) ficam muito melhores com **modelos 3D prontos** (arquivos GLB) do que com
-geometria procedural. Isso pede: fonte dos modelos (gerados por IA paga, ou modelos de licença livre com crédito) e
-carregar os modelos sob demanda (hoje tudo cabe num HTML offline; modelos pesados não cabem).
+## L5 — Modelos 3D prontos (GLB) · **liberado pelo dono em 11/12/2026** · começa depois do L3 aprovado
+Para formas orgânicas e complexas (célula, órgãos, corpo humano, plantas, animais, equipamentos). Física, química e
+matemática continuam procedurais. Donos: `src/lab_modelos3d.js` (novo), `design/labs3d/gerar_vendor_three.mjs` +
+`src/vendor_three.js` (regenerado), pasta `modelos3d/` e `design/labs3d/modelos/CREDITOS.md`; a ligação no `build.py`
+fica com quem for dono dele no momento.
+- **De onde vêm:** modelos de licença **CC0** ou **CC-BY** (com crédito). Proibido: NC (não comercial), ND, "editorial",
+  licenças de loja que proíbam redistribuir, e qualquer modelo tirado de outro app ou site (inclusive do Astra).
+  **Gerados por IA:** só com aprovação do dono antes de cada geração (custo e termos do serviço).
+- **Créditos:** cada modelo em `CREDITOS.md` (nome, autor, link, licença, o que foi alterado) e, se CC-BY, crédito
+  visível no Lab ("Modelo: autor · licença").
+- **Formato:** GLB otimizado (`@gltf-transform/cli`, MIT), malha com compressão **meshopt** (decodificador MIT embutido no
+  pacote; sem Draco nem KTX2, que pedem arquivos extras), texturas WebP ≤ 2048 px. Meta ≤ 3 MB por modelo, teto 8 MB.
+- **Carregamento:** `GLTFLoader` (three, MIT) entra no pacote pelo `gerar_vendor_three.mjs`. O modelo só é baixado quando
+  o aluno abre o Lab, com progresso visível e cache do navegador. Arquivos em `modelos3d/` ao lado do HTML; hospedagem
+  online (Supabase Storage ou outra) é decidida depois com o dono e precisa de aprovação.
+- **Sem internet, arquivo aberto do disco ou erro:** aparece a cena procedural do mesmo Lab (ela sempre existe), com aviso
+  discreto. Nenhum modelo vai dentro do HTML; continuam exatamente 5 `<script>`.
+- `partes` do L2 apontam para nós/malhas do GLB pelo nome; Identificar e Explorar funcionam igual nas duas versões.
+- **Piloto:** t_263 (célula) com modelo pronto ao lado da versão procedural do L3, prints lado a lado em
+  `design/labs3d/prints_lab_modelo/`, tamanho baixado e FPS no celular. Teste novo: falha no download cai na cena procedural.
