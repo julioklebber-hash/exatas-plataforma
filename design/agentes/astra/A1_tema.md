@@ -1,6 +1,9 @@
 # A1 — Tema escuro "espacial" como padrão + fonte nova · onda 1
 Donos: `src/tema_exatas.css` e `src/fontes_exatas.css` (novo). **Não mexa no `src/build.py`** (é da A2: ela troca o tema
-padrão para escuro e inclui o `fontes_exatas.css`). Leia `AGENTS.md`, `design/agentes/GUIA_DESIGN.md` e `design/agentes/PLANO_ASTRA.md`.
+padrão para escuro e inclui o `fontes_exatas.css`). Leia `AGENTS.md`, `design/agentes/GUIA_DESIGN.md`, `design/agentes/PLANO_ASTRA.md` e `AUDITORIA_DESIGN_ASTRA.md`.
+**Mantenha os nomes das variáveis** (`--lx-*`, `--c-*`, `--fs-*`, `--sp-*`, `--r-*`, `--sh-*`): mude só os valores (outros
+agentes já usam esses nomes em paralelo). Pode criar variáveis novas. Ao mexer num bloco, tire os `!important` que não
+forem necessários.
 
 1. **Tema escuro passa a ser o padrão** (a troca da linha no `build.py` é feita pela A2): deixe as variáveis do escuro como
    a experiência principal; o claro continua no botão de tema.

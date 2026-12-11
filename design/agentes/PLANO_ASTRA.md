@@ -17,17 +17,23 @@ Continua fora: ranking/placar entre alunos, foto do aluno (avatar com a inicial 
 Navegação: **pílula embaixo** (Início, Provas, Aplicativos, Eu) + "+" + barra do tutor, no celular e no computador (no
 computador, conteúdo em coluna central larga). Substitui o menu no topo. **Tema escuro "espacial" é o padrão.**
 
+## Foco total no design (dono, 11/12/2026)
+Todos os agentes do Antigravity e o Codex trabalham **só no design** até as metas da `AUDITORIA_DESIGN_ASTRA.md` (§5)
+serem cumpridas. Motor 3D (M3 em diante), L2–L5 e lotes de Labs ficam pausados; o que estiver em andamento é entregue
+como está para validação.
+
 ## Ondas (cada item = uma tarefa pequena com arquivo dono; teamwork em paralelo dentro da onda)
-**Onda 1 — fundação** (tarefas prontas em `design/agentes/astra/`)
-- A1 Tema escuro espacial + fonte Plus Jakarta Sans (`A1_tema.md`)
-- A2 Navegação nova: pílula, "+" e barra do tutor (`A2_navegacao.md`)
-- (em paralelo, já em curso) motor 3D onda 2 e entrega do lote 14 (Antigravity). Lote 15 cancelado em 11/12.
+**Onda 1 — fundação** (em paralelo, tarefas em `design/agentes/astra/`)
+- A1 Tema escuro espacial + fonte Plus Jakarta Sans (`A1_tema.md`) · Antigravity "Design·Tema"
+- A2 Navegação nova + integração no `build.py` e pasta `src/telas/` (`A2_navegacao.md`) · Antigravity "Design·Navegação"
+- L1 Tela do Lab aberto, cena primeiro (`L_lab_modelo.md`, só o L1) · Antigravity "Design·Lab"
+- A3 Componentes, ícones e métricas (`A3_componentes.md`) · **Codex**
 
-**Onda L — Labs no padrão novo** (`astra/L_lab_modelo.md`, depois da onda 2 do motor e da A2): tela do Lab aberto,
-modos Explorar/Identificar/Desafio, cenas-modelo t_213 e t_263. Lotes novos pausados até a aprovação.
+**Onda L — Labs no padrão novo** (`astra/L_lab_modelo.md`): L1 já está na onda 1 do design; L2–L5 (modos, cenas-modelo,
+modelos GLB) e a onda 2 do motor vêm **depois do design**. Lotes novos pausados até a aprovação.
 
-**Onda 2 — telas** (o Claude escreve depois de validar a onda 1)
-- B1 Início · B2 Provas (catálogo, detalhe da prova, criar preparação) · B3 Aplicativos + Lab aberto · B4 Eu · B5 menu "+"
+**Onda 2 — telas** (`astra/B_telas.md`, depois de validar a onda 1): B1 Início · B2 Provas · B3 Aplicativos · B4 Eu ·
+B5 Tutor · B6 Questões — um agente por tela; Codex faz o QA de cada entrega e, no fim, a limpeza do CSS antigo.
 
 **Onda 3 — funções sem custo de IA**
 - C1 **Envio de material** local: PDF (texto via pdf.js, Apache-2.0), TXT/MD e imagens guardados no navegador

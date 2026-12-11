@@ -5,9 +5,13 @@ escala, painel de atividade ao lado). **A produção de lotes novos fica pausada
 lotes 15–43 já nascem no padrão novo e os lotes 01–14 migram aos poucos. Leia `AGENTS.md`, `GUIA_DESIGN.md`,
 `REFERENCIA_ASTRA.md` (seção 5, "App aberto") e `design/labs3d/CONTRATO_3D.md`. Ideias e estrutura; nada copiado.
 
-Começa **depois** da onda 2 do motor (M3, dono de `lab_scene_engine.js`) e da A2 (dona do `build.py`) serem validadas.
+Ordem (11/12): **L1 entra já na onda 1 do design** (é tela). L2–L5 mexem no motor e ficam para depois do design.
 
-## L1 — Tela do Lab aberto · donos: `src/lab_layout.css`, `src/lab_layout.js` (novos) + `src/build.py`
+## L1 — Tela do Lab aberto · **onda 1 do design (11/12), agente "Design·Lab"**
+Donos: `src/telas/lab_aberto.css` e `src/telas/lab_aberto.js` (novos; a A2 inclui a pasta `src/telas/` no build) e, em
+`src/platform_observatorio_original.html`, **só a seção da página do Lab**. Não mexa no `build.py`: se um `once(...)` dele
+quebrar por causa da sua mudança, descreva a troca no relatório e o agente da A2 aplica. A previsão guiada continua, mas
+vira o **primeiro passo do painel lateral**, depois da cena (hoje ela vem antes e empurra a cena para baixo).
 - **Palco grande** à esquerda (≥ 60% da largura no computador), fundo escuro "espacial" contínuo com o tema.
 - **Barra de cima:** voltar · ícone + título do Lab · "Matéria · Simulação" · botões "Perguntar ao tutor" (abre o tutor com o
   assunto do Lab) e "Opções".

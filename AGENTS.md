@@ -7,10 +7,10 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 | Quem | Faz |
 |---|---|
 | **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 13 a 43. Só mexe em `design/labs3d/respostas/`. Lote 14 entregue (em validação). **Produção de lotes pausada** até o Lab-modelo ser aprovado (`design/agentes/astra/L_lab_modelo.md`). |
-| **Antigravity · agentes "Motor·…"** | Motor 3D novo em ondas, uma microtarefa por agente: `design/agentes/motor/README.md` (Visual, Desempenho, Integração, Kits, QA). Cada um só mexe no **arquivo dono** da sua tarefa; nele o dono autorizou mexer no motor/kits. |
-| **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez. **Plano atual: `design/agentes/PLANO_ASTRA.md`**, tarefas em `design/agentes/astra/`. Só mexe nos arquivos donos da tarefa. |
+| **Antigravity · agentes "Motor·…"** | **Pausados (11/12):** foco total no design. Entregue o que estiver em andamento como está, para validação. Volta depois do design: `design/agentes/motor/README.md`. |
+| **Antigravity · agentes "Design·…"** | **Foco total da equipe (11/12).** Plano: `design/agentes/PLANO_ASTRA.md`; análise: `design/agentes/AUDITORIA_DESIGN_ASTRA.md`. Onda 1 em paralelo: Design·Tema (`astra/A1_tema.md`), Design·Navegação (`astra/A2_navegacao.md`, única dona do `build.py`), Design·Lab (L1 de `astra/L_lab_modelo.md`). Onda 2: uma tela por agente (`astra/B_telas.md`). Só mexe nos arquivos donos. |
 | **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. **Aguardando:** começa só na Etapa C do `design/agentes/PLANO_FASE2.md`. |
-| **Codex (terminal)** | Executor de tarefas avulsas que o dono ou o Claude indicarem, em arquivos que nenhum agente do Antigravity esteja usando. Sem tarefa no momento (lote 15 cancelado pelo dono em 11/12; aguarda o padrão novo dos Labs). |
+| **Codex (terminal)** | Executor de tarefas avulsas em arquivos que nenhum agente do Antigravity esteja usando. **Tarefa atual: `design/agentes/astra/A3_componentes.md`** (componentes, ícones e métricas de design); depois, QA e limpeza da onda 2 (`astra/B_telas.md`). |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
 | **ChatGPT (chat)** | Consultor de design: opina sobre prints e resumos; não edita arquivos. |
 | **Claude** | **Validador**: revisa o que os agentes entregam, roda todos os testes, aprova ou devolve, faz os commits e envia ao GitHub. |

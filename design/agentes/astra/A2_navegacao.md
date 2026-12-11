@@ -19,6 +19,12 @@ Donos: `src/nav_exatas.js` e `src/nav_exatas.css` (novos) e o `src/build.py` (s�
 5. Teclado e leitor de tela: `nav` com rótulo, `aria-current` no ativo, folha do "+" como diálogo com foco preso e `Esc`;
    alvos ≥ 44 px; conteúdo das telas com espaço inferior para não ficar atrás da barra.
 
+6. **Integração (o `build.py` é só seu nesta onda):** inclua, se existirem, `src/fontes_exatas.css` (A1),
+   `src/componentes_exatas.css` e `src/icones_exatas.js` (A3), e **tudo o que estiver em `src/telas/`** (`*.css` e `*.js`, em
+   ordem alfabética, depois do tema). Crie em `nav_exatas.js` um registro `window.ExatasTelas.registrar(id, {titulo,
+   montar})` para as telas novas da onda 2 entrarem sem mexer no `build.py`. Aplique as trocas de `once(...)` que os
+   outros agentes pedirem nos relatórios. Ordem do CSS: tema → fontes → componentes → navegação → telas.
+
 Testes: checks que dependem do menu antigo vão quebrar de propósito — adapte para a navegação nova (os mesmos destinos
 precisam continuar alcançáveis) e registre em `TESTES_ADAPTADOS.md`; acrescente checks da pílula, do "+" e da barra do tutor.
 Build + todos os testes passando. Prints (escuro, celular e computador) com a folha do "+" aberta e fechada em
