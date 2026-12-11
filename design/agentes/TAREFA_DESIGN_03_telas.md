@@ -1,7 +1,7 @@
 # Tarefa Design 03 — Novo visual nas demais telas + funções da fase 2
 
 Agente: **Antigravity · "Design"**. Leia antes `AGENTS.md`, `design/agentes/PLANO_FASE2.md`,
-`design/agentes/TAREFA_DESIGN_02_painel.md` (o padrão aprovado) e a skill **`.agents/skills/ui-ux-pro-max/SKILL.md`**
+`design/agentes/GUIA_DESIGN.md` (o padrão aprovado) e a skill **`.agents/skills/ui-ux-pro-max/SKILL.md`**
 (use as buscas dela para contraste, tipografia, gráficos e UX; a direção visual da Tarefa 02 vale mais em caso de conflito).
 
 O Painel novo (Tarefa 02) foi aprovado e é o modelo. Agora o mesmo padrão vai para o resto da plataforma, sem "cara de IA":

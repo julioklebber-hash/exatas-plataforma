@@ -25,8 +25,8 @@ Nada de copiar imagens, ícones, textos ou marca. Código próprio.
 
 ## Ordem (decidida pelo dono: uma frente por vez, sem misturar)
 **Etapa A — Design da plataforma**
-1. Revisar a auditoria (TAREFA_DESIGN_01) e o lote 12.
-2. Painel novo como tela-modelo (TAREFA_DESIGN_02) → aprovação do dono → padrão para o resto.
+1. ✓ Auditoria do visual antigo e lote 12 (concluídos; arquivos removidos em 10/12).
+2. ✓ Painel novo como tela-modelo (concluído; o padrão agora está em `GUIA_DESIGN.md`).
 3. Ciclos em camadas, Banco de questões, Vestibulares, Materiais, Desempenho — uma tarefa de design por vez.
 
 **Etapa B — Simuladores 3D melhores** (Claude, no motor e nos kits)
