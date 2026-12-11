@@ -21,7 +21,7 @@ computador, conteúdo em coluna central larga). Substitui o menu no topo. **Tema
 **Onda 1 — fundação** (tarefas prontas em `design/agentes/astra/`)
 - A1 Tema escuro espacial + fonte Plus Jakarta Sans (`A1_tema.md`)
 - A2 Navegação nova: pílula, "+" e barra do tutor (`A2_navegacao.md`)
-- (em paralelo, já em curso) motor 3D onda 2, lote 14 (Antigravity), lote 15 (Codex)
+- (em paralelo, já em curso) motor 3D onda 2 e entrega do lote 14 (Antigravity). Lote 15 cancelado em 11/12.
 
 **Onda L — Labs no padrão novo** (`astra/L_lab_modelo.md`, depois da onda 2 do motor e da A2): tela do Lab aberto,
 modos Explorar/Identificar/Desafio, cenas-modelo t_213 e t_263. Lotes novos pausados até a aprovação.
