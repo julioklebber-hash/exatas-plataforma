@@ -23,6 +23,9 @@ computador, conteúdo em coluna central larga). Substitui o menu no topo. **Tema
 - A2 Navegação nova: pílula, "+" e barra do tutor (`A2_navegacao.md`)
 - (em paralelo, já em curso) motor 3D onda 2, lote 14 (Antigravity), lote 15 (Codex)
 
+**Onda L — Labs no padrão novo** (`astra/L_lab_modelo.md`, depois da onda 2 do motor e da A2): tela do Lab aberto,
+modos Explorar/Identificar/Desafio, cenas-modelo t_213 e t_263. Lotes novos pausados até a aprovação.
+
 **Onda 2 — telas** (o Claude escreve depois de validar a onda 1)
 - B1 Início · B2 Provas (catálogo, detalhe da prova, criar preparação) · B3 Aplicativos + Lab aberto · B4 Eu · B5 menu "+"
 

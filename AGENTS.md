@@ -6,11 +6,11 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 
 | Quem | Faz |
 |---|---|
-| **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 13 a 43. Só mexe em `design/labs3d/respostas/`. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote14.md` (lotes 12 e 13 entregues). |
+| **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 13 a 43. Só mexe em `design/labs3d/respostas/`. Lote 14 entregue (em validação). **Produção de lotes pausada** até o Lab-modelo ser aprovado (`design/agentes/astra/L_lab_modelo.md`). |
 | **Antigravity · agentes "Motor·…"** | Motor 3D novo em ondas, uma microtarefa por agente: `design/agentes/motor/README.md` (Visual, Desempenho, Integração, Kits, QA). Cada um só mexe no **arquivo dono** da sua tarefa; nele o dono autorizou mexer no motor/kits. |
 | **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez. **Plano atual: `design/agentes/PLANO_ASTRA.md`**, tarefas em `design/agentes/astra/`. Só mexe nos arquivos donos da tarefa. |
 | **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. **Aguardando:** começa só na Etapa C do `design/agentes/PLANO_FASE2.md`. |
-| **Codex (terminal)** | Executor de tarefas avulsas que o dono ou o Claude indicarem, em arquivos que nenhum agente do Antigravity esteja usando. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote15.md` (só `design/labs3d/respostas/lote_15.*`). |
+| **Codex (terminal)** | Executor de tarefas avulsas que o dono ou o Claude indicarem, em arquivos que nenhum agente do Antigravity esteja usando. Sem tarefa no momento (lote 15 cancelado pelo dono em 11/12; aguarda o padrão novo dos Labs). |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
 | **ChatGPT (chat)** | Consultor de design: opina sobre prints e resumos; não edita arquivos. |
 | **Claude** | **Validador**: revisa o que os agentes entregam, roda todos os testes, aprova ou devolve, faz os commits e envia ao GitHub. |
@@ -38,7 +38,7 @@ Faça só o que é do seu papel. Se a tarefa pedida não for do seu papel, pare 
    **Mexeu em tela, CSS ou visual?** Leia antes `design/agentes/GUIA_DESIGN.md` (obrigatório; o validador devolve o que não seguir).
 2. Para cenas 3D, leia `design/labs3d/INSTRUCOES_AGENTES.md` e `design/labs3d/CONTRATO_3D.md`.
 3. Confirme com o usuário que nenhuma outra IA/sessão edita a pasta ao mesmo tempo.
-4. Rode build e testes antes de mudar, para ter o ponto de partida. Tarefas 3D atuais: `design/agentes/TAREFA_LABS3D_lote14.md` (Antigravity), `TAREFA_LABS3D_lote15.md` (Codex) e as do motor em `design/agentes/motor/`.
+4. Rode build e testes antes de mudar, para ter o ponto de partida. Labs: produção de lotes pausada até o Lab-modelo (`design/agentes/astra/L_lab_modelo.md`); tarefas do motor as do motor em `design/agentes/motor/`.
 
 ## Comandos (PowerShell, na raiz `pkg_homolog`)
 
