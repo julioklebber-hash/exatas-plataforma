@@ -10,6 +10,7 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 | **Antigravity · agentes "Motor·…"** | Motor 3D novo em ondas, uma microtarefa por agente: `design/agentes/motor/README.md` (Visual, Desempenho, Integração, Kits, QA). Cada um só mexe no **arquivo dono** da sua tarefa; nele o dono autorizou mexer no motor/kits. |
 | **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez (`design/agentes/TAREFA_DESIGN_NN_*.md`). Só mexe nos arquivos que a tarefa citar. Plano geral: `design/agentes/PLANO_FASE2.md`. |
 | **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. **Aguardando:** começa só na Etapa C do `design/agentes/PLANO_FASE2.md`. |
+| **Codex (terminal)** | Executor de tarefas avulsas que o dono ou o Claude indicarem, em arquivos que nenhum agente do Antigravity esteja usando. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote15.md` (só `design/labs3d/respostas/lote_15.*`). |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
 | **ChatGPT (chat)** | Consultor de design: opina sobre prints e resumos; não edita arquivos. |
 | **Claude** | **Validador**: revisa o que os agentes entregam, roda todos os testes, aprova ou devolve, faz os commits e envia ao GitHub. |
