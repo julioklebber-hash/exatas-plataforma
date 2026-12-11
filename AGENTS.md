@@ -8,7 +8,7 @@ Este arquivo é lido automaticamente pelos agentes do Google Antigravity, pelo O
 |---|---|
 | **Antigravity · agente "Labs 3D"** | Cenas 3D dos Labs, lotes 13 a 43. Só mexe em `design/labs3d/respostas/`. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote14.md` (lotes 12 e 13 entregues). |
 | **Antigravity · agentes "Motor·…"** | Motor 3D novo em ondas, uma microtarefa por agente: `design/agentes/motor/README.md` (Visual, Desempenho, Integração, Kits, QA). Cada um só mexe no **arquivo dono** da sua tarefa; nele o dono autorizou mexer no motor/kits. |
-| **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez (`design/agentes/TAREFA_DESIGN_NN_*.md`). Só mexe nos arquivos que a tarefa citar. Plano geral: `design/agentes/PLANO_FASE2.md`. |
+| **Antigravity · agente "Design"** | Design e telas da plataforma, uma tarefa por vez. **Plano atual: `design/agentes/PLANO_ASTRA.md`**, tarefas em `design/agentes/astra/`. Só mexe nos arquivos donos da tarefa. |
 | **Antigravity · agente "Questões"** | Importa questões de vestibular dos PDFs oficiais (`questoes/FORMATO.md`). Só mexe em `questoes/<banca>/`. **Aguardando:** começa só na Etapa C do `design/agentes/PLANO_FASE2.md`. |
 | **Codex (terminal)** | Executor de tarefas avulsas que o dono ou o Claude indicarem, em arquivos que nenhum agente do Antigravity esteja usando. Tarefa atual: `design/agentes/TAREFA_LABS3D_lote15.md` (só `design/labs3d/respostas/lote_15.*`). |
 | **OpenCode** | Reserva: assume qualquer tarefa acima se o Antigravity estiver sem cota. |
