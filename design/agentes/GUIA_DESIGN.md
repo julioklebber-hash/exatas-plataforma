@@ -8,18 +8,19 @@ conflito: **dono > este guia > tarefa > sugestões de skill**. O validador (Clau
 ## 1. Para quem e com que cara
 - **Público:** estudantes de 15 a 20 anos se preparando para ENEM e vestibulares de Exatas. Não é app infantil nem
   painel corporativo: é um **app de estudos gamificado, sério e caprichado**.
-- **Sensação:** claro, organizado, motivador. O aluno abre e sabe em 3 segundos o que fazer hoje.
-- **Referência de princípio (não de cópia):** apps de estudo com faixa de status (nível, XP, ofensiva), cartões de
-  indicador com número grande, missões do dia, mapa de progresso. Nunca copie imagem, ícone, texto ou marca de ninguém.
+- **Sensação:** escuro "espacial", organizado, motivador. O aluno abre e sabe em 3 segundos o que fazer hoje.
+- **Referência (desde 10/12/2026): Astra AI** — ver `REFERENCIA_ASTRA.md` e a arquitetura em `PLANO_ASTRA.md`. Siga a
+  estrutura e o clima; nunca copie imagem, ícone, ilustração, texto, marca ou nome de recurso de ninguém.
 
 ## 2. Decisões fixas do dono (não discuta, aplique)
 | Tema | Decisão |
 |---|---|
-| Tema | **Claro é o padrão**; escuro disponível com o mesmo contraste |
-| Navegação | **Menu no topo** no computador; **barra inferior com 5 destinos** no celular; Tutor acima da barra |
+| Tema | **Escuro "espacial" é o padrão** (fundo quase preto com estrelas discretas, brilho azul-violeta); claro como opção |
+| Navegação | **Pílula embaixo** (Início, Provas, Aplicativos, Eu) + botão **"+"** + barra **"Pergunte ao tutor"**, no celular e no computador |
 | Fonte | **Plus Jakarta Sans** (OFL), embutida, uma família, pesos variáveis; números `tabular-nums` |
 | Disciplinas | Matemática **azul**, Física **laranja**, Química **roxo**, Biologia **verde** — sempre as mesmas |
-| Proibido | mascote, foto do aluno, ranking entre alunos, videoaulas, emojis como ícone, setas de texto nos botões, "Exportar PDF"/importar arquivos, números inventados |
+| Proibido | mascote, foto do aluno (avatar com a inicial pode), ranking/placar entre alunos, videoaulas, emojis como ícone, setas de texto nos botões, números inventados |
+| Material do aluno | **Permitido (10/12):** o aluno envia PDF, fotos, anotações e provas antigas; a plataforma lê e monta o plano |
 | Dados | Tudo local no `state`; nada de banco sem aprovação do dono |
 
 ## 3. Tokens — nunca use cor, tamanho ou raio "solto"
@@ -99,9 +100,9 @@ O palco segue o tema (fundo claro no tema claro). Rótulos sempre legíveis sobr
 a disciplina, controles do Lab com os mesmos componentes do resto (≥ 40 px). O motor é dos agentes "Motor·…".
 
 ## 13. Checklist anti "cara de IA" (todas as respostas têm de ser "sim")
-- [ ] Nenhum degradê genérico roxo/azul (degradê só no destaque principal da tela, quando houver).
+- [ ] Degradê só no botão principal, no orbe do Início e no brilho de fundo; nada de degradê espalhado em cartões.
 - [ ] Nenhum emoji como ícone; um só conjunto de ícones SVG.
-- [ ] Títulos diretos; nenhuma frase de efeito; nenhuma etiqueta em MAIÚSCULAS decorativa.
+- [ ] Títulos diretos; nenhuma frase de efeito; MAIÚSCULAS só em rótulos pequenos e espaçados sobre números/contadores.
 - [ ] Sem vidro/blur, sem brilho exagerado, no máximo 2 sombras.
 - [ ] Tudo alinhado na grade; nenhum lado vazio; cartões lado a lado com a mesma altura.
 - [ ] Dados reais ou estado vazio honesto; nenhum número de enfeite.

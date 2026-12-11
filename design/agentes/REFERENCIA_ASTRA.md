@@ -1,7 +1,6 @@
 # Referência de mercado: Astra AI (astra-ai.co/br) — análise de 10/12/2026
 
-Estudo das páginas públicas (início, vestibulares, ENEM, professores, pais, preços e 1ª tela do cadastro). O app por dentro
-exige conta e não foi visto. **Uso: ideias e padrões.** Não copiar textos, imagens, ícones, ilustrações, marca nem o layout
+Estudo das páginas públicas e do **app por dentro** (conta do dono, só leitura: nada iniciado, enviado ou alterado). **Uso: ideias e padrões.** Não copiar textos, imagens, ícones, ilustrações, marca nem o layout
 página por página (direito autoral e confusão de marca). Tudo aqui está descrito com palavras nossas.
 
 ## 1. O que eles vendem (o produto)
@@ -14,7 +13,7 @@ página por página (direito autoral e confusão de marca). Tudo aqui está desc
 | Lousa do tutor | O tutor **desenha a resolução passo a passo** (figura, fórmula, destaque) e fala | Tutor em texto | Lousa com nosso motor 2D/SVG: passos animados da resolução — **nosso maior diferencial possível em Exatas** |
 | Tutor por voz e foto | Pergunta falando ou fotografando a questão | Tutor em texto | Foto da questão (modelo com visão) e voz: fase futura |
 | Vestibulares | Páginas de ENEM e FUVEST por área, questões por tema, 1º tema grátis | Planejado (Etapa C) | Páginas por exame e área, com contagem de questões reais |
-| Simulações interativas | Mais de 30 (célula, molécula, variável) | **~65 Labs 3D já prontos** (200 previstos) | Destacar isso: é onde já estamos à frente |
+| Simulações interativas | **150 apps** (99 simulações, 41 minijogos, 10 ferramentas; Física 45, Matemática 42, Biologia 25, Química 11); modelos 3D detalhados e texturizados | ~65 Labs 3D (200 previstos), ligados aos 321 assuntos, geometria procedural | Em quantidade e realismo eles estão à frente; nosso trunfo é cada Lab ligado ao assunto, à teoria e às questões |
 | Jogos de raciocínio | Desafios diários e quebra-cabeças de lógica | Não temos | "Desafio do dia" de Exatas (1 questão rápida com XP) |
 | Gamificação | Ofensiva semanal, medalhas, gráfico de minutos por dia | Nível, XP, ofensiva, conquistas, missões | Já temos; acrescentar gráfico de minutos da semana |
 | Área dos pais | Painel com tempo de estudo, ofensiva, matérias mais estudadas, conversa sobre o filho | Não temos | Depende de contas e banco (fase com Supabase) |
@@ -51,3 +50,26 @@ tema claro e sem maiúsculas decorativas. Se o dono quiser o clima "espacial" es
 3. **Lousa passo a passo** nas resoluções (motor 2D já existe) — diferencial forte em Exatas.
 4. **Flashcards, V/F e lacunas** gerados do nosso conteúdo; "desafio do dia".
 5. Página de vendas própria + cadastro com perfil e data da prova (quando houver contas no Supabase).
+
+## 5. O app por dentro (visto em 10/12/2026)
+- **Navegação:** barra em pílula embaixo com 4 destinos — Início, Provas, Aplicativos, Eu — + botão redondo **"+"** ao lado,
+  e uma barra fixa **"Pergunte qualquer coisa ao seu tutor"** logo acima. Mesma estrutura no computador (coluna central).
+- **Início:** saudação com o nome, um orbe luminoso grande "Comece aqui" no centro, chips no topo com ofensiva (dias
+  seguidos) e meta diária em estrelas; botão "Comprar" no canto.
+- **Provas:** cabeçalho com ilustração 3D + "Como funciona" + "Criar nova prova"; "Comece por": seus arquivos, minha escola,
+  currículo, provas oficiais (36: ENEM por área, FUVEST, Unicamp, Unesp, UFPR, EsPCEx, Encceja, Saeb…). Cada prova abre um
+  painel com instituição, nº de tópicos e de questões, lista numerada de tópicos e "o que você ganha" (plano por IA, aula
+  diagnóstica, quizzes e cartões, podcast, prova oral, repetição espaçada, pontos fracos, simulado sem IA) + "Participar".
+- **Menu "+":** enviar ao tutor (câmera, fotos, arquivos, questão digitada); criar preparação para prova (recomendado);
+  criar lição (aula oral, lousa, questionário, flashcards, V/F, podcast, vídeo); teste-se (simulado escrito, simulado oral);
+  apps (feed de quebra-cabeças, todos os apps).
+- **Aplicativos:** feed de quebra-cabeças (meta 0/10 por dia), "mais jogado", desafios do dia (+estrelas), placar diário
+  (ranking — **não adotar**), destaques com nota e visualizações, novos do mês, contagem por tipo e por matéria, "crie seu app".
+- **App aberto (ex.: célula 3D):** cena à esquerda com rótulo flutuante e régua de escala ("ampliado ×820"); painel à
+  direita com modo de atividade ("uma parte acende, você digita o nome"), botão Lições, ajuda; topo com "Perguntar ao
+  tutor" e "Avaliar"; rodapé com redefinir visualização, ação principal e opções.
+- **Eu:** avatar com a inicial, idade e país; convite para adicionar escola; meta diária em minutos com a semana (S T Q Q S S
+  D), ofensiva, estrelas da semana, tempo de estudo, aulas concluídas, gráfico dos últimos 3 meses, "todas as estatísticas".
+- **Visual:** fundo preto, cartões cinza-escuro muito arredondados, botão principal azul-violeta, ícones 3D brilhantes,
+  títulos brancos grandes com uma palavra destacada em fonte monoespaçada, rótulos pequenos em maiúsculas espaçadas sobre
+  números.

@@ -1,4 +1,6 @@
-# Tarefa Design 04 — Fonte nova, sem setas, páginas conectadas e transições suaves
+# Tarefa Design 04 — SUBSTITUÍDA em 10/12/2026 pelo `PLANO_ASTRA.md` (não execute)
+
+# (histórico) Fonte nova, sem setas, páginas conectadas e transições suaves
 
 Para o **teamwork** do Antigravity. Leia antes `AGENTS.md` (seção "Liberdade dos agentes") e use a skill
 `.agents/skills/ui-ux-pro-max` (busque fontes, layout de dashboard e animação). Começa **depois** que a Design 03 for
